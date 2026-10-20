@@ -105,15 +105,6 @@
 			"isa" = "XCLocalSwiftPackageReference";
 			"relativePath" = "../Core";
 		};
-		"B27F2C82A24DFB1C5D34A13A" = {
-			"isa" = "XCSwiftPackageProductDependency";
-			"productName" = "MapboxNavigationUIKit";
-			"package" = "0990D2D46246C23CD14932F1";
-		};
-		"31DBB6C7EFC0F2BBE4CB39F8" = {
-			"isa" = "PBXBuildFile";
-			"productRef" = "B27F2C82A24DFB1C5D34A13A";
-		};
 		"CE3BC7B0E80338C294683DD5" = {
 			"isa" = "XCSwiftPackageProductDependency";
 			"productName" = "MapboxNavigationCore";
@@ -164,7 +155,7 @@
 		"7561BFB015D8F536760CB671" = {
 			"isa" = "PBXFrameworksBuildPhase";
 			"buildActionMask" = 2147483647;
-			"files" = ("31DBB6C7EFC0F2BBE4CB39F8", "34CF424EDEC225125245076A", "5B0107E4FE9ECE7398A555A1", "307BDCEB6E77DC9C1B7E341B", "E57C9EE91300840447C796D3");
+			"files" = ("34CF424EDEC225125245076A", "5B0107E4FE9ECE7398A555A1", "307BDCEB6E77DC9C1B7E341B", "E57C9EE91300840447C796D3");
 			"runOnlyForDeploymentPostprocessing" = 0;
 		};
 		"AA60E62D3E7BAEF305ADABEA" = {
@@ -245,7 +236,7 @@
 			"buildPhases" = ("BCE16DD0260827ECF338C787", "7561BFB015D8F536760CB671", "0189424A5A60FED329FA868E");
 			"buildRules" = ();
 			"dependencies" = ();
-			"packageProductDependencies" = ("B27F2C82A24DFB1C5D34A13A", "CE3BC7B0E80338C294683DD5", "649DB2E05BF45FF95A96D8FB", "0F42022F444C6653F8B661EA", "530A5670B1CE3D51DB01C375");
+			"packageProductDependencies" = ("CE3BC7B0E80338C294683DD5", "649DB2E05BF45FF95A96D8FB", "0F42022F444C6653F8B661EA", "530A5670B1CE3D51DB01C375");
 		};
 		"98F54143AB4E86B28C3AFEE0" = {
 			"isa" = "PBXProject";

@@ -43,7 +43,7 @@ nav_package = add("mapbox-nav", "XCRemoteSwiftPackageReference", repositoryURL="
 maps_package = add("mapbox-maps", "XCRemoteSwiftPackageReference", repositoryURL="https://github.com/mapbox/mapbox-maps-ios.git", requirement={"kind": "exactVersion", "version": "11.27.3"})
 core_package = add("route-core", "XCLocalSwiftPackageReference", relativePath="../Core")
 deps, frameworks = [], []
-for name, package in [("MapboxNavigationUIKit", nav_package), ("MapboxNavigationCore", nav_package), ("MapboxDirections", nav_package), ("MapboxMaps", maps_package), ("RouteCore", core_package)]:
+for name, package in [("MapboxNavigationCore", nav_package), ("MapboxDirections", nav_package), ("MapboxMaps", maps_package), ("RouteCore", core_package)]:
     fields = {"productName": name}
     if package != core_package:
         fields["package"] = package

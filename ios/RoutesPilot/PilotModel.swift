@@ -5,7 +5,6 @@ import Foundation
 import MapboxDirections
 import MapboxMaps
 import MapboxNavigationCore
-import MapboxNavigationUIKit
 import RouteCore
 import UIKit
 

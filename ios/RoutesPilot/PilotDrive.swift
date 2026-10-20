@@ -55,6 +55,10 @@ struct NativeDriveMap: UIViewRepresentable {
             routeProgress: navigation.navigation().routeProgress.map(\.?.routeProgress).eraseToAnyPublisher(),
             routeRefreshing: navigation.navigation().routeRefreshing, predictiveCacheManager: nil)
         map.routeLineTracksTraversal = true
+        // Keep Mapbox attribution and its information button above our bottom control.
+        map.mapView.ornaments.options.logo.margins = .init(x: 8, y: 100)
+        map.mapView.ornaments.options.attributionButton.margins = .init(x: 8, y: 100)
+        map.navigationCamera.viewportPadding = .init(top: 180, left: 20, bottom: 130, right: 20)
         if let routes = navigation.tripSession().currentNavigationRoutes { map.show(routes, routeAnnotationKinds: []) }
         map.navigationCamera.update(cameraState: .following)
         context.coordinator.routes = navigation.tripSession().navigationRoutes.receive(on: DispatchQueue.main)
