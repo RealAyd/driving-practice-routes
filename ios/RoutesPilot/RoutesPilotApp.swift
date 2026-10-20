@@ -68,7 +68,7 @@ struct PilotSetupView: View {
             .background(Color(uiColor: .systemGroupedBackground))
             .navigationTitle("Routes pilot").navigationBarTitleDisplayMode(.inline)
         }
-        .fullScreenCover(isPresented: $model.driving) { PilotDrive(model: model).ignoresSafeArea() }
+        .fullScreenCover(isPresented: $model.driving) { PilotDrive(model: model) }
         .onChange(of: token) { _ in model.invalidate() }
         .onChange(of: simulation) { _ in model.invalidate() }
     }

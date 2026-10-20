@@ -33,7 +33,7 @@ Do not add final Apple bundle ID, Google package ID, SKU, live prices or billing
 
 The `prototype/brentwood-ios` branch adds a native SwiftUI iPhone application using Mapbox Navigation SDK 3.27.3 (maps, on-device spoken instructions and GPS), a pure Swift recovery engine, and a draft Warley Hill → Eagle Way route based on OpenStreetMap road nodes.
 
-- Open `ios/RoutesPilot.xcodeproj` on a Mac with Xcode 16 or later.
+- Open `ios/RoutesPilot.xcodeproj` on a Mac with Xcode 26.3 or later.
 - Run the core checks with `swift test --package-path Core -j 2`.
 - Build without signing: `xcodebuild -project ios/RoutesPilot.xcodeproj -scheme RoutesPilot -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build`.
 - The app asks for a **public `pk.` token** on the device and stores it in Keychain. Never put the DP 1 `sk.` token into the app.

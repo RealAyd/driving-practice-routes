@@ -9,7 +9,7 @@ import RouteCore
 import UIKit
 
 struct RouteSeed: Decodable {
-    struct Checkpoint: Decodable { let name: String; let point: Point; let heading: Double }
+    struct Checkpoint: Decodable { let name: String; let point: RouteCore.Point; let heading: Double }
     let title: String
     let checkpoints: [Checkpoint]
     static func load() throws -> RouteSeed {
@@ -68,6 +68,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         generation = UUID(); ready = false; originalRoutes = nil; session = nil
         subscriptions.removeAll(); provider?.mapboxNavigation.tripSession().setToIdle(); provider = nil
         locationManager.stopUpdatingLocation()
+        latest = nil
     }
 
     func prepare(token input: String, simulated: Bool) async {
@@ -75,7 +76,11 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         invalidate()
         let token = input.trimmingCharacters(in: .whitespacesAndNewlines)
         guard token.hasPrefix("pk."), token.count > 40 else { status = "Enter a public Mapbox token beginning pk. Secret sk. tokens cannot be used in the app."; return }
-        preparing = true; defer { preparing = false }
+        preparing = true
+        defer {
+            preparing = false
+            if !ready { locationManager.stopUpdatingLocation() }
+        }
         self.simulated = simulated
         let requestGeneration = generation
         status = "Requesting the draft route from Mapbox…"
@@ -154,9 +159,9 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         navigation.tripSession().session.receive(on: DispatchQueue.main).sink { [weak self] session in
             self?.sdkOffRoute = session.state == .activeGuidance(.offRoute)
         }.store(in: &subscriptions)
-        navigation.navigation().bannerInstructions.receive(on: DispatchQueue.main).sink { [weak self] state in
+        navigation.navigation().voiceInstructions.receive(on: DispatchQueue.main).sink { [weak self] state in
             guard let self, !self.gpsSuspended, self.session?.phase != .planning, self.session?.phase != .holding else { return }
-            self.instruction = state.visualInstruction.primaryInstruction.text ?? "Follow the road ahead"
+            self.instruction = state.spokenInstruction.text
         }.store(in: &subscriptions)
         navigation.navigation().routeProgress.receive(on: DispatchQueue.main).sink { [weak self] state in
             guard let self, !self.gpsSuspended, self.session?.phase != .planning, self.session?.phase != .holding else { return }
@@ -176,12 +181,18 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         }
     }
 
-    func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
-        guard !simulated, let location = locations.last else { return }
-        if driving { receive(location) } else { latest = location }
+    nonisolated func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
+        guard let location = locations.last else { return }
+        Task { @MainActor [weak self] in
+            guard let self, !self.simulated else { return }
+            if self.driving { self.receive(location) } else { self.latest = location }
+        }
     }
-    func locationManager(_ manager: CLLocationManager, didFailWithError error: Error) {
-        if driving { suspendGPS() } else { status = "GPS unavailable. Check iPhone location permissions." }
+    nonisolated func locationManager(_ manager: CLLocationManager, didFailWithError error: Error) {
+        Task { @MainActor [weak self] in
+            guard let self else { return }
+            if self.driving { self.suspendGPS() } else { self.status = "GPS unavailable. Check iPhone location permissions." }
+        }
     }
     private func receive(_ location: CLLocation) {
         guard driving, session?.phase != .finished else { return }
@@ -203,6 +214,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             announce("Finding a way back to your practice route. Continue safely and follow road signs.")
             recover()
         case .rejoined(let leg):
+            announcements.stopSpeaking(at: .immediate)
             recoveryTask?.cancel(); recoveryTask = nil
             guard let originalRoutes else { return }
             provider?.mapboxNavigation.tripSession().startActiveGuidance(with: originalRoutes, startLegIndex: leg)
@@ -264,6 +276,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                 let uturn = route.legs.flatMap(\.steps).contains { $0.maneuverDirection == .uTurn }
                 if self.session?.acceptConnector(Path(points), target: target, from: current.fix,
                     now: Date().timeIntervalSince1970, duration: route.expectedTravelTime, containsUTurn: uturn) == true {
+                    self.announcements.stopSpeaking(at: .immediate)
                     provider.mapboxNavigation.tripSession().startActiveGuidance(with: routes, startLegIndex: 0)
                     provider.routeVoiceController.speechSynthesizer.muted = self.gpsSuspended
                     self.record("connector_accepted_to_\(target.leg)"); self.updateStatus(); return
@@ -298,6 +311,8 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     }
     private func announce(_ text: String) {
         guard !gpsSuspended else { return }
+        try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .spokenAudio, options: [.duckOthers])
+        try? AVAudioSession.sharedInstance().setActive(true)
         let speech = AVSpeechUtterance(string: text); speech.voice = AVSpeechSynthesisVoice(language: "en-GB")
         announcements.speak(speech)
     }
@@ -312,7 +327,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         catch { status = "Test ended, but the event report could not be saved." }
     }
     private func path(_ leg: RouteLeg) -> Path {
-        var points: [Point] = []
+        var points: [RouteCore.Point] = []
         for step in leg.steps {
             for point in step.shape?.coordinates.map(\.point) ?? [] {
                 if points.last != point { points.append(point) }
@@ -322,8 +337,8 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     }
 }
 
-extension CLLocationCoordinate2D { var point: Point { Point(latitude, longitude) } }
-extension Point { var coordinate: CLLocationCoordinate2D { .init(latitude: latitude, longitude: longitude) } }
+extension CLLocationCoordinate2D { var point: RouteCore.Point { RouteCore.Point(latitude, longitude) } }
+extension RouteCore.Point { var coordinate: CLLocationCoordinate2D { .init(latitude: latitude, longitude: longitude) } }
 extension CLLocation {
     var fix: Fix { Fix(point: coordinate.point, time: timestamp.timeIntervalSince1970, accuracy: horizontalAccuracy,
                        course: course >= 0 ? course : nil, speed: max(0, speed)) }

@@ -4,7 +4,7 @@ Status: not yet executed. Use an iPhone 14 Pro Max if available. Record iOS vers
 
 ## Build and prepare
 
-1. On a Mac, open `ios/RoutesPilot.xcodeproj`. Resolve the pinned SDK packages. Simulator builds use an unregistered placeholder and no Apple account changes.
+1. On a Mac with Xcode 26.3 or later, open `ios/RoutesPilot.xcodeproj`. Resolve the pinned SDK packages. Simulator builds use an unregistered placeholder and no Apple account changes.
 2. Compile the simulator target. Confirm the public token entry, route preparation, map, native turn instructions and local speech. Confirm wrong or secret tokens fail without disclosing them.
 3. For an actual iPhone, obtain approval for a development identifier and signing setup. Put local signing values in ignored `ios/Local.xcconfig` or configure the target in Xcode. No signing credentials are provided in this repository. No TestFlight build or app record has been created.
 4. Inspect the full route on the preview and physically review restrictions/closures and legal start/finish stopping positions. Adjust the draft before any unsuitable maneuver is tested.
