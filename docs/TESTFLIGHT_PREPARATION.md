@@ -12,8 +12,9 @@ The owner confirmed **Driving Test Routes Practice** as the app name for Apple, 
 
 ## Apple access and signing gates
 
-- Apple password accepted in the current session; Apple requested a device verification code. Authentication completion is not yet verified.
-- Recheck developer membership, team and current agreement requirements after sign-in. The previously observed Paid Applications agreement update was not accepted by the agent.
+- Apple sign-in completed and the signed-in Apps page was verified on 20 October 2026. Existing applications were left unchanged.
+- Apple still displays an updated Paid Applications Schedule requiring Account Holder review, and says the latest Developer Program agreement must be accepted first. No legal agreement was accepted by the agent. Developer portal membership and signing details remain unverified.
+- The New App menu opened, but opening the form failed with browser transport/input timeouts. A fresh Apps tab also timed out. No new app record was submitted.
 - No final bundle ID, distribution certificate, signing profile, App Store record or TestFlight upload has been created.
 - The current local simulator bundle ID is `local.unregistered.routespilot`. The final app identifier and signing credentials still need to be established in the Apple account.
 - A signed archive requires a distribution certificate/private key and profile, or a supported Apple-managed signing build service. Creating security-sensitive credentials requires confirmation at the action that grants access.
