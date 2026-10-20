@@ -1,0 +1,179 @@
+import Foundation
+
+public struct Fix: Sendable {
+    public let point: Point
+    public let time: TimeInterval
+    public let accuracy: Double
+    public let course: Double?
+    public let speed: Double
+    public init(point: Point, time: TimeInterval, accuracy: Double, course: Double?, speed: Double) {
+        self.point = point; self.time = time; self.accuracy = accuracy; self.course = course; self.speed = speed
+    }
+    public func usable(now: TimeInterval) -> Bool {
+        accuracy >= 0 && accuracy <= 25 && time <= now + 2 && now - time <= 8
+            && point.latitude.isFinite && point.longitude.isFinite
+            && abs(point.latitude) <= 90 && abs(point.longitude) <= 180 && speed.isFinite
+    }
+}
+
+public struct RecoveryTarget: Equatable, Sendable {
+    /// Resume this leg of the immutable original Mapbox NavigationRoutes.
+    public let leg: Int
+    public let point: Point
+    public let heading: Double
+}
+
+public struct SkippedSection: Codable, Equatable, Sendable {
+    public let fromMetres: Double
+    public let toMetres: Double
+}
+
+public enum Phase: Equatable, Sendable {
+    case following
+    case planning
+    case connecting(RecoveryTarget)
+    case holding
+    case finished
+    case stopped
+}
+
+public enum SessionEvent: Equatable, Sendable {
+    case none, poorGPS, needsRecovery, legAdvanced(Int), rejoined(Int), finished
+}
+
+public struct PracticeSession: Sendable {
+    /// Never rewritten by recovery or live traffic recalculation.
+    public let original: [Path]
+    public let legOffsets: [Double]
+    public private(set) var phase: Phase = .following
+    public private(set) var leg = 0
+    public private(set) var along = 0.0
+    public private(set) var skipped: [SkippedSection] = []
+    public private(set) var visitedLegs: Set<Int> = []
+    public private(set) var connector: Path?
+    public private(set) var connectorAlong = 0.0
+    private var lastTime: TimeInterval?
+    private var deviationSince: TimeInterval?
+    private var deviationCount = 0
+    private var rejoinCount = 0
+    private var recoveryStart = 0.0
+
+    public var total: Double { (legOffsets.last ?? 0) + (original.last?.length ?? 0) }
+    public var progress: Double { legOffsets[leg] + along }
+
+    public init(legs: [Path]) throws {
+        guard !legs.isEmpty, legs.allSatisfy({ $0.length > 10 && $0.points.count > 1 }),
+              legs.flatMap(\.points).allSatisfy({ $0.latitude.isFinite && $0.longitude.isFinite }) else {
+            throw SessionError.invalidRoute
+        }
+        for i in 1..<legs.count {
+            guard legs[i-1].points.last!.distance(to: legs[i].points[0]) < 3 else { throw SessionError.invalidRoute }
+        }
+        original = legs
+        var offsets = [0.0]
+        for p in legs.dropLast() { offsets.append(offsets.last! + p.length) }
+        legOffsets = offsets
+    }
+
+    /// Only raw, recent, accurate fixes may update practice progress.
+    public mutating func update(_ fix: Fix, now: TimeInterval, offRoute: Bool = false) -> SessionEvent {
+        guard phase != .finished && phase != .stopped else { return .none }
+        guard fix.usable(now: now) else { resetEvidence(); return .poorGPS }
+        if let t = lastTime, fix.time <= t { return .none }
+        // After a long GPS gap, reacquire locally; never infer a large jump.
+        let dt = min(5, max(0, fix.time - (lastTime ?? fix.time)))
+        lastTime = fix.time
+        switch phase {
+        case .planning, .holding: return .none
+        case .connecting(let target):
+            if offRoute { rejoinCount = 0; return recordDeviation(fix) }
+            guard let connector else { return .none }
+            let p = connector.project(fix.point, window: max(0, connectorAlong - 35)...min(connector.length, connectorAlong + max(90, dt * 35)))
+            if let p, p.distance <= 30, directionMatches(fix, p.bearing, tolerance: 90) {
+                connectorAlong = max(connectorAlong, p.along)
+                clearDeviation()
+                // Require both physical arrival and near-completion of the connector.
+                // Correct heading prevents a nearby opposite carriageway from counting.
+                let close = fix.point.distance(to: target.point) <= 22 && connector.length - connectorAlong <= 40
+                let headingOK = fix.speed >= 2 && fix.course.map { angleDifference($0, target.heading) <= 50 } == true
+                rejoinCount = close && headingOK ? rejoinCount + 1 : 0
+                if rejoinCount >= 2 {
+                    let end = legOffsets[target.leg]
+                    if end > recoveryStart { skipped.append(.init(fromMetres: recoveryStart, toMetres: end)) }
+                    leg = target.leg; along = 0
+                    self.connector = nil; connectorAlong = 0; phase = .following; resetEvidence()
+                    return .rejoined(leg)
+                }
+                return .none
+            }
+            rejoinCount = 0
+            return recordDeviation(fix)
+        case .following:
+            if offRoute { return recordDeviation(fix) }
+            let path = original[leg]
+            let p = path.project(fix.point, window: max(0, along - 35)...min(path.length, along + max(90, dt * 35)))
+            if let p, p.distance <= 30, directionMatches(fix, p.bearing, tolerance: 100) {
+                along = max(along, p.along); clearDeviation()
+                if path.length - along < 18 && fix.point.distance(to: path.points.last!) < 22 {
+                    visitedLegs.insert(leg)
+                    if leg == original.count - 1 { phase = .finished; return .finished }
+                    leg += 1; along = 0
+                    return .legAdvanced(leg)
+                }
+                return .none
+            }
+            return recordDeviation(fix)
+        case .finished, .stopped: return .none
+        }
+    }
+
+    private func directionMatches(_ fix: Fix, _ bearing: Double, tolerance: Double) -> Bool {
+        guard fix.speed >= 3, let course = fix.course, course >= 0 else { return true }
+        return angleDifference(course, bearing) <= tolerance
+    }
+    private mutating func clearDeviation() { deviationSince = nil; deviationCount = 0 }
+    private mutating func resetEvidence() { clearDeviation(); rejoinCount = 0 }
+    private mutating func recordDeviation(_ fix: Fix) -> SessionEvent {
+        if deviationSince == nil { deviationSince = fix.time }
+        deviationCount += 1
+        if deviationCount >= 3 && fix.time - deviationSince! >= 5 {
+            if case .following = phase { recoveryStart = progress }
+            phase = .planning; connector = nil; connectorAlong = 0; resetEvidence()
+            return .needsRecovery
+        }
+        return .none
+    }
+
+    /// Forward leg boundaries only; retain at least 200 m of the original route.
+    /// A missed turn on the final leg deliberately has no shortcut to the finish.
+    public func recoveryTargets() -> [RecoveryTarget] {
+        guard phase == .planning || phase == .holding else { return [] }
+        return original.indices.filter {
+            $0 > leg && legOffsets[$0] - progress >= 100 && total - legOffsets[$0] >= 200
+        }.prefix(3).map {
+            let path = original[$0]
+            let headingPoint = path.points.first(where: { path.points[0].distance(to: $0) >= 15 }) ?? path.points.last!
+            return RecoveryTarget(leg: $0, point: path.points[0], heading: path.points[0].bearing(to: headingPoint))
+        }
+    }
+
+    /// The routing service must supply legal driving geometry. These checks reject
+    /// stale starts, excessive endpoint snapping, reverse approaches and U-turns.
+    public mutating func acceptConnector(_ path: Path, target: RecoveryTarget, from fix: Fix,
+                                         now: TimeInterval, duration: Double, containsUTurn: Bool) -> Bool {
+        guard phase == .planning, recoveryTargets().contains(target), fix.usable(now: now),
+              duration > 0, duration <= 1200, !containsUTurn, path.length >= 30,
+              let first = path.points.first, let last = path.points.last,
+              first.distance(to: fix.point) <= 30, last.distance(to: target.point) <= 15,
+              let approach = path.points.reversed().first(where: { $0.distance(to: last) >= 15 }),
+              angleDifference(approach.bearing(to: last), target.heading) <= 50 else { return false }
+        // Reset the connector's local progress; original geometry/progress is retained.
+        connector = path; connectorAlong = 0; phase = .connecting(target); resetEvidence()
+        return true
+    }
+    public mutating func hold() { phase = .holding; connector = nil; resetEvidence() }
+    public mutating func retryRecovery() { if phase == .holding { phase = .planning } }
+    public mutating func stop() { phase = .stopped; connector = nil; resetEvidence() }
+}
+
+public enum SessionError: Error { case invalidRoute }

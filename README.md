@@ -23,8 +23,23 @@ The app is a native navigation implementation. A browser map or webview is not t
 ## Setup status
 
 - RevenueCat project **Driving Practice Routes** exists, with Native Apple, Native Android and Web selected. No store products or live billing connections are configured.
-- Mapbox account access is verified. The owner reports creating a dedicated token; its scope and restrictions still need verification. Do not commit any token. For a native iOS build, an SDK download secret with `Downloads:Read` must stay in a secure build environment; the runtime uses a public token.
+- Mapbox account access is verified. Secret token **DP 1** was verified with only `Downloads:Read` among secret scopes. Do not commit any token. The app uses a separate public token. The pinned stable SDK supports public downloads; keep DP 1 available securely only if a build dependency needs authenticated downloads.
 - Apple App Store Connect and Google Play Console access are verified. The latest Apple Paid Applications agreement awaits Account Holder review. No Routes app records exist.
 - Google Cloud Console, current website host, backend/auth provider and Stripe remain unaudited.
 
 Do not add final Apple bundle ID, Google package ID, SKU, live prices or billing credentials until their specific decisions and approvals are recorded.
+
+## Native pilot source
+
+The `prototype/brentwood-ios` branch adds a native SwiftUI iPhone application using Mapbox Navigation SDK 3.27.3 (maps, on-device spoken instructions and GPS), a pure Swift recovery engine, and a draft Warley Hill → Eagle Way route based on OpenStreetMap road nodes.
+
+- Open `ios/RoutesPilot.xcodeproj` on a Mac with Xcode 16 or later.
+- Run the core checks with `swift test --package-path Core -j 2`.
+- Build without signing: `xcodebuild -project ios/RoutesPilot.xcodeproj -scheme RoutesPilot -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build`.
+- The app asks for a **public `pk.` token** on the device and stores it in Keychain. Never put the DP 1 `sk.` token into the app.
+- Start in **Simulated drive** mode and inspect the draft route preview. Simulation follows the planned route; deviation logic is additionally exercised by the core test suite.
+
+The project uses the unregistered simulator placeholder `local.unregistered.routespilot`. It creates no App Store record or final identifier. Device signing and distribution still need an approved identifier and a suitable Mac/build environment.
+
+See [pilot architecture and limitations](docs/PILOT.md), [device test checklist](docs/IPHONE_TEST.md), and [account/build status](docs/STATUS.md). Do not call this milestone complete until the full app compiles and the actual iPhone test passes.
+

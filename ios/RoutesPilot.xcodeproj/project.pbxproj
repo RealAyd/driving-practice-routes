@@ -1,0 +1,269 @@
+// !$*UTF8*$!
+{
+	"archiveVersion" = 1;
+	"classes" = {
+	};
+	"objectVersion" = 56;
+	"objects" = {
+		"CC5E8700D13261B066DE8675" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "RoutesPilot/PilotDrive.swift";
+			"sourceTree" = "<group>";
+		};
+		"BBBF44A29879D0625A4B2248" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "CC5E8700D13261B066DE8675";
+		};
+		"EAA5F0682C4D038D39841ED8" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "RoutesPilot/PilotModel.swift";
+			"sourceTree" = "<group>";
+		};
+		"479F5C75B4DA4EBBD4DA9547" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "EAA5F0682C4D038D39841ED8";
+		};
+		"BE2A5B7F3849E3D7293AAC82" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "RoutesPilot/RoutesPilotApp.swift";
+			"sourceTree" = "<group>";
+		};
+		"E21B679020E6D8FABE3CED5F" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "BE2A5B7F3849E3D7293AAC82";
+		};
+		"54E0705AE3E2841629A919B2" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "RoutesPilot/TokenStore.swift";
+			"sourceTree" = "<group>";
+		};
+		"312E7F3F6B11B7C70BB4431F" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "54E0705AE3E2841629A919B2";
+		};
+		"92713D4709377111CF31F2A7" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.json";
+			"path" = "RoutesPilot/Resources/brentwood-pilot.json";
+			"sourceTree" = "<group>";
+		};
+		"C82BDE87851F6C999FD1D8B0" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "92713D4709377111CF31F2A7";
+		};
+		"59BD0A3FF43B32849B319E64" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.xml";
+			"path" = "RoutesPilot/Info.plist";
+			"sourceTree" = "<group>";
+		};
+		"DFBA7AADE0868074C2861C98" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.xcconfig";
+			"path" = "Config.xcconfig";
+			"sourceTree" = "<group>";
+		};
+		"4E783A9E10D2A8ABA38CD11C" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.application";
+			"includeInIndex" = 0;
+			"path" = "RoutesPilot.app";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"FBDC4F23F93125BBEEAE800C" = {
+			"isa" = "PBXGroup";
+			"children" = ("4E783A9E10D2A8ABA38CD11C");
+			"name" = "Products";
+			"sourceTree" = "<group>";
+		};
+		"B28B7AF69320201D1CF206EB" = {
+			"isa" = "PBXGroup";
+			"children" = ("CC5E8700D13261B066DE8675", "EAA5F0682C4D038D39841ED8", "BE2A5B7F3849E3D7293AAC82", "54E0705AE3E2841629A919B2", "92713D4709377111CF31F2A7", "59BD0A3FF43B32849B319E64", "DFBA7AADE0868074C2861C98", "FBDC4F23F93125BBEEAE800C");
+			"sourceTree" = "<group>";
+		};
+		"0990D2D46246C23CD14932F1" = {
+			"isa" = "XCRemoteSwiftPackageReference";
+			"repositoryURL" = "https://github.com/mapbox/mapbox-navigation-ios.git";
+			"requirement" = {
+				"kind" = "exactVersion";
+				"version" = "3.27.3";
+			};
+		};
+		"40890A1CE2C5F9A3F95B7387" = {
+			"isa" = "XCRemoteSwiftPackageReference";
+			"repositoryURL" = "https://github.com/mapbox/mapbox-maps-ios.git";
+			"requirement" = {
+				"kind" = "exactVersion";
+				"version" = "11.27.3";
+			};
+		};
+		"C3106C0A98D1856B7095CC2B" = {
+			"isa" = "XCLocalSwiftPackageReference";
+			"relativePath" = "../Core";
+		};
+		"B27F2C82A24DFB1C5D34A13A" = {
+			"isa" = "XCSwiftPackageProductDependency";
+			"productName" = "MapboxNavigationUIKit";
+			"package" = "0990D2D46246C23CD14932F1";
+		};
+		"31DBB6C7EFC0F2BBE4CB39F8" = {
+			"isa" = "PBXBuildFile";
+			"productRef" = "B27F2C82A24DFB1C5D34A13A";
+		};
+		"CE3BC7B0E80338C294683DD5" = {
+			"isa" = "XCSwiftPackageProductDependency";
+			"productName" = "MapboxNavigationCore";
+			"package" = "0990D2D46246C23CD14932F1";
+		};
+		"34CF424EDEC225125245076A" = {
+			"isa" = "PBXBuildFile";
+			"productRef" = "CE3BC7B0E80338C294683DD5";
+		};
+		"649DB2E05BF45FF95A96D8FB" = {
+			"isa" = "XCSwiftPackageProductDependency";
+			"productName" = "MapboxDirections";
+			"package" = "0990D2D46246C23CD14932F1";
+		};
+		"5B0107E4FE9ECE7398A555A1" = {
+			"isa" = "PBXBuildFile";
+			"productRef" = "649DB2E05BF45FF95A96D8FB";
+		};
+		"0F42022F444C6653F8B661EA" = {
+			"isa" = "XCSwiftPackageProductDependency";
+			"productName" = "MapboxMaps";
+			"package" = "40890A1CE2C5F9A3F95B7387";
+		};
+		"307BDCEB6E77DC9C1B7E341B" = {
+			"isa" = "PBXBuildFile";
+			"productRef" = "0F42022F444C6653F8B661EA";
+		};
+		"530A5670B1CE3D51DB01C375" = {
+			"isa" = "XCSwiftPackageProductDependency";
+			"productName" = "RouteCore";
+		};
+		"E57C9EE91300840447C796D3" = {
+			"isa" = "PBXBuildFile";
+			"productRef" = "530A5670B1CE3D51DB01C375";
+		};
+		"BCE16DD0260827ECF338C787" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = ("BBBF44A29879D0625A4B2248", "479F5C75B4DA4EBBD4DA9547", "E21B679020E6D8FABE3CED5F", "312E7F3F6B11B7C70BB4431F");
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"0189424A5A60FED329FA868E" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = ("C82BDE87851F6C999FD1D8B0");
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"7561BFB015D8F536760CB671" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = 2147483647;
+			"files" = ("31DBB6C7EFC0F2BBE4CB39F8", "34CF424EDEC225125245076A", "5B0107E4FE9ECE7398A555A1", "307BDCEB6E77DC9C1B7E341B", "E57C9EE91300840447C796D3");
+			"runOnlyForDeploymentPostprocessing" = 0;
+		};
+		"AA60E62D3E7BAEF305ADABEA" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Debug";
+			"buildSettings" = {
+				"IPHONEOS_DEPLOYMENT_TARGET" = "16.0";
+				"SWIFT_VERSION" = "5.0";
+				"SDKROOT" = "iphoneos";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+			};
+		};
+		"89679AD72EB8C11CFB977C17" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Debug";
+			"baseConfigurationReference" = "DFBA7AADE0868074C2861C98";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"INFOPLIST_FILE" = "RoutesPilot/Info.plist";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"TARGETED_DEVICE_FAMILY" = "1";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"SUPPORTS_MACCATALYST" = "NO";
+				"LD_RUNPATH_SEARCH_PATHS" = ("$(inherited)", "@executable_path/Frameworks");
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+			};
+		};
+		"3D553B551D2688E2E7A15153" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Release";
+			"buildSettings" = {
+				"IPHONEOS_DEPLOYMENT_TARGET" = "16.0";
+				"SWIFT_VERSION" = "5.0";
+				"SDKROOT" = "iphoneos";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+			};
+		};
+		"DB94307ECB9D84D73F3251E3" = {
+			"isa" = "XCBuildConfiguration";
+			"name" = "Release";
+			"baseConfigurationReference" = "DFBA7AADE0868074C2861C98";
+			"buildSettings" = {
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"INFOPLIST_FILE" = "RoutesPilot/Info.plist";
+				"GENERATE_INFOPLIST_FILE" = "NO";
+				"TARGETED_DEVICE_FAMILY" = "1";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"SUPPORTS_MACCATALYST" = "NO";
+				"LD_RUNPATH_SEARCH_PATHS" = ("$(inherited)", "@executable_path/Frameworks");
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+			};
+		};
+		"640DC9EFD529235A8D9E2727" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = ("AA60E62D3E7BAEF305ADABEA", "3D553B551D2688E2E7A15153");
+			"defaultConfigurationIsVisible" = 0;
+			"defaultConfigurationName" = "Release";
+		};
+		"976B52545947CA66FD9EF2A4" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = ("89679AD72EB8C11CFB977C17", "DB94307ECB9D84D73F3251E3");
+			"defaultConfigurationIsVisible" = 0;
+			"defaultConfigurationName" = "Release";
+		};
+		"0E8A3AD980EC179856012B7E" = {
+			"isa" = "PBXNativeTarget";
+			"name" = "RoutesPilot";
+			"productName" = "RoutesPilot";
+			"productType" = "com.apple.product-type.application";
+			"productReference" = "4E783A9E10D2A8ABA38CD11C";
+			"buildConfigurationList" = "976B52545947CA66FD9EF2A4";
+			"buildPhases" = ("BCE16DD0260827ECF338C787", "7561BFB015D8F536760CB671", "0189424A5A60FED329FA868E");
+			"buildRules" = ();
+			"dependencies" = ();
+			"packageProductDependencies" = ("B27F2C82A24DFB1C5D34A13A", "CE3BC7B0E80338C294683DD5", "649DB2E05BF45FF95A96D8FB", "0F42022F444C6653F8B661EA", "530A5670B1CE3D51DB01C375");
+		};
+		"98F54143AB4E86B28C3AFEE0" = {
+			"isa" = "PBXProject";
+			"attributes" = {
+				"LastUpgradeCheck" = "1600";
+			};
+			"buildConfigurationList" = "640DC9EFD529235A8D9E2727";
+			"compatibilityVersion" = "Xcode 14.0";
+			"developmentRegion" = "en";
+			"hasScannedForEncodings" = 0;
+			"knownRegions" = ("en", "Base");
+			"mainGroup" = "B28B7AF69320201D1CF206EB";
+			"productRefGroup" = "FBDC4F23F93125BBEEAE800C";
+			"projectDirPath" = "";
+			"projectRoot" = "";
+			"targets" = ("0E8A3AD980EC179856012B7E");
+			"packageReferences" = ("0990D2D46246C23CD14932F1", "40890A1CE2C5F9A3F95B7387", "C3106C0A98D1856B7095CC2B");
+		};
+	};
+	"rootObject" = "98F54143AB4E86B28C3AFEE0";
+}
