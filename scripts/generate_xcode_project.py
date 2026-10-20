@@ -7,6 +7,11 @@ import plistlib
 
 ROOT = Path(__file__).resolve().parents[1]
 IOS = ROOT / "ios"
+APP_NAME = json.loads((ROOT / "product.json").read_text())["name"]
+(IOS / "RoutesPilot/AppIdentity.swift").write_text(
+    "// Generated from product.json.\nimport Foundation\n\nenum AppIdentity {\n    static let displayName = "
+    + json.dumps(APP_NAME) + "\n}\n"
+)
 PROJECT = IOS / "RoutesPilot.xcodeproj"
 objects = {}
 
@@ -87,7 +92,7 @@ buildable = f'<BuildableReference BuildableIdentifier="primary" BlueprintIdentif
 </Scheme>
 ''')
 info = {
-    "CFBundleDevelopmentRegion": "en", "CFBundleDisplayName": "Routes Pilot", "CFBundleExecutable": "$(EXECUTABLE_NAME)",
+    "CFBundleDevelopmentRegion": "en", "CFBundleDisplayName": APP_NAME, "CFBundleExecutable": "$(EXECUTABLE_NAME)",
     "CFBundleIdentifier": "$(PRODUCT_BUNDLE_IDENTIFIER)", "CFBundleInfoDictionaryVersion": "6.0", "CFBundleName": "$(PRODUCT_NAME)",
     "CFBundlePackageType": "APPL", "CFBundleShortVersionString": "0.1.0", "CFBundleVersion": "1",
     "LSRequiresIPhoneOS": True, "UILaunchScreen": {},

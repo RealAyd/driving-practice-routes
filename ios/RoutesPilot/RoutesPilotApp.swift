@@ -66,7 +66,7 @@ struct PilotSetupView: View {
                 }.padding(24)
             }
             .background(Color(uiColor: .systemGroupedBackground))
-            .navigationTitle("Routes pilot").navigationBarTitleDisplayMode(.inline)
+            .navigationTitle(AppIdentity.displayName).navigationBarTitleDisplayMode(.inline)
         }
         .fullScreenCover(isPresented: $model.driving) { PilotDrive(model: model) }
         .onChange(of: token) { _ in model.invalidate() }

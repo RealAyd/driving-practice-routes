@@ -1,6 +1,6 @@
-# Driving Practice Routes
+# Driving Test Routes Practice
 
-Working repository for a real-world GPS practice-route navigation product. The product name is provisional. This repository is private and separate from the Driving Practice judgement simulator, its VR repository, and other live apps.
+Repository for Driving Test Routes Practice, the confirmed name for the real-world GPS practice-route navigation product. `product.json` is the name source for iOS, Android and Web preparation. This repository is private and separate from the Driving Practice judgement simulator, its VR repository, and other live apps.
 
 ## First milestone: Brentwood iPhone navigation proof
 
