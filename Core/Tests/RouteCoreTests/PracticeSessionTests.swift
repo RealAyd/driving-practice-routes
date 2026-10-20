@@ -1,0 +1,133 @@
+import XCTest
+@testable import RouteCore
+
+final class PracticeSessionTests: XCTestCase {
+    // Equatorial synthetic geometry, metres approximately equal to longitude units / scale.
+    func p(_ x: Double, _ y: Double = 0) -> Point { Point(y / 111_195, x / 111_195) }
+    func fix(_ x: Double, _ y: Double = 0, t: Double, accuracy: Double = 5, course: Double? = 90, speed: Double = 10) -> Fix {
+        Fix(point: p(x, y), time: t, accuracy: accuracy, course: course, speed: speed)
+    }
+    func session() throws -> PracticeSession {
+        try PracticeSession(legs: [Path([p(0), p(300)]), Path([p(300), p(600)]), Path([p(600), p(900)]), Path([p(900), p(1200)])])
+    }
+    func deviate(_ s: inout PracticeSession, start: Double = 10) {
+        _ = s.update(fix(30, 100, t: start), now: start)
+        _ = s.update(fix(50, 110, t: start + 3), now: start + 3)
+        XCTAssertEqual(s.update(fix(70, 120, t: start + 6), now: start + 6), .needsRecovery)
+    }
+    func testSegmentProjectionAndWindowAtLoop() {
+        let path = Path([p(0), p(300), p(300, 100), p(0, 100), p(0)])
+        XCTAssertLessThan(path.project(p(0), window: 0...90)!.along, 1)
+        XCTAssertGreaterThan(path.project(p(0), window: 710...path.length)!.along, 790)
+        XCTAssertEqual(angleDifference(355, 5), 10)
+    }
+    func testBadGPSCannotAdvanceOrTriggerRecovery() throws {
+        var s = try session()
+        for t in 1...10 { XCTAssertEqual(s.update(fix(500, 200, t: Double(t), accuracy: 80), now: Double(t)), .poorGPS) }
+        XCTAssertEqual(s.progress, 0); XCTAssertEqual(s.phase, .following)
+        XCTAssertEqual(s.update(fix(100, t: 1), now: 20), .poorGPS)
+        XCTAssertEqual(s.update(fix(100, t: 30), now: 20), .poorGPS)
+    }
+    func testSingleGPSJumpDoesNotSkipLeg() throws {
+        var s = try session()
+        _ = s.update(fix(10, t: 1), now: 1)
+        _ = s.update(fix(500, t: 2), now: 2)
+        XCTAssertLessThan(s.progress, 100); XCTAssertEqual(s.leg, 0)
+        _ = s.update(fix(20, t: 3), now: 3)
+        XCTAssertEqual(s.phase, .following)
+    }
+    func testDuplicateFixDoesNotCountAsRepeatedDeviation() throws {
+        var s = try session()
+        for _ in 1...10 { _ = s.update(fix(20, 150, t: 10), now: 10) }
+        XCTAssertEqual(s.phase, .following)
+    }
+    func testMissedTurnHasOnlyForwardTargetsWithRouteRemaining() throws {
+        var s = try session(); deviate(&s)
+        XCTAssertEqual(s.recoveryTargets().map(\.leg), [1, 2, 3])
+        XCTAssertTrue(s.recoveryTargets().allSatisfy { $0.leg > s.leg })
+    }
+    func testConnectorRejectsUTurnReverseApproachAndStaleOrigin() throws {
+        var s = try session(); deviate(&s)
+        let target = s.recoveryTargets()[0], f = fix(70, 120, t: 16)
+        let good = Path([p(70, 120), p(200, 120), p(260), p(300)])
+        XCTAssertFalse(s.acceptConnector(good, target: target, from: f, now: 16, duration: 100, containsUTurn: true))
+        XCTAssertFalse(s.acceptConnector(Path([p(70, 120), p(350), p(300)]), target: target, from: f, now: 16, duration: 100, containsUTurn: false))
+        XCTAssertFalse(s.acceptConnector(good, target: target, from: f, now: 40, duration: 100, containsUTurn: false))
+        XCTAssertEqual(s.phase, .planning)
+    }
+    func testRejoinResumesExactOriginalAndRecordsSkippedDistance() throws {
+        var s = try session()
+        let before = s.original
+        _ = s.update(fix(30, t: 1), now: 1)
+        deviate(&s)
+        let target = s.recoveryTargets()[0]
+        let path = Path([p(70, 120), p(200, 120), p(260), p(300)])
+        XCTAssertTrue(s.acceptConnector(path, target: target, from: fix(70, 120, t: 16), now: 16, duration: 90, containsUTurn: false))
+        _ = s.update(fix(140, 120, t: 19), now: 19)
+        _ = s.update(fix(210, 100, t: 22), now: 22)
+        _ = s.update(fix(260, t: 25), now: 25)
+        _ = s.update(fix(285, t: 28), now: 28)
+        XCTAssertEqual(s.update(fix(295, t: 30), now: 30), .rejoined(1))
+        XCTAssertEqual(s.original, before)
+        XCTAssertEqual(s.leg, 1)
+        XCTAssertEqual(s.skipped.count, 1)
+        XCTAssertEqual(s.skipped[0].fromMetres, 30, accuracy: 1)
+        XCTAssertEqual(s.skipped[0].toMetres, 300, accuracy: 1)
+        XCTAssertFalse(s.visitedLegs.contains(0))
+    }
+    func testOppositeCarriagewayDoesNotRejoin() throws {
+        var s = try session(); deviate(&s)
+        let target = s.recoveryTargets()[0]
+        XCTAssertTrue(s.acceptConnector(Path([p(70, 120), p(200, 120), p(260), p(300)]), target: target,
+                                       from: fix(70, 120, t: 16), now: 16, duration: 90, containsUTurn: false))
+        for (i, x) in [140.0, 210, 260, 285, 295].enumerated() {
+            let y = x < 250 ? 120.0 : 0
+            _ = s.update(fix(x, y, t: 20 + Double(i) * 3, course: 270), now: 20 + Double(i) * 3)
+        }
+        XCTAssertEqual(s.leg, 0); XCTAssertTrue(s.skipped.isEmpty)
+    }
+    func testNoForwardRouteNearFinishHoldsInsteadOfShortcut() throws {
+        var s = try PracticeSession(legs: [Path([p(0), p(300)])])
+        deviate(&s)
+        XCTAssertTrue(s.recoveryTargets().isEmpty)
+        s.hold(); XCTAssertEqual(s.phase, .holding)
+        XCTAssertEqual(s.update(fix(300, t: 30), now: 30), .none)
+        XCTAssertTrue(s.visitedLegs.isEmpty)
+    }
+    func testNormalProgressAndCompletionRequireEveryLeg() throws {
+        var s = try session()
+        for x in stride(from: 0, through: 1200, by: 50) {
+            _ = s.update(fix(Double(x), t: Double(x) / 10 + 1), now: Double(x) / 10 + 1)
+        }
+        XCTAssertEqual(s.phase, .finished)
+        XCTAssertEqual(s.visitedLegs, Set([0, 1, 2, 3])); XCTAssertTrue(s.skipped.isEmpty)
+    }
+    func testInterruptedGPSResetsDeviationEvidence() throws {
+        var s = try session()
+        _ = s.update(fix(30, 100, t: 10), now: 10)
+        _ = s.update(fix(40, 100, t: 13, accuracy: 100), now: 13)
+        _ = s.update(fix(50, 100, t: 16), now: 16)
+        XCTAssertEqual(s.phase, .following)
+    }
+    func testSDKDetectsParallelRoadWithinGeometryTolerance() throws {
+        var s = try session()
+        _ = s.update(fix(10, 12, t: 10), now: 10, offRoute: true)
+        _ = s.update(fix(20, 12, t: 13), now: 13, offRoute: true)
+        XCTAssertEqual(s.update(fix(30, 12, t: 16), now: 16, offRoute: true), .needsRecovery)
+        XCTAssertEqual(s.progress, 0)
+    }
+    func testSecondDeviationDuringConnectorPreservesOriginalHistory() throws {
+        var s = try session(); deviate(&s)
+        let original = s.original
+        let target = s.recoveryTargets()[0]
+        XCTAssertTrue(s.acceptConnector(Path([p(70, 120), p(200, 120), p(260), p(300)]), target: target,
+                                       from: fix(70, 120, t: 16), now: 16, duration: 90, containsUTurn: false))
+        _ = s.update(fix(90, 200, t: 20), now: 20)
+        _ = s.update(fix(110, 210, t: 23), now: 23)
+        XCTAssertEqual(s.update(fix(130, 220, t: 26), now: 26), .needsRecovery)
+        XCTAssertEqual(s.phase, .planning)
+        XCTAssertEqual(s.original, original)
+        XCTAssertTrue(s.skipped.isEmpty)
+        XCTAssertEqual(s.recoveryTargets().first?.leg, 1)
+    }
+}
