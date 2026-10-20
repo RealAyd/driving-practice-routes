@@ -1,0 +1,35 @@
+#!/usr/bin/env python3
+"""Cheap release checks; simulator success alone does not make a store archive valid."""
+import json
+from pathlib import Path
+import plistlib
+import struct
+
+ROOT = Path(__file__).resolve().parents[1]
+config = (ROOT / 'ios/Config.xcconfig').read_text()
+assert 'com.drivingtestroutespractice.app' in config, 'Unexpected bundle ID'
+assert 'QSS3H4SFQS' in config, 'Unexpected developer team'
+info = plistlib.loads((ROOT / 'ios/RoutesPilot/Info.plist').read_bytes())
+assert info['CFBundleDisplayName'] == 'Driving Test Routes Practice', 'Unexpected display name'
+icons = ROOT / 'ios/RoutesPilot/Assets.xcassets/AppIcon.appiconset'
+manifest = icons / 'Contents.json'
+if not manifest.exists():
+    raise SystemExit('App Store icon is missing. Add an approved opaque 1024x1024 RGB PNG at ios/RoutesPilot/Resources/AppIcon.png and run scripts/generate_xcode_project.py before uploading.')
+images = json.loads(manifest.read_text()).get('images', [])
+large = [i for i in images if i.get('size') == '1024x1024' and i.get('filename')]
+if not large:
+    raise SystemExit('AppIcon must include a 1024x1024 image')
+for image in large:
+    filename = image['filename']
+    if Path(filename).name != filename:
+        raise SystemExit('AppIcon filename must stay inside the icon set')
+    data = (icons / filename).read_bytes()
+    if data[:8] != b'\x89PNG\r\n\x1a\n' or struct.unpack('>II', data[16:24]) != (1024, 1024):
+        raise SystemExit('App Store icon must be a 1024x1024 PNG')
+    # An opaque RGB PNG avoids App Store alpha-channel rejection.
+    if data[25] != 2:
+        raise SystemExit('Use an opaque RGB PNG for the App Store icon')
+project = (ROOT / 'ios/RoutesPilot.xcodeproj/project.pbxproj').read_text()
+if 'Assets.xcassets' not in project or 'ASSETCATALOG_COMPILER_APPICON_NAME' not in project:
+    raise SystemExit('Register Assets.xcassets and ASSETCATALOG_COMPILER_APPICON_NAME=AppIcon in the Xcode project/generator')
+print('Release identity and icon packaging validated')

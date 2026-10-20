@@ -1,9 +1,21 @@
 name: Native pilot checks (manual)
 
 # Manual only: verify available GitHub Actions allowance before running on this
-# private repository. No store deployment, signing keys or account mutations.
+# private repository. Default run performs no signing or account mutations.
+# TestFlight upload requires the explicit manual upload_testflight input.
 on:
   workflow_dispatch:
+    inputs:
+      upload_testflight:
+        description: After checks, sign and upload to the existing TestFlight app (not public release)
+        type: boolean
+        required: false
+        default: false
+      build_number:
+        description: Unused Apple build number (required only for TestFlight upload)
+        type: string
+        required: false
+        default: ''
 
 permissions:
   contents: read
@@ -35,3 +47,11 @@ jobs:
           name: native-pilot-launch
           path: artifacts/
           retention-days: 3
+
+  testflight:
+    if: ${{ inputs.upload_testflight }}
+    needs: [recovery-core, ios-simulator]
+    uses: ./.github/workflows/testflight.yml
+    with:
+      build_number: ${{ inputs.build_number }}
+    secrets: inherit

@@ -4,10 +4,22 @@ import hashlib
 import json
 from pathlib import Path
 import plistlib
+import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
 IOS = ROOT / "ios"
 APP_NAME = json.loads((ROOT / "product.json").read_text())["name"]
+# Distribution uses only an owner-supplied icon, never another product's branding.
+icon_source = IOS / "RoutesPilot/Resources/AppIcon.png"
+asset_catalog = IOS / "RoutesPilot/Assets.xcassets"
+if icon_source.exists():
+    icon_set = asset_catalog / "AppIcon.appiconset"
+    icon_set.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(icon_source, icon_set / "AppIcon.png")
+    (asset_catalog / "Contents.json").write_text(json.dumps({"info": {"author": "xcode", "version": 1}}))
+    (icon_set / "Contents.json").write_text(json.dumps({"images": [
+        {"idiom": "universal", "platform": "ios", "size": "1024x1024", "filename": "AppIcon.png"}
+    ], "info": {"author": "xcode", "version": 1}}))
 (IOS / "RoutesPilot/AppIdentity.swift").write_text(
     "// Generated from product.json.\nimport Foundation\n\nenum AppIdentity {\n    static let displayName = "
     + json.dumps(APP_NAME) + "\n}\n"
@@ -39,6 +51,11 @@ for path in sorted((IOS / "RoutesPilot").glob("*.swift")):
     source_builds.append(add("source:" + path.name, "PBXBuildFile", fileRef=ref))
 resource_ref = add("seed", "PBXFileReference", lastKnownFileType="text.json", path="RoutesPilot/Resources/brentwood-pilot.json", sourceTree="<group>")
 resource_build = add("seed-build", "PBXBuildFile", fileRef=resource_ref)
+resource_builds = [resource_build]
+if asset_catalog.exists():
+    catalog_ref = add("assets", "PBXFileReference", lastKnownFileType="folder.assetcatalog", path="RoutesPilot/Assets.xcassets", sourceTree="<group>")
+    source_refs.append(catalog_ref)
+    resource_builds.append(add("assets-build", "PBXBuildFile", fileRef=catalog_ref))
 info_ref = add("info", "PBXFileReference", lastKnownFileType="text.plist.xml", path="RoutesPilot/Info.plist", sourceTree="<group>")
 config_ref = add("config", "PBXFileReference", lastKnownFileType="text.xcconfig", path="Config.xcconfig", sourceTree="<group>")
 product_ref = add("app-product", "PBXFileReference", explicitFileType="wrapper.application", includeInIndex=0, path="RoutesPilot.app", sourceTree="BUILT_PRODUCTS_DIR")
@@ -56,7 +73,7 @@ for name, package in [("MapboxNavigationCore", nav_package), ("MapboxDirections"
     deps.append(dep)
     frameworks.append(add("framework:" + name, "PBXBuildFile", productRef=dep))
 sources = add("sources", "PBXSourcesBuildPhase", buildActionMask=2147483647, files=source_builds, runOnlyForDeploymentPostprocessing=0)
-resources = add("resources", "PBXResourcesBuildPhase", buildActionMask=2147483647, files=[resource_build], runOnlyForDeploymentPostprocessing=0)
+resources = add("resources", "PBXResourcesBuildPhase", buildActionMask=2147483647, files=resource_builds, runOnlyForDeploymentPostprocessing=0)
 framework_phase = add("frameworks", "PBXFrameworksBuildPhase", buildActionMask=2147483647, files=frameworks, runOnlyForDeploymentPostprocessing=0)
 project_configs, target_configs = [], []
 for name in ["Debug", "Release"]:
@@ -68,7 +85,8 @@ for name in ["Debug", "Release"]:
     target_configs.append(add("target-config:" + name, "XCBuildConfiguration", name=name, baseConfigurationReference=config_ref, buildSettings={
         "PRODUCT_NAME": "$(TARGET_NAME)", "INFOPLIST_FILE": "RoutesPilot/Info.plist", "GENERATE_INFOPLIST_FILE": "NO",
         "TARGETED_DEVICE_FAMILY": "1", "SUPPORTED_PLATFORMS": "iphoneos iphonesimulator", "SUPPORTS_MACCATALYST": "NO",
-        "LD_RUNPATH_SEARCH_PATHS": ["$(inherited)", "@executable_path/Frameworks"], "ENABLE_USER_SCRIPT_SANDBOXING": "YES"}))
+        "LD_RUNPATH_SEARCH_PATHS": ["$(inherited)", "@executable_path/Frameworks"], "ENABLE_USER_SCRIPT_SANDBOXING": "YES",
+        **({"ASSETCATALOG_COMPILER_APPICON_NAME": "AppIcon"} if asset_catalog.exists() else {})}))
 project_list = add("project-configs", "XCConfigurationList", buildConfigurations=project_configs, defaultConfigurationIsVisible=0, defaultConfigurationName="Release")
 target_list = add("target-configs", "XCConfigurationList", buildConfigurations=target_configs, defaultConfigurationIsVisible=0, defaultConfigurationName="Release")
 target = add("target", "PBXNativeTarget", name="RoutesPilot", productName="RoutesPilot", productType="com.apple.product-type.application", productReference=product_ref,

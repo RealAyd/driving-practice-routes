@@ -21,3 +21,7 @@
 - Manual-only GitHub Actions workflow dispatched after verifying 0/2,000 included minutes used. The final run passed both jobs: https://github.com/RealAyd/driving-practice-routes/actions/runs/39422604989. No build signing or store upload occurred.
 - Draft Brentwood route uses nine OpenStreetMap seed nodes on Warley Hill/Eagle Way. Exact route geometry is requested and validated in the app; current road restrictions and start/finish safety remain to be reviewed.
 - Apple identifier `com.drivingtestroutespractice.app` registered and App Store Connect record `6824964162` created with the confirmed name, English (U.K.) and SKU `DTRP-IOS-001`. Source identifier and team updated; no signed archive, subscription or live payment connection created.
+
+## Native signing automation follow-up
+
+Prepared a manual-only TestFlight workflow for existing app 6824964162, team QSS3H4SFQS, bundle com.drivingtestroutespractice.app. It is opt-in after existing tests, uses a temporary keychain and existing certificate, and can create only this app's provisioning profile. The supplied Apple signing/API credentials and an approved App Store icon are still missing from this session; GitHub secret inventory was denied HTTP 403. No Apple signing credential, profile, certificate, public distribution or TestFlight upload was created here. Detailed handoff: [NATIVE_TESTFLIGHT_CI.md](NATIVE_TESTFLIGHT_CI.md).
