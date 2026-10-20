@@ -2,7 +2,7 @@
 
 | Service | Existing/new | Access verified | Completed | Blocked / approval needed | Evidence / next action |
 | --- | --- | --- | --- | --- | --- |
-| GitHub | Existing account, new private Routes repo | Yes | Isolated repo and prototype branch; native pilot source | Full native app compile pending | RealAyd/driving-practice-routes, branch prototype/brentwood-ios |
+| GitHub | Existing account, new private Routes repo | Yes | Isolated repo and prototype branch; native pilot source | Full native app compile and setup-screen launch passed; actual iPhone navigation pending | RealAyd/driving-practice-routes, branch prototype/brentwood-ios |
 | Mapbox | Existing | Yes | Account drivingpracticetestroutes; DP 1 secret token verified; only Downloads:Read secret scope selected | Budget alerts and runtime token provisioning not verified; charges require approval | SDK code accepts public pk. token on device; secret not copied |
 | RevenueCat | New separate project in existing account | Yes | Driving Practice Routes project created | Test Store/products and integrations pending | Project 08ff5d5d |
 | Apple / App Store Connect | Existing | Yes | Account and agreements inspected | New Paid Applications agreement needs Account Holder review; no final identifiers approved | No Routes record created |
@@ -17,7 +17,7 @@
 
 - Native SwiftUI and Mapbox Navigation SDK app source prepared for iPhone, with simulated and live-location modes.
 - Pure Swift geometry/recovery package compiles and its automated tests run on Linux Swift 6.0.3. Test results are separate from full iOS validation.
-- iOS source syntax parsing completed. Xcode, Apple SDK type checking, simulator launch, live Mapbox requests and actual iPhone navigation have not been verified in this Linux environment.
-- Xcode project and a manual-only GitHub Actions build workflow included. The workflow has not been dispatched; private-repository build allowance must be checked before any hosted run that could incur charges.
+- Full Apple SDK build passed on GitHub macOS with Xcode 26.3 at commit 33cea84ee0eada229da40808de8ae42da802dbf1. Setup screen launched on iPhone 17 Pro Max simulator, iOS 26.2. Live Mapbox route requests, GPS and voice were not exercised by this launch check. Actual iPhone navigation remains pending.
+- Manual-only GitHub Actions workflow dispatched after verifying 0/2,000 included minutes used. The final run passed both jobs: https://github.com/RealAyd/driving-practice-routes/actions/runs/39422604989. No build signing or store upload occurred.
 - Draft Brentwood route uses nine OpenStreetMap seed nodes on Warley Hill/Eagle Way. Exact route geometry is requested and validated in the app; current road restrictions and start/finish safety remain to be reviewed.
 - No final app identifier, app-store record, subscription or live payment connection was created. The simulator bundle identifier is an unregistered local placeholder.

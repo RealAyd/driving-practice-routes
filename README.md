@@ -43,3 +43,7 @@ The project uses the unregistered simulator placeholder `local.unregistered.rout
 
 See [pilot architecture and limitations](docs/PILOT.md), [device test checklist](docs/IPHONE_TEST.md), and [account/build status](docs/STATUS.md). Do not call this milestone complete until the full app compiles and the actual iPhone test passes.
 
+
+## Verification
+
+All 13 recovery tests pass on Linux and macOS. The full app compiled with Xcode 26.3 and launched its setup screen on an iPhone 17 Pro Max simulator running iOS 26.2. [Successful build and simulator launch](https://github.com/RealAyd/driving-practice-routes/actions/runs/39422604989) verified commit `33cea84ee0eada229da40808de8ae42da802dbf1`. The setup screenshot contains no token. This check did not request the live route or exercise GPS, voice, or on-road recovery. The real iPhone acceptance gate is still pending.
