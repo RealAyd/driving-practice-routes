@@ -1,6 +1,6 @@
-// Local simulator placeholder only. This identifier is not registered with Apple.
-PRODUCT_BUNDLE_IDENTIFIER = local.unregistered.routespilot
+// Owner-approved bundle ID. Apple registration and signing are tracked separately.
+PRODUCT_BUNDLE_IDENTIFIER = com.drivingtestroutespractice.app
 CODE_SIGN_STYLE = Manual
-DEVELOPMENT_TEAM =
+DEVELOPMENT_TEAM = QSS3H4SFQS
 // Approved local signing values may be placed in the ignored Local.xcconfig.
 #include? "Local.xcconfig"

@@ -12,13 +12,15 @@ The owner confirmed **Driving Test Routes Practice** as the app name for Apple, 
 
 ## Apple access and signing gates
 
-- Apple sign-in completed and the signed-in Apps page was verified on 20 October 2026. Existing applications were left unchanged.
-- Apple still displays an updated Paid Applications Schedule requiring Account Holder review, and says the latest Developer Program agreement must be accepted first. No legal agreement was accepted by the agent. Developer portal membership and signing details remain unverified.
-- The New App menu opened, but opening the form failed with browser transport/input timeouts. A fresh Apps tab also timed out. No new app record was submitted.
-- No final bundle ID, distribution certificate, signing profile, App Store record or TestFlight upload has been created.
-- The current local simulator bundle ID is `local.unregistered.routespilot`. The final app identifier and signing credentials still need to be established in the Apple account.
-- A signed archive requires a distribution certificate/private key and profile, or a supported Apple-managed signing build service. Creating security-sensitive credentials requires confirmation at the action that grants access.
-- TestFlight metadata can use the confirmed name. Supply a real support contact, test notes and any required review details; do not fabricate them.
+- Apple sign-in is verified. The earlier agreement warning cleared after the owner accepted the update.
+- Owner approved `com.drivingtestroutespractice.app` on 20 October 2026; it is now registered in Apple Developer under team `QSS3H4SFQS`.
+- Separate iOS App Store Connect record created: **Driving Test Routes Practice**, Apple ID `6824964162`, English (U.K.), SKU `DTRP-IOS-001`. Limited Access selected; no additional users selected.
+- App record: https://appstoreconnect.apple.com/apps/6824964162/distribution
+- TestFlight: https://appstoreconnect.apple.com/teams/49b335d7-7806-4863-addc-0f2ce7e88c01/apps/6824964162/testflight
+- Source configuration and simulator launch script now use the approved bundle ID; source also records the observed developer team.
+- No distribution certificate/private key, signing profile, signed archive or TestFlight upload has been created. New signing credentials require confirmation at the action that grants security-sensitive access.
+- TestFlight test metadata and compliance details are not yet submitted. Use a real support contact; do not fabricate review details.
+- Earlier browser timeouts recovered sufficiently to register the identifier and create the app. Opening TestFlight then timed out; creation was verified on the app's own Distribution page.
 
 ## Build and device acceptance
 

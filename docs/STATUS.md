@@ -5,7 +5,7 @@
 | GitHub | Existing account, new private Routes repo | Yes | Isolated repo and prototype branch; native pilot source | Full native app compile and setup-screen launch passed; actual iPhone navigation pending | RealAyd/driving-practice-routes, branch prototype/brentwood-ios |
 | Mapbox | Existing | Yes | Account drivingpracticetestroutes; DP 1 secret token verified; only Downloads:Read secret scope selected | Budget alerts and runtime token provisioning not verified; charges require approval | SDK code accepts public pk. token on device; secret not copied |
 | RevenueCat | New separate project in existing account | Yes | Driving Practice Routes project created | Test Store/products and integrations pending | Project 08ff5d5d |
-| Apple / App Store Connect | Existing | Yes | Account and agreements inspected | New Paid Applications agreement needs Account Holder review; no final identifiers approved | No Routes record created |
+| Apple / App Store Connect | Existing | Yes | Account and agreements inspected | Signing certificate/profile and signed TestFlight upload pending | New app 6824964162; approved bundle com.drivingtestroutespractice.app registered; agreement warning cleared |
 | Google Play | Existing | Yes | Existing production apps inspected | Routes record and final package ID pending | Existing applications unchanged |
 | Google Cloud | Existing login expected | No | Direct page could not load in cloud browser | Access and service account pending | Recheck when Android billing is needed |
 | Stripe | Existing per owner | No | No changes | Live connection requires owner authorization | Defer full billing until navigation works |
@@ -20,4 +20,4 @@
 - Full Apple SDK build passed on GitHub macOS with Xcode 26.3 at commit 33cea84ee0eada229da40808de8ae42da802dbf1. Setup screen launched on iPhone 17 Pro Max simulator, iOS 26.2. Live Mapbox route requests, GPS and voice were not exercised by this launch check. Actual iPhone navigation remains pending.
 - Manual-only GitHub Actions workflow dispatched after verifying 0/2,000 included minutes used. The final run passed both jobs: https://github.com/RealAyd/driving-practice-routes/actions/runs/39422604989. No build signing or store upload occurred.
 - Draft Brentwood route uses nine OpenStreetMap seed nodes on Warley Hill/Eagle Way. Exact route geometry is requested and validated in the app; current road restrictions and start/finish safety remain to be reviewed.
-- No final app identifier, app-store record, subscription or live payment connection was created. The simulator bundle identifier is an unregistered local placeholder.
+- Apple identifier `com.drivingtestroutespractice.app` registered and App Store Connect record `6824964162` created with the confirmed name, English (U.K.) and SKU `DTRP-IOS-001`. Source identifier and team updated; no signed archive, subscription or live payment connection created.

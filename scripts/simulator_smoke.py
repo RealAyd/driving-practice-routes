@@ -19,7 +19,7 @@ if device["state"] != "Booted":
     run("xcrun", "simctl", "boot", udid)
 run("xcrun", "simctl", "bootstatus", udid, "-b")
 run("xcrun", "simctl", "install", udid, "DerivedData/Build/Products/Debug-iphonesimulator/RoutesPilot.app")
-run("xcrun", "simctl", "launch", udid, "local.unregistered.routespilot")
+run("xcrun", "simctl", "launch", udid, "com.drivingtestroutespractice.app")
 time.sleep(4)
 out = Path("artifacts")
 out.mkdir(exist_ok=True)
