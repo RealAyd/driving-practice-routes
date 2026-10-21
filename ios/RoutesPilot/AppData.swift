@@ -113,7 +113,7 @@ enum UISnapshot {
 extension NavigationMapView {
     /// Applies the learner's chosen map style, light preset and camera pitch.
     func apply(_ preferences: NavigationPreferences) {
-        let map = mapView.mapboxMap
+        guard let map = mapView.mapboxMap else { return }
         let uri: StyleURI = preferences.mapStyle == .satellite ? .satelliteStreets : .standard
         if map.styleURI != uri { map.styleURI = uri }
         applyStandardConfiguration(preferences)
@@ -124,8 +124,7 @@ extension NavigationMapView {
     /// Standard style settings; harmless before the style has loaded, and
     /// re-applied by the caller when it does.
     func applyStandardConfiguration(_ preferences: NavigationPreferences) {
-        guard preferences.mapStyle != .satellite else { return }
-        let map = mapView.mapboxMap
+        guard preferences.mapStyle != .satellite, let map = mapView.mapboxMap else { return }
         try? map.setStyleImportConfigProperty(for: "basemap", config: "lightPreset", value: preferences.darkMode ? "night" : "day")
         try? map.setStyleImportConfigProperty(for: "basemap", config: "show3dObjects", value: preferences.mapStyle == .standard3D)
     }
