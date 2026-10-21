@@ -40,8 +40,8 @@ struct PilotSetupView: View {
                             .font(.caption).foregroundStyle(.secondary)
                     }
                     if !simulation {
-                        Toggle("I have reviewed this draft route with the supervising driver and am parked safely at the start.", isOn: $reviewed)
-                            .font(.subheadline)
+                        Text("You can prepare and review this route from anywhere. GPS practice starts only within 50 m of its Warley Hill start.")
+                            .font(.caption).foregroundStyle(.secondary)
                         Text("The live test sends your location to Mapbox for navigation. Precise Location is required. Test audio and recovery with a supervising driver; the driver should not operate the phone.")
                             .font(.caption).foregroundStyle(.secondary)
                     }
@@ -52,13 +52,18 @@ struct PilotSetupView: View {
                             .font(.headline).padding()
                     }
                     .buttonStyle(.borderedProminent).tint(.teal)
-                    .disabled(model.preparing || (!simulation && !reviewed))
+                    .disabled(model.preparing)
                     Text(model.status).font(.subheadline).foregroundStyle(.secondary)
                         .accessibilityIdentifier("pilotStatus")
                     if model.ready {
                         RoutePreview(model: model).frame(height: 260).clipShape(RoundedRectangle(cornerRadius: 20))
+                        if !simulation {
+                            Toggle("I have reviewed this draft route with the supervising driver and am parked safely at the Warley Hill start.", isOn: $reviewed)
+                                .font(.subheadline)
+                        }
                         Button(simulation ? "Start on-route demo" : "Start GPS practice") { model.start() }
                             .buttonStyle(.borderedProminent).tint(.teal)
+                            .disabled(!simulation && !reviewed)
                         Text("This is a fixed preview of the draft Brentwood route, not your current location. Review it before starting.")
                             .font(.caption).foregroundStyle(.secondary)
                     }
@@ -74,6 +79,6 @@ struct PilotSetupView: View {
         }
         .fullScreenCover(isPresented: $model.driving) { PilotDrive(model: model) }
         .onChange(of: token) { _ in model.invalidate() }
-        .onChange(of: simulation) { _ in model.invalidate() }
+        .onChange(of: simulation) { _ in reviewed = false; model.invalidate() }
     }
 }
