@@ -216,6 +216,19 @@ def validate(report, checkpoints, junction=WOODMAN_JUNCTION):
     if distance(r_point, target) > 40 or project(r_point, legs[target_leg])[0] > 20:
         fail(f"rejoin position is not on the original route at checkpoint {target_leg}")
 
+    # Safety announcements: heard in full, never cut off by the next direction.
+    speech = report.get("speech", [])
+    def announced(phrase, after, before):
+        return [r for r in speech if phrase in r.get("text", "").lower() and after - 1 <= r.get("seconds", -1) <= before + 3]
+    for phrase, after, before in [("missed a turn", d_snap["seconds"], d_snap["seconds"]),
+                                  ("back on your practice route", r_snap["seconds"], r_snap["seconds"])]:
+        found = announced(phrase, after, before)
+        if not found:
+            fail(f"no spoken '{phrase}' announcement around {after} s")
+        elif any(r.get("outcome") == "cancelled" or not r.get("priority") for r in found):
+            fail(f"the '{phrase}' announcement was cut off or not protected")
+    summary["speech_outcomes"] = {r["text"][:40]: r.get("outcome") for r in speech if r.get("priority")}
+
     # 4. Remaining original sections driven in order to the finish.
     remaining = snaps[rejoin + 1:]
     stray = [s["seconds"] for s in remaining if separation(s) > CORRIDOR_METRES]

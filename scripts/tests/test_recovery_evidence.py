@@ -81,6 +81,12 @@ def report(deviation_x=60, approach=APPROACH):
         "departurePoints": [list(ll(*p)) for p in DEPARTURE],
         "approachPoints": [list(ll(*p)) for p in approach],
         "approachInstructions": ["Drive east on Brook Street.", "Turn right onto Warley Hill."],
+        "speech": [
+            {"seconds": next(s["seconds"] for s in snaps if s["coreEvent"] == "needsRecovery"),
+             "text": "You've missed a turn. Finding a way back to your practice route.", "priority": True, "outcome": "spoken"},
+            {"seconds": next(s["seconds"] for s in snaps if s["coreEvent"].startswith("rejoined")),
+             "text": "You're back on your practice route.", "priority": True, "outcome": "spoken"},
+        ],
         "connector": {"targetLeg": 2, "roads": ["Woodman Road", "Queen Street", "Warley Hill"],
                       "instructions": ["Drive east on Woodman Road.", "Turn right onto Queen Street."],
                       "lengthMetres": 600, "points": [list(start)] + [list(ll(*p)) for p in connector[1:]]},
@@ -159,6 +165,14 @@ class RecoveryEvidenceTests(unittest.TestCase):
     def test_u_turn_on_approach_fails(self):
         r = report(); r["approachInstructions"].append("Make a U-turn at Warley Hill.")
         self.assertIn("approach instructions", " ".join(self.check(r)))
+
+    def test_missed_turn_announcement_must_be_heard(self):
+        r = report(); r["speech"] = r["speech"][1:]
+        self.assertIn("no spoken 'missed a turn'", " ".join(self.check(r)))
+        r = report(); r["speech"][0]["outcome"] = "cancelled"
+        self.assertIn("cut off", " ".join(self.check(r)))
+        r = report(); r["speech"][1]["priority"] = False
+        self.assertIn("not protected", " ".join(self.check(r)))
 
     def test_progress_during_approach_or_wandering_fails(self):
         r = report()

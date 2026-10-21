@@ -35,6 +35,14 @@ struct RoutePreview: UIViewRepresentable {
 struct PilotDrive: View {
     @ObservedObject var model: PilotModel
     @EnvironmentObject private var data: AppData
+    /// Plain-language state after a missed turn, shown above the next direction.
+    private var recoveryNotice: String? {
+        switch model.session?.phase {
+        case .planning, .holding: return "Missed turn · finding a way back"
+        case .connecting: return "Missed turn · rejoining your practice route"
+        default: return nil
+        }
+    }
     var body: some View {
         ZStack {
             NativeDriveMap(model: model, preferences: data.preferences).ignoresSafeArea()
@@ -42,6 +50,12 @@ struct PilotDrive: View {
                 VStack(alignment: .leading, spacing: 8) {
                     if model.session?.phase != .finished {
                         Text(model.distanceToTurn).font(.title2.bold())
+                    }
+                    if let notice = recoveryNotice {
+                        Label(notice, systemImage: "arrow.uturn.forward.circle.fill")
+                            .font(.caption.bold()).padding(.horizontal, 10).padding(.vertical, 5)
+                            .background(Color.orange.opacity(0.9), in: Capsule()).foregroundStyle(.white)
+                            .accessibilityIdentifier("recoveryNotice")
                     }
                     Text(model.instruction).font(.title3.weight(.semibold))
                         .accessibilityIdentifier("turnInstruction")

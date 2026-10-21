@@ -19,6 +19,8 @@ struct RouteSeed: Decodable {
 }
 enum PilotError: Error { case route }
 struct TestEvent: Codable { let seconds: Int; let event: String; let leg: Int }
+/// What the app tried to say during a rehearsal and whether it was heard in full.
+struct SpokenRecord: Codable { let seconds: Int; let text: String; let priority: Bool; var outcome: String }
 // Synthetic rehearsal only. Never capture or export a person's live GPS trail.
 struct ReplayMatchSnapshot: Codable {
     let seconds: Int
@@ -58,7 +60,7 @@ struct TestEvidence: Codable {
 }
 
 @MainActor
-final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
+final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate, AVSpeechSynthesizerDelegate {
     @Published var status = "Start with a simulated drive, then test the same build on your iPhone."
     @Published var preparing = false
     @Published var ready = false
@@ -131,11 +133,17 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     private var gpsSuspended = false
     private var sdkOffRoute = false
     private let announcements = AVSpeechSynthesizer()
+    /// Safety messages (missed turn, back on route, start reached) that
+    /// directions must queue behind rather than interrupt.
+    private var priorityUtterances: Set<ObjectIdentifier> = []
+    private var spokenIndex: [ObjectIdentifier: Int] = [:]
+    private var spokenLog: [SpokenRecord] = []
     private var generation = UUID()
     private var lastRecoveryAttempt = Date.distantPast
 
     override init() {
         super.init()
+        announcements.delegate = self
         locationManager.delegate = self
         locationManager.desiredAccuracy = kCLLocationAccuracyBestForNavigation
         locationManager.activityType = .automotiveNavigation
@@ -310,6 +318,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         check = RecoveryCheck(); enteredWrongRoad = false; maxOriginalSeparation = 0
         maximumActiveLegSeparation = 0; maximumHeadingDifference = 0; replaySnapshots = []
         connectorEvidence = nil; resetApproach(); approachPath = nil; approachTrace = nil; approachInstructions = []
+        spokenLog = []; spokenIndex = [:]; priorityUtterances = []
         updateMilestoneDisplay()
         record("started"); driving = true; sdkOffRoute = false
         practiceBegan = false; speedWatch = SpeedWatch(); speedLimitText = nil; overSpeedLimit = false
@@ -330,8 +339,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             guard let self, !self.guidanceMuted, !self.gpsSuspended, self.session?.phase != .planning,
                   self.session?.phase != .holding, self.session?.phase != .finished,
                   let text = GuidanceText.practice(state.spokenInstruction.text, intermediateArrival: self.atIntermediateLeg) else { return }
-            self.announcements.stopSpeaking(at: .immediate)
-            self.announce(text)
+            self.speakGuidance(text)
         }.store(in: &subscriptions)
         navigation.navigation().locationMatching.receive(on: DispatchQueue.main).sink { [weak self] state in
             self?.updateSpeedLimit(state)
@@ -467,10 +475,11 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             }
             record("deviation_confirmed")
             muteGuidance()
-            announce("Finding a way back to your practice route. Continue safely and follow road signs.")
+            announce("You've missed a turn. Finding a way back to your practice route.", priority: true)
             recover()
         case .rejoined(let leg):
-            announcements.stopSpeaking(at: .immediate)
+            if priorityUtterances.isEmpty { announcements.stopSpeaking(at: .immediate) }
+            announce("You're back on your practice route.", priority: true)
             recoveryTask?.cancel(); recoveryTask = nil
             guard let originalRoutes else { return }
             // Off-route state belonged to the connector; wait for the SDK to
@@ -482,7 +491,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                 traceState = .remaining; traceAlong = session?.along ?? 0
                 guard mark(.originalRejoined) else { return }
             }
-            instruction = "Continue on the original practice route"
+            instruction = "Back on your practice route"
             distanceToTurn = ""
             record("rejoined_original"); updateStatus()
         case .legAdvanced(let leg):
@@ -501,7 +510,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             announcements.stopSpeaking(at: .immediate)
             instruction = "Practice route complete"
             distanceToTurn = ""
-            announce("Practice route complete. Stop only where it is safe and legal.")
+            announce("Practice route complete. Stop only where it is safe and legal.", priority: true)
             provider?.mapboxNavigation.tripSession().setToIdle()
             updateStatus(); saveEvidence()
         default: break
@@ -634,7 +643,6 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                 let uturn = route.legs.flatMap(\.steps).contains { $0.maneuverDirection == .uTurn }
                 if self.session?.acceptConnector(Path(points), target: target, from: self.qualityFix(current),
                     now: Date().timeIntervalSince1970, duration: route.expectedTravelTime, containsUTurn: uturn) == true {
-                    self.announcements.stopSpeaking(at: .immediate)
                     self.sdkOffRoute = false
                     provider.mapboxNavigation.tripSession().startActiveGuidance(with: routes, startLegIndex: 0)
                     self.guidanceMuted = self.voiceOff || self.gpsSuspended
@@ -759,7 +767,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         instruction = "Follow the practice route"; distanceToTurn = ""
         status = rehearsal ? "MISSED-TURN REHEARSAL · synthetic positions"
             : simulated ? "ON-ROUTE DEMO · missed turn not tested" : "Following the original practice route"
-        if afterApproach { announce("You have reached the start. The practice route begins now.") }
+        if afterApproach { announce("You have reached the start. The practice route begins now.", priority: true) }
     }
 
     func stop() {
@@ -809,12 +817,38 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             announce("Check your speed.")
         }
     }
-    private func announce(_ text: String) {
+    private func announce(_ text: String, priority: Bool = false) {
         guard !gpsSuspended, !voiceOff else { return }
         try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .spokenAudio, options: [.duckOthers])
         try? AVAudioSession.sharedInstance().setActive(true)
         let speech = AVSpeechUtterance(string: text); speech.voice = AVSpeechSynthesisVoice(language: "en-GB")
+        let id = ObjectIdentifier(speech)
+        if priority { priorityUtterances.insert(id) }
+        if rehearsal {
+            spokenIndex[id] = spokenLog.count
+            spokenLog.append(SpokenRecord(seconds: Int(Date().timeIntervalSince(startedAt)), text: text, priority: priority, outcome: "pending"))
+        }
         announcements.speak(speech)
+    }
+    /// A new direction replaces a stale one, but waits behind safety messages.
+    private func speakGuidance(_ text: String) {
+        if priorityUtterances.isEmpty { announcements.stopSpeaking(at: .immediate) }
+        announce(text)
+    }
+    private func speechEnded(_ id: ObjectIdentifier, outcome: String) {
+        priorityUtterances.remove(id)
+        if let i = spokenIndex.removeValue(forKey: id), spokenLog.indices.contains(i) {
+            spokenLog[i].outcome = outcome
+            writeAutomationReport()
+        }
+    }
+    nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didFinish utterance: AVSpeechUtterance) {
+        let id = ObjectIdentifier(utterance)
+        Task { @MainActor [weak self] in self?.speechEnded(id, outcome: "spoken") }
+    }
+    nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didCancel utterance: AVSpeechUtterance) {
+        let id = ObjectIdentifier(utterance)
+        Task { @MainActor [weak self] in self?.speechEnded(id, outcome: "cancelled") }
     }
     private func updateMilestoneDisplay() {
         recoveryMilestones = RecoveryMilestone.allCases.map {
@@ -852,6 +886,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             let departurePoints: [[Double]]
             let approachPoints: [[Double]]
             let approachInstructions: [String]
+            let speech: [SpokenRecord]
             let connector: ConnectorEvidence?
         }
         let state = check.passed ? "passed" : check.failure != nil ? "failed" : "running"
@@ -865,6 +900,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                             departurePoints: wrongTurnPath?.points.map { [$0.latitude, $0.longitude] } ?? [],
                             approachPoints: approachPath?.points.map { [$0.latitude, $0.longitude] } ?? [],
                             approachInstructions: approachInstructions,
+                            speech: spokenLog,
                             connector: connectorEvidence)
         guard let directory = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first else { return }
         try? JSONEncoder().encode(report).write(to: directory.appendingPathComponent("recovery-check.json"), options: .atomic)
