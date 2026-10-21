@@ -24,7 +24,7 @@ run("xcrun", "simctl", "launch", udid, "com.drivingtestroutespractice.app", "--r
 container = pathlib.Path(run("xcrun", "simctl", "get_app_container", udid, "com.drivingtestroutespractice.app", "data"))
 report_path = container / "Documents" / "recovery-check.json"
 artifacts = pathlib.Path("artifacts"); artifacts.mkdir(exist_ok=True)
-captured = set(); deadline = time.monotonic() + 720
+captured = set(); deadline = time.monotonic() + 900
 latest = None
 while time.monotonic() < deadline:
     if report_path.exists():

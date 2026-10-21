@@ -6,6 +6,10 @@ Native SwiftUI interface and Mapbox Navigation Core 3.27.3 / Maps 11.27.3. The S
 
 The draft route runs south on Warley Hill then east along Eagle Way. Its nine seed checkpoints are selected from OpenStreetMap road nodes, with bearings derived from the adjacent nodes. They are not advertised as examiner routes. Exact navigable geometry and instructions are fetched from Mapbox when the user prepares the route. A checkpoint snapping more than 25 m from its seed fails preparation. The driver must inspect the route before a supervised test. Current restrictions, closures and suitable start/finish stopping places remain unverified.
 
+## Getting to the start
+
+Live GPS practice can begin anywhere within 25 km. Within 50 m of the start it begins directly. Otherwise the app requests a separate Mapbox route to the start that arrives in the route's direction without a U-turn, labelled "Driving to the start · not part of practice". Sustained off-route on that approach requests a new one. If none is acceptable, guidance pauses and the driver may make their own way. Practice begins only after two consecutive moving fixes at the start, or on the first 120 m of the route, in its driving direction. No progress, checkpoint or skipped range is recorded during the approach.
+
 ## Recovery contract
 
 1. Retain the original `NavigationRoutes` value and leg geometries for the entire session. Disable SDK automatic rerouting, faster routes, route refresh and alternative switching. Core progression controls leg changes explicitly.

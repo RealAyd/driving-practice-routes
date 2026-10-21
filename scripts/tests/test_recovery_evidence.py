@@ -29,9 +29,10 @@ def walk(points, step):
 CHECKPOINTS = [(0, 400), (0, 200), (0, -200), (0, -600)]
 DEPARTURE = [(0, 400), (0, 0), (300, 0)]
 CONNECTOR = [(60, 0), (200, 0), (200, -150), (0, -150), (0, -200)]
+APPROACH = [(-800, 700), (0, 700), (0, 400)]
 
 
-def report(deviation_x=60):
+def report(deviation_x=60, approach=APPROACH):
     """A synthetic run shaped like the mapped Woodman Road rehearsal."""
     snaps, events, t = [], [{"seconds": 0, "event": "started", "leg": 0}], 0
 
@@ -42,8 +43,18 @@ def report(deviation_x=60):
                       "activeLeg": leg, "coreEvent": event})
         t += 1
 
+    for _ in range(3):  # parked at the origin while the approach is planned
+        snap("approach", *approach[0], 0, "approach")
+    trace = walk(approach + [(0, 380)], 14)[1:]
+    for i, (x, y) in enumerate(trace):
+        snap("approach", x, y, 0, "approach_arrived" if i == len(trace) - 1 else "approach")
+    events.append({"seconds": t, "event": "start_reached", "leg": 0})
     for x, y in walk(DEPARTURE, 12):
+        if y > 380:
+            continue
         leg = 0 if y > 200 else 1
+        if leg == 1 and not any(e["event"] == "checkpoint_passed" for e in events):
+            events.append({"seconds": t, "event": "checkpoint_passed", "leg": 1})
         if x >= deviation_x:
             events.append({"seconds": t, "event": "mapped_wrong_turn_entered", "leg": leg})
             snap("wrong_turn", x, y, leg, "needsRecovery")
@@ -68,6 +79,7 @@ def report(deviation_x=60):
         "matchSnapshots": snaps, "events": events,
         "originalLegs": [[list(p) for p in leg] for leg in legs],
         "departurePoints": [list(ll(*p)) for p in DEPARTURE],
+        "approachPoints": [list(ll(*p)) for p in approach],
         "connector": {"targetLeg": 2, "roads": ["Woodman Road", "Queen Street", "Warley Hill"],
                       "instructions": ["Drive east on Woodman Road.", "Turn right onto Queen Street."],
                       "lengthMetres": 600, "points": [list(start)] + [list(ll(*p)) for p in connector[1:]]},
@@ -97,7 +109,8 @@ class RecoveryEvidenceTests(unittest.TestCase):
 
     def test_leaving_route_before_junction_fails(self):
         r = report()
-        r["matchSnapshots"][10]["longitude"] += 0.001  # ~70 m off Warley Hill
+        first = next(i for i, s in enumerate(r["matchSnapshots"]) if s["traceStage"] == "wrong_turn")
+        r["matchSnapshots"][first + 5]["longitude"] += 0.001  # ~70 m off Warley Hill
         self.assertIn("before the junction", " ".join(self.check(r)))
 
     def test_vehicle_not_following_connector_fails(self):
@@ -135,6 +148,27 @@ class RecoveryEvidenceTests(unittest.TestCase):
         failures = " ".join(self.check(r))
         self.assertIn("state", failures)
         self.assertIn("milestones", failures)
+
+    def test_missing_or_trivial_approach_fails(self):
+        r = report(); r["approachPoints"] = []
+        self.assertIn("approach to the start is missing", " ".join(self.check(r)))
+        failures = " ".join(self.check(report(approach=[(0, 600), (0, 400)])))
+        self.assertIn("too close to the start", failures)
+
+    def test_progress_during_approach_or_wandering_fails(self):
+        r = report()
+        r["matchSnapshots"][5]["coreEvent"] = "legAdvanced(1)"
+        self.assertIn("during the approach", " ".join(self.check(r)))
+        r = report()
+        r["matchSnapshots"][10]["latitude"] += 0.001
+        self.assertIn("did not follow the approach", " ".join(self.check(r)))
+
+    def test_practice_must_begin_at_the_start(self):
+        r = report()
+        for s in r["matchSnapshots"]:
+            if s["coreEvent"] == "approach_arrived":
+                s["coreEvent"] = "approach"
+        self.assertIn("guided arrival", " ".join(self.check(r)))
 
     def test_bundled_route_seed_has_finish(self):
         checkpoints = load_checkpoints()

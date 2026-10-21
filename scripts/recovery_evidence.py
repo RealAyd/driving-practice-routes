@@ -10,6 +10,8 @@ EXPECTED = ["deviation_confirmed", "connector_accepted", "original_rejoined", "r
 # Mapped Warley Hill / Woodman Road junction used by the rehearsal departure.
 WOODMAN_JUNCTION = (51.607620, 0.297667)
 CORRIDOR_METRES = 30
+# The rehearsal begins this far from the start at minimum, so it must be guided there.
+MIN_APPROACH_METRES = 500
 
 
 def load_checkpoints(path=None):
@@ -73,6 +75,7 @@ def validate(report, checkpoints, junction=WOODMAN_JUNCTION):
         fail(f"milestones out of order or missing: {report.get('milestones')}")
     legs = [[tuple(p) for p in leg] for leg in report.get("originalLegs", [])]
     departure = [tuple(p) for p in report.get("departurePoints", [])]
+    approach_line = [tuple(p) for p in report.get("approachPoints", [])]
     connector = report.get("connector") or {}
     connector_line = [tuple(p) for p in connector.get("points", [])]
     snaps = report.get("matchSnapshots", [])
@@ -80,6 +83,8 @@ def validate(report, checkpoints, junction=WOODMAN_JUNCTION):
         fail(f"original route geometry missing: {len(legs)} legs for {len(checkpoints)} checkpoints")
     if len(departure) < 2:
         fail("mapped departure geometry missing")
+    if len(approach_line) < 2:
+        fail("guided approach to the start is missing")
     if len(connector_line) < 2:
         fail("accepted connector geometry missing")
     if not snaps or snaps[0]["seconds"] > 2 or len(snaps) < 60:
@@ -108,6 +113,38 @@ def validate(report, checkpoints, junction=WOODMAN_JUNCTION):
     dev, rejoin, finish = deviations[0], rejoins[0], finishes[0]
     if not dev < rejoin < finish:
         fail("deviation, rejoin and completion are not in order")
+
+    # 0. Guided from elsewhere to the start; practice begins only on arrival.
+    arrivals = [i for i, e in enumerate(events) if e == "approach_arrived"]
+    stages = [s["traceStage"] for s in snaps]
+    if len(arrivals) != 1 or stages[0] != "approach" or "approach" in stages[arrivals[0] + 1:]:
+        fail("practice did not begin with exactly one guided arrival at the start")
+        return failures, summary
+    arrival = arrivals[0]
+    origin = (snaps[0]["latitude"], snaps[0]["longitude"])
+    a_snap = snaps[arrival]
+    a_point = (a_snap["latitude"], a_snap["longitude"])
+    summary.update(approach_origin_from_start_m=round(distance(origin, checkpoints[0])),
+                   approach_route_m=round(sum(distance(a, b) for a, b in zip(approach_line, approach_line[1:]))),
+                   start_reached_seconds=a_snap["seconds"],
+                   start_reached_from_start_m=round(distance(a_point, checkpoints[0])),
+                   approach_reroutes=events.count("approach_needsRoute"))
+    if distance(origin, checkpoints[0]) < MIN_APPROACH_METRES:
+        fail("rehearsal began too close to the start to prove guidance there")
+    if distance(approach_line[0], origin) > 60 or distance(approach_line[-1], checkpoints[0]) > 25:
+        fail("approach route does not run from the origin to the start")
+    driving = [s for s in snaps[:arrival + 1] if distance((s["latitude"], s["longitude"]), origin) > 5]
+    astray = [s["seconds"] for s in driving
+              if min(project((s["latitude"], s["longitude"]), approach_line)[0], separation(s)) > CORRIDOR_METRES]
+    if len(driving) < 10 or astray:
+        fail(f"vehicle did not follow the approach to the start (off at {astray[:5]} s)")
+    if distance(a_point, checkpoints[0]) > 60 or separation(a_snap) > 20:
+        fail("practice began away from the route start")
+    if any(e != "none" and not e.startswith("approach") for e in events[:arrival + 1]):
+        fail("practice progress was recorded during the approach")
+    log = [e["event"] for e in report.get("events", [])]
+    if "start_reached" not in log or "checkpoint_passed" not in log or log.index("start_reached") > log.index("checkpoint_passed"):
+        fail("a checkpoint was recorded before the start was reached")
 
     # 1. Physical departure onto Woodman Road before deviation was confirmed.
     junction_along = project(junction, departure)

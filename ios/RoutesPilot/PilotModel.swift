@@ -75,9 +75,19 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     private var simulated = true
     private var rehearsal = false
     var rehearsalIsActive: Bool { rehearsal }
+    @Published private(set) var approaching = false
     private let traceLocations = PassthroughSubject<CLLocation, Never>()
     private var traceTimer: Timer?
-    private enum TraceState { case original, wrongTurn, connector, remaining, holding, failed }
+    private enum TraceState { case approach, original, wrongTurn, connector, remaining, holding, failed }
+    // Synthetic rehearsal origin on Brook Street (A1023), about 1.9 km west of
+    // the start, so the rehearsal also proves guidance to the start.
+    private let rehearsalOrigin = RouteCore.Point(51.610926, 0.2713573)
+    private var approach: StartApproach?
+    private var approachNeedsRoute = false
+    private var approachTask: Task<Void, Never>?
+    private var lastApproachRequest = Date.distantPast
+    private var approachPath: Path?
+    private var approachTrace: Path?
     private var wrongTurnPath: Path?
     private var wrongTurnJunctionAlong: Double?
     private var enteredWrongRoad = false
@@ -122,6 +132,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         wrongTurnPath = nil; wrongTurnJunctionAlong = nil; enteredWrongRoad = false
         maxOriginalSeparation = 0; maximumActiveLegSeparation = 0
         maximumHeadingDifference = 0; replaySnapshots = []; connectorEvidence = nil
+        resetApproach(); approachPath = nil; approachTrace = nil
         canInjectMissedTurn = false
         latest = nil
     }
@@ -250,7 +261,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                 status = "Enable Precise Location in iPhone Settings before a GPS test."; return
             }
             guard let latest else {
-                status = "Waiting for an iPhone GPS fix. Stay parked safely at the route start."; return
+                status = "Waiting for an iPhone GPS fix. Stay parked safely."; return
             }
             let age = Date().timeIntervalSince(latest.timestamp)
             guard age >= -2, age < 8 else {
@@ -263,19 +274,21 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                 status = "GPS accuracy is not yet sufficient (±\(Int(latest.horizontalAccuracy.rounded())) m; need 25 m or better)."; return
             }
             guard let start = session?.original.first?.points.first,
-                  latest.coordinate.point.distance(to: start) < 50 else {
-                status = "You are outside the Warley Hill start area (need to be within 50 m). The draft will not navigate to the start."; return
+                  latest.coordinate.point.distance(to: start) <= StartApproach.maximumApproachMetres else {
+                status = "You are too far from Brentwood to be guided to this route's start. Move closer and try again."; return
             }
         }
+        // Away from the start, guide there first; the approach is never practice.
+        let needsApproach = rehearsal || (!simulated && latest.map {
+            StartApproach(firstLeg: session!.original[0]).needsApproach(from: $0.fix)
+        } == true)
         startedAt = Date(); events = []; evidenceURL = nil; gpsSuspended = false
-        traceState = rehearsal ? .wrongTurn : .original; traceAlong = 0; deviationOrigin = nil; canInjectMissedTurn = false
+        traceState = rehearsal ? .approach : .original; traceAlong = 0; deviationOrigin = nil; canInjectMissedTurn = false
         check = RecoveryCheck(); enteredWrongRoad = false; maxOriginalSeparation = 0
         maximumActiveLegSeparation = 0; maximumHeadingDifference = 0; replaySnapshots = []
-        connectorEvidence = nil
+        connectorEvidence = nil; resetApproach(); approachPath = nil; approachTrace = nil
         updateMilestoneDisplay()
         record("started"); driving = true; sdkOffRoute = false
-        status = rehearsal ? "MISSED-TURN REHEARSAL · synthetic positions"
-            : simulated ? "ON-ROUTE DEMO · missed turn not tested" : "Following the original practice route"
         let navigation = provider!.mapboxNavigation
         navigation.tripSession().session.receive(on: DispatchQueue.main).sink { [weak self] session in
             self?.sdkOffRoute = session.state == .activeGuidance(.offRoute)
@@ -291,7 +304,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             self.distanceToTurn = yards < 176 ? "\(Int((yards / 10).rounded()) * 10) yards" : String(format: "%.1f miles", remaining / 1609.344)
         }.store(in: &subscriptions)
         provider!.routeVoiceController.speechSynthesizer.muted = false
-        navigation.tripSession().startActiveGuidance(with: originalRoutes!, startLegIndex: 0)
+        if needsApproach { beginApproach() } else { beginPractice() }
         if rehearsal {
             traceLocations.receive(on: DispatchQueue.main).sink { [weak self] location in self?.receive(location) }
                 .store(in: &subscriptions)
@@ -363,6 +376,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             if let headingError { maximumHeadingDifference = max(maximumHeadingDifference, headingError) }
             let stage: String
             switch traceState {
+            case .approach: stage = "approach"
             case .wrongTurn: stage = "wrong_turn"
             case .original: stage = "original"
             case .remaining: stage = "remaining"
@@ -390,6 +404,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             // departure, deviation, connector and rejoin samples remain auditable.
             if replaySnapshots.count > 1_200 { replaySnapshots.removeFirst() }
         }
+        if approaching { receiveApproach(f, now: now); return }
         // The rehearsal feeds Mapbox's own off-route state, exactly as live GPS
         // does. The harness's departure proof is telemetry only and never drives
         // the recovery state machine.
@@ -464,6 +479,17 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         let course: Double
         let speed: Double
         switch traceState {
+        case .approach:
+            // Parked at the origin until Mapbox supplies the approach, then drive
+            // it and continue through the start as a real car would.
+            if let approachTrace {
+                path = approachTrace
+                traceAlong = min(path.length, traceAlong + 14)
+                (point, course) = tracePosition(path, along: traceAlong)
+                speed = traceAlong >= path.length ? 0 : 14
+            } else {
+                point = rehearsalOrigin; course = 0; speed = 0
+            }
         case .original, .remaining:
             guard session.phase == .following, session.leg < session.original.count else { return }
             path = session.original[session.leg]
@@ -522,10 +548,11 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
 
     private func tick() {
         guard driving, session?.phase != .finished else { return }
-        if rehearsal && Date().timeIntervalSince(startedAt) > 720 {
+        if rehearsal && Date().timeIntervalSince(startedAt) > 900 {
             failReplay("replay_timeout"); return
         }
         if latest.map({ !qualityFix($0).usable(now: Date().timeIntervalSince1970) }) ?? true { suspendGPS() }
+        if approaching, approachNeedsRoute, !gpsSuspended { requestApproachRoute() }
         if session?.phase == .holding, !gpsSuspended, Date().timeIntervalSince(lastRecoveryAttempt) >= 20 {
             session?.retryRecovery(); recover()
         }
@@ -555,7 +582,8 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                       let location = self.latest, self.qualityFix(location).usable(now: Date().timeIntervalSince1970) else { break }
                 var origin = Waypoint(coordinate: location.coordinate)
                 if location.course >= 0 && location.speed >= 2 { origin.heading = location.course; origin.headingAccuracy = 45 }
-                var destination = Waypoint(coordinate: target.point.coordinate, name: "Rejoin practice route")
+                // Mapbox speaks "You have arrived at <name>" shortly before the rejoin point.
+                var destination = Waypoint(coordinate: target.point.coordinate, name: "your practice route")
                 destination.heading = target.heading; destination.headingAccuracy = 40
                 let options = self.routeOptions([origin, destination])
                 options.initialManeuverAvoidanceRadius = max(80, max(0, location.speed) * 8)
@@ -595,6 +623,105 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         }
     }
 
+    private func resetApproach() {
+        approachTask?.cancel(); approachTask = nil
+        approach = nil; approaching = false; approachNeedsRoute = false
+        lastApproachRequest = .distantPast
+    }
+
+    // Guidance to the start uses its own Mapbox route. The practice session is
+    // not updated until the car reaches the start in the route's direction.
+    private func beginApproach() {
+        guard let session else { return }
+        approach = StartApproach(firstLeg: session.original[0])
+        approaching = true; approachNeedsRoute = true
+        instruction = "Finding a route to the practice start…"; distanceToTurn = ""
+        record("approach_started"); updateStatus()
+        if !rehearsal { requestApproachRoute() }
+    }
+
+    private func requestApproachRoute() {
+        guard approaching, approachNeedsRoute, approachTask == nil, let provider, let approach,
+              Date().timeIntervalSince(lastApproachRequest) >= 15,
+              let location = latest, qualityFix(location).usable(now: Date().timeIntervalSince1970) else { return }
+        lastApproachRequest = Date()
+        var origin = Waypoint(coordinate: location.coordinate)
+        if location.course >= 0 && location.speed >= 2 { origin.heading = location.course; origin.headingAccuracy = 45 }
+        var destination = Waypoint(coordinate: approach.start.coordinate, name: "the practice route start")
+        destination.heading = approach.heading; destination.headingAccuracy = 40
+        let options = routeOptions([origin, destination])
+        if location.speed >= 2 { options.initialManeuverAvoidanceRadius = max(80, location.speed * 8) }
+        let requestGeneration = generation
+        approachTask = Task { [weak self] in
+            let result = await provider.mapboxNavigation.routingProvider().calculateRoutes(options: options).result
+            guard let self, !Task.isCancelled, self.generation == requestGeneration, self.driving, self.approaching else { return }
+            self.approachTask = nil
+            if case .success(let routes) = result, let current = self.latest {
+                let route = routes.mainRoute.route
+                let points = route.shape?.coordinates.map(\.point) ?? []
+                let uturn = route.legs.flatMap(\.steps).contains { $0.maneuverDirection == .uTurn }
+                if approach.accepts(Path(points), from: self.qualityFix(current), now: Date().timeIntervalSince1970,
+                                    duration: route.expectedTravelTime, containsUTurn: uturn) {
+                    self.approachNeedsRoute = false
+                    self.approachPath = Path(points)
+                    if self.rehearsal, self.approachTrace == nil, let departure = self.wrongTurnPath {
+                        self.approachTrace = Path(points + departure.points); self.traceAlong = 0
+                    }
+                    self.sdkOffRoute = false
+                    provider.mapboxNavigation.tripSession().startActiveGuidance(with: routes, startLegIndex: 0)
+                    provider.routeVoiceController.speechSynthesizer.muted = self.gpsSuspended
+                    self.record("approach_route_ready"); self.updateStatus()
+                    return
+                }
+            }
+            self.record("approach_route_unavailable")
+            if self.rehearsal { self.failReplay("no_acceptable_approach_route"); return }
+            self.instruction = "Drive to the Warley Hill start yourself. Practice begins when you reach it heading south."
+            self.distanceToTurn = ""
+            provider.mapboxNavigation.tripSession().setToIdle()
+        }
+    }
+
+    private func receiveApproach(_ f: Fix, now: TimeInterval) {
+        if gpsSuspended, f.usable(now: now) {
+            gpsSuspended = false; record("gps_recovered")
+            provider?.routeVoiceController.speechSynthesizer.muted = false
+            updateStatus()
+        }
+        let event = approach?.update(f, now: now, offRoute: sdkOffRoute && !approachNeedsRoute) ?? .none
+        if rehearsal, !replaySnapshots.isEmpty {
+            replaySnapshots[replaySnapshots.count - 1].coreEvent = event == .none ? "approach" : "approach_\(event)"
+            writeAutomationReport()
+        }
+        switch event {
+        case .arrived:
+            record("start_reached")
+            beginPractice(afterApproach: true)
+        case .needsRoute:
+            record("approach_rerouting")
+            approachNeedsRoute = true; requestApproachRoute()
+        case .none:
+            if approachNeedsRoute { requestApproachRoute() }
+        }
+    }
+
+    private func beginPractice(afterApproach: Bool = false) {
+        guard let provider, let originalRoutes else { return }
+        resetApproach()
+        sdkOffRoute = false
+        provider.mapboxNavigation.tripSession().startActiveGuidance(with: originalRoutes, startLegIndex: 0)
+        provider.routeVoiceController.speechSynthesizer.muted = gpsSuspended
+        if rehearsal {
+            // Continue the synthetic drive from where it reached the start.
+            traceState = .wrongTurn
+            traceAlong = latest.flatMap { wrongTurnPath?.project($0.coordinate.point)?.along } ?? 0
+        }
+        instruction = "Follow the practice route"; distanceToTurn = ""
+        status = rehearsal ? "MISSED-TURN REHEARSAL · synthetic positions"
+            : simulated ? "ON-ROUTE DEMO · missed turn not tested" : "Following the original practice route"
+        if afterApproach { announce("You have reached the start. The practice route begins now.") }
+    }
+
     func stop() {
         guard driving else { return }
         let completed = session?.phase == .finished
@@ -602,7 +729,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             if rehearsal { failReplay("stopped_before_recovery_completed") }
             record("stopped"); saveEvidence()
         }
-        session?.stop(); recoveryTask?.cancel(); recoveryTask = nil; generation = UUID()
+        session?.stop(); recoveryTask?.cancel(); recoveryTask = nil; resetApproach(); generation = UUID()
         subscriptions.removeAll(); timer?.invalidate(); timer = nil
         traceTimer?.invalidate(); traceTimer = nil; canInjectMissedTurn = false
         muteGuidance(); provider?.mapboxNavigation.tripSession().setToIdle()
@@ -612,6 +739,11 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     }
     private func updateStatus() {
         guard let session else { return }
+        if approaching {
+            status = "Driving to the start · not part of practice"
+            if rehearsal { status = "SYNTHETIC REHEARSAL · " + status }
+            return
+        }
         switch session.phase {
         case .following: status = "Original route · section \(session.leg + 1) of \(session.original.count) · \(session.skipped.count) reconnections"
         case .connecting(let target): status = "Reconnecting ahead · original section \(target.leg + 1)"
@@ -662,6 +794,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             let events: [TestEvent]
             let originalLegs: [[[Double]]]
             let departurePoints: [[Double]]
+            let approachPoints: [[Double]]
             let connector: ConnectorEvidence?
         }
         let state = check.passed ? "passed" : check.failure != nil ? "failed" : "running"
@@ -673,6 +806,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                             matchSnapshots: replaySnapshots, events: events,
                             originalLegs: session?.original.map { $0.points.map { [$0.latitude, $0.longitude] } } ?? [],
                             departurePoints: wrongTurnPath?.points.map { [$0.latitude, $0.longitude] } ?? [],
+                            approachPoints: approachPath?.points.map { [$0.latitude, $0.longitude] } ?? [],
                             connector: connectorEvidence)
         guard let directory = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first else { return }
         try? JSONEncoder().encode(report).write(to: directory.appendingPathComponent("recovery-check.json"), options: .atomic)

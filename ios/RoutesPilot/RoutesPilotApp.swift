@@ -40,11 +40,11 @@ struct PilotSetupView: View {
                         Text("The on-route demo cannot test missed-turn recovery.")
                             .font(.caption).foregroundStyle(.secondary)
                     } else if testMode == 1 {
-                        Text("The automatic rehearsal takes a mapped Woodman Road wrong turn, requests a Mapbox road connector, rejoins the original route and completes its remaining sections. Physical GPS and speech still require real-road verification.")
+                        Text("The automatic rehearsal starts on Brook Street, is guided to the Warley Hill start, takes a mapped Woodman Road wrong turn, requests a Mapbox road connector, rejoins the original route and completes its remaining sections. Physical GPS and speech still require real-road verification.")
                             .font(.caption).foregroundStyle(.secondary)
                     }
                     if testMode == 2 {
-                        Text("You can prepare and review this route from anywhere. GPS practice starts only within 50 m of its Warley Hill start.")
+                        Text("You can start from where you are. If you are away from the Warley Hill start, the app first guides you there; that drive is not part of practice. Practice begins automatically when you reach the start heading south.")
                             .font(.caption).foregroundStyle(.secondary)
                         Text("The live test sends your location to Mapbox for navigation. Precise Location is required. Test audio and recovery with a supervising driver; the driver should not operate the phone.")
                             .font(.caption).foregroundStyle(.secondary)
@@ -62,7 +62,7 @@ struct PilotSetupView: View {
                     if model.ready {
                         RoutePreview(model: model).frame(height: 260).clipShape(RoundedRectangle(cornerRadius: 20))
                         if testMode == 2 {
-                            Toggle("I have reviewed this draft route with the supervising driver and am parked safely at the Warley Hill start.", isOn: $reviewed)
+                            Toggle("I have reviewed this draft route with the supervising driver and we are parked safely.", isOn: $reviewed)
                                 .font(.subheadline)
                         }
                         Button(testMode == 0 ? "Start on-route demo" : testMode == 1 ? "Start synthetic missed-turn test" : "Start GPS practice") { model.start() }
