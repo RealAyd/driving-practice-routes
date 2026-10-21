@@ -111,7 +111,15 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             let options = routeOptions(waypoints)
             let result = await provider.mapboxNavigation.routingProvider().calculateRoutes(options: options).result
             guard requestGeneration == generation else { return }
-            guard case .success(let routes) = result else { status = "Mapbox could not prepare the route. Check token access and the internet connection."; return }
+            guard case .success(let routes) = result else {
+                if case .failure(let error) = result {
+                    // Only expose a numeric code; SDK descriptions may contain request URLs and tokens.
+                    status = "Mapbox route request failed (code \((error as NSError).code)). Check public token access and internet connection."
+                } else {
+                    status = "Mapbox could not prepare the route."
+                }
+                return
+            }
             guard routes.waypoints.count == seed.checkpoints.count,
                   zip(routes.waypoints, seed.checkpoints).allSatisfy({ $0.coordinate.point.distance(to: $1.point) <= 25 }) else {
                 status = "A checkpoint snapped too far from its road position. Route review is required."; return
@@ -133,7 +141,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         options.includesAlternativeRoutes = false
         options.refreshingEnabled = false
         options.allowsUTurnAtWaypoint = false
-        options.roadClassesToAvoid = [.motorway, .ferry, .toll, .restricted]
+        options.roadClassesToAvoid = [.motorway, .ferry, .toll]
         return options
     }
 
