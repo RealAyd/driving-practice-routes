@@ -65,3 +65,7 @@ Modelled on the tab structure the owner supplied as a reference; no routes, name
 Validation: commit aa59804 compiled and passed run https://github.com/RealAyd/driving-practice-routes/actions/runs/39658494564. That run screenshotted each new screen and independently verified the approach and missed-turn recovery again.
 
 Commit 2e573dc then silenced "You will arrive at Warley Hill checkpoint N" in banners and speech, since internal checkpoints are not destinations, and made the app speak the filtered instructions itself. It has 41 passing core tests but has NOT been compiled or validated on Xcode. Run https://github.com/RealAyd/driving-practice-routes/actions/runs/39661141870 was refused by GitHub before starting: "recent account payments have failed or your spending limit needs to be increased". Build 8 cannot be produced until GitHub Actions billing is resolved.
+
+## Build 8 — new app structure (21 October 2026)
+
+Actions billing was resolved by the owner. Validation run https://github.com/RealAyd/driving-practice-routes/actions/runs/39675747472 compiled commit 2e573dc's guidance fix (as part of 50d4994) and screenshotted the new screens. It then independently verified the approach and the missed-turn recovery, with no checkpoint-arrival banner. Build 8 was uploaded from commit 50d4994 by https://github.com/RealAyd/driving-practice-routes/actions/runs/39677754657, gated on that run's own validation. It is the first TestFlight build with the embedded public Mapbox token. Nothing was submitted for review or public release.
