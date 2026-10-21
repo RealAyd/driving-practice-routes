@@ -51,6 +51,9 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     private var traceTimer: Timer?
     private enum TraceState { case original, wrongTurn, connector, remaining, holding, failed }
     private var wrongTurnPath: Path?
+    private var wrongTurnEnd: RouteCore.Point?
+    private var enteredWrongRoad = false
+    private var maxOriginalSeparation = 0.0
     private var check = RecoveryCheck()
     @Published var recoveryMilestones = "Deviation · Connector · Rejoined · Completed"
     private var automationEnabled: Bool { ProcessInfo.processInfo.arguments.contains("--recovery-check") }
@@ -84,7 +87,8 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         subscriptions.removeAll(); provider?.mapboxNavigation.tripSession().setToIdle(); provider = nil
         locationManager.stopUpdatingLocation()
         traceTimer?.invalidate(); traceTimer = nil
-        wrongTurnPath = nil; canInjectMissedTurn = false
+        wrongTurnPath = nil; wrongTurnEnd = nil; enteredWrongRoad = false
+        maxOriginalSeparation = 0; canInjectMissedTurn = false
         latest = nil
     }
 
@@ -163,11 +167,13 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                 }
                 let departure = Path(wrongRoutes.mainRoute.route.shape?.coordinates.map(\.point) ?? [])
                 guard departure.length > 120,
+                      (departure.points.last?.distance(to: RouteCore.Point(wrongEnd.latitude, wrongEnd.longitude)) ?? .infinity) < 25,
                       (departure.points.first?.distance(to: legs[0].points[0]) ?? .infinity) < 30,
                       departure.points.contains(where: { (legs[0].project($0)?.distance ?? 0) > 45 }) else {
                     status = "The mapped departure did not leave the route; no recovery test started."; return
                 }
                 wrongTurnPath = departure
+                wrongTurnEnd = RouteCore.Point(wrongEnd.latitude, wrongEnd.longitude)
             }
             originalRoutes = routes
             TokenStore.save(token)
@@ -217,7 +223,8 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         }
         startedAt = Date(); events = []; evidenceURL = nil; gpsSuspended = false
         traceState = rehearsal ? .wrongTurn : .original; traceAlong = 0; deviationOrigin = nil; canInjectMissedTurn = false
-        check = RecoveryCheck(); updateMilestoneDisplay()
+        check = RecoveryCheck(); enteredWrongRoad = false; maxOriginalSeparation = 0
+        updateMilestoneDisplay()
         record("started"); driving = true; sdkOffRoute = false
         status = rehearsal ? "MISSED-TURN REHEARSAL · synthetic positions"
             : simulated ? "ON-ROUTE DEMO · missed turn not tested" : "Following the original practice route"
@@ -273,7 +280,23 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         latest = location
         let now = Date().timeIntervalSince1970
         let f = qualityFix(location)
-        let event = session?.update(f, now: now, offRoute: sdkOffRoute) ?? .none
+        // A Mapbox SDK off-route signal alone cannot prove our simulated car
+        // actually turned onto Woodman Road. Require sustained geometric departure
+        // towards its Mapbox-snapped destination before permitting a test pass.
+        let separation = session?.original.map {
+            $0.project(f.point)?.distance ?? .infinity
+        }.min() ?? 0
+        if rehearsal, case .wrongTurn = traceState {
+            maxOriginalSeparation = max(maxOriginalSeparation, separation.isFinite ? separation : 0)
+            let nearWoodman = wrongTurnEnd.map { f.point.distance(to: $0) <= 180 } ?? false
+            if !enteredWrongRoad && separation >= 60 && nearWoodman {
+                enteredWrongRoad = true
+                record("mapped_wrong_turn_entered")
+            }
+        }
+        let confirmedSyntheticDeparture = rehearsal && enteredWrongRoad && separation >= 35
+        let event = session?.update(f, now: now,
+            offRoute: rehearsal ? confirmedSyntheticDeparture : sdkOffRoute) ?? .none
         if event == .poorGPS { suspendGPS(); return }
         if gpsSuspended, f.usable(now: now) {
             gpsSuspended = false; record("gps_recovered")
@@ -282,6 +305,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         }
         switch event {
         case .needsRecovery:
+            if rehearsal && !enteredWrongRoad { failReplay("premature_deviation_before_wrong_road"); return }
             canInjectMissedTurn = false
             if rehearsal {
                 traceState = .holding
@@ -301,6 +325,8 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                 traceState = .remaining; traceAlong = 0
                 guard mark(.originalRejoined) else { return }
             }
+            instruction = "Continue on the original practice route"
+            distanceToTurn = ""
             record("rejoined_original"); updateStatus()
         case .legAdvanced(let leg):
             provider?.mapboxNavigation.navigation().switchLeg(newLegIndex: leg)
@@ -512,11 +538,14 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             let state: String
             let milestones: [String]
             let failure: String?
+            let wrongTurnEntered: Bool
+            let maxRouteSeparationMetres: Int
             let events: [TestEvent]
         }
         let state = check.passed ? "passed" : check.failure != nil ? "failed" : "running"
         let report = Report(state: state, milestones: check.milestones.map(\.rawValue),
-                            failure: check.failure, events: events)
+                            failure: check.failure, wrongTurnEntered: enteredWrongRoad,
+                            maxRouteSeparationMetres: Int(maxOriginalSeparation.rounded()), events: events)
         guard let directory = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first else { return }
         try? JSONEncoder().encode(report).write(to: directory.appendingPathComponent("recovery-check.json"), options: .atomic)
     }

@@ -40,7 +40,13 @@ while time.monotonic() < deadline:
     time.sleep(2)
 if latest:
     (artifacts / "recovery-check.json").write_text(json.dumps(latest, indent=2))
-if latest is None or latest.get("state") != "passed" or latest.get("milestones") != expected:
+events = [e.get("event") for e in (latest or {}).get("events", [])]
+physical_departure = ((latest or {}).get("wrongTurnEntered") is True
+                      and (latest or {}).get("maxRouteSeparationMetres", 0) >= 60
+                      and "mapped_wrong_turn_entered" in events
+                      and "deviation_confirmed" in events
+                      and events.index("mapped_wrong_turn_entered") < events.index("deviation_confirmed"))
+if latest is None or latest.get("state") != "passed" or latest.get("milestones") != expected or not physical_departure:
     run("xcrun", "simctl", "io", udid, "screenshot", str(artifacts / "failure-or-timeout.png"))
     raise SystemExit("Native recovery check FAILED: "+str(latest if latest else "no final event report"))
-print("Native mapped recovery passed all four milestones; inspect screenshots before TestFlight upload.")
+print("Native recovery: confirmed Woodman Road departure plus all four milestones; inspect screenshots before TestFlight upload.")
