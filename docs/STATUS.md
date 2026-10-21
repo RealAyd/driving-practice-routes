@@ -25,3 +25,14 @@
 ## Native signing automation follow-up
 
 Prepared a manual-only TestFlight workflow for existing app 6824964162, team QSS3H4SFQS, bundle com.drivingtestroutespractice.app. It is opt-in after existing tests, uses a temporary keychain and existing certificate, and can create only this app's provisioning profile. The supplied Apple signing/API credentials and an approved App Store icon are still missing from this session; GitHub secret inventory was denied HTTP 403. No Apple signing credential, profile, certificate, public distribution or TestFlight upload was created here. Detailed handoff: [NATIVE_TESTFLIGHT_CI.md](NATIVE_TESTFLIGHT_CI.md).
+
+## Missed-turn recovery evidence — 21 October 2026
+
+Native simulator run https://github.com/RealAyd/driving-practice-routes/actions/runs/39641302205 (commit 5141598) passed a synthetic rehearsal on mapped Mapbox geometry. CI recomputed every step itself from the retained geometry and per-second samples, rather than trusting the app's own milestones:
+
+- Wrong turn: left Warley Hill at the mapped Woodman Road junction; stayed within the original 30 m corridor until then. Mapbox's own off-route state, now the same input live GPS uses, fired only at 40–42 s on Woodman Road.
+- Deviation confirmed at 42 s, 63 m past the junction and 55 m from the original route.
+- Connector to original checkpoint 3: Woodman Road → Queen Street → Albert Street → Warley Hill (674 m, no U-turn manoeuvre, sharpest bend 124°). The vehicle stayed on it throughout.
+- Rejoined original section 4 at 125 s, 10 m from checkpoint 3. Sections 4–8 were then driven in order to the finish (16 m from endpoint) at 329 s; one skipped range recorded.
+
+Still outstanding: physical iPhone GPS, spoken guidance, real-road missed-turn recovery and start-from-current-location validation. After rejoin, the banner shows a generic "Continue on the original practice route" until the next SDK instruction arrives; visual banner instructions are not yet wired.
