@@ -38,6 +38,15 @@ struct ReplayMatchSnapshot: Codable {
     let syntheticOffRoute: Bool
     var coreEvent: String
 }
+// Geometry the CI validator uses to recompute route separation itself rather
+// than trusting the app's own departure and rejoin conclusions.
+struct ConnectorEvidence: Codable {
+    let targetLeg: Int
+    let roads: [String]
+    let instructions: [String]
+    let lengthMetres: Int
+    let points: [[Double]]
+}
 struct TestEvidence: Codable {
     let pilot = "brentwood-warley-eagle-v1"
     let simulated: Bool
@@ -76,6 +85,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     private var maximumActiveLegSeparation = 0.0
     private var maximumHeadingDifference = 0.0
     private var replaySnapshots: [ReplayMatchSnapshot] = []
+    private var connectorEvidence: ConnectorEvidence?
     private var check = RecoveryCheck()
     @Published var recoveryMilestones = "Deviation · Connector · Rejoined · Completed"
     private var automationEnabled: Bool { ProcessInfo.processInfo.arguments.contains("--recovery-check") }
@@ -111,7 +121,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         traceTimer?.invalidate(); traceTimer = nil
         wrongTurnPath = nil; wrongTurnJunctionAlong = nil; enteredWrongRoad = false
         maxOriginalSeparation = 0; maximumActiveLegSeparation = 0
-        maximumHeadingDifference = 0; replaySnapshots = []
+        maximumHeadingDifference = 0; replaySnapshots = []; connectorEvidence = nil
         canInjectMissedTurn = false
         latest = nil
     }
@@ -261,6 +271,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         traceState = rehearsal ? .wrongTurn : .original; traceAlong = 0; deviationOrigin = nil; canInjectMissedTurn = false
         check = RecoveryCheck(); enteredWrongRoad = false; maxOriginalSeparation = 0
         maximumActiveLegSeparation = 0; maximumHeadingDifference = 0; replaySnapshots = []
+        connectorEvidence = nil
         updateMilestoneDisplay()
         record("started"); driving = true; sdkOffRoute = false
         status = rehearsal ? "MISSED-TURN REHEARSAL · synthetic positions"
@@ -375,10 +386,14 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                 sdkOffRoute: sdkOffRoute, syntheticOffRoute: confirmedSyntheticDeparture,
                 coreEvent: "pending")
             replaySnapshots.append(snapshot)
-            if replaySnapshots.count > 90 { replaySnapshots.removeFirst() }
+            // Retain the entire rehearsal (bounded by its 720 s timeout) so the
+            // departure, deviation, connector and rejoin samples remain auditable.
+            if replaySnapshots.count > 1_200 { replaySnapshots.removeFirst() }
         }
-        let event = session?.update(f, now: now,
-            offRoute: rehearsal ? confirmedSyntheticDeparture : sdkOffRoute) ?? .none
+        // The rehearsal feeds Mapbox's own off-route state, exactly as live GPS
+        // does. The harness's departure proof is telemetry only and never drives
+        // the recovery state machine.
+        let event = session?.update(f, now: now, offRoute: sdkOffRoute) ?? .none
         if rehearsal, !replaySnapshots.isEmpty {
             replaySnapshots[replaySnapshots.count - 1].coreEvent = String(describing: event)
             writeAutomationReport()
@@ -405,10 +420,13 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             announcements.stopSpeaking(at: .immediate)
             recoveryTask?.cancel(); recoveryTask = nil
             guard let originalRoutes else { return }
+            // Off-route state belonged to the connector; wait for the SDK to
+            // report on the original route before it counts again.
+            sdkOffRoute = false
             provider?.mapboxNavigation.tripSession().startActiveGuidance(with: originalRoutes, startLegIndex: leg)
             provider?.routeVoiceController.speechSynthesizer.muted = false
             if rehearsal {
-                traceState = .remaining; traceAlong = 0
+                traceState = .remaining; traceAlong = session?.along ?? 0
                 guard mark(.originalRejoined) else { return }
             }
             instruction = "Continue on the original practice route"
@@ -550,9 +568,17 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                 if self.session?.acceptConnector(Path(points), target: target, from: self.qualityFix(current),
                     now: Date().timeIntervalSince1970, duration: route.expectedTravelTime, containsUTurn: uturn) == true {
                     self.announcements.stopSpeaking(at: .immediate)
+                    self.sdkOffRoute = false
                     provider.mapboxNavigation.tripSession().startActiveGuidance(with: routes, startLegIndex: 0)
                     provider.routeVoiceController.speechSynthesizer.muted = self.gpsSuspended
                     if self.rehearsal {
+                        let steps = route.legs.flatMap(\.steps)
+                        var roads: [String] = []
+                        for name in steps.compactMap({ $0.names?.first }) where roads.last != name { roads.append(name) }
+                        self.connectorEvidence = ConnectorEvidence(targetLeg: target.leg, roads: roads,
+                            instructions: steps.map(\.instructions),
+                            lengthMetres: Int(Path(points).length.rounded()),
+                            points: points.map { [$0.latitude, $0.longitude] })
                         guard self.mark(.connectorAccepted) else { return }
                         self.traceState = .connector; self.traceAlong = 0
                     }
@@ -634,6 +660,9 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             let maxHeadingDifferenceDegrees: Int
             let matchSnapshots: [ReplayMatchSnapshot]
             let events: [TestEvent]
+            let originalLegs: [[[Double]]]
+            let departurePoints: [[Double]]
+            let connector: ConnectorEvidence?
         }
         let state = check.passed ? "passed" : check.failure != nil ? "failed" : "running"
         let report = Report(state: state, milestones: check.milestones.map(\.rawValue),
@@ -641,7 +670,10 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                             maxRouteSeparationMetres: Int(maxOriginalSeparation.rounded()),
                             maxActiveLegSeparationMetres: Int(maximumActiveLegSeparation.rounded()),
                             maxHeadingDifferenceDegrees: Int(maximumHeadingDifference.rounded()),
-                            matchSnapshots: replaySnapshots, events: events)
+                            matchSnapshots: replaySnapshots, events: events,
+                            originalLegs: session?.original.map { $0.points.map { [$0.latitude, $0.longitude] } } ?? [],
+                            departurePoints: wrongTurnPath?.points.map { [$0.latitude, $0.longitude] } ?? [],
+                            connector: connectorEvidence)
         guard let directory = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first else { return }
         try? JSONEncoder().encode(report).write(to: directory.appendingPathComponent("recovery-check.json"), options: .atomic)
     }

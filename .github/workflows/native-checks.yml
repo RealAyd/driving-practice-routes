@@ -30,6 +30,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: swift test --package-path Core -j 2
+      - name: Recovery evidence validator and signing safety tests
+        run: python3 -m unittest discover -s scripts/tests -v
   ios-simulator:
     runs-on: macos-15
     timeout-minutes: 30

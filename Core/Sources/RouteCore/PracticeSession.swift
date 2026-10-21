@@ -86,28 +86,41 @@ public struct PracticeSession: Sendable {
         switch phase {
         case .planning, .holding: return .none
         case .connecting(let target):
-            if offRoute { rejoinCount = 0; return recordDeviation(fix) }
             guard let connector else { return .none }
             let p = connector.project(fix.point, window: max(0, connectorAlong - 35)...min(connector.length, connectorAlong + max(90, dt * 35)))
-            if let p, p.distance <= 30, directionMatches(fix, p.bearing, tolerance: 90) {
-                connectorAlong = max(connectorAlong, p.along)
+            let onConnector = p.map { $0.distance <= 30 && directionMatches(fix, $0.bearing, tolerance: 90) } ?? false
+            if onConnector, let p { connectorAlong = max(connectorAlong, p.along) }
+            let nearEnd = connector.length - connectorAlong <= 40
+            let moving = fix.speed >= 2 && fix.course != nil
+            // Physical arrival at the rejoin point near the end of the connector.
+            // Correct heading prevents a nearby opposite carriageway from counting.
+            let atTarget = nearEnd && moving && fix.point.distance(to: target.point) <= 22
+                && angleDifference(fix.course!, target.heading) <= 50
+            // Already driving the start of the original target leg in its direction,
+            // after completing the connector or by the driver's own legal route.
+            // A fast car may have only one fix inside the 22 m arrival circle.
+            let resumeLeg = original[target.leg]
+            let resumed = resumeLeg.project(fix.point, window: 0...min(resumeLeg.length, 150))
+            let onTargetLeg = (nearEnd || !onConnector) && moving && resumed.map {
+                $0.distance <= 20 && angleDifference(fix.course!, $0.bearing) <= 45
+            } == true
+            // Rejoin evidence outranks SDK off-route, which is measured against the
+            // connector and is expected once the car drives beyond its destination.
+            if atTarget || onTargetLeg {
                 clearDeviation()
-                // Require both physical arrival and near-completion of the connector.
-                // Correct heading prevents a nearby opposite carriageway from counting.
-                let close = fix.point.distance(to: target.point) <= 22 && connector.length - connectorAlong <= 40
-                let headingOK = fix.speed >= 2 && fix.course.map { angleDifference($0, target.heading) <= 50 } == true
-                rejoinCount = close && headingOK ? rejoinCount + 1 : 0
-                if rejoinCount >= 2 {
-                    let end = legOffsets[target.leg]
-                    if end > recoveryStart { skipped.append(.init(fromMetres: recoveryStart, toMetres: end)) }
-                    leg = target.leg; along = 0
-                    self.connector = nil; connectorAlong = 0; phase = .following; resetEvidence()
-                    return .rejoined(leg)
-                }
-                return .none
+                rejoinCount += 1
+                guard rejoinCount >= 2 else { return .none }
+                let end = legOffsets[target.leg]
+                if end > recoveryStart { skipped.append(.init(fromMetres: recoveryStart, toMetres: end)) }
+                leg = target.leg
+                along = resumed.map { $0.distance <= 20 ? $0.along : 0 } ?? 0
+                self.connector = nil; connectorAlong = 0; phase = .following; resetEvidence()
+                return .rejoined(leg)
             }
             rejoinCount = 0
-            return recordDeviation(fix)
+            if offRoute || !onConnector { return recordDeviation(fix) }
+            clearDeviation()
+            return .none
         case .following:
             if offRoute { return recordDeviation(fix) }
             let path = original[leg]

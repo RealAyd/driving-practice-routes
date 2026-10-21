@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Prove native Mapbox missed-turn recovery; compilation alone cannot pass."""
-import json, os, pathlib, subprocess, time
+import json, os, pathlib, subprocess, sys, time
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from recovery_evidence import load_checkpoints, validate
 def run(*args, env=None):
     return subprocess.check_output(args, text=True, stderr=subprocess.STDOUT, env=env).strip()
 token = os.environ.get("MAPBOX_PUBLIC_TOKEN", "")
@@ -22,7 +24,6 @@ run("xcrun", "simctl", "launch", udid, "com.drivingtestroutespractice.app", "--r
 container = pathlib.Path(run("xcrun", "simctl", "get_app_container", udid, "com.drivingtestroutespractice.app", "data"))
 report_path = container / "Documents" / "recovery-check.json"
 artifacts = pathlib.Path("artifacts"); artifacts.mkdir(exist_ok=True)
-expected = ["deviation_confirmed", "connector_accepted", "original_rejoined", "remainder_completed"]
 captured = set(); deadline = time.monotonic() + 720
 latest = None
 while time.monotonic() < deadline:
@@ -31,13 +32,17 @@ while time.monotonic() < deadline:
             latest = json.loads(report_path.read_text())
         except (OSError, json.JSONDecodeError):
             time.sleep(2); continue
-        for stage in latest.get("milestones", []):
+        # The wrong-road entry is captured too, so the car is seen on Woodman
+        # Road before deviation; fast polling keeps each image at its own stage.
+        entered = ["mapped_wrong_turn_entered"] if any(
+            e.get("event") == "mapped_wrong_turn_entered" for e in latest.get("events", [])) else []
+        for stage in entered + latest.get("milestones", []):
             if stage not in captured:
                 run("xcrun", "simctl", "io", udid, "screenshot", str(artifacts / (stage + ".png")))
                 captured.add(stage)
         if latest.get("state") in ("failed", "passed"):
             break
-    time.sleep(2)
+    time.sleep(0.5)
 if latest:
     (artifacts / "recovery-check.json").write_text(json.dumps(latest, indent=2))
     if latest.get("state") == "failed":
@@ -45,13 +50,13 @@ if latest:
         print("DEBUG: last 12 synthetic route-match samples (no token/live GPS):", flush=True)
         for row in snapshots[-12:]:
             print(json.dumps(row, sort_keys=True), flush=True)
-events = [e.get("event") for e in (latest or {}).get("events", [])]
-physical_departure = ((latest or {}).get("wrongTurnEntered") is True
-                      and (latest or {}).get("maxRouteSeparationMetres", 0) > 30
-                      and "mapped_wrong_turn_entered" in events
-                      and "deviation_confirmed" in events
-                      and events.index("mapped_wrong_turn_entered") < events.index("deviation_confirmed"))
-if latest is None or latest.get("state") != "passed" or latest.get("milestones") != expected or not physical_departure:
+failures, summary = validate(latest, load_checkpoints()) if latest else (["no final event report"], {})
+if latest is not None and latest.get("wrongTurnEntered") is not True:
+    failures.append("app did not record entry to the mapped wrong road")
+(artifacts / "validation.json").write_text(json.dumps({"failures": failures, "summary": summary}, indent=2))
+print("Independent evidence summary: " + json.dumps(summary, sort_keys=True), flush=True)
+if failures:
     run("xcrun", "simctl", "io", udid, "screenshot", str(artifacts / "failure-or-timeout.png"))
-    raise SystemExit("Native recovery check FAILED: "+str(latest if latest else "no final event report"))
-print("Native recovery: confirmed Woodman Road departure plus all four milestones; inspect screenshots before TestFlight upload.")
+    raise SystemExit("Native recovery check FAILED: " + "; ".join(failures)
+                     + (" | state=" + str(latest.get("state")) + " failure=" + str(latest.get("failure")) if latest else ""))
+print("Native recovery: independently verified Woodman Road departure, connector, rejoin and completion; inspect screenshots before TestFlight upload.")

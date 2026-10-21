@@ -1,0 +1,196 @@
+"""Independent validation of the native missed-turn recovery report.
+
+The app reports its own conclusions (wrongTurnEntered, milestones). This module
+recomputes the decisive facts from the raw geometry and per-second samples in
+that report, so a passing run cannot rest on the app grading itself.
+"""
+import json, math, pathlib
+
+EXPECTED = ["deviation_confirmed", "connector_accepted", "original_rejoined", "remainder_completed"]
+# Mapped Warley Hill / Woodman Road junction used by the rehearsal departure.
+WOODMAN_JUNCTION = (51.607620, 0.297667)
+CORRIDOR_METRES = 30
+
+
+def load_checkpoints(path=None):
+    path = path or pathlib.Path(__file__).resolve().parents[1] / "ios/RoutesPilot/Resources/brentwood-pilot.json"
+    seed = json.loads(pathlib.Path(path).read_text())
+    return [(c["point"]["latitude"], c["point"]["longitude"]) for c in seed["checkpoints"]]
+
+
+def distance(a, b):
+    r = math.pi / 180
+    h = (math.sin((b[0] - a[0]) * r / 2) ** 2
+         + math.cos(a[0] * r) * math.cos(b[0] * r) * math.sin((b[1] - a[1]) * r / 2) ** 2)
+    return 6_371_000 * 2 * math.asin(min(1, math.sqrt(h)))
+
+
+def bearing(a, b):
+    r = math.pi / 180
+    dl = (b[1] - a[1]) * r
+    y = math.sin(dl) * math.cos(b[0] * r)
+    x = math.cos(a[0] * r) * math.sin(b[0] * r) - math.sin(a[0] * r) * math.cos(b[0] * r) * math.cos(dl)
+    return (math.atan2(y, x) / r + 360) % 360
+
+
+def project(point, line):
+    """(distance metres, along metres) of point's nearest position on a polyline."""
+    best = (math.inf, 0.0)
+    sy = 111_195.0
+    sx = sy * math.cos(point[0] * math.pi / 180)
+    offset = 0.0
+    for a, b in zip(line, line[1:]):
+        ax, ay = (a[1] - point[1]) * sx, (a[0] - point[0]) * sy
+        bx, by = (b[1] - point[1]) * sx, (b[0] - point[0]) * sy
+        dx, dy = bx - ax, by - ay
+        seg = math.hypot(dx, dy)
+        t = 0.0 if seg < 0.01 else min(1, max(0, -(ax * dx + ay * dy) / (seg * seg)))
+        d = math.hypot(ax + t * dx, ay + t * dy)
+        if d < best[0]:
+            best = (d, offset + t * seg)
+        offset += seg
+    return best
+
+
+def max_turn_degrees(line, spacing=10.0):
+    """Largest heading change between consecutive ~spacing-metre chords."""
+    samples = [line[0]]
+    for p in line[1:]:
+        if distance(samples[-1], p) >= spacing:
+            samples.append(p)
+    headings = [bearing(a, b) for a, b in zip(samples, samples[1:])]
+    turns = [min(abs(a - b) % 360, 360 - abs(a - b) % 360) for a, b in zip(headings, headings[1:])]
+    return max(turns, default=0.0)
+
+
+def validate(report, checkpoints, junction=WOODMAN_JUNCTION):
+    """Return (failures, summary). An empty failure list means proven recovery."""
+    failures, summary = [], {}
+    fail = failures.append
+    if report.get("state") != "passed":
+        fail(f"state is {report.get('state')!r} ({report.get('failure')})")
+    if report.get("milestones") != EXPECTED:
+        fail(f"milestones out of order or missing: {report.get('milestones')}")
+    legs = [[tuple(p) for p in leg] for leg in report.get("originalLegs", [])]
+    departure = [tuple(p) for p in report.get("departurePoints", [])]
+    connector = report.get("connector") or {}
+    connector_line = [tuple(p) for p in connector.get("points", [])]
+    snaps = report.get("matchSnapshots", [])
+    if len(legs) != len(checkpoints) - 1:
+        fail(f"original route geometry missing: {len(legs)} legs for {len(checkpoints)} checkpoints")
+    if len(departure) < 2:
+        fail("mapped departure geometry missing")
+    if len(connector_line) < 2:
+        fail("accepted connector geometry missing")
+    if not snaps or snaps[0]["seconds"] > 2 or len(snaps) < 60:
+        fail("per-second samples are truncated; the full rehearsal must be retained")
+    if failures:
+        return failures, summary
+    gaps = [b["seconds"] - a["seconds"] for a, b in zip(snaps, snaps[1:])]
+    if min(gaps) < 0 or max(gaps) > 5:
+        fail(f"sample timeline is not continuous (gaps {min(gaps)}..{max(gaps)} s)")
+
+    def separation(s):
+        return min(project((s["latitude"], s["longitude"]), leg)[0] for leg in legs)
+
+    events = [s["coreEvent"] for s in snaps]
+    deviations = [i for i, e in enumerate(events) if e == "needsRecovery"]
+    rejoins = [i for i, e in enumerate(events) if e.startswith("rejoined(")]
+    finishes = [i for i, e in enumerate(events) if e == "finished"]
+    if len(deviations) != 1:
+        fail(f"expected exactly one confirmed deviation, found {len(deviations)}")
+    if len(rejoins) != 1:
+        fail(f"expected exactly one rejoin, found {len(rejoins)}")
+    if len(finishes) != 1 or finishes[-1] != len(snaps) - 1:
+        fail("route completion is not the final recorded sample")
+    if failures:
+        return failures, summary
+    dev, rejoin, finish = deviations[0], rejoins[0], finishes[0]
+    if not dev < rejoin < finish:
+        fail("deviation, rejoin and completion are not in order")
+
+    # 1. Physical departure onto Woodman Road before deviation was confirmed.
+    junction_along = project(junction, departure)
+    if junction_along[0] > 10:
+        fail(f"departure geometry does not pass the Woodman Road junction ({junction_along[0]:.0f} m)")
+    for s in snaps[:dev]:
+        if s["traceStage"] != "wrong_turn":
+            continue
+        d, along = project((s["latitude"], s["longitude"]), departure)
+        if along < junction_along[1] - 5 and separation(s) > CORRIDOR_METRES:
+            fail(f"left the original route before the junction at {s['seconds']} s")
+            break
+    d_snap = snaps[dev]
+    d_point = (d_snap["latitude"], d_snap["longitude"])
+    d_departure = project(d_point, departure)
+    beyond = d_departure[1] - junction_along[1]
+    d_sep = separation(d_snap)
+    summary.update(deviation_seconds=d_snap["seconds"], deviation_separation_m=round(d_sep),
+                   deviation_beyond_junction_m=round(beyond))
+    if d_snap["traceStage"] != "wrong_turn":
+        fail(f"deviation confirmed during {d_snap['traceStage']} rather than the mapped wrong turn")
+    if d_departure[0] > 10 or beyond < 30:
+        fail(f"deviation confirmed only {beyond:.0f} m beyond the junction / {d_departure[0]:.0f} m off Woodman Road")
+    if d_sep <= CORRIDOR_METRES:
+        fail(f"deviation confirmed inside the original route corridor ({d_sep:.0f} m)")
+    events_log = [e["event"] for e in report.get("events", [])]
+    if ("mapped_wrong_turn_entered" not in events_log or "deviation_confirmed" not in events_log
+            or events_log.index("mapped_wrong_turn_entered") > events_log.index("deviation_confirmed")):
+        fail("mapped wrong-turn entry was not recorded before deviation")
+
+    # 2. Legal, forward connector actually followed by the vehicle.
+    target_leg = connector.get("targetLeg", -1)
+    deviation_leg = d_snap["activeLeg"]
+    if not deviation_leg < target_leg < len(legs):
+        fail(f"connector target leg {target_leg} is not ahead of deviation leg {deviation_leg}")
+        return failures, summary
+    target = checkpoints[target_leg]
+    turn = max_turn_degrees(connector_line)
+    summary.update(connector_roads=connector.get("roads"), connector_length_m=connector.get("lengthMetres"),
+                   connector_target_leg=target_leg, connector_max_turn_deg=round(turn))
+    if distance(connector_line[-1], target) > 15:
+        fail(f"connector ends {distance(connector_line[-1], target):.0f} m from checkpoint {target_leg}")
+    if distance(connector_line[0], d_point) > 120:
+        fail("connector does not start from the vehicle's departure position")
+    if turn >= 170:
+        fail(f"connector geometry contains a reversal ({turn:.0f} degrees)")
+    if any("u-turn" in i.lower() or "make a u" in i.lower() for i in connector.get("instructions", [])):
+        fail("connector instructions include a U-turn")
+    following = [s for s in snaps[dev:rejoin + 1] if s["traceStage"] == "connector"]
+    if len(following) < 10:
+        fail(f"only {len(following)} samples followed the connector")
+    off = [s["seconds"] for s in following
+           if project((s["latitude"], s["longitude"]), connector_line)[0] > CORRIDOR_METRES]
+    if off:
+        fail(f"vehicle was off the accepted connector at {off[:5]} s")
+    summary["connector_max_separation_from_original_m"] = round(max((separation(s) for s in following), default=0))
+
+    # 3. Rejoin onto the unchanged original route at the forward checkpoint.
+    r_snap = snaps[rejoin]
+    r_point = (r_snap["latitude"], r_snap["longitude"])
+    summary.update(rejoin_seconds=r_snap["seconds"], rejoin_event=r_snap["coreEvent"],
+                   rejoin_from_checkpoint_m=round(distance(r_point, target)))
+    if r_snap["coreEvent"] != f"rejoined({target_leg})":
+        fail(f"rejoined {r_snap['coreEvent']} rather than connector target {target_leg}")
+    if distance(r_point, target) > 40 or project(r_point, legs[target_leg])[0] > 20:
+        fail(f"rejoin position is not on the original route at checkpoint {target_leg}")
+
+    # 4. Remaining original sections driven in order to the finish.
+    remaining = snaps[rejoin + 1:]
+    stray = [s["seconds"] for s in remaining if separation(s) > CORRIDOR_METRES]
+    if stray:
+        fail(f"left the original route after rejoining at {stray[:5]} s")
+    if any(s["traceStage"] != "remaining" for s in remaining):
+        fail("unexpected trace stage after rejoin")
+    leg_sequence = [target_leg]
+    for s in remaining:
+        if s["activeLeg"] != leg_sequence[-1]:
+            leg_sequence.append(s["activeLeg"])
+    if leg_sequence != list(range(target_leg, len(legs))):
+        fail(f"remaining sections were not driven in order: {leg_sequence}")
+    f_snap = snaps[finish]
+    finish_gap = distance((f_snap["latitude"], f_snap["longitude"]), checkpoints[-1])
+    summary.update(finish_seconds=f_snap["seconds"], finish_from_endpoint_m=round(finish_gap))
+    if finish_gap > 25:
+        fail(f"completion recorded {finish_gap:.0f} m from the finish")
+    return failures, summary
