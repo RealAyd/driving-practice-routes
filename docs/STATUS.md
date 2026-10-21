@@ -42,3 +42,13 @@ TestFlight build 6 (commit 54acb3f) was uploaded to existing app 6824964162 by h
 That gating run received a different legal connector from Mapbox: Woodman Road → round Hampden Crescent → back along Woodman Road → Warley Hill (1,103 m, no U-turn manoeuvre). It then rejoined 7 m from checkpoint 3 and completed. Connector choice varies between requests; whether a residential loop back along the wrong road is acceptable for learners is an open product decision.
 
 Physical iPhone, 21 October 2026 (build 6, reported by the owner): the synthetic missed-turn rehearsal completed on the device with all four milestones (18:50 approaching the rejoin, 18:54 "Practice route complete · 7 sections driven · 1 skipped ranges"). Positions were synthetic, not the phone's GPS. Separately, live GPS mode obtained a fix and correctly refused to start away from the Warley Hill start. The connector's arrival instruction reads "You have arrived at Rejoin practice route." about 70 yards before rejoining; that wording should be revised.
+
+## Build 7 — guidance to the start (21 October 2026)
+
+Uploaded to existing app 6824964162 from commit 9d7f18b by https://github.com/RealAyd/driving-practice-routes/actions/runs/39651518797. The upload was gated on that run's own validation. Nothing was submitted for review or public release.
+
+- Live GPS practice no longer refuses to start away from Warley Hill. Beyond 50 m (up to 25 km) the app guides the car to the start, labelled "Driving to the start · not part of practice". Practice begins automatically on reaching the start heading south.
+- Simulator, independently validated: the rehearsal started on Brook Street (A1023), 1.9 km away. It followed a 2.4 km Mapbox approach (A1023 → Kavanaghs Road → Warley Hill, no U-turn, no reroutes) and practice began 6 m from the start at 176 s. The existing Woodman Road missed-turn recovery then passed again, finishing at 506 s.
+- The rejoin destination now reads "You have arrived at your practice route."
+
+Outstanding: the approach, spoken guidance and missed-turn recovery on a physical iPhone with real GPS. After arrival and after rejoin, the banner shows a generic line until the next SDK instruction arrives.
