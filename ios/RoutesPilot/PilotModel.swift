@@ -260,6 +260,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         switch event {
         case .needsRecovery:
             canInjectMissedTurn = false
+            if rehearsal { traceState = .holding }
             record("deviation_confirmed")
             muteGuidance()
             announce("Finding a way back to your practice route. Continue safely and follow road signs.")
