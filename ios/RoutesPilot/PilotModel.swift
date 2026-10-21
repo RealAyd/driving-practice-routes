@@ -87,6 +87,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     private var approachTask: Task<Void, Never>?
     private var lastApproachRequest = Date.distantPast
     private var approachPath: Path?
+    private var approachInstructions: [String] = []
     private var approachTrace: Path?
     private var wrongTurnPath: Path?
     private var wrongTurnJunctionAlong: Double?
@@ -132,7 +133,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         wrongTurnPath = nil; wrongTurnJunctionAlong = nil; enteredWrongRoad = false
         maxOriginalSeparation = 0; maximumActiveLegSeparation = 0
         maximumHeadingDifference = 0; replaySnapshots = []; connectorEvidence = nil
-        resetApproach(); approachPath = nil; approachTrace = nil
+        resetApproach(); approachPath = nil; approachTrace = nil; approachInstructions = []
         canInjectMissedTurn = false
         latest = nil
     }
@@ -286,7 +287,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         traceState = rehearsal ? .approach : .original; traceAlong = 0; deviationOrigin = nil; canInjectMissedTurn = false
         check = RecoveryCheck(); enteredWrongRoad = false; maxOriginalSeparation = 0
         maximumActiveLegSeparation = 0; maximumHeadingDifference = 0; replaySnapshots = []
-        connectorEvidence = nil; resetApproach(); approachPath = nil; approachTrace = nil
+        connectorEvidence = nil; resetApproach(); approachPath = nil; approachTrace = nil; approachInstructions = []
         updateMilestoneDisplay()
         record("started"); driving = true; sdkOffRoute = false
         let navigation = provider!.mapboxNavigation
@@ -664,6 +665,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                                     duration: route.expectedTravelTime, containsUTurn: uturn) {
                     self.approachNeedsRoute = false
                     self.approachPath = Path(points)
+                    self.approachInstructions = route.legs.flatMap(\.steps).map(\.instructions)
                     if self.rehearsal, self.approachTrace == nil, let departure = self.wrongTurnPath {
                         self.approachTrace = Path(points + departure.points); self.traceAlong = 0
                     }
@@ -795,6 +797,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             let originalLegs: [[[Double]]]
             let departurePoints: [[Double]]
             let approachPoints: [[Double]]
+            let approachInstructions: [String]
             let connector: ConnectorEvidence?
         }
         let state = check.passed ? "passed" : check.failure != nil ? "failed" : "running"
@@ -807,6 +810,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                             originalLegs: session?.original.map { $0.points.map { [$0.latitude, $0.longitude] } } ?? [],
                             departurePoints: wrongTurnPath?.points.map { [$0.latitude, $0.longitude] } ?? [],
                             approachPoints: approachPath?.points.map { [$0.latitude, $0.longitude] } ?? [],
+                            approachInstructions: approachInstructions,
                             connector: connectorEvidence)
         guard let directory = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first else { return }
         try? JSONEncoder().encode(report).write(to: directory.appendingPathComponent("recovery-check.json"), options: .atomic)

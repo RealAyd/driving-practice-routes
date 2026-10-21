@@ -80,6 +80,7 @@ def report(deviation_x=60, approach=APPROACH):
         "originalLegs": [[list(p) for p in leg] for leg in legs],
         "departurePoints": [list(ll(*p)) for p in DEPARTURE],
         "approachPoints": [list(ll(*p)) for p in approach],
+        "approachInstructions": ["Drive east on Brook Street.", "Turn right onto Warley Hill."],
         "connector": {"targetLeg": 2, "roads": ["Woodman Road", "Queen Street", "Warley Hill"],
                       "instructions": ["Drive east on Woodman Road.", "Turn right onto Queen Street."],
                       "lengthMetres": 600, "points": [list(start)] + [list(ll(*p)) for p in connector[1:]]},
@@ -154,6 +155,10 @@ class RecoveryEvidenceTests(unittest.TestCase):
         self.assertIn("approach to the start is missing", " ".join(self.check(r)))
         failures = " ".join(self.check(report(approach=[(0, 600), (0, 400)])))
         self.assertIn("too close to the start", failures)
+
+    def test_u_turn_on_approach_fails(self):
+        r = report(); r["approachInstructions"].append("Make a U-turn at Warley Hill.")
+        self.assertIn("approach instructions", " ".join(self.check(r)))
 
     def test_progress_during_approach_or_wandering_fails(self):
         r = report()

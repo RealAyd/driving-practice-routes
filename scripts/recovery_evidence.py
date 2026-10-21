@@ -133,6 +133,10 @@ def validate(report, checkpoints, junction=WOODMAN_JUNCTION):
         fail("rehearsal began too close to the start to prove guidance there")
     if distance(approach_line[0], origin) > 60 or distance(approach_line[-1], checkpoints[0]) > 25:
         fail("approach route does not run from the origin to the start")
+    approach_instructions = report.get("approachInstructions", [])
+    summary["approach_instructions"] = approach_instructions
+    if not approach_instructions or any("u-turn" in i.lower() for i in approach_instructions):
+        fail("approach instructions are missing or include a U-turn")
     driving = [s for s in snaps[:arrival + 1] if distance((s["latitude"], s["longitude"]), origin) > 5]
     astray = [s["seconds"] for s in driving
               if min(project((s["latitude"], s["longitude"]), approach_line)[0], separation(s)) > CORRIDOR_METRES]

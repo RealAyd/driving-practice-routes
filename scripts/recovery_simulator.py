@@ -32,11 +32,17 @@ while time.monotonic() < deadline:
             latest = json.loads(report_path.read_text())
         except (OSError, json.JSONDecodeError):
             time.sleep(2); continue
-        # The wrong-road entry is captured too, so the car is seen on Woodman
-        # Road before deviation; fast polling keeps each image at its own stage.
-        entered = ["mapped_wrong_turn_entered"] if any(
-            e.get("event") == "mapped_wrong_turn_entered" for e in latest.get("events", [])) else []
-        for stage in entered + latest.get("milestones", []):
+        # Approach and wrong-road entry are captured too, so the car is seen being
+        # guided to the start and on Woodman Road before deviation; fast polling
+        # keeps each image at its own stage. The approach image waits 15 s so
+        # the map and first instruction are drawn.
+        logged = {e.get("event"): e.get("seconds", 0) for e in latest.get("events", [])}
+        elapsed = max((s.get("seconds", 0) for s in latest.get("matchSnapshots", [])), default=0)
+        extra = []
+        if "approach_route_ready" in logged and elapsed >= logged["approach_route_ready"] + 15:
+            extra.append("approach_route_ready")
+        extra += [e for e in ("start_reached", "mapped_wrong_turn_entered") if e in logged]
+        for stage in extra + latest.get("milestones", []):
             if stage not in captured:
                 run("xcrun", "simctl", "io", udid, "screenshot", str(artifacts / (stage + ".png")))
                 captured.add(stage)
