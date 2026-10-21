@@ -40,6 +40,11 @@ while time.monotonic() < deadline:
     time.sleep(2)
 if latest:
     (artifacts / "recovery-check.json").write_text(json.dumps(latest, indent=2))
+    if latest.get("state") == "failed":
+        snapshots = latest.get("matchSnapshots", [])
+        print("DEBUG: last 12 synthetic route-match samples (no token/live GPS):", flush=True)
+        for row in snapshots[-12:]:
+            print(json.dumps(row, sort_keys=True), flush=True)
 events = [e.get("event") for e in (latest or {}).get("events", [])]
 physical_departure = ((latest or {}).get("wrongTurnEntered") is True
                       and (latest or {}).get("maxRouteSeparationMetres", 0) >= 60

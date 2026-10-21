@@ -45,6 +45,7 @@ jobs:
           MAPBOX_PUBLIC_TOKEN: ${{ secrets.MAPBOX_PUBLIC_TOKEN }}
         run: python3 scripts/recovery_simulator.py
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: native-recovery-evidence
           path: artifacts/

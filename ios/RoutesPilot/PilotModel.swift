@@ -19,6 +19,25 @@ struct RouteSeed: Decodable {
 }
 enum PilotError: Error { case route }
 struct TestEvent: Codable { let seconds: Int; let event: String; let leg: Int }
+// Synthetic rehearsal only. Never capture or export a person's live GPS trail.
+struct ReplayMatchSnapshot: Codable {
+    let seconds: Int
+    let traceStage: String
+    let latitude: Double
+    let longitude: Double
+    let drivenMetres: Int
+    let activeLeg: Int
+    let activeLegProgressMetres: Int
+    let globalSeparationMetres: Int
+    let activeLegSeparationMetres: Int
+    let windowSeparationMetres: Int
+    let windowStartMetres: Int
+    let windowEndMetres: Int
+    let headingDifferenceDegrees: Int?
+    let sdkOffRoute: Bool
+    let syntheticOffRoute: Bool
+    var coreEvent: String
+}
 struct TestEvidence: Codable {
     let pilot = "brentwood-warley-eagle-v1"
     let simulated: Bool
@@ -54,6 +73,9 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     private var wrongTurnEnd: RouteCore.Point?
     private var enteredWrongRoad = false
     private var maxOriginalSeparation = 0.0
+    private var maximumActiveLegSeparation = 0.0
+    private var maximumHeadingDifference = 0.0
+    private var replaySnapshots: [ReplayMatchSnapshot] = []
     private var check = RecoveryCheck()
     @Published var recoveryMilestones = "Deviation · Connector · Rejoined · Completed"
     private var automationEnabled: Bool { ProcessInfo.processInfo.arguments.contains("--recovery-check") }
@@ -88,7 +110,9 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         locationManager.stopUpdatingLocation()
         traceTimer?.invalidate(); traceTimer = nil
         wrongTurnPath = nil; wrongTurnEnd = nil; enteredWrongRoad = false
-        maxOriginalSeparation = 0; canInjectMissedTurn = false
+        maxOriginalSeparation = 0; maximumActiveLegSeparation = 0
+        maximumHeadingDifference = 0; replaySnapshots = []
+        canInjectMissedTurn = false
         latest = nil
     }
 
@@ -157,8 +181,13 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                 // Request a legal-road departure to Woodman Road. Do not synthesize
                 // arbitrary sideways movement outside the mapped carriageway.
                 let wrongEnd = CLLocationCoordinate2D(latitude: 51.608063, longitude: 0.301376)
-                let waypoints = [Waypoint(coordinate: seed.checkpoints[0].point.coordinate),
-                                 Waypoint(coordinate: wrongEnd)]
+                // Constrain departure heading to the original forward carriageway.
+                // Otherwise Mapbox may legitimately route the synthetic trip in the
+                // opposite direction on Warley Hill before reaching Woodman Road.
+                var startWaypoint = Waypoint(coordinate: seed.checkpoints[0].point.coordinate)
+                startWaypoint.heading = seed.checkpoints[0].heading
+                startWaypoint.headingAccuracy = 30
+                let waypoints = [startWaypoint, Waypoint(coordinate: wrongEnd)]
                 let wrongResult = await provider.mapboxNavigation.routingProvider()
                     .calculateRoutes(options: routeOptions(waypoints)).result
                 guard requestGeneration == generation else { return }
@@ -224,6 +253,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         startedAt = Date(); events = []; evidenceURL = nil; gpsSuspended = false
         traceState = rehearsal ? .wrongTurn : .original; traceAlong = 0; deviationOrigin = nil; canInjectMissedTurn = false
         check = RecoveryCheck(); enteredWrongRoad = false; maxOriginalSeparation = 0
+        maximumActiveLegSeparation = 0; maximumHeadingDifference = 0; replaySnapshots = []
         updateMilestoneDisplay()
         record("started"); driving = true; sdkOffRoute = false
         status = rehearsal ? "MISSED-TURN REHEARSAL · synthetic positions"
@@ -295,8 +325,53 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             }
         }
         let confirmedSyntheticDeparture = rehearsal && enteredWrongRoad && separation >= 35
+        if rehearsal, let active = session?.original[session?.leg ?? 0] {
+            let activeDistance = active.project(f.point)?.distance ?? .infinity
+            maximumActiveLegSeparation = max(maximumActiveLegSeparation, activeDistance.isFinite ? activeDistance : 0)
+            let along = session?.along ?? 0
+            // Mirror the core's actual permitted progress projection to
+            // distinguish wrong-leg, window, and bearing rejections.
+            let windowStart = max(0, along - 35)
+            let windowEnd = min(active.length, along + 90)
+            let windowProjection = active.project(f.point, window: windowStart...windowEnd)
+            let windowDistance = windowProjection?.distance ?? .infinity
+            let headingError = f.course.flatMap { course in
+                windowProjection.map { angleDifference(course, $0.bearing) }
+            }
+            if let headingError { maximumHeadingDifference = max(maximumHeadingDifference, headingError) }
+            let stage: String
+            switch traceState {
+            case .wrongTurn: stage = "wrong_turn"
+            case .original: stage = "original"
+            case .remaining: stage = "remaining"
+            case .connector: stage = "connector"
+            case .holding: stage = "holding"
+            case .failed: stage = "failed"
+            }
+            let toInt: (Double) -> Int = { $0.isFinite ? Int($0.rounded()) : -1 }
+            let snapshot = ReplayMatchSnapshot(
+                seconds: Int(Date().timeIntervalSince(startedAt)),
+                traceStage: stage,
+                latitude: f.point.latitude, longitude: f.point.longitude,
+                drivenMetres: toInt(traceAlong), activeLeg: session?.leg ?? 0,
+                activeLegProgressMetres: toInt(along),
+                globalSeparationMetres: toInt(separation),
+                activeLegSeparationMetres: toInt(activeDistance),
+                windowSeparationMetres: toInt(windowDistance),
+                windowStartMetres: toInt(windowStart),
+                windowEndMetres: toInt(windowEnd),
+                headingDifferenceDegrees: headingError.map(toInt),
+                sdkOffRoute: sdkOffRoute, syntheticOffRoute: confirmedSyntheticDeparture,
+                coreEvent: "pending")
+            replaySnapshots.append(snapshot)
+            if replaySnapshots.count > 90 { replaySnapshots.removeFirst() }
+        }
         let event = session?.update(f, now: now,
             offRoute: rehearsal ? confirmedSyntheticDeparture : sdkOffRoute) ?? .none
+        if rehearsal, !replaySnapshots.isEmpty {
+            replaySnapshots[replaySnapshots.count - 1].coreEvent = String(describing: event)
+            writeAutomationReport()
+        }
         if event == .poorGPS { suspendGPS(); return }
         if gpsSuspended, f.usable(now: now) {
             gpsSuspended = false; record("gps_recovered")
@@ -540,12 +615,18 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             let failure: String?
             let wrongTurnEntered: Bool
             let maxRouteSeparationMetres: Int
+            let maxActiveLegSeparationMetres: Int
+            let maxHeadingDifferenceDegrees: Int
+            let matchSnapshots: [ReplayMatchSnapshot]
             let events: [TestEvent]
         }
         let state = check.passed ? "passed" : check.failure != nil ? "failed" : "running"
         let report = Report(state: state, milestones: check.milestones.map(\.rawValue),
                             failure: check.failure, wrongTurnEntered: enteredWrongRoad,
-                            maxRouteSeparationMetres: Int(maxOriginalSeparation.rounded()), events: events)
+                            maxRouteSeparationMetres: Int(maxOriginalSeparation.rounded()),
+                            maxActiveLegSeparationMetres: Int(maximumActiveLegSeparation.rounded()),
+                            maxHeadingDifferenceDegrees: Int(maximumHeadingDifference.rounded()),
+                            matchSnapshots: replaySnapshots, events: events)
         guard let directory = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first else { return }
         try? JSONEncoder().encode(report).write(to: directory.appendingPathComponent("recovery-check.json"), options: .atomic)
     }

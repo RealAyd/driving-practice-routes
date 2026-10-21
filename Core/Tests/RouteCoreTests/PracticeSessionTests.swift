@@ -109,6 +109,20 @@ final class PracticeSessionTests: XCTestCase {
         _ = s.update(fix(50, 100, t: 16), now: 16)
         XCTAssertEqual(s.phase, .following)
     }
+    // Being on some part of the original route is not sufficient: the active
+    // leg and its heading/progress window determine whether this is on-route.
+    func testWrongDirectionAtSameRoadCanCountAsDeviation() throws {
+        var s = try session()
+        _ = s.update(fix(30, t: 1), now: 1)
+        _ = s.update(fix(60, t: 4), now: 4)
+        _ = s.update(fix(90, t: 7), now: 7)
+        // 180-degree opposite heading is not a valid traversal even at zero
+        // metres of global separation from the road centreline.
+        XCTAssertEqual(s.update(fix(90, t: 10, course: 270), now: 10), .none)
+        XCTAssertEqual(s.update(fix(90, t: 13, course: 270), now: 13), .none)
+        XCTAssertEqual(s.update(fix(90, t: 16, course: 270), now: 16), .needsRecovery)
+        XCTAssertEqual(s.phase, .planning)
+    }
     func testSDKDetectsParallelRoadWithinGeometryTolerance() throws {
         var s = try session()
         _ = s.update(fix(10, 12, t: 10), now: 10, offRoute: true)
