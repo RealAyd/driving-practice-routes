@@ -22,6 +22,7 @@ struct TestEvent: Codable { let seconds: Int; let event: String; let leg: Int }
 struct TestEvidence: Codable {
     let pilot = "brentwood-warley-eagle-v1"
     let simulated: Bool
+    let missedTurnRehearsal: Bool
     let endedAt: Date
     let completedLegs: [Int]
     let skipped: [SkippedSection]
@@ -37,12 +38,21 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     @Published var evidenceURL: URL?
     @Published var instruction = "Follow the practice route"
     @Published var distanceToTurn = ""
+    @Published var canInjectMissedTurn = false
     private(set) var provider: MapboxNavigationProvider?
     private(set) var originalRoutes: NavigationRoutes?
     private(set) var session: PracticeSession?
     private let locationManager = CLLocationManager()
     private var latest: CLLocation?
     private var simulated = true
+    private var rehearsal = false
+    private let traceLocations = PassthroughSubject<CLLocation, Never>()
+    private var traceTimer: Timer?
+    private enum TraceState { case original, deviation(Int), connector, holding }
+    private var traceState: TraceState = .original
+    private var traceAlong = 0.0
+    private var deviationOrigin: RouteCore.Point?
+    private var deviationBearing = 0.0
     private var subscriptions: Set<AnyCancellable> = []
     private var recoveryTask: Task<Void, Never>?
     private var timer: Timer?
@@ -68,10 +78,12 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         generation = UUID(); ready = false; originalRoutes = nil; session = nil
         subscriptions.removeAll(); provider?.mapboxNavigation.tripSession().setToIdle(); provider = nil
         locationManager.stopUpdatingLocation()
+        traceTimer?.invalidate(); traceTimer = nil
+        canInjectMissedTurn = false
         latest = nil
     }
 
-    func prepare(token input: String, simulated: Bool) async {
+    func prepare(token input: String, simulated: Bool, rehearsal: Bool = false) async {
         guard !preparing, !driving else { return }
         invalidate()
         let token = input.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -82,6 +94,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             if !ready { locationManager.stopUpdatingLocation() }
         }
         self.simulated = simulated
+        self.rehearsal = rehearsal && simulated
         let requestGeneration = generation
         status = "Requesting the draft route from Mapbox…"
         do {
@@ -93,7 +106,12 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                 rerouteConfig: .init(detectsReroute: false), routeRefreshPeriod: nil,
                 routingProviderSource: .online, prefersOnlineRoute: false)
             let config = CoreConfig(credentials: .init(accessToken: token), routingConfig: routing,
-                locationSource: simulated ? .simulation(initialLocation: CLLocation(latitude: seed.checkpoints[0].point.latitude, longitude: seed.checkpoints[0].point.longitude)) : .live,
+                locationSource: self.rehearsal ? .custom(LocationClient(
+                    locations: traceLocations.eraseToAnyPublisher(),
+                    headings: Empty<CLHeading, Never>(completeImmediately: false).eraseToAnyPublisher(),
+                    startUpdatingLocation: {}, stopUpdatingLocation: {},
+                    startUpdatingHeading: {}, stopUpdatingHeading: {}))
+                    : simulated ? .simulation(initialLocation: CLLocation(latitude: seed.checkpoints[0].point.latitude, longitude: seed.checkpoints[0].point.longitude)) : .live,
                 locale: Locale(identifier: "en_GB"), disableBackgroundTrackingLocation: false,
                 predictiveCacheConfig: nil, multilegAdvancing: .manually { _ in false }, ttsConfig: .localOnly)
             let provider = MapboxNavigationProvider(coreConfig: config)
@@ -173,8 +191,10 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             }
         }
         startedAt = Date(); events = []; evidenceURL = nil; gpsSuspended = false
+        traceState = .original; traceAlong = 0; deviationOrigin = nil; canInjectMissedTurn = false
         record("started"); driving = true; sdkOffRoute = false
-        status = simulated ? "ON-ROUTE DEMO · missed turn not tested" : "Following the original practice route"
+        status = rehearsal ? "MISSED-TURN REHEARSAL · synthetic positions"
+            : simulated ? "ON-ROUTE DEMO · missed turn not tested" : "Following the original practice route"
         let navigation = provider!.mapboxNavigation
         navigation.tripSession().session.receive(on: DispatchQueue.main).sink { [weak self] session in
             self?.sdkOffRoute = session.state == .activeGuidance(.offRoute)
@@ -191,7 +211,14 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         }.store(in: &subscriptions)
         provider!.routeVoiceController.speechSynthesizer.muted = false
         navigation.tripSession().startActiveGuidance(with: originalRoutes!, startLegIndex: 0)
-        if simulated {
+        if rehearsal {
+            traceLocations.receive(on: DispatchQueue.main).sink { [weak self] location in self?.receive(location) }
+                .store(in: &subscriptions)
+            traceTimer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { [weak self] _ in
+                Task { @MainActor in self?.emitTrace() }
+            }
+            emitTrace()
+        } else if simulated {
             provider!.mapboxNavigation.navigation().locationMatching
                 .receive(on: DispatchQueue.main).sink { [weak self] state in self?.receive(state.location) }
                 .store(in: &subscriptions)
@@ -222,6 +249,9 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         let f = qualityFix(location)
         let event = session?.update(f, now: now, offRoute: sdkOffRoute) ?? .none
         if event == .poorGPS { suspendGPS(); return }
+        if rehearsal, case .original = traceState, (session?.progress ?? 0) >= 80 {
+            canInjectMissedTurn = true
+        }
         if gpsSuspended, f.usable(now: now) {
             gpsSuspended = false; record("gps_recovered")
             provider?.routeVoiceController.speechSynthesizer.muted = session?.phase == .planning || session?.phase == .holding
@@ -229,6 +259,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         }
         switch event {
         case .needsRecovery:
+            canInjectMissedTurn = false
             record("deviation_confirmed")
             muteGuidance()
             announce("Finding a way back to your practice route. Continue safely and follow road signs.")
@@ -239,9 +270,11 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             guard let originalRoutes else { return }
             provider?.mapboxNavigation.tripSession().startActiveGuidance(with: originalRoutes, startLegIndex: leg)
             provider?.routeVoiceController.speechSynthesizer.muted = false
+            if rehearsal { traceState = .original; traceAlong = 0 }
             record("rejoined_original"); updateStatus()
         case .legAdvanced(let leg):
             provider?.mapboxNavigation.navigation().switchLeg(newLegIndex: leg)
+            if rehearsal { traceAlong = 0 }
             record("checkpoint_passed"); updateStatus()
         case .finished:
             record("finished")
@@ -254,6 +287,76 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             updateStatus(); saveEvidence()
         default: break
         }
+    }
+
+    // The rehearsal uses synthetic positions through Mapbox's custom location
+    // source and the same session/recovery path as live GPS. It is never a
+    // substitute for checking road geometry and speech in a real drive.
+    func injectMissedTurn() {
+        guard rehearsal, driving, canInjectMissedTurn, let latest,
+              session?.phase == .following else { return }
+        deviationOrigin = latest.coordinate.point
+        let leg = session!.original[session!.leg]
+        let projection = leg.project(latest.coordinate.point)
+        deviationBearing = ((projection?.bearing ?? 180) + 90).truncatingRemainder(dividingBy: 360)
+        traceState = .deviation(0)
+        canInjectMissedTurn = false
+        record("synthetic_missed_turn_requested")
+        status = "SYNTHETIC REHEARSAL · injecting a missed turn"
+    }
+
+    private func emitTrace() {
+        guard driving, rehearsal, let session else { return }
+        let path: Path
+        let point: RouteCore.Point
+        let course: Double
+        let speed: Double
+        switch traceState {
+        case .original:
+            guard session.phase == .following, session.leg < session.original.count else { return }
+            path = session.original[session.leg]
+            traceAlong = min(path.length, traceAlong + 8)
+            (point, course) = tracePosition(path, along: traceAlong)
+            speed = 8
+        case .deviation(let step):
+            guard let origin = deviationOrigin else { return }
+            let metres = min(144.0, Double(step + 1) * 12)
+            let radians = deviationBearing * .pi / 180
+            point = RouteCore.Point(origin.latitude + cos(radians) * metres / 111_195,
+                origin.longitude + sin(radians) * metres / (111_195 * cos(origin.latitude * .pi / 180)))
+            course = deviationBearing
+            speed = metres < 144 ? 12 : 0
+            traceState = .deviation(step + 1)
+        case .connector:
+            guard case .connecting = session.phase, let connector = session.connector else { return }
+            path = connector
+            traceAlong = min(path.length, traceAlong + 8)
+            (point, course) = tracePosition(path, along: traceAlong)
+            speed = 8
+        case .holding:
+            guard let latest else { return }
+            point = latest.coordinate.point
+            course = latest.course >= 0 ? latest.course : 0
+            speed = 0
+        }
+        // Fresh timestamps permit the real recovery state machine to confirm
+        // deviation over time. No device location is used or stored here.
+        let fix = CLLocation(coordinate: point.coordinate, altitude: 0,
+            horizontalAccuracy: 5, verticalAccuracy: 5, course: course,
+            speed: speed, timestamp: Date())
+        traceLocations.send(fix)
+    }
+
+    private func tracePosition(_ path: Path, along: Double) -> (RouteCore.Point, Double) {
+        let d = min(path.length, max(0, along))
+        guard path.points.count > 1 else { return (path.points[0], 0) }
+        let i = (0..<(path.points.count - 1)).first(where: { path.offsets[$0 + 1] >= d })
+            ?? path.points.count - 2
+        let a = path.points[i], b = path.points[i + 1]
+        let span = max(0.001, path.offsets[i + 1] - path.offsets[i])
+        let t = min(1, max(0, (d - path.offsets[i]) / span))
+        return (RouteCore.Point(a.latitude + (b.latitude - a.latitude) * t,
+                                a.longitude + (b.longitude - a.longitude) * t), a.bearing(to: b))
     }
 
     // The SDK simulator can publish an unspecified horizontal accuracy. Its
@@ -313,11 +416,13 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                     self.announcements.stopSpeaking(at: .immediate)
                     provider.mapboxNavigation.tripSession().startActiveGuidance(with: routes, startLegIndex: 0)
                     provider.routeVoiceController.speechSynthesizer.muted = self.gpsSuspended
+                    if self.rehearsal { self.traceState = .connector; self.traceAlong = 0 }
                     self.record("connector_accepted_to_\(target.leg)"); self.updateStatus(); return
                 }
             }
             guard !Task.isCancelled, self.generation == requestGeneration, self.driving else { return }
             self.session?.hold()
+            if self.rehearsal { self.traceState = .holding }
             provider.mapboxNavigation.tripSession().setToIdle()
             self.status = "No suitable connection found. Follow road signs; guidance is paused."
             self.record("recovery_unavailable")
@@ -330,6 +435,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         if !completed { record("stopped"); saveEvidence() }
         session?.stop(); recoveryTask?.cancel(); recoveryTask = nil; generation = UUID()
         subscriptions.removeAll(); timer?.invalidate(); timer = nil
+        traceTimer?.invalidate(); traceTimer = nil; canInjectMissedTurn = false
         muteGuidance(); provider?.mapboxNavigation.tripSession().setToIdle()
         locationManager.stopUpdatingLocation(); announcements.stopSpeaking(at: .immediate)
         driving = false; ready = false
@@ -343,7 +449,8 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         case .finished: status = "Route finished · \(session.visitedLegs.count) sections driven · \(session.skipped.count) skipped ranges"
         default: break
         }
-        if simulated { status = "ON-ROUTE DEMO · " + status }
+        if rehearsal { status = "SYNTHETIC REHEARSAL · " + status }
+        else if simulated { status = "ON-ROUTE DEMO · " + status }
     }
     private func announce(_ text: String) {
         guard !gpsSuspended else { return }
@@ -357,7 +464,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     }
     private func saveEvidence() {
         guard let session else { return }
-        let report = TestEvidence(simulated: simulated, endedAt: Date(), completedLegs: session.visitedLegs.sorted(), skipped: session.skipped, events: events)
+        let report = TestEvidence(simulated: simulated, missedTurnRehearsal: rehearsal, endedAt: Date(), completedLegs: session.visitedLegs.sorted(), skipped: session.skipped, events: events)
         let url = FileManager.default.temporaryDirectory.appendingPathComponent("Routes-pilot-\(UUID().uuidString).json")
         do { try JSONEncoder().encode(report).write(to: url, options: .atomic); evidenceURL = url }
         catch { status = "Test ended, but the event report could not be saved." }
