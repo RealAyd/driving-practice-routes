@@ -36,3 +36,7 @@ Native simulator run https://github.com/RealAyd/driving-practice-routes/actions/
 - Rejoined original section 4 at 125 s, 10 m from checkpoint 3. Sections 4–8 were then driven in order to the finish (16 m from endpoint) at 329 s; one skipped range recorded.
 
 Still outstanding: physical iPhone GPS, spoken guidance, real-road missed-turn recovery and start-from-current-location validation. After rejoin, the banner shows a generic "Continue on the original practice route" until the next SDK instruction arrives; visual banner instructions are not yet wired.
+
+TestFlight build 6 (commit 54acb3f) was uploaded to existing app 6824964162 by https://github.com/RealAyd/driving-practice-routes/actions/runs/39642965557. The upload was gated on that run's own core tests and independently validated simulator recovery. Apple processing and tester availability still need checking in App Store Connect. Nothing was submitted for review or public release.
+
+That gating run received a different legal connector from Mapbox: Woodman Road → round Hampden Crescent → back along Woodman Road → Warley Hill (1,103 m, no U-turn manoeuvre). It then rejoined 7 m from checkpoint 3 and completed. Connector choice varies between requests; whether a residential loop back along the wrong road is acceptable for learners is an open product decision.
