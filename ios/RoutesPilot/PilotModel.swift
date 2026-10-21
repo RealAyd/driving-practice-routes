@@ -174,7 +174,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         }
         startedAt = Date(); events = []; evidenceURL = nil; gpsSuspended = false
         record("started"); driving = true; sdkOffRoute = false
-        status = simulated ? "SIMULATION · following the original route" : "Following the original practice route"
+        status = simulated ? "ON-ROUTE DEMO · missed turn not tested" : "Following the original practice route"
         let navigation = provider!.mapboxNavigation
         navigation.tripSession().session.receive(on: DispatchQueue.main).sink { [weak self] session in
             self?.sdkOffRoute = session.state == .activeGuidance(.offRoute)
@@ -343,7 +343,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         case .finished: status = "Route finished · \(session.visitedLegs.count) sections driven · \(session.skipped.count) skipped ranges"
         default: break
         }
-        if simulated { status = "SIMULATION · " + status }
+        if simulated { status = "ON-ROUTE DEMO · " + status }
     }
     private func announce(_ text: String) {
         guard !gpsSuspended else { return }

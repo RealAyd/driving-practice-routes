@@ -32,9 +32,13 @@ struct PilotSetupView: View {
                             .font(.caption).foregroundStyle(.secondary)
                     }.padding().background(.background, in: RoundedRectangle(cornerRadius: 20))
                     Picker("Test mode", selection: $simulation) {
-                        Text("Simulated drive").tag(true)
-                        Text("iPhone GPS").tag(false)
+                        Text("On-route demo").tag(true)
+                        Text("Live GPS").tag(false)
                     }.pickerStyle(.segmented)
+                    if simulation {
+                        Text("The demo follows the original route automatically. It does not simulate a missed turn or verify recovery.")
+                            .font(.caption).foregroundStyle(.secondary)
+                    }
                     if !simulation {
                         Toggle("I have reviewed this draft route with the supervising driver and am parked safely at the start.", isOn: $reviewed)
                             .font(.subheadline)
@@ -53,9 +57,9 @@ struct PilotSetupView: View {
                         .accessibilityIdentifier("pilotStatus")
                     if model.ready {
                         RoutePreview(model: model).frame(height: 260).clipShape(RoundedRectangle(cornerRadius: 20))
-                        Button(simulation ? "Start simulated drive" : "Start GPS practice") { model.start() }
+                        Button(simulation ? "Start on-route demo" : "Start GPS practice") { model.start() }
                             .buttonStyle(.borderedProminent).tint(.teal)
-                        Text("Review the map first. This is an independently designed practice route.")
+                        Text("This is a fixed preview of the draft Brentwood route, not your current location. Review it before starting.")
                             .font(.caption).foregroundStyle(.secondary)
                     }
                     if let evidence = model.evidenceURL {
