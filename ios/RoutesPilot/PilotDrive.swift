@@ -42,10 +42,10 @@ struct PilotDrive: View {
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(20).background(.regularMaterial, in: RoundedRectangle(cornerRadius: 22))
                 Spacer()
-                if model.canInjectMissedTurn {
-                    Button("Inject missed turn (synthetic)") { model.injectMissedTurn() }
-                        .buttonStyle(.borderedProminent).tint(.orange)
-                        .accessibilityIdentifier("injectMissedTurn")
+                if model.rehearsalIsActive {
+                    Text(model.recoveryMilestones).font(.caption).padding(10)
+                        .background(.regularMaterial, in: RoundedRectangle(cornerRadius: 12))
+                        .accessibilityIdentifier("recoveryMilestones")
                 }
                 Button { model.stop() } label: {
                     Label(model.session?.phase == .finished ? "View test report" : "End practice",

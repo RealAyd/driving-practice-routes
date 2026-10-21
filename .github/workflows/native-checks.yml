@@ -40,11 +40,13 @@ jobs:
           xcodebuild -project ios/RoutesPilot.xcodeproj -scheme RoutesPilot
           -destination 'generic/platform=iOS Simulator'
           -derivedDataPath DerivedData CODE_SIGNING_ALLOWED=NO build
-      - name: Launch native setup screen in simulator
-        run: python3 scripts/simulator_smoke.py
+      - name: Prove mapped missed-turn recovery in native simulator
+        env:
+          MAPBOX_PUBLIC_TOKEN: ${{ secrets.MAPBOX_PUBLIC_TOKEN }}
+        run: python3 scripts/recovery_simulator.py
       - uses: actions/upload-artifact@v4
         with:
-          name: native-pilot-launch
+          name: native-recovery-evidence
           path: artifacts/
           retention-days: 3
 

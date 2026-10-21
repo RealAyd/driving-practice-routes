@@ -40,7 +40,7 @@ struct PilotSetupView: View {
                         Text("The on-route demo cannot test missed-turn recovery.")
                             .font(.caption).foregroundStyle(.secondary)
                     } else if testMode == 1 {
-                        Text("Synthetic positions will leave the draft route after you tap Inject missed turn. Watch for a real Mapbox connection or a paused-guidance failure. No iPhone GPS or actual road is tested.")
+                        Text("The automatic rehearsal takes a mapped Woodman Road wrong turn, requests a Mapbox road connector, rejoins the original route and completes its remaining sections. Physical GPS and speech still require real-road verification.")
                             .font(.caption).foregroundStyle(.secondary)
                     }
                     if testMode == 2 {
@@ -84,5 +84,10 @@ struct PilotSetupView: View {
         .fullScreenCover(isPresented: $model.driving) { PilotDrive(model: model) }
         .onChange(of: token) { _ in model.invalidate() }
         .onChange(of: testMode) { _ in reviewed = false; model.invalidate() }
+        .task {
+            if ProcessInfo.processInfo.arguments.contains("--recovery-check") {
+                await model.automaticRecoveryCheck(token: ProcessInfo.processInfo.environment["PILOT_AUTOMATION_TOKEN"] ?? "")
+            }
+        }
     }
 }

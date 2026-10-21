@@ -46,9 +46,14 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     private var latest: CLLocation?
     private var simulated = true
     private var rehearsal = false
+    var rehearsalIsActive: Bool { rehearsal }
     private let traceLocations = PassthroughSubject<CLLocation, Never>()
     private var traceTimer: Timer?
-    private enum TraceState { case original, deviation(Int), connector, holding }
+    private enum TraceState { case original, wrongTurn, connector, remaining, holding, failed }
+    private var wrongTurnPath: Path?
+    private var check = RecoveryCheck()
+    @Published var recoveryMilestones = "Deviation · Connector · Rejoined · Completed"
+    private var automationEnabled: Bool { ProcessInfo.processInfo.arguments.contains("--recovery-check") }
     private var traceState: TraceState = .original
     private var traceAlong = 0.0
     private var deviationOrigin: RouteCore.Point?
@@ -79,7 +84,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         subscriptions.removeAll(); provider?.mapboxNavigation.tripSession().setToIdle(); provider = nil
         locationManager.stopUpdatingLocation()
         traceTimer?.invalidate(); traceTimer = nil
-        canInjectMissedTurn = false
+        wrongTurnPath = nil; canInjectMissedTurn = false
         latest = nil
     }
 
@@ -144,6 +149,26 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             }
             let legs = routes.mainRoute.route.legs.map(path)
             session = try PracticeSession(legs: legs)
+            if self.rehearsal {
+                // Request a legal-road departure to Woodman Road. Do not synthesize
+                // arbitrary sideways movement outside the mapped carriageway.
+                let wrongEnd = CLLocationCoordinate2D(latitude: 51.608063, longitude: 0.301376)
+                let waypoints = [Waypoint(coordinate: seed.checkpoints[0].point.coordinate),
+                                 Waypoint(coordinate: wrongEnd)]
+                let wrongResult = await provider.mapboxNavigation.routingProvider()
+                    .calculateRoutes(options: routeOptions(waypoints)).result
+                guard requestGeneration == generation else { return }
+                guard case .success(let wrongRoutes) = wrongResult else {
+                    status = "Mapped Woodman Road departure unavailable; no recovery test started."; return
+                }
+                let departure = Path(wrongRoutes.mainRoute.route.shape?.coordinates.map(\.point) ?? [])
+                guard departure.length > 120,
+                      (departure.points.first?.distance(to: legs[0].points[0]) ?? .infinity) < 30,
+                      departure.points.contains(where: { (legs[0].project($0)?.distance ?? 0) > 45 }) else {
+                    status = "The mapped departure did not leave the route; no recovery test started."; return
+                }
+                wrongTurnPath = departure
+            }
             originalRoutes = routes
             TokenStore.save(token)
             ready = true
@@ -191,7 +216,8 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             }
         }
         startedAt = Date(); events = []; evidenceURL = nil; gpsSuspended = false
-        traceState = .original; traceAlong = 0; deviationOrigin = nil; canInjectMissedTurn = false
+        traceState = rehearsal ? .wrongTurn : .original; traceAlong = 0; deviationOrigin = nil; canInjectMissedTurn = false
+        check = RecoveryCheck(); updateMilestoneDisplay()
         record("started"); driving = true; sdkOffRoute = false
         status = rehearsal ? "MISSED-TURN REHEARSAL · synthetic positions"
             : simulated ? "ON-ROUTE DEMO · missed turn not tested" : "Following the original practice route"
@@ -249,9 +275,6 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         let f = qualityFix(location)
         let event = session?.update(f, now: now, offRoute: sdkOffRoute) ?? .none
         if event == .poorGPS { suspendGPS(); return }
-        if rehearsal, case .original = traceState, (session?.progress ?? 0) >= 80 {
-            canInjectMissedTurn = true
-        }
         if gpsSuspended, f.usable(now: now) {
             gpsSuspended = false; record("gps_recovered")
             provider?.routeVoiceController.speechSynthesizer.muted = session?.phase == .planning || session?.phase == .holding
@@ -260,7 +283,10 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         switch event {
         case .needsRecovery:
             canInjectMissedTurn = false
-            if rehearsal { traceState = .holding }
+            if rehearsal {
+                traceState = .holding
+                guard mark(.deviationConfirmed) else { return }
+            }
             record("deviation_confirmed")
             muteGuidance()
             announce("Finding a way back to your practice route. Continue safely and follow road signs.")
@@ -271,13 +297,17 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             guard let originalRoutes else { return }
             provider?.mapboxNavigation.tripSession().startActiveGuidance(with: originalRoutes, startLegIndex: leg)
             provider?.routeVoiceController.speechSynthesizer.muted = false
-            if rehearsal { traceState = .original; traceAlong = 0 }
+            if rehearsal {
+                traceState = .remaining; traceAlong = 0
+                guard mark(.originalRejoined) else { return }
+            }
             record("rejoined_original"); updateStatus()
         case .legAdvanced(let leg):
             provider?.mapboxNavigation.navigation().switchLeg(newLegIndex: leg)
             if rehearsal { traceAlong = 0 }
             record("checkpoint_passed"); updateStatus()
         case .finished:
+            if rehearsal { guard mark(.remainderCompleted) else { return } }
             record("finished")
             provider?.routeVoiceController.speechSynthesizer.muted = true
             provider?.routeVoiceController.speechSynthesizer.interruptSpeaking()
@@ -293,19 +323,6 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     // The rehearsal uses synthetic positions through Mapbox's custom location
     // source and the same session/recovery path as live GPS. It is never a
     // substitute for checking road geometry and speech in a real drive.
-    func injectMissedTurn() {
-        guard rehearsal, driving, canInjectMissedTurn, let latest,
-              session?.phase == .following else { return }
-        deviationOrigin = latest.coordinate.point
-        let leg = session!.original[session!.leg]
-        let projection = leg.project(latest.coordinate.point)
-        deviationBearing = ((projection?.bearing ?? 180) + 90).truncatingRemainder(dividingBy: 360)
-        traceState = .deviation(0)
-        canInjectMissedTurn = false
-        record("synthetic_missed_turn_requested")
-        status = "SYNTHETIC REHEARSAL · injecting a missed turn"
-    }
-
     private func emitTrace() {
         guard driving, rehearsal, let session else { return }
         let path: Path
@@ -313,32 +330,31 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         let course: Double
         let speed: Double
         switch traceState {
-        case .original:
+        case .original, .remaining:
             guard session.phase == .following, session.leg < session.original.count else { return }
             path = session.original[session.leg]
             traceAlong = min(path.length, traceAlong + 8)
             (point, course) = tracePosition(path, along: traceAlong)
-            speed = 8
-        case .deviation(let step):
-            guard let origin = deviationOrigin else { return }
-            let metres = min(144.0, Double(step + 1) * 12)
-            let radians = deviationBearing * .pi / 180
-            point = RouteCore.Point(origin.latitude + cos(radians) * metres / 111_195,
-                origin.longitude + sin(radians) * metres / (111_195 * cos(origin.latitude * .pi / 180)))
-            course = deviationBearing
-            speed = metres < 144 ? 12 : 0
-            traceState = .deviation(step + 1)
+            speed = traceAlong >= path.length ? 0 : 8
+        case .wrongTurn:
+            guard let departure = wrongTurnPath else { failReplay("missing_mapped_wrong_turn"); return }
+            path = departure
+            traceAlong = min(path.length, traceAlong + 12)
+            (point, course) = tracePosition(path, along: traceAlong)
+            speed = traceAlong >= path.length ? 0 : 12
         case .connector:
             guard case .connecting = session.phase, let connector = session.connector else { return }
             path = connector
             traceAlong = min(path.length, traceAlong + 8)
             (point, course) = tracePosition(path, along: traceAlong)
-            speed = 8
+            speed = traceAlong >= path.length ? 0 : 8
         case .holding:
             guard let latest else { return }
             point = latest.coordinate.point
             course = latest.course >= 0 ? latest.course : 0
             speed = 0
+        case .failed:
+            return
         }
         // Fresh timestamps permit the real recovery state machine to confirm
         // deviation over time. No device location is used or stored here.
@@ -372,6 +388,9 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
 
     private func tick() {
         guard driving, session?.phase != .finished else { return }
+        if rehearsal && Date().timeIntervalSince(startedAt) > 720 {
+            failReplay("replay_timeout"); return
+        }
         if latest.map({ !qualityFix($0).usable(now: Date().timeIntervalSince1970) }) ?? true { suspendGPS() }
         if session?.phase == .holding, !gpsSuspended, Date().timeIntervalSince(lastRecoveryAttempt) >= 20 {
             session?.retryRecovery(); recover()
@@ -417,7 +436,10 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                     self.announcements.stopSpeaking(at: .immediate)
                     provider.mapboxNavigation.tripSession().startActiveGuidance(with: routes, startLegIndex: 0)
                     provider.routeVoiceController.speechSynthesizer.muted = self.gpsSuspended
-                    if self.rehearsal { self.traceState = .connector; self.traceAlong = 0 }
+                    if self.rehearsal {
+                        guard self.mark(.connectorAccepted) else { return }
+                        self.traceState = .connector; self.traceAlong = 0
+                    }
                     self.record("connector_accepted_to_\(target.leg)"); self.updateStatus(); return
                 }
             }
@@ -427,13 +449,17 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             provider.mapboxNavigation.tripSession().setToIdle()
             self.status = "No suitable connection found. Follow road signs; guidance is paused."
             self.record("recovery_unavailable")
+            if self.rehearsal { self.failReplay("no_acceptable_mapbox_connector") }
         }
     }
 
     func stop() {
         guard driving else { return }
         let completed = session?.phase == .finished
-        if !completed { record("stopped"); saveEvidence() }
+        if !completed {
+            if rehearsal { failReplay("stopped_before_recovery_completed") }
+            record("stopped"); saveEvidence()
+        }
         session?.stop(); recoveryTask?.cancel(); recoveryTask = nil; generation = UUID()
         subscriptions.removeAll(); timer?.invalidate(); timer = nil
         traceTimer?.invalidate(); traceTimer = nil; canInjectMissedTurn = false
@@ -460,8 +486,54 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         let speech = AVSpeechUtterance(string: text); speech.voice = AVSpeechSynthesisVoice(language: "en-GB")
         announcements.speak(speech)
     }
+    private func updateMilestoneDisplay() {
+        recoveryMilestones = RecoveryMilestone.allCases.map {
+            check.milestones.contains($0) ? "✓ \($0.rawValue)" : "○ \($0.rawValue)"
+        }.joined(separator: "  ·  ")
+    }
+    @discardableResult private func mark(_ milestone: RecoveryMilestone) -> Bool {
+        guard check.observe(milestone) else { failReplay(check.failure ?? "invalid_milestone"); return false }
+        updateMilestoneDisplay(); writeAutomationReport(); return true
+    }
+    private func failReplay(_ reason: String) {
+        guard rehearsal, traceState != .failed else { return }
+        check.fail(reason); traceState = .failed
+        status = "RECOVERY TEST FAILED · \(reason)"
+        record("recovery_check_failed")
+        provider?.routeVoiceController.speechSynthesizer.muted = true
+        provider?.mapboxNavigation.tripSession().setToIdle()
+        traceTimer?.invalidate(); traceTimer = nil
+        timer?.invalidate(); timer = nil
+        writeAutomationReport()
+    }
+    private func writeAutomationReport() {
+        guard rehearsal, automationEnabled else { return }
+        struct Report: Encodable {
+            let state: String
+            let milestones: [String]
+            let failure: String?
+            let events: [TestEvent]
+        }
+        let state = check.passed ? "passed" : check.failure != nil ? "failed" : "running"
+        let report = Report(state: state, milestones: check.milestones.map(\.rawValue),
+                            failure: check.failure, events: events)
+        guard let directory = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first else { return }
+        try? JSONEncoder().encode(report).write(to: directory.appendingPathComponent("recovery-check.json"), options: .atomic)
+    }
+    func automaticRecoveryCheck(token: String) async {
+        guard automationEnabled else { return }
+        await prepare(token: token, simulated: true, rehearsal: true)
+        if ready { start() }
+        else {
+            self.rehearsal = true
+            check.fail("route_preparation_failed")
+            record("route_preparation_failed")
+            writeAutomationReport()
+        }
+    }
     private func record(_ event: String) {
         events.append(.init(seconds: Int(Date().timeIntervalSince(startedAt)), event: event, leg: session?.leg ?? 0))
+        writeAutomationReport()
     }
     private func saveEvidence() {
         guard let session else { return }
