@@ -52,3 +52,16 @@ Uploaded to existing app 6824964162 from commit 9d7f18b by https://github.com/Re
 - The rejoin destination now reads "You have arrived at your practice route."
 
 Outstanding: the approach, spoken guidance and missed-turn recovery on a physical iPhone with real GPS. After arrival and after rejoin, the banner shows a generic line until the next SDK instruction arrives.
+
+## App structure (21 October 2026, not yet uploaded)
+
+Modelled on the tab structure the owner supplied as a reference; no routes, names, artwork or branding were copied.
+
+- Tabs: Test Centres (search, nearest first), My Routes (saved centre and on-device practice history), Menu (navigation settings, missed-turn explainer, data summary, history reset, Pilot testing).
+- Centre page with route filters (all, to practise, completed) and completion badges. Route page with Mapbox map, distance, time, history, Navigate after a parked-safely confirmation, previous/next arrows and a settings sheet.
+- Settings: Standard 2D or 3D, satellite, dark map, spoken directions, speed-limit reminder, miles or kilometres. The drive screen adds a speed-limit sign with a tolerant spoken reminder, and shows the SDK's banner instruction.
+- TestFlight archives embed the existing public Mapbox token from CI.
+
+Validation: commit aa59804 compiled and passed run https://github.com/RealAyd/driving-practice-routes/actions/runs/39658494564. That run screenshotted each new screen and independently verified the approach and missed-turn recovery again.
+
+Commit 2e573dc then silenced "You will arrive at Warley Hill checkpoint N" in banners and speech, since internal checkpoints are not destinations, and made the app speak the filtered instructions itself. It has 41 passing core tests but has NOT been compiled or validated on Xcode. Run https://github.com/RealAyd/driving-practice-routes/actions/runs/39661141870 was refused by GitHub before starting: "recent account payments have failed or your spending limit needs to be increased". Build 8 cannot be produced until GitHub Actions billing is resolved.
