@@ -324,7 +324,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                 record("mapped_wrong_turn_entered")
             }
         }
-        let confirmedSyntheticDeparture = rehearsal && enteredWrongRoad && separation >= 35
+        let confirmedSyntheticDeparture = rehearsal && traceState == .wrongTurn && enteredWrongRoad && separation >= 35
         if rehearsal, let active = session?.original[session?.leg ?? 0] {
             let activeDistance = active.project(f.point)?.distance ?? .infinity
             maximumActiveLegSeparation = max(maximumActiveLegSeparation, activeDistance.isFinite ? activeDistance : 0)
@@ -405,7 +405,11 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             record("rejoined_original"); updateStatus()
         case .legAdvanced(let leg):
             provider?.mapboxNavigation.navigation().switchLeg(newLegIndex: leg)
-            if rehearsal { traceAlong = 0 }
+            // The departure is one continuous path spanning several original legs.
+            // Only leg-local replay paths restart when the original leg advances.
+            if rehearsal && (traceState == .original || traceState == .remaining) {
+                traceAlong = 0
+            }
             record("checkpoint_passed"); updateStatus()
         case .finished:
             if rehearsal { guard mark(.remainderCompleted) else { return } }
