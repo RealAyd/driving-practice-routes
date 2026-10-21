@@ -69,3 +69,11 @@ Commit 2e573dc then silenced "You will arrive at Warley Hill checkpoint N" in ba
 ## Build 8 — new app structure (21 October 2026)
 
 Actions billing was resolved by the owner. Validation run https://github.com/RealAyd/driving-practice-routes/actions/runs/39675747472 compiled commit 2e573dc's guidance fix (as part of 50d4994) and screenshotted the new screens. It then independently verified the approach and the missed-turn recovery, with no checkpoint-arrival banner. Build 8 was uploaded from commit 50d4994 by https://github.com/RealAyd/driving-practice-routes/actions/runs/39677754657, gated on that run's own validation. It is the first TestFlight build with the embedded public Mapbox token. Nothing was submitted for review or public release.
+
+## Build 9 — missed-turn announcements (22 October 2026)
+
+Owner's device rehearsal on build 8: after the wrong turn only "Drive east on Woodman Road…" was heard. Cause: the deviation message was stopped when the connector was accepted within the same second, and each direction also interrupted speech. There was no rejoin message.
+
+Fixed in 9099269. "You've missed a turn. Finding a way back to your practice route.", "You're back on your practice route.", the start-reached message and route completion are priority messages; directions queue behind them. The drive screen shows an orange "Missed turn" label during recovery. Rehearsal reports now log each spoken message and whether it finished or was cancelled. CI fails if the missed-turn or back-on-route message is missing or cut off.
+
+Validated by https://github.com/RealAyd/driving-practice-routes/actions/runs/39689486154: missed-turn message at 216 s and back-on-route at 299 s, both spoken in full. Uploaded as build 9 by https://github.com/RealAyd/driving-practice-routes/actions/runs/39691107093. Simulator speech completion is evidence of the app's speech logic, not of audibility on a phone; that still needs the owner's listening test.
