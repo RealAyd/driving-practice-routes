@@ -185,11 +185,11 @@ struct CompletionBadge: View {
     let count: Int
     var body: some View {
         ZStack {
-            Circle().fill(count > 0 ? Color.green : Color.secondary.opacity(0.18)).frame(width: 34, height: 34)
             if count > 0 {
+                Circle().fill(Color.green).frame(width: 34, height: 34)
                 Text("\(count)").font(.subheadline.bold()).foregroundStyle(.white)
             } else {
-                Image(systemName: "chevron.right").font(.caption.bold()).foregroundStyle(.secondary)
+                Circle().stroke(Color.secondary.opacity(0.35), lineWidth: 2).frame(width: 30, height: 30)
             }
         }
         .accessibilityLabel(count > 0 ? "Completed \(count) times" : "Not yet completed")

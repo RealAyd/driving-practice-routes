@@ -78,6 +78,13 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     private var speedWatch = SpeedWatch()
     private var practiceBegan = false
     private var voiceOff: Bool { !NavigationPreferences.current.voice }
+    /// Mapbox's own voice stays muted; the app speaks its filtered instructions.
+    private var guidanceMuted = true
+    /// Arrival sentences are silent at internal checkpoints of the practice route.
+    private var atIntermediateLeg: Bool {
+        guard !approaching, let session, case .following = session.phase else { return false }
+        return session.leg < session.original.count - 1
+    }
     private(set) var provider: MapboxNavigationProvider?
     private(set) var originalRoutes: NavigationRoutes?
     private(set) var session: PracticeSession?
@@ -310,11 +317,21 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         navigation.tripSession().session.receive(on: DispatchQueue.main).sink { [weak self] session in
             self?.sdkOffRoute = session.state == .activeGuidance(.offRoute)
         }.store(in: &subscriptions)
-        // Show the SDK's visual banner (the next manoeuvre); speech stays separate.
+        // Show the SDK's visual banner (the next manoeuvre) and speak its voice
+        // instructions, both without arrivals at internal checkpoints.
+        provider!.routeVoiceController.speechSynthesizer.muted = true
         navigation.navigation().bannerInstructions.receive(on: DispatchQueue.main).sink { [weak self] state in
             guard let self, !self.gpsSuspended, self.session?.phase != .planning, self.session?.phase != .holding, self.session?.phase != .finished,
-                  let text = state.visualInstruction.primaryInstruction.text, !text.isEmpty else { return }
+                  let text = GuidanceText.practice(state.visualInstruction.primaryInstruction.text ?? "",
+                                                   intermediateArrival: self.atIntermediateLeg) else { return }
             self.instruction = text
+        }.store(in: &subscriptions)
+        navigation.navigation().voiceInstructions.receive(on: DispatchQueue.main).sink { [weak self] state in
+            guard let self, !self.guidanceMuted, !self.gpsSuspended, self.session?.phase != .planning,
+                  self.session?.phase != .holding, self.session?.phase != .finished,
+                  let text = GuidanceText.practice(state.spokenInstruction.text, intermediateArrival: self.atIntermediateLeg) else { return }
+            self.announcements.stopSpeaking(at: .immediate)
+            self.announce(text)
         }.store(in: &subscriptions)
         navigation.navigation().locationMatching.receive(on: DispatchQueue.main).sink { [weak self] state in
             self?.updateSpeedLimit(state)
@@ -324,7 +341,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             guard let remaining = state?.routeProgress.currentLegProgress.currentStepProgress.distanceRemaining else { return }
             self.distanceToTurn = NavigationPreferences.current.units.turnDistance(remaining)
         }.store(in: &subscriptions)
-        provider!.routeVoiceController.speechSynthesizer.muted = voiceOff
+        guidanceMuted = voiceOff
         if needsApproach { beginApproach() } else { beginPractice() }
         if rehearsal {
             traceLocations.receive(on: DispatchQueue.main).sink { [weak self] location in self?.receive(location) }
@@ -437,7 +454,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         if event == .poorGPS { suspendGPS(); return }
         if gpsSuspended, f.usable(now: now) {
             gpsSuspended = false; record("gps_recovered")
-            provider?.routeVoiceController.speechSynthesizer.muted = voiceOff || (session?.phase == .planning || session?.phase == .holding)
+            guidanceMuted = voiceOff || (session?.phase == .planning || session?.phase == .holding)
             updateStatus()
         }
         switch event {
@@ -460,7 +477,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             // report on the original route before it counts again.
             sdkOffRoute = false
             provider?.mapboxNavigation.tripSession().startActiveGuidance(with: originalRoutes, startLegIndex: leg)
-            provider?.routeVoiceController.speechSynthesizer.muted = voiceOff
+            guidanceMuted = voiceOff
             if rehearsal {
                 traceState = .remaining; traceAlong = session?.along ?? 0
                 guard mark(.originalRejoined) else { return }
@@ -480,8 +497,8 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             if rehearsal { guard mark(.remainderCompleted) else { return } }
             record("finished")
             if !simulated, let id = currentRoute?.id { onPracticeLogged?(id, true, session?.skipped.count ?? 0) }
-            provider?.routeVoiceController.speechSynthesizer.muted = true
-            provider?.routeVoiceController.speechSynthesizer.interruptSpeaking()
+            guidanceMuted = true
+            announcements.stopSpeaking(at: .immediate)
             instruction = "Practice route complete"
             distanceToTurn = ""
             announce("Practice route complete. Stop only where it is safe and legal.")
@@ -587,8 +604,8 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     private func muteGuidance() {
         instruction = "Continue safely and follow road signs"
         distanceToTurn = ""
-        provider?.routeVoiceController.speechSynthesizer.muted = true
-        provider?.routeVoiceController.speechSynthesizer.interruptSpeaking()
+        guidanceMuted = true
+        announcements.stopSpeaking(at: .immediate)
     }
     private func recover() {
         recoveryTask?.cancel()
@@ -620,7 +637,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                     self.announcements.stopSpeaking(at: .immediate)
                     self.sdkOffRoute = false
                     provider.mapboxNavigation.tripSession().startActiveGuidance(with: routes, startLegIndex: 0)
-                    provider.routeVoiceController.speechSynthesizer.muted = self.voiceOff || (self.gpsSuspended)
+                    self.guidanceMuted = self.voiceOff || self.gpsSuspended
                     if self.rehearsal {
                         let steps = route.legs.flatMap(\.steps)
                         var roads: [String] = []
@@ -692,7 +709,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                     }
                     self.sdkOffRoute = false
                     provider.mapboxNavigation.tripSession().startActiveGuidance(with: routes, startLegIndex: 0)
-                    provider.routeVoiceController.speechSynthesizer.muted = self.voiceOff || (self.gpsSuspended)
+                    self.guidanceMuted = self.voiceOff || self.gpsSuspended
                     self.record("approach_route_ready"); self.updateStatus()
                     return
                 }
@@ -708,7 +725,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     private func receiveApproach(_ f: Fix, now: TimeInterval) {
         if gpsSuspended, f.usable(now: now) {
             gpsSuspended = false; record("gps_recovered")
-            provider?.routeVoiceController.speechSynthesizer.muted = voiceOff
+            guidanceMuted = voiceOff
             updateStatus()
         }
         let event = approach?.update(f, now: now, offRoute: sdkOffRoute && !approachNeedsRoute) ?? .none
@@ -733,7 +750,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         resetApproach(); practiceBegan = true
         sdkOffRoute = false
         provider.mapboxNavigation.tripSession().startActiveGuidance(with: originalRoutes, startLegIndex: 0)
-        provider.routeVoiceController.speechSynthesizer.muted = voiceOff || (gpsSuspended)
+        guidanceMuted = voiceOff || (gpsSuspended)
         if rehearsal {
             // Continue the synthetic drive from where it reached the start.
             traceState = .wrongTurn
@@ -813,7 +830,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         check.fail(reason); traceState = .failed
         status = "RECOVERY TEST FAILED · \(reason)"
         record("recovery_check_failed")
-        provider?.routeVoiceController.speechSynthesizer.muted = true
+        guidanceMuted = true
         provider?.mapboxNavigation.tripSession().setToIdle()
         traceTimer?.invalidate(); traceTimer = nil
         timer?.invalidate(); timer = nil
