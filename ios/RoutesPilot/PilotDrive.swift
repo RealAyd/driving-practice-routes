@@ -31,7 +31,9 @@ struct PilotDrive: View {
             NativeDriveMap(model: model).ignoresSafeArea()
             VStack(spacing: 12) {
                 VStack(alignment: .leading, spacing: 8) {
-                    Text(model.distanceToTurn).font(.title2.bold())
+                    if model.session?.phase != .finished {
+                        Text(model.distanceToTurn).font(.title2.bold())
+                    }
                     Text(model.instruction).font(.title3.weight(.semibold))
                         .accessibilityIdentifier("turnInstruction")
                     Text(model.status).font(.caption.weight(.medium))
@@ -41,11 +43,12 @@ struct PilotDrive: View {
                 .padding(20).background(.regularMaterial, in: RoundedRectangle(cornerRadius: 22))
                 Spacer()
                 Button { model.stop() } label: {
-                    Label("End practice", systemImage: "stop.circle.fill")
+                    Label(model.session?.phase == .finished ? "View test report" : "End practice",
+                          systemImage: model.session?.phase == .finished ? "doc.text" : "stop.circle.fill")
                         .font(.headline).frame(maxWidth: .infinity).padding(16)
                 }
                 .buttonStyle(.borderedProminent).tint(.teal)
-                .accessibilityIdentifier("endPractice")
+                .accessibilityIdentifier(model.session?.phase == .finished ? "viewTestReport" : "endPractice")
             }.padding(16)
         }
         .interactiveDismissDisabled()

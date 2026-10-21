@@ -154,10 +154,22 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             guard locationManager.accuracyAuthorization == .fullAccuracy else {
                 status = "Enable Precise Location in iPhone Settings before a GPS test."; return
             }
-            guard let latest, Date().timeIntervalSince(latest.timestamp) < 8, latest.horizontalAccuracy >= 0,
-                  latest.horizontalAccuracy <= 25, let start = session?.original.first?.points.first,
+            guard let latest else {
+                status = "Waiting for an iPhone GPS fix. Stay parked safely at the route start."; return
+            }
+            let age = Date().timeIntervalSince(latest.timestamp)
+            guard age >= -2, age < 8 else {
+                status = "GPS position is stale. Wait for a fresh fix with a clear view of the sky."; return
+            }
+            guard latest.horizontalAccuracy.isFinite, latest.horizontalAccuracy >= 0 else {
+                status = "Waiting for a valid GPS accuracy reading."; return
+            }
+            guard latest.horizontalAccuracy <= 25 else {
+                status = "GPS accuracy is not yet sufficient (±\(Int(latest.horizontalAccuracy.rounded())) m; need 25 m or better)."; return
+            }
+            guard let start = session?.original.first?.points.first,
                   latest.coordinate.point.distance(to: start) < 50 else {
-                status = "Wait for accurate GPS at the start on Warley Hill. The draft will not navigate you to the start."; return
+                status = "You are outside the Warley Hill start area (need to be within 50 m). The draft will not navigate to the start."; return
             }
         }
         startedAt = Date(); events = []; evidenceURL = nil; gpsSuspended = false
@@ -168,11 +180,11 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             self?.sdkOffRoute = session.state == .activeGuidance(.offRoute)
         }.store(in: &subscriptions)
         navigation.navigation().voiceInstructions.receive(on: DispatchQueue.main).sink { [weak self] state in
-            guard let self, !self.gpsSuspended, self.session?.phase != .planning, self.session?.phase != .holding else { return }
+            guard let self, !self.gpsSuspended, self.session?.phase != .planning, self.session?.phase != .holding, self.session?.phase != .finished else { return }
             self.instruction = state.spokenInstruction.text
         }.store(in: &subscriptions)
         navigation.navigation().routeProgress.receive(on: DispatchQueue.main).sink { [weak self] state in
-            guard let self, !self.gpsSuspended, self.session?.phase != .planning, self.session?.phase != .holding else { return }
+            guard let self, !self.gpsSuspended, self.session?.phase != .planning, self.session?.phase != .holding, self.session?.phase != .finished else { return }
             guard let remaining = state?.routeProgress.currentLegProgress.currentStepProgress.distanceRemaining else { return }
             let yards = remaining * 1.093613
             self.distanceToTurn = yards < 176 ? "\(Int((yards / 10).rounded()) * 10) yards" : String(format: "%.1f miles", remaining / 1609.344)
@@ -232,7 +244,11 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             provider?.mapboxNavigation.navigation().switchLeg(newLegIndex: leg)
             record("checkpoint_passed"); updateStatus()
         case .finished:
-            record("finished"); muteGuidance()
+            record("finished")
+            provider?.routeVoiceController.speechSynthesizer.muted = true
+            provider?.routeVoiceController.speechSynthesizer.interruptSpeaking()
+            instruction = "Practice route complete"
+            distanceToTurn = ""
             announce("Practice route complete. Stop only where it is safe and legal.")
             provider?.mapboxNavigation.tripSession().setToIdle()
             updateStatus(); saveEvidence()
@@ -310,12 +326,14 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
 
     func stop() {
         guard driving else { return }
-        record("stopped"); saveEvidence()
+        let completed = session?.phase == .finished
+        if !completed { record("stopped"); saveEvidence() }
         session?.stop(); recoveryTask?.cancel(); recoveryTask = nil; generation = UUID()
         subscriptions.removeAll(); timer?.invalidate(); timer = nil
         muteGuidance(); provider?.mapboxNavigation.tripSession().setToIdle()
         locationManager.stopUpdatingLocation(); announcements.stopSpeaking(at: .immediate)
-        driving = false; ready = false; status = "Test ended. You can share the event report below."
+        driving = false; ready = false
+        status = completed ? "Practice route complete. You can share the event report below." : "Test ended. You can share the event report below."
     }
     private func updateStatus() {
         guard let session else { return }
