@@ -47,7 +47,7 @@ if latest:
             print(json.dumps(row, sort_keys=True), flush=True)
 events = [e.get("event") for e in (latest or {}).get("events", [])]
 physical_departure = ((latest or {}).get("wrongTurnEntered") is True
-                      and (latest or {}).get("maxRouteSeparationMetres", 0) >= 60
+                      and (latest or {}).get("maxRouteSeparationMetres", 0) > 30
                       and "mapped_wrong_turn_entered" in events
                       and "deviation_confirmed" in events
                       and events.index("mapped_wrong_turn_entered") < events.index("deviation_confirmed"))

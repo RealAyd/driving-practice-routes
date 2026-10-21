@@ -70,7 +70,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     private var traceTimer: Timer?
     private enum TraceState { case original, wrongTurn, connector, remaining, holding, failed }
     private var wrongTurnPath: Path?
-    private var wrongTurnEnd: RouteCore.Point?
+    private var wrongTurnJunctionAlong: Double?
     private var enteredWrongRoad = false
     private var maxOriginalSeparation = 0.0
     private var maximumActiveLegSeparation = 0.0
@@ -109,7 +109,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         subscriptions.removeAll(); provider?.mapboxNavigation.tripSession().setToIdle(); provider = nil
         locationManager.stopUpdatingLocation()
         traceTimer?.invalidate(); traceTimer = nil
-        wrongTurnPath = nil; wrongTurnEnd = nil; enteredWrongRoad = false
+        wrongTurnPath = nil; wrongTurnJunctionAlong = nil; enteredWrongRoad = false
         maxOriginalSeparation = 0; maximumActiveLegSeparation = 0
         maximumHeadingDifference = 0; replaySnapshots = []
         canInjectMissedTurn = false
@@ -201,8 +201,15 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                       departure.points.contains(where: { (legs[0].project($0)?.distance ?? 0) > 45 }) else {
                     status = "The mapped departure did not leave the route; no recovery test started."; return
                 }
+                // Require the mapped path to pass the actual Warley Hill/Woodman
+                // junction, then retain enough road beyond it for a real departure.
+                let junction = RouteCore.Point(51.607620, 0.297667)
+                guard let turn = departure.project(junction), turn.distance <= 10,
+                      departure.length - turn.along >= 100 else {
+                    status = "The departure does not pass the Woodman Road junction."; return
+                }
                 wrongTurnPath = departure
-                wrongTurnEnd = RouteCore.Point(wrongEnd.latitude, wrongEnd.longitude)
+                wrongTurnJunctionAlong = turn.along
             }
             originalRoutes = routes
             TokenStore.save(token)
@@ -310,16 +317,20 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         latest = location
         let now = Date().timeIntervalSince1970
         let f = qualityFix(location)
-        // A Mapbox SDK off-route signal alone cannot prove our simulated car
-        // actually turned onto Woodman Road. Require sustained geometric departure
-        // towards its Mapbox-snapped destination before permitting a test pass.
+        // Prove road entry independently of SDK off-route: beyond the mapped
+        // junction, on the departure geometry, and outside the core's 30 m corridor.
+        // Recovery may correctly trigger before 60 m separation; do not delay it
+        // merely to reach an arbitrary distance from the road's far endpoint.
         let separation = session?.original.map {
             $0.project(f.point)?.distance ?? .infinity
         }.min() ?? 0
         if rehearsal, case .wrongTurn = traceState {
             maxOriginalSeparation = max(maxOriginalSeparation, separation.isFinite ? separation : 0)
-            let nearWoodman = wrongTurnEnd.map { f.point.distance(to: $0) <= 180 } ?? false
-            if !enteredWrongRoad && separation >= 60 && nearWoodman {
+            let departurePosition = wrongTurnPath?.project(f.point)
+            let onWoodman = wrongTurnJunctionAlong.map { junctionAlong in
+                departurePosition.map { $0.distance <= 5 && $0.along >= junctionAlong + 30 } ?? false
+            } ?? false
+            if !enteredWrongRoad && separation > 30 && onWoodman {
                 enteredWrongRoad = true
                 record("mapped_wrong_turn_entered")
             }
