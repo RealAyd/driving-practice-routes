@@ -207,7 +207,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         if let previous = latest, location.timestamp <= previous.timestamp { return }
         latest = location
         let now = Date().timeIntervalSince1970
-        let f = location.fix
+        let f = qualityFix(location)
         let event = session?.update(f, now: now, offRoute: sdkOffRoute) ?? .none
         if event == .poorGPS { suspendGPS(); return }
         if gpsSuspended, f.usable(now: now) {
@@ -240,9 +240,19 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
         }
     }
 
+    // The SDK simulator can publish an unspecified horizontal accuracy. Its
+    // positions are synthetic, so preserve their timestamp and geometry but
+    // apply a simulation-only accuracy value. Live GPS is never altered.
+    private func qualityFix(_ location: CLLocation) -> Fix {
+        let raw = location.fix
+        guard simulated else { return raw }
+        return Fix(point: raw.point, time: raw.time, accuracy: 5,
+                   course: raw.course, speed: raw.speed)
+    }
+
     private func tick() {
         guard driving, session?.phase != .finished else { return }
-        if latest.map({ !$0.fix.usable(now: Date().timeIntervalSince1970) }) ?? true { suspendGPS() }
+        if latest.map({ !qualityFix($0).usable(now: Date().timeIntervalSince1970) }) ?? true { suspendGPS() }
         if session?.phase == .holding, !gpsSuspended, Date().timeIntervalSince(lastRecoveryAttempt) >= 20 {
             session?.retryRecovery(); recover()
         }
@@ -250,7 +260,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
     private func suspendGPS() {
         guard !gpsSuspended else { return }
         gpsSuspended = true; muteGuidance(); record("gps_unreliable")
-        status = "GPS unreliable · guidance paused. Continue safely and follow road signs."
+        status = simulated ? "SIMULATION · location updates paused. Waiting for a fresh simulated position." : "GPS unreliable · guidance paused. Continue safely and follow road signs."
     }
     private func muteGuidance() {
         instruction = "Continue safely and follow road signs"
@@ -269,7 +279,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
             guard let self else { return }
             for target in targets {
                 guard !Task.isCancelled, self.generation == requestGeneration, self.driving,
-                      let location = self.latest, location.fix.usable(now: Date().timeIntervalSince1970) else { break }
+                      let location = self.latest, self.qualityFix(location).usable(now: Date().timeIntervalSince1970) else { break }
                 var origin = Waypoint(coordinate: location.coordinate)
                 if location.course >= 0 && location.speed >= 2 { origin.heading = location.course; origin.headingAccuracy = 45 }
                 var destination = Waypoint(coordinate: target.point.coordinate, name: "Rejoin practice route")
@@ -282,7 +292,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate {
                 let route = routes.mainRoute.route
                 let points = route.shape?.coordinates.map(\.point) ?? []
                 let uturn = route.legs.flatMap(\.steps).contains { $0.maneuverDirection == .uTurn }
-                if self.session?.acceptConnector(Path(points), target: target, from: current.fix,
+                if self.session?.acceptConnector(Path(points), target: target, from: self.qualityFix(current),
                     now: Date().timeIntervalSince1970, duration: route.expectedTravelTime, containsUTurn: uturn) == true {
                     self.announcements.stopSpeaking(at: .immediate)
                     provider.mapboxNavigation.tripSession().startActiveGuidance(with: routes, startLegIndex: 0)

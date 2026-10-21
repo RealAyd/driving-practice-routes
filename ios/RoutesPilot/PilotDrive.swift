@@ -1,4 +1,5 @@
 import Combine
+import MapboxMaps
 import MapboxNavigationCore
 import SwiftUI
 
@@ -10,7 +11,14 @@ struct RoutePreview: UIViewRepresentable {
             location: navigation.navigation().locationMatching.map(\.enhancedLocation).eraseToAnyPublisher(),
             routeProgress: navigation.navigation().routeProgress.map(\.?.routeProgress).eraseToAnyPublisher(),
             routeRefreshing: navigation.navigation().routeRefreshing, predictiveCacheManager: nil)
-        if let routes = model.originalRoutes { map.showcase(routes) }
+        if let routes = model.originalRoutes {
+            map.showcase(routes)
+            // The SwiftUI preview can be created before it has a usable frame.
+            // Keep the camera on Brentwood even if fitting the route ran too early.
+            if let start = routes.waypoints.first?.coordinate {
+                map.mapView.mapboxMap.setCamera(to: CameraOptions(center: start, zoom: 13))
+            }
+        }
         return map
     }
     func updateUIView(_ uiView: NavigationMapView, context: Context) {}
