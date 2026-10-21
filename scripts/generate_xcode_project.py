@@ -49,9 +49,13 @@ for path in sorted((IOS / "RoutesPilot").glob("*.swift")):
     ref = add("file:" + path.name, "PBXFileReference", lastKnownFileType="sourcecode.swift", path="RoutesPilot/" + path.name, sourceTree="<group>")
     source_refs.append(ref)
     source_builds.append(add("source:" + path.name, "PBXBuildFile", fileRef=ref))
-resource_ref = add("seed", "PBXFileReference", lastKnownFileType="text.json", path="RoutesPilot/Resources/brentwood-pilot.json", sourceTree="<group>")
-resource_build = add("seed-build", "PBXBuildFile", fileRef=resource_ref)
-resource_builds = [resource_build]
+# Route seeds and the catalogue. The original seed keeps its identifiers.
+resource_refs, resource_builds = [], []
+for path in sorted((IOS / "RoutesPilot/Resources").glob("*.json")):
+    label = "seed" if path.name == "brentwood-pilot.json" else "resource:" + path.name
+    ref = add(label, "PBXFileReference", lastKnownFileType="text.json", path="RoutesPilot/Resources/" + path.name, sourceTree="<group>")
+    resource_refs.append(ref)
+    resource_builds.append(add(label + "-build" if label == "seed" else label + ":build", "PBXBuildFile", fileRef=ref))
 if asset_catalog.exists():
     catalog_ref = add("assets", "PBXFileReference", lastKnownFileType="folder.assetcatalog", path="RoutesPilot/Assets.xcassets", sourceTree="<group>")
     source_refs.append(catalog_ref)
@@ -60,7 +64,7 @@ info_ref = add("info", "PBXFileReference", lastKnownFileType="text.plist.xml", p
 config_ref = add("config", "PBXFileReference", lastKnownFileType="text.xcconfig", path="Config.xcconfig", sourceTree="<group>")
 product_ref = add("app-product", "PBXFileReference", explicitFileType="wrapper.application", includeInIndex=0, path="RoutesPilot.app", sourceTree="BUILT_PRODUCTS_DIR")
 products = add("products", "PBXGroup", children=[product_ref], name="Products", sourceTree="<group>")
-main_group = add("main", "PBXGroup", children=source_refs + [resource_ref, info_ref, config_ref, products], sourceTree="<group>")
+main_group = add("main", "PBXGroup", children=source_refs + resource_refs + [info_ref, config_ref, products], sourceTree="<group>")
 nav_package = add("mapbox-nav", "XCRemoteSwiftPackageReference", repositoryURL="https://github.com/mapbox/mapbox-navigation-ios.git", requirement={"kind": "exactVersion", "version": "3.27.3"})
 maps_package = add("mapbox-maps", "XCRemoteSwiftPackageReference", repositoryURL="https://github.com/mapbox/mapbox-maps-ios.git", requirement={"kind": "exactVersion", "version": "11.27.3"})
 core_package = add("route-core", "XCLocalSwiftPackageReference", relativePath="../Core")
@@ -116,6 +120,8 @@ info = {
     "LSRequiresIPhoneOS": True, "UILaunchScreen": {},
     "NSLocationWhenInUseUsageDescription": "Shows your position and sends location to Mapbox to guide you along your practice route, including when the screen is locked.",
     "UIBackgroundModes": ["audio", "location"],
+    # Public (pk.) Mapbox token injected at build time from the CI secret; empty otherwise.
+    "RoutesMapboxPublicToken": "$(MAPBOX_PUBLIC_TOKEN)",
     "UISupportedInterfaceOrientations": ["UIInterfaceOrientationPortrait", "UIInterfaceOrientationLandscapeLeft", "UIInterfaceOrientationLandscapeRight"],
 }
 (IOS / "RoutesPilot/Info.plist").write_bytes(plistlib.dumps(info, sort_keys=False))

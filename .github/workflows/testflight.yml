@@ -65,11 +65,16 @@ jobs:
         run: bash scripts/ci_testflight_signing.sh
       - name: Archive and export signed iPhone build
         shell: bash
+        env:
+          # Public client token (pk.), designed to ship inside apps.
+          MAPBOX_PUBLIC_TOKEN: ${{ secrets.MAPBOX_PUBLIC_TOKEN }}
         run: |
           /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $BUILD_NUMBER" ios/RoutesPilot/Info.plist
+          case "$MAPBOX_PUBLIC_TOKEN" in pk.*) ;; *) echo 'Public Mapbox token secret missing'; exit 1 ;; esac
           xcodebuild -project ios/RoutesPilot.xcodeproj -scheme RoutesPilot \
             -configuration Release -destination 'generic/platform=iOS' \
-            -archivePath "$RUNNER_TEMP/RoutesPilot.xcarchive" archive
+            -archivePath "$RUNNER_TEMP/RoutesPilot.xcarchive" \
+            MAPBOX_PUBLIC_TOKEN="$MAPBOX_PUBLIC_TOKEN" archive
           xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/RoutesPilot.xcarchive" \
             -exportOptionsPlist "$RUNNER_TEMP/routes-signing/ExportOptions.plist" \
             -exportPath "$RUNNER_TEMP/routes-export"

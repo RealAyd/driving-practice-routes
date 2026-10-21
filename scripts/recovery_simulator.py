@@ -20,10 +20,30 @@ if device["state"] != "Booted":
 run("xcrun", "simctl", "bootstatus", udid, "-b")
 run("xcrun", "simctl", "install", udid, "DerivedData/Build/Products/Debug-iphonesimulator/RoutesPilot.app")
 env = dict(os.environ, SIMCTL_CHILD_PILOT_AUTOMATION_TOKEN=token)
+bundle = "com.drivingtestroutespractice.app"
+artifacts = pathlib.Path("artifacts"); artifacts.mkdir(exist_ok=True)
+# Screens of the app structure, opened with debug-only launch options. A failure
+# here is reported but does not replace the recovery proof below.
+try:
+    run("xcrun", "simctl", "privacy", udid, "grant", "location", bundle)
+except subprocess.CalledProcessError as error:
+    print("Could not pre-grant simulator location:", error.output.strip()[:200], flush=True)
+for name, args, wait in [("test_centres", ["--ui-tab=centres"], 10), ("centre", ["--ui-tab=centres", "--ui-open=centre"], 10),
+                         ("route", ["--ui-tab=centres", "--ui-open=route"], 25), ("my_routes", ["--ui-tab=routes"], 8),
+                         ("menu", ["--ui-tab=menu"], 8), ("settings", ["--ui-tab=menu", "--ui-open=settings"], 8)]:
+    try:
+        run("xcrun", "simctl", "launch", "--terminate-running-process", udid, bundle, *args, env=env)
+        time.sleep(wait)
+        run("xcrun", "simctl", "io", udid, "screenshot", str(artifacts / ("ui_" + name + ".png")))
+    except subprocess.CalledProcessError as error:
+        print("UI screenshot", name, "failed:", error.output.strip()[:300], flush=True)
+try:
+    run("xcrun", "simctl", "terminate", udid, bundle)
+except subprocess.CalledProcessError:
+    pass
 run("xcrun", "simctl", "launch", udid, "com.drivingtestroutespractice.app", "--recovery-check", env=env)
 container = pathlib.Path(run("xcrun", "simctl", "get_app_container", udid, "com.drivingtestroutespractice.app", "data"))
 report_path = container / "Documents" / "recovery-check.json"
-artifacts = pathlib.Path("artifacts"); artifacts.mkdir(exist_ok=True)
 captured = set(); deadline = time.monotonic() + 900
 latest = None
 while time.monotonic() < deadline:
