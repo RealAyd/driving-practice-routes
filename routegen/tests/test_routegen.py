@@ -1,0 +1,179 @@
+import datetime
+import json
+import pathlib
+import tempfile
+import unittest
+
+from routegen import generate as g, geo, library, publish, validate as v
+from routegen.mapbox import MapboxError
+
+START = (51.61054, 0.2969)
+
+
+def ll(x, y, origin=START):
+    """Metres east/north of origin to (lat, lon)."""
+    lat = origin[0] + y / 111_195
+    return (lat, origin[1] + x / (111_195 * 0.6209))
+
+
+class FakeMapbox:
+    """Straight-line 'roads' between waypoints, shaped like Mapbox responses."""
+
+    def __init__(self):
+        self.log = []
+        self.calls = 0
+
+    def tilequery(self, point, radius=400, limit=20):
+        return {"features": [{"geometry": {"type": "Point", "coordinates": [point[1], point[0]]},
+                              "properties": {"class": "secondary", "tilequery": {"distance": 5}}}]}
+
+    def directions(self, waypoints, profile="driving", bearings=None, radiuses=None, extra=None):
+        self.calls += 1
+        self.log.append({"api": "fake", "profile": profile})
+        if len(waypoints) < 2:
+            raise MapboxError("InvalidInput")
+        legs, coords = [], []
+        for a, b in zip(waypoints, waypoints[1:]):
+            line = [p for p, _ in geo.densify([a, b], 50)]
+            seg = [geo.distance(p, q) for p, q in zip(line, line[1:])]
+            mid = line[len(line) // 2]
+            brg = geo.bearing(a, b)
+            def step(kind, loc, modifier="", dist=0.0):
+                return {"maneuver": {"type": kind, "modifier": modifier, "location": [loc[1], loc[0]],
+                                     "instruction": f"{kind} {modifier}".strip()},
+                        "distance": dist, "duration": dist / 12, "name": "Test Road",
+                        "intersections": [{"location": [loc[1], loc[0]], "bearings": [round((brg + 180) % 360), round(brg), round((brg + 90) % 360)],
+                                           "entry": [False, True, True], "in": 0, "out": 1, "traffic_signal": True,
+                                           "mapbox_streets_v8": {"class": "secondary"}}]}
+            total = sum(seg)
+            legs.append({"distance": total, "duration": total / 12,
+                         "steps": [step("depart", a, dist=total / 2), step("turn", mid, "right", total / 2), step("arrive", b)],
+                         "annotation": {"distance": seg, "maxspeed": [{"speed": 30 if i % 2 else 40, "unit": "mph"} for i in range(len(seg))]}})
+            coords += [[p[1], p[0]] for p in (line if not coords else line[1:])]
+        distance = sum(l["distance"] for l in legs)
+        return {"code": "Ok", "routes": [{"geometry": {"coordinates": coords}, "legs": legs, "distance": distance, "duration": distance / 12}],
+                "waypoints": [{"location": [w[1], w[0]], "distance": 1.0, "name": "Warley Hill"} for w in waypoints]}
+
+
+class GeoTests(unittest.TestCase):
+    def test_polyline_round_trip(self):
+        pts = [(51.61054, 0.2969), (51.6, 0.31), (51.62, 0.28)]
+        self.assertEqual([(round(a, 5), round(b, 5)) for a, b in geo.decode_polyline(geo.encode_polyline(pts))],
+                         [(round(a, 5), round(b, 5)) for a, b in pts])
+
+    def test_overlap_and_self_overlap(self):
+        line = [ll(0, 0), ll(2000, 0)]
+        self.assertGreater(geo.overlap(line, line), 0.99)
+        self.assertEqual(geo.overlap(line, [ll(0, 500), ll(2000, 500)]), 0.0)
+        out_and_back = [ll(0, 0), ll(1000, 0), ll(0, 0)]
+        self.assertGreater(geo.self_overlap(out_and_back), 0.3)
+        self.assertLess(geo.self_overlap([ll(0, 0), ll(1000, 0), ll(1000, 1000), ll(0, 1000)]), 0.05)
+
+
+class ValidateTests(unittest.TestCase):
+    def route(self):
+        return FakeMapbox().directions([ll(0, 0), ll(3000, 0), ll(3000, 3000), ll(0, 0)])["routes"][0]
+
+    def test_analysis_counts_situations(self):
+        a = v.analyse(self.route())
+        self.assertEqual(a["rightTurns"], 3)
+        self.assertEqual(a["uTurns"], 0)
+        self.assertIn("30 mph", a["speedLimitMetres"])
+        self.assertIn("secondary", a["roadClassMetres"])
+
+    def test_uturn_and_unsuitable_roads_fail_restrictions(self):
+        a = v.analyse(self.route())
+        a["uTurns"] = 1
+        self.assertEqual(v.check_restrictions(a, "2026-10-22T00:00:00Z")["outcome"], v.FAIL)
+        a = v.analyse(self.route())
+        a["roadClassMetres"]["service"] = 400
+        self.assertEqual(v.check_restrictions(a, "2026-10-22T00:00:00Z")["outcome"], v.FAIL)
+
+    def test_duration_bands(self):
+        at = "2026-10-22T00:00:00Z"
+        self.assertEqual(v.check_duration({"duration": 1800, "distance": 15000}, at)["outcome"], v.PASS)
+        self.assertEqual(v.check_duration({"duration": 2500, "distance": 15000}, at)["outcome"], v.WARN)
+        self.assertEqual(v.check_duration({"duration": 600, "distance": 5000}, at)["outcome"], v.FAIL)
+
+    def test_classification_blocks_on_any_warning_or_failure(self):
+        c = lambda o: {"name": "x", "outcome": o, "detail": "d"}
+        self.assertEqual(v.classify([c(v.PASS), c(v.PASS)])[0], v.READY)
+        self.assertEqual(v.classify([c(v.PASS), c(v.WARN)])[0], v.INVESTIGATE)
+        self.assertEqual(v.classify([c(v.WARN), c(v.FAIL)])[0], v.REJECTED)
+
+    def test_recovery_targets_follow_app_rule(self):
+        self.assertEqual(v.recovery_targets([0, 1000, 2000, 2900], 3000, 950), [2])
+
+
+class PipelineTests(unittest.TestCase):
+    def test_generate_validate_and_store(self):
+        fake = FakeMapbox()
+        generated = g.generate(fake, "brentwood", count=4)
+        routes = g.validate_all(fake, generated)
+        self.assertEqual(len(routes), 4)
+        for r in routes:
+            self.assertEqual({c["id"] for c in r["checks"]},
+                             {"geometry", "restrictions", "duration", "suitability", "closures", "app", "recovery", "similarity"})
+            self.assertLessEqual(len(r["checkpoints"]), 25)
+            self.assertFalse(r["fieldVerified"])
+            self.assertIn(r["classification"], (v.READY, v.INVESTIGATE, v.REJECTED))
+            for c in r["checks"]:
+                self.assertTrue(c["source"] and c["checkedAt"])
+        with tempfile.TemporaryDirectory() as tmp:
+            index = library.write(tmp, generated, routes, fake.log)
+            self.assertEqual([r["version"] for r in index["routes"]], [1, 1, 1, 1])
+            routes[0]["contentHash"] = "changed"
+            index = library.write(tmp, generated, routes[:1], [])
+            self.assertEqual(index["routes"][0]["version"], 2)
+            self.assertTrue((pathlib.Path(tmp) / "brentwood" / "versions" / f"{routes[0]['id']}-v1.json").exists())
+
+
+class PublishTests(unittest.TestCase):
+    now = datetime.datetime(2026, 10, 22, 12, tzinfo=datetime.timezone.utc)
+
+    def route(self, rid="brentwood-g01", classification=v.READY, outcome=v.PASS, checked="2026-10-22T10:00:00Z"):
+        return {"id": rid, "version": 2, "contentHash": "abc", "classification": classification, "title": "A and B",
+                "durationSeconds": 1800, "checks": [{"name": "Geometry", "outcome": outcome, "checkedAt": checked}],
+                "checkpoints": [{"name": "Start", "latitude": 51.6, "longitude": 0.29, "heading": 180.0},
+                                {"name": "Finish", "latitude": 51.6, "longitude": 0.29, "heading": 0.0}]}
+
+    def approve(self, rid="brentwood-g01", version=2, h="abc", owner=True, decision="approve", at="2026-10-22T11:00:00Z"):
+        return {"routeId": rid, "version": version, "hash": h, "byOwner": owner, "decision": decision, "at": at}
+
+    def test_only_owner_approval_of_current_ready_version_publishes(self):
+        published, refused = publish.gate([self.route()], [self.approve()], self.now)
+        self.assertEqual([p["route"]["id"] for p in published], ["brentwood-g01"])
+        for bad in (self.approve(version=1, h="old"), self.approve(owner=False)):
+            published, refused = publish.gate([self.route()], [bad], self.now)
+            self.assertEqual(published, [])
+            self.assertEqual(len(refused), 1)
+
+    def test_unsafe_unready_or_stale_routes_never_publish(self):
+        for route in (self.route(classification=v.INVESTIGATE), self.route(outcome=v.WARN),
+                      self.route(checked="2026-09-01T00:00:00Z")):
+            published, refused = publish.gate([route], [self.approve()], self.now)
+            self.assertEqual(published, [])
+            self.assertTrue(refused[0]["reasons"])
+
+    def test_later_rejection_or_suspension_withdraws_route(self):
+        for later in ("reject", "suspend", "request_changes"):
+            published, _ = publish.gate([self.route()], [self.approve(), self.approve(decision=later, at="2026-10-22T11:30:00Z")], self.now)
+            self.assertEqual(published, [])
+
+    def test_unreviewed_routes_are_absent(self):
+        self.assertEqual(publish.gate([self.route()], [], self.now), ([], []))
+
+    def test_ios_export_keeps_pilot_route(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            res = pathlib.Path(tmp)
+            (res / "catalogue.json").write_text(json.dumps({"centres": [], "routes": [{"id": "brentwood-warley-eagle-v1", "centreId": "brentwood"}]}))
+            published, _ = publish.gate([self.route()], [self.approve()], self.now)
+            catalogue = publish.export_ios(published, {"id": "brentwood"}, res)
+            self.assertEqual([r["id"] for r in catalogue["routes"]], ["brentwood-warley-eagle-v1", "brentwood-g01"])
+            self.assertEqual(catalogue["routes"][1]["status"], "approved_not_field_verified")
+            seed = json.loads((res / "gen-brentwood-g01.json").read_text())
+            self.assertEqual(len(seed["checkpoints"]), 2)
+
+
+if __name__ == "__main__":
+    unittest.main()

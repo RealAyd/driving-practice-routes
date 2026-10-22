@@ -1,0 +1,58 @@
+name: Route library
+
+# Runs only on the route-library development branch, separate from the iOS
+# TestFlight workflow. Generation runs when the commit message contains
+# "[generate]" or "[generate <route ids> attempt=<n>]" and uses only the
+# public Mapbox token (Directions and Tilequery free tiers) and Overpass.
+on:
+  push:
+    branches: [route-library]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s routegen/tests -t . -v
+
+  generate:
+    needs: tests
+    if: contains(github.event.head_commit.message, '[generate')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      MAPBOX_PUBLIC_TOKEN: ${{ secrets.MAPBOX_PUBLIC_TOKEN }}
+      COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read the generation request from the commit message
+        id: request
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import os, re
+          m = re.search(r"\[generate([^\]]*)\]", os.environ["COMMIT_MESSAGE"])
+          words = (m.group(1) if m else "").split()
+          ids = [w for w in words if re.fullmatch(r"[a-z]+-g\d\d", w)]
+          attempt = next((w.split("=", 1)[1] for w in words if re.fullmatch(r"attempt=\d+", w)), "0")
+          print("only=" + " ".join(ids))
+          print("attempt=" + attempt)
+          PY
+      - name: Generate and validate Brentwood candidates with Mapbox
+        run: |
+          set -o pipefail
+          if [ -n "${{ steps.request.outputs.only }}" ]; then ONLY="--only ${{ steps.request.outputs.only }}"; fi
+          python3 -m routegen generate --centre brentwood --attempt "${{ steps.request.outputs.attempt }}" $ONLY | tee generation-summary.json
+      - name: Fetch OpenStreetMap roads for the review map
+        run: python3 -m routegen basemap --centre brentwood
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: route-library-output
+          path: |
+            route-library/
+            generation-summary.json
+          retention-days: 14

@@ -1,0 +1,99 @@
+"""OpenStreetMap road network for the review dashboard's own map (the page
+cannot load map tiles). Data © OpenStreetMap contributors, ODbL."""
+import json
+import math
+import time
+import urllib.parse
+import urllib.request
+
+from . import geo
+from .mapbox import now
+
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+CLASSES = ["motorway", "trunk", "primary", "secondary", "tertiary", "unclassified", "residential", "living_street", "rail"]
+LINKS = {"motorway_link": "motorway", "trunk_link": "trunk", "primary_link": "primary",
+         "secondary_link": "secondary", "tertiary_link": "tertiary"}
+
+
+def overpass(query, opener=urllib.request.urlopen):
+    data = urllib.parse.urlencode({"data": query}).encode()
+    last = None
+    for url in OVERPASS * 2:
+        try:
+            with opener(urllib.request.Request(url, data=data, headers={"User-Agent": "driving-practice-routes/1.0"}), timeout=120) as r:
+                return json.loads(r.read().decode())
+        except Exception as error:  # mirror busy or unreachable: try the next one
+            last = error
+            time.sleep(5)
+    raise RuntimeError(f"Overpass unavailable: {last}")
+
+
+def simplify(points, tolerance=3.0):
+    """Douglas-Peucker on a local metric projection."""
+    if len(points) < 3:
+        return points
+    lat0 = math.radians(points[0][0])
+    xy = [((p[1]) * 111_195 * math.cos(lat0), p[0] * 111_195) for p in points]
+
+    def rec(i, j, keep):
+        ax, ay = xy[i]
+        bx, by = xy[j]
+        dx, dy = bx - ax, by - ay
+        norm = math.hypot(dx, dy) or 1e-9
+        best, index = 0.0, None
+        for k in range(i + 1, j):
+            d = abs(dy * (xy[k][0] - ax) - dx * (xy[k][1] - ay)) / norm
+            if d > best:
+                best, index = d, k
+        if index is not None and best > tolerance:
+            rec(i, index, keep)
+            keep.append(index)
+            rec(index, j, keep)
+
+    keep = [0]
+    rec(0, len(points) - 1, keep)
+    keep.append(len(points) - 1)
+    return [points[k] for k in sorted(set(keep))]
+
+
+def basemap(bbox):
+    south, west, north, east = bbox
+    query = (f"[out:json][timeout:90];(way[highway~\"^({'|'.join(CLASSES[:-1] + list(LINKS))})$\"]({south},{west},{north},{east});"
+             f"way[railway=rail]({south},{west},{north},{east}););out geom;")
+    body = overpass(query)
+    roads = []
+    for way in body.get("elements", []):
+        tags = way.get("tags", {})
+        kind = "rail" if tags.get("railway") == "rail" else LINKS.get(tags.get("highway"), tags.get("highway"))
+        if kind not in CLASSES or "geometry" not in way:
+            continue
+        points = simplify([(g["lat"], g["lon"]) for g in way["geometry"]])
+        entry = {"k": CLASSES.index(kind), "g": geo.encode_polyline(points)}
+        if kind in ("trunk", "primary", "secondary", "tertiary") and tags.get("name"):
+            entry["n"] = tags["name"]
+        roads.append(entry)
+    return {"source": "© OpenStreetMap contributors (ODbL), via Overpass API", "retrievedAt": now(),
+            "bbox": [south, west, north, east], "classes": CLASSES, "roads": roads}
+
+
+def bbox_of(lines, margin=800.0):
+    pts = [p for line in lines for p in line]
+    south, north = min(p[0] for p in pts), max(p[0] for p in pts)
+    west, east = min(p[1] for p in pts), max(p[1] for p in pts)
+    dlat = margin / 111_195
+    dlon = margin / (111_195 * math.cos(math.radians((south + north) / 2)))
+    return [round(south - dlat, 5), round(west - dlon, 5), round(north + dlat, 5), round(east + dlon, 5)]
+
+
+def test_centre_candidates(point, radius=700):
+    lat, lon = point
+    query = (f"[out:json][timeout:30];nwr(around:{radius},{lat},{lon})"
+             f"[~\"^(name|amenity|office)$\"~\"(?i)(driving test|test centre|dvsa|driving_school)\"];out center tags;")
+    body = overpass(query)
+    found = []
+    for e in body.get("elements", []):
+        c = e.get("center", e)
+        found.append({"osm": f"{e['type']}/{e['id']}", "name": e.get("tags", {}).get("name"),
+                      "tags": {k: e["tags"][k] for k in ("amenity", "office", "addr:street", "addr:housenumber") if k in e.get("tags", {})},
+                      "lat": c.get("lat"), "lon": c.get("lon")})
+    return found

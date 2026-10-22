@@ -1,0 +1,67 @@
+"""python -m routegen <command> — see README in route-library/."""
+import argparse
+import json
+import os
+import pathlib
+import sys
+
+from . import generate as g, geo, library, osm, publish
+
+
+def main(argv=None):
+    p = argparse.ArgumentParser(prog="routegen")
+    sub = p.add_subparsers(dest="cmd", required=True)
+    gen = sub.add_parser("generate", help="generate and validate candidates with Mapbox")
+    gen.add_argument("--centre", default="brentwood")
+    gen.add_argument("--count", type=int, default=15)
+    gen.add_argument("--only", nargs="*", help="regenerate these route ids only")
+    gen.add_argument("--attempt", type=int, default=0, help="variation number for regeneration")
+    gen.add_argument("--library", default="route-library")
+    base = sub.add_parser("basemap", help="fetch OpenStreetMap roads covering the library")
+    base.add_argument("--centre", default="brentwood")
+    base.add_argument("--library", default="route-library")
+    pub = sub.add_parser("publish", help="apply review decisions through the publication gate")
+    pub.add_argument("--centre", default="brentwood")
+    pub.add_argument("--library", default="route-library")
+    pub.add_argument("--decisions", required=True)
+    pub.add_argument("--ios-resources", help="also export published routes to the iOS app bundle")
+    args = p.parse_args(argv)
+
+    if args.cmd == "generate":
+        from .mapbox import Mapbox
+        mapbox = Mapbox(os.environ.get("MAPBOX_PUBLIC_TOKEN", ""))
+        generated = g.generate(mapbox, args.centre, count=args.count, only=set(args.only or []), attempt=args.attempt)
+        existing = [r for r in library.load_routes(args.library, args.centre) if r["id"] not in {d["id"] for d in generated["drafts"]}]
+        routes = g.validate_all(mapbox, generated, existing=[r for r in existing if "geometry" in r])
+        index = library.write(args.library, generated, routes, mapbox.log)
+        summary = {k: sum(1 for r in index["routes"] if r["classification"] == k)
+                   for k in ("ready_for_review", "needs_investigation", "rejected")}
+        print(json.dumps({"centre": args.centre, "routes": len(index["routes"]), **summary, "mapboxRequests": len(mapbox.log)}))
+    elif args.cmd == "basemap":
+        routes = library.load_routes(args.library, args.centre)
+        lines = [geo.decode_polyline(r["geometry"]) for r in routes if "geometry" in r]
+        data = osm.basemap(osm.bbox_of(lines))
+        index = json.loads((pathlib.Path(args.library) / args.centre / "library.json").read_text())
+        try:
+            data["testCentreCandidates"] = osm.test_centre_candidates(tuple(index["centre"]["approximate"]))
+        except RuntimeError as error:
+            data["testCentreCandidates"] = {"error": str(error)}
+        (pathlib.Path(args.library) / args.centre / "basemap.json").write_text(json.dumps(data, separators=(",", ":")))
+        print(json.dumps({"roads": len(data["roads"]), "bbox": data["bbox"]}))
+    elif args.cmd == "publish":
+        routes = library.load_routes(args.library, args.centre)
+        decisions = json.loads(pathlib.Path(args.decisions).read_text())
+        published, refused = publish.gate(routes, decisions)
+        index = json.loads((pathlib.Path(args.library) / args.centre / "library.json").read_text())
+        out = {"centre": args.centre, "published": [{"id": i["route"]["id"], "version": i["route"]["version"],
+                                                      "contentHash": i["route"]["contentHash"], "approval": i["approval"]} for i in published],
+               "refused": refused}
+        (pathlib.Path(args.library) / args.centre / "published.json").write_text(json.dumps(out, indent=1))
+        if args.ios_resources:
+            publish.export_ios(published, index["centre"], args.ios_resources)
+        print(json.dumps({"published": len(published), "refused": refused}))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

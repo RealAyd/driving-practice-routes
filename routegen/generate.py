@@ -1,0 +1,228 @@
+"""Generate candidate practice routes around a driving test centre from real
+Mapbox driving directions. Routes start and finish at the centre's road."""
+import hashlib
+import json
+
+from . import geo, validate as v
+from .mapbox import MapboxError, now
+
+GENERATOR_VERSION = "1.0"
+CENTRES = {
+    "brentwood": {"id": "brentwood", "name": "Brentwood", "address": "89 Warley Hill, Brentwood, Essex",
+                  "postcode": "CM14 5JN", "approximate": [51.61054, 0.2969],
+                  "positionSource": "Postcode CM14 5JN centre (OpenStreetMap Nominatim), snapped to the nearest road by Mapbox"},
+}
+# Preferred road classes for loop via-points: through roads, not cul-de-sacs.
+VIA_CLASSES = ["secondary", "tertiary", "primary", "trunk", "street"]
+
+
+def snap(mapbox, point):
+    """Nearest drivable road position, with its name and snap distance."""
+    body = mapbox.directions([point, geo.destination(point, 90, 500)])
+    w = body["waypoints"][0]
+    return (w["location"][1], w["location"][0]), w.get("name", ""), round(w.get("distance", 0), 1)
+
+
+def via_point(mapbox, point):
+    """A point on a through road near `point`, via Mapbox Tilequery."""
+    try:
+        body = mapbox.tilequery(point, radius=600, limit=30)
+    except MapboxError:
+        return point
+    best = None
+    for feature in body.get("features", []):
+        cls = feature.get("properties", {}).get("class")
+        if cls not in VIA_CLASSES or feature.get("geometry", {}).get("type") != "Point":
+            continue
+        dist = feature["properties"].get("tilequery", {}).get("distance", 1e9)
+        rank = (VIA_CLASSES.index(cls) > 3, dist)  # through roads first, then plain streets
+        if best is None or rank < best[0]:
+            lon, lat = feature["geometry"]["coordinates"]
+            best = (rank, (lat, lon))
+    return best[1] if best else point
+
+
+def build_loop(mapbox, start, theta, radius, spread):
+    vias = [via_point(mapbox, geo.destination(start, theta - spread, radius)),
+            via_point(mapbox, geo.destination(start, theta + spread, radius))]
+    body = mapbox.directions([start, *vias, start], radiuses=[25, 60, 60, 25])
+    return body["routes"][0], vias
+
+
+def loop_near_target(mapbox, start, theta, spread, target=v.TARGET_SECONDS):
+    radius, best = 2600.0, None
+    for _ in range(4):
+        route, vias = build_loop(mapbox, start, theta, radius, spread)
+        fit = abs(route["duration"] - target) / target
+        if best is None or fit < best[0]:
+            best = (fit, route, vias, radius)
+        if fit <= 0.12:
+            break
+        radius = min(7000.0, max(900.0, radius * (target / route["duration"]) ** 0.9))
+    return best
+
+
+def place_checkpoints(route, spacing=1000.0, extra=()):
+    """Checkpoints along the route, kept clear of junctions and roundabouts so
+    each section boundary sits on a plain stretch of road."""
+    line = v.geometry_of(route)
+    total = geo.length(line)
+    blocked = []
+    for step in v.steps_of(route):
+        loc = step["maneuver"]["location"]
+        _, along, _ = geo.project((loc[1], loc[0]), line)
+        span = step.get("distance", 0) if step["maneuver"].get("type") in v.ROUNDABOUT_TYPES else 0
+        blocked.append((along - 45, along + span + 45))
+    count = min(22, max(2, round(total / spacing)))
+    targets = sorted([total * i / count for i in range(1, count)] + list(extra))
+    chosen = []
+    for target in targets:
+        for shift in [0] + [s for k in range(1, 25) for s in (10 * k, -10 * k)]:
+            along = target + shift
+            if 150 < along < total - 150 and not any(a <= along <= b for a, b in blocked) \
+                    and all(abs(along - c) > 250 for c in chosen):
+                chosen.append(along)
+                break
+    points = [line[0]]
+    headings = [geo.bearing(line[0], geo.point_at(line, 20)[0])]
+    for along in sorted(chosen):
+        p, b = geo.point_at(line, along)
+        points.append(p)
+        headings.append(b)
+    points.append(line[-1])
+    headings.append(geo.point_at(line, total - 1)[1])
+    return points, headings, sorted(chosen)
+
+
+def divergence(original, reproduced, radius=25.0):
+    """Along-distance on the original route where the reproduction first departs."""
+    rep = v.geometry_of(reproduced)
+    index = geo.GridIndex(geo.densify(rep, 10))
+    for p, along in geo.densify(v.geometry_of(original), 25):
+        if next(index.near(p, radius), None) is None:
+            return along
+    return None
+
+
+def reproduce(mapbox, route):
+    """Checkpoints that make the app's own route request return this route."""
+    extra = []
+    for _ in range(5):
+        points, headings, alongs = place_checkpoints(route, extra=extra)
+        body = mapbox.directions(points, bearings=headings, radiuses=[20] * len(points))
+        reproduced = body["routes"][0]
+        match, change = v.reproduction(route, reproduced)
+        if match >= 0.97 and change <= 0.03:
+            return points, headings, body
+        split = divergence(route, reproduced)
+        if split is None or len(points) >= 25:
+            return points, headings, body
+        extra.append(max(160.0, split - 120))
+    return points, headings, body
+
+
+def route_title(analysis, start_road):
+    roads = [r for r in analysis["mainRoads"] if r and r != start_road][:2]
+    return " and ".join(roads) if roads else "Local roads"
+
+
+def content_hash(checkpoints, headings):
+    data = json.dumps([[round(p[0], 6), round(p[1], 6), round(h)] for p, h in zip(checkpoints, headings)])
+    return hashlib.sha256(data.encode()).hexdigest()[:16]
+
+
+def generate(mapbox, centre_id, count=15, only=None, attempt=0):
+    centre = CENTRES[centre_id]
+    start, start_road, snapped = snap(mapbox, tuple(centre["approximate"]))
+    sectors = [round(360 * i / count) for i in range(count)]
+    drafts = []
+    for n, theta in enumerate(sectors, start=1):
+        route_id = f"{centre_id}-g{n:02d}"
+        if only and route_id not in only:
+            continue
+        # A regeneration rotates the loop so it explores a different variant.
+        theta = (theta + attempt * 11) % 360
+        options = []
+        for spread in (40, 28, 55):
+            try:
+                fit, route, vias, radius = loop_near_target(mapbox, start, theta, spread)
+            except MapboxError as error:
+                options.append((9.0, None, str(error)))
+                continue
+            repeat = geo.self_overlap(v.geometry_of(route))
+            options.append((fit + repeat * 2, (route, vias, radius, spread, repeat), None))
+            if repeat <= 0.08 and fit <= 0.15:
+                break
+        options.sort(key=lambda o: o[0])
+        _, picked, error = options[0]
+        if picked is None:
+            drafts.append({"id": route_id, "sector": theta, "error": error})
+            continue
+        route, vias, radius, spread, repeat = picked
+        checkpoints, headings, body = reproduce(mapbox, route)
+        drafts.append({"id": route_id, "sector": theta, "loop": route, "vias": vias, "radius": radius,
+                       "spread": spread, "checkpoints": checkpoints, "headings": headings, "app": body})
+    return {"centre": centre, "start": start, "startRoad": start_road, "startSnapMetres": snapped, "drafts": drafts}
+
+
+def validate_all(mapbox, generated, existing=None):
+    """Run every check and the cross-route comparison. `existing` routes from an
+    earlier batch take part in the similarity comparison."""
+    centre, routes = generated["centre"], []
+    for d in generated["drafts"]:
+        at = now()
+        if "error" in d:
+            routes.append({"id": d["id"], "sector": d["sector"], "classification": v.REJECTED,
+                           "reasons": ["Mapbox could not build a loop: " + d["error"]], "checks": [], "score": 0})
+            continue
+        app_route = d["app"]["routes"][0]
+        line = v.geometry_of(app_route)
+        analysis = v.analyse(app_route)
+        offsets, total = [], 0.0
+        for leg in app_route["legs"]:
+            offsets.append(total)
+            total += leg["distance"]
+        checks = [
+            v.check_geometry(app_route, d["app"]["waypoints"], at),
+            v.check_restrictions(analysis, at),
+            v.check_duration(app_route, at),
+            v.check_suitability(analysis, at),
+            v.check_closures(mapbox, d["checkpoints"], d["headings"], at),
+            v.check_app(d["loop"], app_route, d["app"]["waypoints"], d["checkpoints"], at),
+        ]
+        probes = v.probe_missed_turns(mapbox, app_route, d["checkpoints"], d["headings"], offsets, at)
+        checks.append(v.check_recovery(probes, offsets, total, at))
+        names = ["Test centre (start)"] + [f"Checkpoint {i}" for i in range(1, len(d["checkpoints"]) - 1)] + [f"{centre['name']} test centre"]
+        routes.append({
+            "id": d["id"], "centreId": centre["id"], "sector": d["sector"],
+            "title": route_title(analysis, generated["startRoad"]),
+            "distanceMetres": round(app_route["distance"]), "durationSeconds": round(app_route["duration"]),
+            "geometry": geo.encode_polyline(line), "selfOverlap": round(geo.self_overlap(line), 3),
+            "checkpoints": [{"name": n, "latitude": round(p[0], 6), "longitude": round(p[1], 6), "heading": round(h, 1)}
+                            for n, p, h in zip(names, d["checkpoints"], d["headings"])],
+            "contentHash": content_hash(d["checkpoints"], d["headings"]),
+            "situations": analysis, "steps": v.steps_for_display(app_route), "checks": checks, "recoveryProbes": probes,
+            "generation": {"generatorVersion": GENERATOR_VERSION, "sectorBearing": d["sector"], "loopRadiusMetres": round(d["radius"]),
+                           "viaSpreadDegrees": d["spread"], "vias": [[round(p[0], 6), round(p[1], 6)] for p in d["vias"]]},
+            "fieldVerified": False,
+        })
+    compare([r for r in routes if "geometry" in r], existing or [])
+    return routes
+
+
+def compare(routes, existing):
+    lines = {r["id"]: geo.decode_polyline(r["geometry"]) for r in routes + existing}
+    for r in routes:
+        r["overlaps"] = {o: round(geo.overlap(lines[r["id"]], lines[o]), 3) for o in lines if o != r["id"]}
+    at = now()
+    provisional = {}
+    for r in routes:
+        worst = max(r["overlaps"].values(), default=0.0)
+        provisional[r["id"]] = v.score({"duration": r["durationSeconds"]}, r["situations"], r["recoveryProbes"], worst, r["selfOverlap"])
+    for r in routes:
+        duplicate = next((o for o, share in r["overlaps"].items()
+                          if share > 0.85 and lines.get(o) and provisional.get(o, 101) > provisional[r["id"]]), None)
+        r["checks"] = [c for c in r["checks"] if c["id"] != "similarity"]
+        r["checks"].append(v.check_similarity(r["id"], r["overlaps"], r["selfOverlap"], at, duplicate_of=duplicate))
+        r["classification"], r["reasons"] = v.classify(r["checks"])
+        r["score"] = provisional[r["id"]]
