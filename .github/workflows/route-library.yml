@@ -43,7 +43,9 @@ jobs:
           PY
       - name: Revalidate the committed Brentwood library without changing routes
         if: contains(github.event.head_commit.message, '[revalidate]')
-        run: python3 -m routegen revalidate --centre brentwood | tee generation-summary.json
+        run: |
+          set -o pipefail
+          python3 -m routegen revalidate --centre brentwood | tee generation-summary.json
       - name: Generate and validate Brentwood candidates with Mapbox
         if: contains(github.event.head_commit.message, '[generate')
         run: |

@@ -70,7 +70,7 @@ canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: 
 .mapctl button { width: 38px; height: 38px; padding: 0; font-size: 1.1rem; box-shadow: 0 1px 3px rgb(0 0 0 / 0.15) }
 .legend { position: absolute; left: 10px; bottom: 8px; display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 0.72rem; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 5px 8px; max-width: calc(100% - 20px) }
 .legend i { display: inline-block; width: 16px; height: 4px; border-radius: 2px; vertical-align: middle; margin-right: 4px }
-.attrib { position: absolute; right: 8px; bottom: 6px; font-size: 0.66rem; color: var(--muted) }
+.attrib { position: absolute; left: 10px; top: 8px; font-size: 0.66rem; color: var(--muted); background: var(--panel); border-radius: 6px; padding: 2px 6px }
 .detail { padding: 14px; display: flex; flex-direction: column; gap: 14px; max-height: calc(100vh - 150px); overflow: auto }
 @media (max-width: 1100px) { .detail { max-height: none } }
 .kv { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 8px }
@@ -124,7 +124,7 @@ table.matrix td, table.matrix th { padding: 3px 4px; text-align: center; border:
     </div>
     <div class="panel" style="margin-top:12px;padding:12px" id="matrixPanel">
       <h3>Overlap between candidates</h3>
-      <p class="muted" style="margin:4px 0 8px;font-size:.8rem">Share of the row route's length that runs along the column route. Above 60% is flagged; above 85% the lower-scoring route is rejected as a duplicate.</p>
+      <p class="muted" style="margin:4px 0 8px;font-size:.8rem">Share of the row route's length that runs along the column route. Above 70% is flagged as advisory; above 85% the lower-scoring route is rejected as a duplicate. The 800 m around the test centre, which every route shares, is not counted.</p>
       <div class="scroll-x" id="matrix"></div>
     </div>
   </section>
@@ -339,7 +339,7 @@ function renderMatrix() {
   $("matrix").innerHTML = `<table class="matrix"><tr><th></th>${rs.map((r) => `<th>${short(r.id)}</th>`).join("")}</tr>${rs.map((r) => `<tr><th>${short(r.id)}</th>${rs.map((c) => {
     if (c.id === r.id) return "<td>—</td>";
     const x = r.overlaps[c.id] || 0;
-    const tone = x > 0.85 ? "var(--bad-bg)" : x > 0.6 ? "var(--warn-bg)" : x > 0.3 ? "var(--info-bg)" : "transparent";
+    const tone = x > 0.85 ? "var(--bad-bg)" : x > 0.7 ? "var(--warn-bg)" : x > 0.3 ? "var(--info-bg)" : "transparent";
     return `<td style="background:${tone}" title="${r.id} along ${c.id}">${Math.round(x * 100)}</td>`; }).join("")}</tr>`).join("")}</table>`;
 }
 
