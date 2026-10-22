@@ -1,9 +1,21 @@
 name: Native pilot checks (manual)
 
 # Manual only: verify available GitHub Actions allowance before running on this
-# private repository. No store deployment, signing keys or account mutations.
+# private repository. Default run performs no signing or account mutations.
+# TestFlight upload requires the explicit manual upload_testflight input.
 on:
   workflow_dispatch:
+    inputs:
+      upload_testflight:
+        description: After checks, sign and upload to the existing TestFlight app (not public release)
+        type: boolean
+        required: false
+        default: false
+      build_number:
+        description: Unused Apple build number (required only for TestFlight upload)
+        type: string
+        required: false
+        default: ''
 
 permissions:
   contents: read
@@ -18,6 +30,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: swift test --package-path Core -j 2
+      - name: Recovery evidence validator and signing safety tests
+        run: python3 -m unittest discover -s scripts/tests -v
   ios-simulator:
     runs-on: macos-15
     timeout-minutes: 30
@@ -28,10 +42,21 @@ jobs:
           xcodebuild -project ios/RoutesPilot.xcodeproj -scheme RoutesPilot
           -destination 'generic/platform=iOS Simulator'
           -derivedDataPath DerivedData CODE_SIGNING_ALLOWED=NO build
-      - name: Launch native setup screen in simulator
-        run: python3 scripts/simulator_smoke.py
+      - name: Prove mapped missed-turn recovery in native simulator
+        env:
+          MAPBOX_PUBLIC_TOKEN: ${{ secrets.MAPBOX_PUBLIC_TOKEN }}
+        run: python3 scripts/recovery_simulator.py
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: native-pilot-launch
+          name: native-recovery-evidence
           path: artifacts/
           retention-days: 3
+
+  testflight:
+    if: ${{ inputs.upload_testflight }}
+    needs: [recovery-core, ios-simulator]
+    uses: ./.github/workflows/testflight.yml
+    with:
+      build_number: ${{ inputs.build_number }}
+    secrets: inherit

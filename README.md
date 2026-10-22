@@ -24,10 +24,10 @@ The app is a native navigation implementation. A browser map or webview is not t
 
 - RevenueCat project **Driving Practice Routes** exists, with Native Apple, Native Android and Web selected. No store products or live billing connections are configured.
 - Mapbox account access is verified. Secret token **DP 1** was verified with only `Downloads:Read` among secret scopes. Do not commit any token. The app uses a separate public token. The pinned stable SDK supports public downloads; keep DP 1 available securely only if a build dependency needs authenticated downloads.
-- Apple App Store Connect and Google Play Console access are verified. The latest Apple Paid Applications agreement awaits Account Holder review. No Routes app records exist.
+- Apple App Store Connect and Google Play Console were inspected by the prior agent. The Apple agreement warning cleared, bundle ID com.drivingtestroutespractice.app was registered under team QSS3H4SFQS, and separate iOS app 6824964162 was created. This session has no shared Apple signing/API credentials; distribution remains pending.
 - Google Cloud Console, current website host, backend/auth provider and Stripe remain unaudited.
 
-Do not add final Apple bundle ID, Google package ID, SKU, live prices or billing credentials until their specific decisions and approvals are recorded.
+The approved iOS identity is recorded in ios/Config.xcconfig and docs/TESTFLIGHT_PREPARATION.md. Android identity, live prices and billing credentials remain separate owner decisions.
 
 ## Native pilot source
 
@@ -39,7 +39,7 @@ The `prototype/brentwood-ios` branch adds a native SwiftUI iPhone application us
 - The app asks for a **public `pk.` token** on the device and stores it in Keychain. Never put the DP 1 `sk.` token into the app.
 - Start in **Simulated drive** mode and inspect the draft route preview. Simulation follows the planned route; deviation logic is additionally exercised by the core test suite.
 
-The project uses the unregistered simulator placeholder `local.unregistered.routespilot`. It creates no App Store record or final identifier. Device signing and distribution still need an approved identifier and a suitable Mac/build environment.
+The project uses the owner-approved `com.drivingtestroutespractice.app` identifier and existing App Store Connect record `6824964162`. Distribution signing still needs authorized access to an existing distribution private key/API credential and an approved App Store icon. See [native signing and TestFlight workflow](docs/NATIVE_TESTFLIGHT_CI.md).
 
 See [pilot architecture and limitations](docs/PILOT.md), [device test checklist](docs/IPHONE_TEST.md), and [account/build status](docs/STATUS.md). Do not call this milestone complete until the full app compiles and the actual iPhone test passes.
 

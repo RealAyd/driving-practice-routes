@@ -21,3 +21,61 @@
 - Manual-only GitHub Actions workflow dispatched after verifying 0/2,000 included minutes used. The final run passed both jobs: https://github.com/RealAyd/driving-practice-routes/actions/runs/39422604989. No build signing or store upload occurred.
 - Draft Brentwood route uses nine OpenStreetMap seed nodes on Warley Hill/Eagle Way. Exact route geometry is requested and validated in the app; current road restrictions and start/finish safety remain to be reviewed.
 - Apple identifier `com.drivingtestroutespractice.app` registered and App Store Connect record `6824964162` created with the confirmed name, English (U.K.) and SKU `DTRP-IOS-001`. Source identifier and team updated; no signed archive, subscription or live payment connection created.
+
+## Native signing automation follow-up
+
+Prepared a manual-only TestFlight workflow for existing app 6824964162, team QSS3H4SFQS, bundle com.drivingtestroutespractice.app. It is opt-in after existing tests, uses a temporary keychain and existing certificate, and can create only this app's provisioning profile. The supplied Apple signing/API credentials and an approved App Store icon are still missing from this session; GitHub secret inventory was denied HTTP 403. No Apple signing credential, profile, certificate, public distribution or TestFlight upload was created here. Detailed handoff: [NATIVE_TESTFLIGHT_CI.md](NATIVE_TESTFLIGHT_CI.md).
+
+## Missed-turn recovery evidence — 21 October 2026
+
+Native simulator run https://github.com/RealAyd/driving-practice-routes/actions/runs/39641302205 (commit 5141598) passed a synthetic rehearsal on mapped Mapbox geometry. CI recomputed every step itself from the retained geometry and per-second samples, rather than trusting the app's own milestones:
+
+- Wrong turn: left Warley Hill at the mapped Woodman Road junction; stayed within the original 30 m corridor until then. Mapbox's own off-route state, now the same input live GPS uses, fired only at 40–42 s on Woodman Road.
+- Deviation confirmed at 42 s, 63 m past the junction and 55 m from the original route.
+- Connector to original checkpoint 3: Woodman Road → Queen Street → Albert Street → Warley Hill (674 m, no U-turn manoeuvre, sharpest bend 124°). The vehicle stayed on it throughout.
+- Rejoined original section 4 at 125 s, 10 m from checkpoint 3. Sections 4–8 were then driven in order to the finish (16 m from endpoint) at 329 s; one skipped range recorded.
+
+Still outstanding: physical iPhone GPS, spoken guidance, real-road missed-turn recovery and start-from-current-location validation. After rejoin, the banner shows a generic "Continue on the original practice route" until the next SDK instruction arrives; visual banner instructions are not yet wired.
+
+TestFlight build 6 (commit 54acb3f) was uploaded to existing app 6824964162 by https://github.com/RealAyd/driving-practice-routes/actions/runs/39642965557. The upload was gated on that run's own core tests and independently validated simulator recovery. Apple processing and tester availability still need checking in App Store Connect. Nothing was submitted for review or public release.
+
+That gating run received a different legal connector from Mapbox: Woodman Road → round Hampden Crescent → back along Woodman Road → Warley Hill (1,103 m, no U-turn manoeuvre). It then rejoined 7 m from checkpoint 3 and completed. Connector choice varies between requests; whether a residential loop back along the wrong road is acceptable for learners is an open product decision.
+
+Physical iPhone, 21 October 2026 (build 6, reported by the owner): the synthetic missed-turn rehearsal completed on the device with all four milestones (18:50 approaching the rejoin, 18:54 "Practice route complete · 7 sections driven · 1 skipped ranges"). Positions were synthetic, not the phone's GPS. Separately, live GPS mode obtained a fix and correctly refused to start away from the Warley Hill start. The connector's arrival instruction reads "You have arrived at Rejoin practice route." about 70 yards before rejoining; that wording should be revised.
+
+## Build 7 — guidance to the start (21 October 2026)
+
+Uploaded to existing app 6824964162 from commit 9d7f18b by https://github.com/RealAyd/driving-practice-routes/actions/runs/39651518797. The upload was gated on that run's own validation. Nothing was submitted for review or public release.
+
+- Live GPS practice no longer refuses to start away from Warley Hill. Beyond 50 m (up to 25 km) the app guides the car to the start, labelled "Driving to the start · not part of practice". Practice begins automatically on reaching the start heading south.
+- Simulator, independently validated: the rehearsal started on Brook Street (A1023), 1.9 km away. It followed a 2.4 km Mapbox approach (A1023 → Kavanaghs Road → Warley Hill, no U-turn, no reroutes) and practice began 6 m from the start at 176 s. The existing Woodman Road missed-turn recovery then passed again, finishing at 506 s.
+- The rejoin destination now reads "You have arrived at your practice route."
+
+Outstanding: the approach, spoken guidance and missed-turn recovery on a physical iPhone with real GPS. After arrival and after rejoin, the banner shows a generic line until the next SDK instruction arrives.
+
+## App structure (21 October 2026, not yet uploaded)
+
+Modelled on the tab structure the owner supplied as a reference; no routes, names, artwork or branding were copied.
+
+- Tabs: Test Centres (search, nearest first), My Routes (saved centre and on-device practice history), Menu (navigation settings, missed-turn explainer, data summary, history reset, Pilot testing).
+- Centre page with route filters (all, to practise, completed) and completion badges. Route page with Mapbox map, distance, time, history, Navigate after a parked-safely confirmation, previous/next arrows and a settings sheet.
+- Settings: Standard 2D or 3D, satellite, dark map, spoken directions, speed-limit reminder, miles or kilometres. The drive screen adds a speed-limit sign with a tolerant spoken reminder, and shows the SDK's banner instruction.
+- TestFlight archives embed the existing public Mapbox token from CI.
+
+Validation: commit aa59804 compiled and passed run https://github.com/RealAyd/driving-practice-routes/actions/runs/39658494564. That run screenshotted each new screen and independently verified the approach and missed-turn recovery again.
+
+Commit 2e573dc then silenced "You will arrive at Warley Hill checkpoint N" in banners and speech, since internal checkpoints are not destinations, and made the app speak the filtered instructions itself. It has 41 passing core tests but has NOT been compiled or validated on Xcode. Run https://github.com/RealAyd/driving-practice-routes/actions/runs/39661141870 was refused by GitHub before starting: "recent account payments have failed or your spending limit needs to be increased". Build 8 cannot be produced until GitHub Actions billing is resolved.
+
+## Build 8 — new app structure (21 October 2026)
+
+Actions billing was resolved by the owner. Validation run https://github.com/RealAyd/driving-practice-routes/actions/runs/39675747472 compiled commit 2e573dc's guidance fix (as part of 50d4994) and screenshotted the new screens. It then independently verified the approach and the missed-turn recovery, with no checkpoint-arrival banner. Build 8 was uploaded from commit 50d4994 by https://github.com/RealAyd/driving-practice-routes/actions/runs/39677754657, gated on that run's own validation. It is the first TestFlight build with the embedded public Mapbox token. Nothing was submitted for review or public release.
+
+## Build 9 — missed-turn announcements (22 October 2026)
+
+Owner's device rehearsal on build 8: after the wrong turn only "Drive east on Woodman Road…" was heard. Cause: the deviation message was stopped when the connector was accepted within the same second, and each direction also interrupted speech. There was no rejoin message.
+
+Fixed in 9099269. "You've missed a turn. Finding a way back to your practice route.", "You're back on your practice route.", the start-reached message and route completion are priority messages; directions queue behind them. The drive screen shows an orange "Missed turn" label during recovery. Rehearsal reports now log each spoken message and whether it finished or was cancelled. CI fails if the missed-turn or back-on-route message is missing or cut off.
+
+Validated by https://github.com/RealAyd/driving-practice-routes/actions/runs/39689486154: missed-turn message at 216 s and back-on-route at 299 s, both spoken in full. Uploaded as build 9 by https://github.com/RealAyd/driving-practice-routes/actions/runs/39691107093. Simulator speech completion is evidence of the app's speech logic, not of audibility on a phone; that still needs the owner's listening test.
+
+Owner device check, build 9 (22 October 2026): during the synthetic missed-turn rehearsal the phone said "You've missed a turn" followed by "Finding a way back to your practice route", then the connector directions. The back-on-route message on the device is not yet confirmed. Positions were synthetic; real-road GPS recovery is still outstanding.

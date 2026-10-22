@@ -24,7 +24,7 @@ The owner confirmed **Driving Test Routes Practice** as the app name for Apple, 
 
 ## Build and device acceptance
 
-1. Resolve Apple authentication and signing gates; create the separate app record using the confirmed name.
+1. Establish distribution signing access for the already-created app record and supply the approved App Store icon. Do not create another app record.
 2. Validate live Mapbox route preparation and simulator navigation with a public token.
 3. Build and sign an iPhone archive, upload it to the separate TestFlight app and verify Apple's processing result.
 4. Install on the owner's iPhone and execute `IPHONE_TEST.md`, including GPS, spoken instructions, missed turns, a second connector deviation, weak GPS, screen locking and audio interruptions.
@@ -34,3 +34,7 @@ Until these gates pass, describe the build as prepared source and a verified sim
 ## GitHub and hosting
 
 GitHub stores the private source repository, version history and build workflows. The native iPhone/Android application runs on the installed device and uses Mapbox services. TestFlight distributes iPhone beta builds. Website hosting and backend/authentication hosting are separate infrastructure decisions and remain unaudited; no public Routes website has been deployed.
+
+## Native distribution workflow prepared
+
+The existing manual native checks can now optionally call a macOS signing/upload workflow. It reuses a supplied existing distribution identity, verifies Apple app/bundle/team/certificate records, and creates only an app-specific profile if no suitable active one exists. It does not replace/revoke shared certificates or create another app listing. See [NATIVE_TESTFLIGHT_CI.md](NATIVE_TESTFLIGHT_CI.md) for the exact secure credential handoff, missing approved icon, validation results and dispatch instructions. No signed archive or TestFlight upload has been performed by this session.

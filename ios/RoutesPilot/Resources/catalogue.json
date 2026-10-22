@@ -1,0 +1,24 @@
+{
+  "centres": [
+    {
+      "id": "brentwood",
+      "name": "Brentwood",
+      "address": "89 Warley Hill, Brentwood, Essex",
+      "postcode": "CM14 5JN",
+      "latitude": 51.61054,
+      "longitude": 0.2969,
+      "locationNote": "Position approximate (postcode centre); not yet field verified."
+    }
+  ],
+  "routes": [
+    {
+      "id": "brentwood-warley-eagle-v1",
+      "centreId": "brentwood",
+      "name": "Warley Hill to Eagle Way",
+      "summary": "South along Warley Hill, then east along Eagle Way. 8 sections.",
+      "resource": "brentwood-pilot",
+      "status": "draft_not_field_verified",
+      "rehearsal": true
+    }
+  ]
+}

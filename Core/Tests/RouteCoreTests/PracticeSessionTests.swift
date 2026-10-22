@@ -109,12 +109,84 @@ final class PracticeSessionTests: XCTestCase {
         _ = s.update(fix(50, 100, t: 16), now: 16)
         XCTAssertEqual(s.phase, .following)
     }
+    // Being on some part of the original route is not sufficient: the active
+    // leg and its heading/progress window determine whether this is on-route.
+    func testWrongDirectionAtSameRoadCanCountAsDeviation() throws {
+        var s = try session()
+        _ = s.update(fix(30, t: 1), now: 1)
+        _ = s.update(fix(60, t: 4), now: 4)
+        _ = s.update(fix(90, t: 7), now: 7)
+        // 180-degree opposite heading is not a valid traversal even at zero
+        // metres of global separation from the road centreline.
+        XCTAssertEqual(s.update(fix(90, t: 10, course: 270), now: 10), .none)
+        XCTAssertEqual(s.update(fix(90, t: 13, course: 270), now: 13), .none)
+        XCTAssertEqual(s.update(fix(90, t: 16, course: 270), now: 16), .needsRecovery)
+        XCTAssertEqual(s.phase, .planning)
+    }
     func testSDKDetectsParallelRoadWithinGeometryTolerance() throws {
         var s = try session()
         _ = s.update(fix(10, 12, t: 10), now: 10, offRoute: true)
         _ = s.update(fix(20, 12, t: 13), now: 13, offRoute: true)
         XCTAssertEqual(s.update(fix(30, 12, t: 16), now: 16, offRoute: true), .needsRecovery)
         XCTAssertEqual(s.progress, 0)
+    }
+    func acceptStandardConnector(_ s: inout PracticeSession) -> RecoveryTarget {
+        let target = s.recoveryTargets()[0]
+        XCTAssertTrue(s.acceptConnector(Path([p(70, 120), p(200, 120), p(260), p(300)]), target: target,
+                                       from: fix(70, 120, t: 16), now: 16, duration: 90, containsUTurn: false))
+        return target
+    }
+    // Regression: a quicker car with ordinary GPS scatter may produce only one
+    // fix inside the 22 m rejoin circle. Once it is driving the original leg it
+    // must rejoin, not be treated as a fresh deviation and re-routed further on.
+    func testFastDriverPastRejoinPointResumesOriginalLeg() throws {
+        var s = try session(); deviate(&s)
+        _ = acceptStandardConnector(&s)
+        var events: [SessionEvent] = []
+        let trace: [(Double, Double, Double, Double)] = [
+            (140, 120, 19, 90), (210, 100, 22, 153), (255, 10, 25, 153), (276, 0, 26, 90),
+            (296, 14, 27, 90), (324, 10, 28, 90), (344, 4, 29, 90), (364, 0, 30, 90), (384, 0, 31, 90)]
+        for (x, y, t, course) in trace {
+            events.append(s.update(fix(x, y, t: t, course: course, speed: 20), now: t))
+        }
+        XCTAssertTrue(events.contains(.rejoined(1)), "\(events)")
+        XCTAssertFalse(events.contains(.needsRecovery))
+        XCTAssertEqual(s.leg, 1); XCTAssertEqual(s.phase, .following)
+        XCTAssertGreaterThan(s.along, 50, "progress continues from the matched position on the original leg")
+        XCTAssertEqual(s.skipped.count, 1)
+    }
+    // Regression: the SDK reports off-route against the connector once the car
+    // drives beyond the connector's destination. That must not erase rejoin evidence.
+    func testSDKOffRouteAtConnectorEndDoesNotBlockRejoin() throws {
+        var s = try session(); deviate(&s)
+        _ = acceptStandardConnector(&s)
+        _ = s.update(fix(140, 120, t: 19), now: 19)
+        _ = s.update(fix(210, 100, t: 22), now: 22)
+        _ = s.update(fix(260, t: 25), now: 25)
+        XCTAssertEqual(s.update(fix(290, t: 28), now: 28, offRoute: true), .none)
+        XCTAssertEqual(s.update(fix(310, t: 30), now: 30, offRoute: true), .rejoined(1))
+        XCTAssertEqual(s.leg, 1)
+    }
+    // Regression: a driver who ignores the connector but legally reaches the
+    // original route ahead resumes it there instead of being sent elsewhere.
+    func testDriverReachingTargetLegByOwnRouteRejoins() throws {
+        var s = try session(); deviate(&s)
+        _ = acceptStandardConnector(&s)
+        XCTAssertEqual(s.update(fix(150, 60, t: 19, course: 120), now: 19), .none)
+        XCTAssertEqual(s.update(fix(310, t: 22), now: 22), .none)
+        XCTAssertEqual(s.update(fix(340, t: 25), now: 25), .rejoined(1))
+        XCTAssertEqual(s.along, 40, accuracy: 2)
+    }
+    // Rejoining by original-leg match still requires the leg's driving direction
+    // and a moving vehicle with a valid course.
+    func testTargetLegMatchRequiresDirectionAndCourse() throws {
+        var s = try session(); deviate(&s)
+        _ = acceptStandardConnector(&s)
+        _ = s.update(fix(150, 60, t: 19, course: 120), now: 19)
+        XCTAssertEqual(s.update(fix(340, t: 20, course: 270), now: 20), .none)
+        XCTAssertEqual(s.update(fix(320, t: 21, course: nil), now: 21), .none)
+        XCTAssertEqual(s.update(fix(330, t: 25, course: 90, speed: 0.5), now: 25), .needsRecovery)
+        XCTAssertEqual(s.leg, 0); XCTAssertTrue(s.skipped.isEmpty)
     }
     func testSecondDeviationDuringConnectorPreservesOriginalHistory() throws {
         var s = try session(); deviate(&s)
