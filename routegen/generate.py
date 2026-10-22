@@ -6,7 +6,7 @@ import json
 from . import geo, validate as v
 from .mapbox import MapboxError, now
 
-GENERATOR_VERSION = "1.1"
+GENERATOR_VERSION = "1.2"
 # Every loop leaves and returns past the centre; that shared stretch does not
 # count as repetition or as similarity between routes.
 CENTRE_ZONE = 800.0
@@ -58,9 +58,14 @@ def via_point(mapbox, point):
 
 
 def build_loop(mapbox, start, theta, radius, spread):
-    vias = [via_point(mapbox, geo.destination(start, theta - spread, radius)),
-            via_point(mapbox, geo.destination(start, theta + spread, radius))]
-    body = mapbox.directions([start, *vias, start], radiuses=[25, 60, 60, 25])
+    """spread > 0: two via points either side of the bearing; spread < 0: three
+    via points (a rounder loop that tends to repeat less)."""
+    if spread > 0:
+        bearings = [theta - spread, theta + spread]
+    else:
+        bearings = [theta + spread, theta, theta - spread]
+    vias = [via_point(mapbox, geo.destination(start, b, radius)) for b in bearings]
+    body = mapbox.directions([start, *vias, start], radiuses=[25] + [60] * len(vias) + [25])
     return body["routes"][0], vias
 
 
@@ -90,14 +95,15 @@ def place_checkpoints(route, spacing=1000.0, extra=()):
         # away; block only the roundabout itself.
         span = min(200, step.get("distance", 0)) if step["maneuver"].get("type") in v.ROUNDABOUT_TYPES else 0
         blocked.append((along - 45, along + span + 45))
-    count = min(22, max(2, round(total / spacing)))
-    targets = sorted([total * i / count for i in range(1, count)] + list(extra))
+    count = min(22 - len(extra), max(2, round(total / spacing)))
     chosen = []
-    for target in targets:
+    # Extra checkpoints pin the route where the app's request would otherwise
+    # diverge; they take priority over the regular spacing.
+    for target, gap in [(e, 120) for e in extra] + [(total * i / count, 250) for i in range(1, count)]:
         for shift in [0] + [s for k in range(1, 25) for s in (10 * k, -10 * k)]:
             along = target + shift
             if 150 < along < total - 150 and not any(a <= along <= b for a, b in blocked) \
-                    and all(abs(along - c) > 250 for c in chosen):
+                    and all(abs(along - c) > gap for c in chosen):
                 chosen.append(along)
                 break
     points = [line[0]]
@@ -165,7 +171,7 @@ def generate(mapbox, centre_id, count=15, only=None, attempt=0):
         # A regeneration rotates the loop so it explores a different variant.
         theta = (theta + attempt * 11) % 360
         options = []
-        for spread in (40, 28, 55):
+        for spread in (40, -50, 28, 55):
             try:
                 fit, route, vias, radius = loop_near_target(mapbox, start, theta, spread)
             except MapboxError as error:
@@ -187,6 +193,32 @@ def generate(mapbox, centre_id, count=15, only=None, attempt=0):
         drafts.append({"id": route_id, "sector": theta, "loop": route, "vias": vias, "radius": radius,
                        "spread": spread, "checkpoints": checkpoints, "headings": headings, "app": body})
     return {"centre": centre, "start": start, "startRoad": start_road, "startSnapMetres": snapped, "drafts": drafts}
+
+
+def revalidation(mapbox, index, stored):
+    """Re-run every check on existing routes without changing them. The app's
+    request is replayed and compared with the stored, reviewed geometry."""
+    centre = index["centre"]
+    drafts = []
+    for r in stored:
+        if "geometry" not in r:
+            continue
+        cps = [(c["latitude"], c["longitude"]) for c in r["checkpoints"]]
+        hs = [c["heading"] for c in r["checkpoints"]]
+        try:
+            body = mapbox.directions(cps, bearings=hs, radiuses=[20] * len(cps))
+        except MapboxError as error:
+            drafts.append({"id": r["id"], "sector": r.get("sector"), "error": str(error)})
+            continue
+        reviewed = {"geometry": {"coordinates": [[lon, lat] for lat, lon in geo.decode_polyline(r["geometry"])]},
+                    "distance": r["distanceMetres"]}
+        gen = r.get("generation", {})
+        drafts.append({"id": r["id"], "sector": r.get("sector"), "loop": reviewed, "vias": [tuple(p) for p in gen.get("vias", [])],
+                       "radius": gen.get("loopRadiusMetres", 0), "spread": gen.get("viaSpreadDegrees", 0),
+                       "checkpoints": cps, "headings": hs, "app": body})
+    return {"centre": {k: centre[k] for k in ("id", "name", "address", "postcode", "approximate", "positionSource") if k in centre} | ({"road": centre["road"]} if "road" in centre else {}),
+            "start": tuple(centre["start"]), "startRoad": centre.get("startRoad", ""),
+            "startSnapMetres": centre.get("startSnapMetres", 0), "drafts": drafts}
 
 
 def validate_all(mapbox, generated, existing=None):
@@ -227,6 +259,7 @@ def validate_all(mapbox, generated, existing=None):
             "contentHash": content_hash(d["checkpoints"], d["headings"]),
             "situations": analysis, "steps": v.steps_for_display(app_route), "checks": checks, "recoveryProbes": probes,
             "generation": {"generatorVersion": GENERATOR_VERSION, "sectorBearing": d["sector"], "loopRadiusMetres": round(d["radius"]),
+                           "viaCount": len(d["vias"]),
                            "viaSpreadDegrees": d["spread"], "vias": [[round(p[0], 6), round(p[1], 6)] for p in d["vias"]]},
             "fieldVerified": False,
         })

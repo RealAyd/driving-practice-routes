@@ -17,6 +17,9 @@ def main(argv=None):
     gen.add_argument("--only", nargs="*", help="regenerate these route ids only")
     gen.add_argument("--attempt", type=int, default=0, help="variation number for regeneration")
     gen.add_argument("--library", default="route-library")
+    rev = sub.add_parser("revalidate", help="re-run every check on existing routes without changing them")
+    rev.add_argument("--centre", default="brentwood")
+    rev.add_argument("--library", default="route-library")
     base = sub.add_parser("basemap", help="fetch OpenStreetMap roads covering the library")
     base.add_argument("--centre", default="brentwood")
     base.add_argument("--library", default="route-library")
@@ -41,6 +44,16 @@ def main(argv=None):
         summary = {k: sum(1 for r in index["routes"] if r["classification"] == k)
                    for k in ("ready_for_review", "needs_investigation", "rejected")}
         print(json.dumps({"centre": args.centre, "routes": len(index["routes"]), **summary, "mapboxRequests": len(mapbox.log)}))
+    elif args.cmd == "revalidate":
+        from .mapbox import Mapbox
+        mapbox = Mapbox(os.environ.get("MAPBOX_PUBLIC_TOKEN", ""))
+        index = json.loads((pathlib.Path(args.library) / args.centre / "library.json").read_text())
+        generated = g.revalidation(mapbox, index, library.load_routes(args.library, args.centre))
+        routes = g.validate_all(mapbox, generated)
+        index = library.write(args.library, generated, routes, mapbox.log)
+        summary = {k: sum(1 for r in index["routes"] if r["classification"] == k)
+                   for k in ("ready_for_review", "needs_investigation", "rejected")}
+        print(json.dumps({"centre": args.centre, "revalidated": len(routes), **summary, "mapboxRequests": len(mapbox.log)}))
     elif args.cmd == "basemap":
         routes = library.load_routes(args.library, args.centre)
         lines = [geo.decode_polyline(r["geometry"]) for r in routes if "geometry" in r]

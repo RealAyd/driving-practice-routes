@@ -29,6 +29,12 @@ for image in large:
     # An opaque RGB PNG avoids App Store alpha-channel rejection.
     if data[25] != 2:
         raise SystemExit('Use an opaque RGB PNG for the App Store icon')
+catalogue = json.loads((ROOT / 'ios/RoutesPilot/Resources/catalogue.json').read_text())
+if any(r.get('status') == 'candidate_test_only' for r in catalogue['routes']) or list((ROOT / 'ios/RoutesPilot/Resources').glob('gen-test-*')):
+    raise SystemExit('A simulator test-only route is in the app bundle; only published routes may ship')
+unapproved = [r['id'] for r in catalogue['routes'] if r['id'].split('-')[-1].startswith('g') and not r.get('status', '').startswith('approved')]
+if unapproved:
+    raise SystemExit('Generated routes without approval in the catalogue: ' + ', '.join(unapproved))
 project = (ROOT / 'ios/RoutesPilot.xcodeproj/project.pbxproj').read_text()
 if 'Assets.xcassets' not in project or 'ASSETCATALOG_COMPILER_APPICON_NAME' not in project:
     raise SystemExit('Register Assets.xcassets and ASSETCATALOG_COMPILER_APPICON_NAME=AppIcon in the Xcode project/generator')

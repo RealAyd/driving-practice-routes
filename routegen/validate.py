@@ -91,9 +91,15 @@ def steps_for_display(route):
     return out
 
 
+# Warnings a reviewer may accept with the evidence in view. Any other warning
+# is unresolved uncertainty (live roadworks, weak recovery, access doubts) and
+# blocks approval, as does every failure.
+ADVISORY = {"similarity", "suitability", "duration"}
+
+
 def check(check_id, name, outcome, detail, source, at=None):
     return {"id": check_id, "name": name, "outcome": outcome, "detail": detail, "source": source,
-            "checkedAt": at or now()}
+            "checkedAt": at or now(), "blocking": outcome == FAIL or (outcome == WARN and check_id not in ADVISORY)}
 
 
 DIRECTIONS_SOURCE = "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)"
@@ -278,11 +284,15 @@ def probe_missed_turns(mapbox, route, checkpoints, headings, leg_offsets, at, li
             probes.append({"at": [round(loc[0], 6), round(loc[1], 6)], "missedInstruction": instruction, "ok": False,
                            "reason": "no forward checkpoint left"})
             continue
-        target = targets[0]
         result = {"at": [round(loc[0], 6), round(loc[1], 6)], "missedInstruction": instruction,
-                  "wrongExitBearing": round(exit_bearing), "targetCheckpoint": target}
-        try:
-            body = mapbox.directions([origin, checkpoints[target]], bearings=[exit_bearing, headings[target]], radiuses=[30, 20])
+                  "wrongExitBearing": round(exit_bearing), "ok": False, "attempts": []}
+        # Like the app: try up to three forward checkpoints, keep the first acceptable connector.
+        for target in targets[:3]:
+            try:
+                body = mapbox.directions([origin, checkpoints[target]], bearings=[exit_bearing, headings[target]], radiuses=[30, 20])
+            except MapboxError as error:
+                result["attempts"].append({"targetCheckpoint": target, "reason": str(error)[:120]})
+                continue
             connector = body["routes"][0]
             cline = geometry_of(connector)
             uturn = any(s["maneuver"].get("type") == "uturn" or s["maneuver"].get("modifier") == "uturn" for s in steps_of(connector))
@@ -290,15 +300,17 @@ def probe_missed_turns(mapbox, route, checkpoints, headings, leg_offsets, at, li
             approach = next((p for p in reversed(cline) if geo.distance(p, cline[-1]) >= 15), cline[0])
             heading_error = geo.angle_difference(geo.bearing(approach, cline[-1]), headings[target])
             start_gap = geo.distance(cline[0], origin)
-            ok = not uturn and end_gap <= 15 and heading_error <= 50 and connector["duration"] <= 1200 and start_gap <= 40
             reasons = [r for r, bad in [("U-turn", uturn), (f"ends {end_gap:.0f} m from checkpoint", end_gap > 15),
                                         (f"approach {heading_error:.0f}° off", heading_error > 50),
                                         ("over 20 min", connector["duration"] > 1200), (f"starts {start_gap:.0f} m away", start_gap > 40)] if bad]
-            result.update(ok=ok, reason="; ".join(reasons) or "legal forward connector found",
-                          connectorSeconds=round(connector["duration"]), connectorMetres=round(connector["distance"]),
-                          connector=geo.encode_polyline(cline))
-        except MapboxError as error:
-            result.update(ok=False, reason=str(error)[:160])
+            result["attempts"].append({"targetCheckpoint": target, "reason": "; ".join(reasons) or "accepted"})
+            if not reasons:
+                result.update(ok=True, targetCheckpoint=target, reason=f"legal forward connector to checkpoint {target}",
+                              connectorSeconds=round(connector["duration"]), connectorMetres=round(connector["distance"]),
+                              connector=geo.encode_polyline(cline))
+                break
+        if not result["ok"]:
+            result["reason"] = "no acceptable connector: " + " | ".join(a["reason"] for a in result["attempts"])
         probes.append(result)
     return probes
 
@@ -331,7 +343,7 @@ def check_similarity(route_id, overlaps, self_share, at, duplicate_of=None):
         notes.append(f"near-duplicate of higher-scoring {duplicate_of}")
     elif self_share > 0.25:
         outcome = FAIL
-    elif worst > 0.6 or self_share > 0.10:
+    elif worst > 0.7 or self_share > 0.10:
         outcome = WARN
     else:
         outcome = PASS
@@ -340,12 +352,15 @@ def check_similarity(route_id, overlaps, self_share, at, duplicate_of=None):
 
 
 def classify(checks):
+    """Rejected on any failure; Needs Investigation on a blocking warning;
+    otherwise Ready for Review, listing any advisory warnings for the reviewer."""
     outcomes = [c["outcome"] for c in checks]
     if FAIL in outcomes:
         return REJECTED, [f"{c['name']}: {c['detail']}" for c in checks if c["outcome"] == FAIL]
-    if WARN in outcomes:
-        return INVESTIGATE, [f"{c['name']}: {c['detail']}" for c in checks if c["outcome"] == WARN]
-    return READY, []
+    blocking = [c for c in checks if c["outcome"] == WARN and c.get("blocking", True)]
+    if blocking:
+        return INVESTIGATE, [f"{c['name']}: {c['detail']}" for c in blocking]
+    return READY, [f"Advisory · {c['name']}: {c['detail']}" for c in checks if c["outcome"] == WARN]
 
 
 def score(route, analysis, probes, max_overlap, self_share):

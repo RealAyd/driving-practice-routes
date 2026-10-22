@@ -23,7 +23,14 @@ final class CatalogueTests: XCTestCase {
             let seed = url.deletingLastPathComponent().appendingPathComponent(route.resource + ".json")
             XCTAssertTrue(FileManager.default.fileExists(atPath: seed.path), route.resource)
             XCTAssertFalse(route.fieldVerified, "no route has been field verified yet")
+            XCTAssertFalse(route.testOnly, "test-only candidates must never be committed to the app catalogue")
         }
+    }
+    func testStatusLabels() {
+        let approved = CatalogueRoute(id: "g", centreId: "c", name: "g", summary: "", resource: "g", status: "approved_not_field_verified", rehearsal: false)
+        XCTAssertTrue(approved.approved); XCTAssertFalse(approved.fieldVerified); XCTAssertFalse(approved.testOnly)
+        let test = CatalogueRoute(id: "t", centreId: "c", name: "t", summary: "", resource: "t", status: "candidate_test_only", rehearsal: false)
+        XCTAssertTrue(test.testOnly); XCTAssertFalse(test.approved)
     }
     func testInvalidCatalogueIsRejected() {
         XCTAssertThrowsError(try Catalogue(centres: [centre("x", "X", 51, 0)], routes: [route("r", "missing")]))

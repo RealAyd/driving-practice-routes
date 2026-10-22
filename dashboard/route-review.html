@@ -167,7 +167,8 @@ function reviewOf(route) {
 function published(route) { return (S.data.published.published || []).some((p) => p.id === route.id && p.contentHash === route.contentHash); }
 function approvable(route) {
   const r = reviewOf(route);
-  return route.classification === "ready_for_review" && route.checks.every((c) => c.outcome === "pass") && !(r.current && r.latest.decision === "approve");
+  const blocking = route.checks.some((c) => c.outcome === "fail" || (c.outcome !== "pass" && c.blocking !== false));
+  return route.classification === "ready_for_review" && !blocking && !(r.current && r.latest.decision === "approve");
 }
 
 async function load() {
@@ -285,10 +286,10 @@ function renderDetail() {
   const overlaps = Object.entries(r.overlaps || {}).sort((a, b) => b[1] - a[1]).slice(0, 5);
   const canApprove = approvable(r) && S.isOwner;
   const checksHtml = (r.checks || []).map((c) => `
-    <div class="check ${c.outcome}"><div class="head"><span>${esc(c.name)}</span><span class="pill ${c.outcome === "pass" ? "ready" : c.outcome === "warn" ? "needs_investigation" : "rejected"}">${c.outcome}</span></div>
+    <div class="check ${c.outcome}"><div class="head"><span>${esc(c.name)}</span><span class="pill ${c.outcome === "pass" ? "ready" : c.outcome === "warn" ? "needs_investigation" : "rejected"}">${c.outcome === "warn" ? (c.blocking === false ? "advisory" : "blocking warning") : c.outcome}</span></div>
       <div>${esc(c.detail)}</div>${(c.incidents || []).map((i) => `<div class="muted">• ${esc(i.type)}: ${esc(i.description)}</div>`).join("")}
       <div class="src">${esc(c.source)} · <span class="mono">${esc(c.checkedAt)}</span></div></div>`).join("");
-  const probes = (r.recoveryProbes || []).map((p, i) => `<li data-probe="${i}"><span>${p.ok ? "✓" : "✗"} Missed: ${esc(p.missedInstruction)}<br><span class="muted">${esc(p.reason)}${p.connectorSeconds ? ` · back on route in ${Math.round(p.connectorSeconds / 60)} min` : ""}</span></span><span class="num muted">→ cp ${p.targetCheckpoint ?? "–"}</span></li>`).join("");
+  const probes = (r.recoveryProbes || []).map((p, i) => `<li data-probe="${i}"><span>${p.ok ? "✓" : "✗"} Missed: ${esc(p.missedInstruction)}<br><span class="muted">${esc(p.reason)}${p.connectorSeconds ? ` · back on route in ${Math.round(p.connectorSeconds / 60)} min` : ""}</span></span><span class="num muted">${p.ok ? "→ cp " + p.targetCheckpoint : ""}</span></li>`).join("");
   const steps = (r.steps || []).map((s, i) => `<li data-step="${i}" aria-current="${S.step === i}"><span>${esc(s.instruction)}</span><span class="num muted">${s.distance >= 1000 ? (s.distance / 1609.344).toFixed(1) + " mi" : Math.round(s.distance * 1.0936) + " yd"}</span></li>`).join("");
   const history = v.history.slice().reverse().map((d) => `<div>${esc(DECISION_LABEL[d.decision])} · v${d.version} · <span class="mono">${esc(d.at)}</span>${d.note ? ` · “${esc(d.note)}”` : ""}${d.hash !== r.contentHash ? ` <span class="muted">(earlier version)</span>` : ""}</div>`).join("") || `<div class="muted">No decisions yet.</div>`;
   el.innerHTML = `
@@ -318,9 +319,10 @@ function renderDetail() {
       </div>`}
       <div class="muted" style="font-size:.78rem">${!S.db ? "Open in claude.ai to record decisions." : !S.isOwner ? "Only the library owner can record decisions." :
         approvable(r) ? "Approval allows this exact version into the next app build. It does not mark the route as road-verified." :
-        "Approve is available only for Ready for review routes with every check passing."}</div>
+        "Approve is available only for Ready for review routes with no failure or blocking warning. Advisory warnings are shown for you to weigh."}</div>
       <h3 style="margin-top:4px">History</h3><div class="history">${history}</div>
     </div>
+    ${(r.reasons || []).length ? `<div><h3>${r.classification === "ready_for_review" ? "Advisories to weigh" : "Why it is held back"}</h3><ul style="margin:6px 0 0;padding-left:18px;font-size:.84rem">${r.reasons.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
     <div><h3>Driving situations</h3><div class="chips" style="margin-top:6px">${chips.map((c) => `<span class="pill neutral">${esc(c)}</span>`).join("")}</div>
       <p class="muted" style="font-size:.8rem;margin:6px 0 0">Main roads: ${esc((sit.mainRoads || []).join(", "))}</p></div>
     <div><h3>Validation</h3><div class="checks" style="margin-top:6px">${checksHtml}</div></div>

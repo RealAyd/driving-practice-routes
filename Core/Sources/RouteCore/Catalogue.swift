@@ -24,6 +24,10 @@ public struct CatalogueRoute: Codable, Identifiable, Hashable, Sendable {
     /// Only routes with a mapped missed-turn scenario offer the synthetic rehearsal.
     public let rehearsal: Bool
     public var fieldVerified: Bool { status == "field_verified" }
+    /// Approved by the library owner from automated evidence; not driven to verify it.
+    public var approved: Bool { status.hasPrefix("approved") }
+    /// Injected only into simulator test builds; never published.
+    public var testOnly: Bool { status == "candidate_test_only" }
 }
 
 public struct Catalogue: Codable, Equatable, Sendable {

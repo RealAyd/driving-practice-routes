@@ -21,7 +21,7 @@ jobs:
 
   generate:
     needs: tests
-    if: contains(github.event.head_commit.message, '[generate')
+    if: contains(github.event.head_commit.message, '[generate') || contains(github.event.head_commit.message, '[revalidate]')
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
@@ -41,12 +41,17 @@ jobs:
           print("only=" + " ".join(ids))
           print("attempt=" + attempt)
           PY
+      - name: Revalidate the committed Brentwood library without changing routes
+        if: contains(github.event.head_commit.message, '[revalidate]')
+        run: python3 -m routegen revalidate --centre brentwood | tee generation-summary.json
       - name: Generate and validate Brentwood candidates with Mapbox
+        if: contains(github.event.head_commit.message, '[generate')
         run: |
           set -o pipefail
           if [ -n "${{ steps.request.outputs.only }}" ]; then ONLY="--only ${{ steps.request.outputs.only }}"; fi
           python3 -m routegen generate --centre brentwood --attempt "${{ steps.request.outputs.attempt }}" $ONLY | tee generation-summary.json
       - name: Fetch OpenStreetMap roads for the review map
+        if: contains(github.event.head_commit.message, '[generate')
         run: python3 -m routegen basemap --centre brentwood
       - uses: actions/upload-artifact@v4
         if: always()

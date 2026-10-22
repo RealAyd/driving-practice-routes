@@ -37,6 +37,10 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - name: Add one generated candidate to this simulator test build only (never committed or uploaded)
+        id: candidate
+        if: hashFiles('route-library/brentwood/library.json') != ''
+        run: python3 scripts/inject_test_candidate.py >> "$GITHUB_OUTPUT"
       - name: Build simulator without signing
         run: >-
           xcodebuild -project ios/RoutesPilot.xcodeproj -scheme RoutesPilot
@@ -45,6 +49,7 @@ jobs:
       - name: Prove mapped missed-turn recovery in native simulator
         env:
           MAPBOX_PUBLIC_TOKEN: ${{ secrets.MAPBOX_PUBLIC_TOKEN }}
+          TEST_CANDIDATE: ${{ steps.candidate.outputs.route }}
         run: python3 scripts/recovery_simulator.py
       - uses: actions/upload-artifact@v4
         if: always()

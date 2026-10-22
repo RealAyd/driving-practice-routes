@@ -41,9 +41,10 @@ def gate(routes, decisions, today=None):
             reasons.append(f"approval was for version {latest.get('version')}, current is {route.get('version')}")
         if route.get("classification") != READY:
             reasons.append(f"classified {route.get('classification')}")
-        failing = [c["name"] for c in route.get("checks", []) if c.get("outcome") != PASS]
-        if failing:
-            reasons.append("checks not passing: " + ", ".join(failing))
+        blocking = [c["name"] for c in route.get("checks", [])
+                    if c.get("outcome") == "fail" or (c.get("outcome") != PASS and c.get("blocking", True))]
+        if blocking:
+            reasons.append("blocking checks: " + ", ".join(blocking))
         checked = [_when(c["checkedAt"]) for c in route.get("checks", []) if c.get("checkedAt")]
         if not checked or (today - min(checked)).days > MAX_VALIDATION_AGE_DAYS:
             reasons.append(f"validation older than {MAX_VALIDATION_AGE_DAYS} days; regenerate or revalidate")

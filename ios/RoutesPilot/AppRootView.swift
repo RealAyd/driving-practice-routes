@@ -64,7 +64,8 @@ struct TestCentresView: View {
         .onAppear {
             guard path.isEmpty, let open = UISnapshot.value("open"), let centre = data.catalogue?.centres.first else { return }
             path.append(centre)
-            if open == "route", let route = data.catalogue?.routes(for: centre).first { path.append(route) }
+            let routes = data.catalogue?.routes(for: centre) ?? []
+            if open == "route", let route = routes.first(where: { $0.id == UISnapshot.value("route") }) ?? routes.first { path.append(route) }
         }
     }
 }
@@ -155,7 +156,7 @@ struct RouteRow: View {
                 Text(route.name).font(.headline)
                 Text(route.summary).font(.subheadline).foregroundStyle(.secondary)
                 HStack(spacing: 8) {
-                    if !route.fieldVerified { StatusChip(text: "Draft", colour: .orange) }
+                    RouteStatusChip(route: route)
                     Text(RouteRow.historyText(record)).font(.caption).foregroundStyle(.secondary)
                 }
             }
@@ -169,6 +170,17 @@ struct RouteRow: View {
         let date = last.formatted(.dateTime.day().month(.abbreviated))
         let skipped = record.lastSkippedSections > 0 ? " · \(record.lastSkippedSections) skipped" : ""
         return (record.lastFinished ? "Completed " : "Stopped early ") + date + skipped
+    }
+}
+
+/// Draft, test-only, approved (not road-verified) or road-verified.
+struct RouteStatusChip: View {
+    let route: CatalogueRoute
+    var body: some View {
+        if route.fieldVerified { StatusChip(text: "Road-verified", colour: .green) }
+        else if route.approved { StatusChip(text: "Approved · not road-verified", colour: .blue) }
+        else if route.testOnly { StatusChip(text: "Test only · not approved", colour: .purple) }
+        else { StatusChip(text: "Draft", colour: .orange) }
     }
 }
 

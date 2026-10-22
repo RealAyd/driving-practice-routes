@@ -120,17 +120,37 @@ class ValidateTests(unittest.TestCase):
         self.assertEqual(v.check_duration({"duration": 2500, "distance": 15000}, at)["outcome"], v.WARN)
         self.assertEqual(v.check_duration({"duration": 600, "distance": 5000}, at)["outcome"], v.FAIL)
 
-    def test_classification_blocks_on_any_warning_or_failure(self):
-        c = lambda o: {"name": "x", "outcome": o, "detail": "d"}
-        self.assertEqual(v.classify([c(v.PASS), c(v.PASS)])[0], v.READY)
-        self.assertEqual(v.classify([c(v.PASS), c(v.WARN)])[0], v.INVESTIGATE)
-        self.assertEqual(v.classify([c(v.WARN), c(v.FAIL)])[0], v.REJECTED)
+    def test_classification(self):
+        at = "2026-10-22T00:00:00Z"
+        ok = v.check("geometry", "Geometry", v.PASS, "d", "s", at)
+        advisory = v.check("similarity", "Similarity", v.WARN, "d", "s", at)
+        blocking = v.check("closures", "Closures", v.WARN, "d", "s", at)
+        failed = v.check("duration", "Duration", v.FAIL, "d", "s", at)
+        self.assertFalse(advisory["blocking"]); self.assertTrue(blocking["blocking"]); self.assertTrue(failed["blocking"])
+        self.assertEqual(v.classify([ok, ok])[0], v.READY)
+        self.assertEqual(v.classify([ok, advisory]), (v.READY, ["Advisory · Similarity: d"]))
+        self.assertEqual(v.classify([ok, blocking])[0], v.INVESTIGATE)
+        self.assertEqual(v.classify([advisory, failed])[0], v.REJECTED)
 
     def test_recovery_targets_follow_app_rule(self):
         self.assertEqual(v.recovery_targets([0, 1000, 2000, 2900], 3000, 950), [2])
 
 
 class PipelineTests(unittest.TestCase):
+    def test_revalidation_keeps_version_and_compares_with_reviewed_geometry(self):
+        fake = FakeMapbox()
+        generated = g.generate(fake, "brentwood", count=2)
+        routes = g.validate_all(fake, generated)
+        with tempfile.TemporaryDirectory() as tmp:
+            index = library.write(tmp, generated, routes, [])
+            again = g.revalidation(fake, index, library.load_routes(tmp, "brentwood"))
+            rechecked = g.validate_all(fake, again)
+            index2 = library.write(tmp, again, rechecked, [])
+            self.assertEqual([r["version"] for r in index2["routes"]], [1, 1])
+            self.assertEqual([r["contentHash"] for r in rechecked], [r["contentHash"] for r in routes])
+            app = next(c for c in rechecked[0]["checks"] if c["id"] == "app")
+            self.assertEqual(app["outcome"], v.PASS)
+
     def test_generate_validate_and_store(self):
         fake = FakeMapbox()
         generated = g.generate(fake, "brentwood", count=4)
@@ -184,6 +204,14 @@ class PublishTests(unittest.TestCase):
         for later in ("reject", "suspend", "request_changes"):
             published, _ = publish.gate([self.route()], [self.approve(), self.approve(decision=later, at="2026-10-22T11:30:00Z")], self.now)
             self.assertEqual(published, [])
+
+    def test_advisory_warning_does_not_block_but_blocking_warning_does(self):
+        advisory = self.route()
+        advisory["checks"].append({"name": "Similarity", "outcome": v.WARN, "blocking": False, "checkedAt": "2026-10-22T10:00:00Z"})
+        self.assertEqual(len(publish.gate([advisory], [self.approve()], self.now)[0]), 1)
+        blocking = self.route()
+        blocking["checks"].append({"name": "Closures", "outcome": v.WARN, "blocking": True, "checkedAt": "2026-10-22T10:00:00Z"})
+        self.assertEqual(publish.gate([blocking], [self.approve()], self.now)[0], [])
 
     def test_unreviewed_routes_are_absent(self):
         self.assertEqual(publish.gate([self.route()], [], self.now), ([], []))

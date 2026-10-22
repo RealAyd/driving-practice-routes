@@ -37,6 +37,25 @@ for name, args, wait in [("test_centres", ["--ui-tab=centres"], 10), ("centre", 
         run("xcrun", "simctl", "io", udid, "screenshot", str(artifacts / ("ui_" + name + ".png")))
     except subprocess.CalledProcessError as error:
         print("UI screenshot", name, "failed:", error.output.strip()[:300], flush=True)
+# Generated candidate (simulator test build only): it must load in the app's
+# navigation engine with Mapbox reproducing its checkpoints.
+candidate = os.environ.get("TEST_CANDIDATE", "")
+if candidate:
+    run("xcrun", "simctl", "launch", "--terminate-running-process", udid, bundle,
+        "--ui-tab=centres", "--ui-open=route", "--ui-route=" + candidate, env=env)
+    data = pathlib.Path(run("xcrun", "simctl", "get_app_container", udid, bundle, "data"))
+    check_path = data / "Documents" / "ui-route-check.json"
+    for _ in range(60):
+        if check_path.exists():
+            break
+        time.sleep(1)
+    time.sleep(4)
+    run("xcrun", "simctl", "io", udid, "screenshot", str(artifacts / "ui_candidate_route.png"))
+    result = json.loads(check_path.read_text()) if check_path.exists() else {"ready": False, "status": "no report"}
+    (artifacts / "candidate-route-check.json").write_text(json.dumps(result, indent=2))
+    print("Generated candidate in native engine: " + json.dumps(result), flush=True)
+    if not result.get("ready") or result.get("sections", 0) < 2:
+        raise SystemExit("Generated candidate " + candidate + " did not load in the navigation engine: " + str(result.get("status")))
 try:
     run("xcrun", "simctl", "terminate", udid, bundle)
 except subprocess.CalledProcessError:

@@ -45,7 +45,7 @@ struct RouteDetailView: View {
                 HStack(alignment: .firstTextBaseline) {
                     Text(route.name).font(.title3.bold())
                     Spacer()
-                    if !route.fieldVerified { StatusChip(text: "Draft", colour: .orange) }
+                    RouteStatusChip(route: route)
                 }
                 Text(route.summary).font(.subheadline).foregroundStyle(.secondary)
                 HStack(spacing: 16) {
@@ -102,6 +102,18 @@ struct RouteDetailView: View {
     private func prepare(force: Bool) async {
         guard !model.driving, force || !prepared else { return }
         await model.prepare(token: MapboxToken.value, simulated: false, route: route)
+        #if DEBUG
+        // CI evidence that this route's data loads in the navigation engine.
+        if UISnapshot.value("route") == route.id {
+            let report: [String: Any] = ["routeId": route.id, "ready": model.ready && model.currentRoute == route,
+                                         "status": model.status, "lengthMetres": model.routeLengthMetres ?? 0,
+                                         "sections": model.session?.original.count ?? 0]
+            if let data = try? JSONSerialization.data(withJSONObject: report),
+               let dir = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first {
+                try? data.write(to: dir.appendingPathComponent("ui-route-check.json"), options: .atomic)
+            }
+        }
+        #endif
     }
 }
 
