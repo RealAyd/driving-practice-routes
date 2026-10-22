@@ -107,23 +107,26 @@ class GridIndex:
                         yield q, along, i
 
 
-def overlap(line_a, line_b, radius=20.0, step=25.0):
-    """Fraction of line A's length that runs within `radius` of line B."""
-    a = densify(line_a, step)
+def overlap(line_a, line_b, radius=20.0, step=25.0, exclude=None):
+    """Fraction of line A's length that runs within `radius` of line B, ignoring
+    any part within `exclude` = (point, metres)."""
+    a = [(p, al) for p, al in densify(line_a, step) if not exclude or distance(p, exclude[0]) > exclude[1]]
     index = GridIndex(densify(line_b, step / 2))
     hits = sum(1 for p, _ in a if next(index.near(p, radius), None) is not None)
     return hits / max(1, len(a))
 
 
-def self_overlap(line, radius=15.0, step=25.0, gap=300.0):
-    """Fraction of the route that revisits road already driven earlier."""
+def self_overlap(line, radius=15.0, step=25.0, gap=300.0, exclude=None):
+    """Fraction of the route that revisits road already driven earlier, ignoring
+    any part within `exclude` = (point, metres)."""
     pts = densify(line, step)
     index = GridIndex(pts)
+    counted = [(p, along) for p, along in pts if not exclude or distance(p, exclude[0]) > exclude[1]]
     hits = 0
-    for p, along in pts:
+    for p, along in counted:
         if any(along - other > gap for _, other, _ in index.near(p, radius)):
             hits += 1
-    return hits / max(1, len(pts))
+    return hits / max(1, len(counted))
 
 
 def encode_polyline(points, precision=5):

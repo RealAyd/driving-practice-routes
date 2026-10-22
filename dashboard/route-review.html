@@ -1,0 +1,504 @@
+<title>Route Review</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Overpass+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: a review console. Candidate list | map | evidence, stacking on phones. */
+:root {
+  --bg: #f3f5f3; --panel: #ffffff; --ink: #18211c; --muted: #5d6b63; --line: #d9e0db;
+  --accent: #00703c; --accent-ink: #ffffff; --warn: #a15c00; --warn-bg: #fff1d6;
+  --bad: #b3261e; --bad-bg: #fde5e2; --good-bg: #dff2e6; --info: #2f5aa8; --info-bg: #e3ebfa;
+  --map-bg: #eef0ec; --road-major: #f2b25a; --road-a: #e8c27a; --road-b: #ffffff; --road-edge: #c9cfc9;
+  --road-minor: #ffffff; --rail: #8a8f8b; --route: #00703c; --compare: #7a3db8; --probe: #c24c00;
+  --display: "Overpass", "Helvetica Neue", Arial, sans-serif; --mono: "Overpass Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111613; --panel: #1a211d; --ink: #e6ede8; --muted: #9aa8a0; --line: #2c3631;
+  --accent: #3fb47a; --accent-ink: #08130d; --warn: #f0b04a; --warn-bg: #3a2c12; --bad: #ff8a80; --bad-bg: #3d1a17;
+  --good-bg: #173326; --info: #8fb0ff; --info-bg: #1b2640;
+  --map-bg: #161c19; --road-major: #9c6a28; --road-a: #7a6640; --road-b: #3a4540; --road-edge: #232b27;
+  --road-minor: #2c3530; --rail: #5c6460; --route: #4fd08e; --compare: #c08bff; --probe: #ff9a4d; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111613; --panel: #1a211d; --ink: #e6ede8; --muted: #9aa8a0; --line: #2c3631;
+  --accent: #3fb47a; --accent-ink: #08130d; --warn: #f0b04a; --warn-bg: #3a2c12; --bad: #ff8a80; --bad-bg: #3d1a17;
+  --good-bg: #173326; --info: #8fb0ff; --info-bg: #1b2640;
+  --map-bg: #161c19; --road-major: #9c6a28; --road-a: #7a6640; --road-b: #3a4540; --road-edge: #232b27;
+  --road-minor: #2c3530; --rail: #5c6460; --route: #4fd08e; --compare: #c08bff; --probe: #ff9a4d; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font: 15px/1.45 var(--display); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 14px 28px }
+h1, h2, h3 { margin: 0; text-wrap: balance }
+h1 { font-size: 1.35rem; font-weight: 800; letter-spacing: -0.01em }
+h2 { font-size: 1.1rem; font-weight: 800 }
+h3 { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 600 }
+button, select, textarea { font: inherit; color: inherit }
+button { cursor: pointer; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); padding: 7px 12px; font-weight: 600 }
+button:focus-visible, select:focus-visible, textarea:focus-visible, input:focus-visible { outline: 3px solid var(--info); outline-offset: 2px }
+button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent) }
+button.danger { color: var(--bad); border-color: var(--bad) }
+button:disabled { opacity: 0.45; cursor: not-allowed }
+.mono, .num { font-family: var(--mono); font-variant-numeric: tabular-nums }
+.muted { color: var(--muted) }
+header.top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; padding-bottom: 12px }
+header.top .stats { display: flex; flex-wrap: wrap; gap: 6px }
+.notice { font-size: 0.86rem; background: var(--info-bg); color: var(--ink); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px }
+.notice strong { color: var(--info) }
+.pill { display: inline-flex; align-items: center; gap: 5px; font-size: 0.74rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; white-space: nowrap; border: 1px solid transparent }
+.pill.ready { background: var(--good-bg); color: var(--accent) }
+.pill.needs_investigation { background: var(--warn-bg); color: var(--warn) }
+.pill.rejected { background: var(--bad-bg); color: var(--bad) }
+.pill.approved { background: var(--accent); color: var(--accent-ink) }
+.pill.neutral { border-color: var(--line); color: var(--muted) }
+.pill.info { background: var(--info-bg); color: var(--info) }
+.layout { display: grid; grid-template-columns: minmax(250px, 320px) minmax(0, 1fr) minmax(300px, 420px); gap: 12px; align-items: start }
+@media (max-width: 1100px) { .layout { grid-template-columns: minmax(0, 1fr) } }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; min-width: 0 }
+.list { display: flex; flex-direction: column; max-height: calc(100vh - 150px); overflow: auto }
+@media (max-width: 1100px) { .list { max-height: 340px } }
+.filters { display: flex; gap: 6px; flex-wrap: wrap; padding: 10px; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--panel); z-index: 1 }
+.filters button { padding: 4px 9px; font-size: 0.8rem }
+.filters button[aria-pressed="true"] { background: var(--ink); color: var(--panel); border-color: var(--ink) }
+.row { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; padding: 10px; border-bottom: 1px solid var(--line); cursor: pointer }
+.row[aria-current="true"] { background: var(--good-bg) }
+.row .title { font-weight: 700; line-height: 1.25 }
+.row .meta { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; font-size: 0.78rem }
+.row input { margin-top: 3px; width: 18px; height: 18px; accent-color: var(--accent) }
+.batch { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 10px; border-top: 1px solid var(--line); position: sticky; bottom: 0; background: var(--panel) }
+.mapwrap { position: relative; height: min(70vh, 720px); min-height: 360px; overflow: hidden; border-radius: 12px; background: var(--map-bg) }
+canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab }
+.mapctl { position: absolute; right: max(10px, env(safe-area-inset-right, 0px)); top: 10px; display: flex; flex-direction: column; gap: 6px }
+.mapctl button { width: 38px; height: 38px; padding: 0; font-size: 1.1rem; box-shadow: 0 1px 3px rgb(0 0 0 / 0.15) }
+.legend { position: absolute; left: 10px; bottom: 8px; display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 0.72rem; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 5px 8px; max-width: calc(100% - 20px) }
+.legend i { display: inline-block; width: 16px; height: 4px; border-radius: 2px; vertical-align: middle; margin-right: 4px }
+.attrib { position: absolute; right: 8px; bottom: 6px; font-size: 0.66rem; color: var(--muted) }
+.detail { padding: 14px; display: flex; flex-direction: column; gap: 14px; max-height: calc(100vh - 150px); overflow: auto }
+@media (max-width: 1100px) { .detail { max-height: none } }
+.kv { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 8px }
+.kv div { background: var(--bg); border-radius: 8px; padding: 7px 9px }
+.kv b { display: block; font-size: 1.05rem }
+.kv span { font-size: 0.74rem; color: var(--muted) }
+.checks { display: flex; flex-direction: column; gap: 6px }
+.check { border-left: 4px solid var(--line); padding: 6px 9px; background: var(--bg); border-radius: 0 8px 8px 0; font-size: 0.84rem }
+.check.pass { border-color: var(--accent) } .check.warn { border-color: var(--warn) } .check.fail { border-color: var(--bad) }
+.check .head { display: flex; justify-content: space-between; gap: 8px; font-weight: 700 }
+.check .src { font-size: 0.72rem; color: var(--muted); margin-top: 3px }
+.chips { display: flex; flex-wrap: wrap; gap: 5px }
+.steps { list-style: none; margin: 0; padding: 0; font-size: 0.84rem; max-height: 260px; overflow: auto; border: 1px solid var(--line); border-radius: 8px }
+.steps li { padding: 6px 9px; border-bottom: 1px solid var(--line); cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px }
+.steps li:hover, .steps li[aria-current="true"] { background: var(--good-bg) }
+.decide { display: flex; flex-direction: column; gap: 8px; border: 2px solid var(--line); border-radius: 10px; padding: 10px }
+.decide .buttons { display: flex; flex-wrap: wrap; gap: 6px }
+textarea { width: 100%; min-height: 56px; border: 1px solid var(--line); border-radius: 8px; padding: 7px; background: var(--bg) }
+.history { font-size: 0.8rem; display: flex; flex-direction: column; gap: 4px }
+.confirm { background: var(--warn-bg); border-radius: 8px; padding: 8px 10px; font-size: 0.86rem; display: flex; flex-wrap: wrap; gap: 8px; align-items: center }
+table.matrix { border-collapse: collapse; font-size: 0.7rem; font-family: var(--mono) }
+table.matrix td, table.matrix th { padding: 3px 4px; text-align: center; border: 1px solid var(--line) }
+.scroll-x { overflow-x: auto }
+.toast { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: var(--ink); color: var(--panel); padding: 9px 14px; border-radius: 10px; font-weight: 600; z-index: 20 }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important } }
+</style>
+
+<header class="top">
+  <h1>Route Review</h1>
+  <label class="muted" for="centre">Test centre</label>
+  <select id="centre"><option value="brentwood">Brentwood</option></select>
+  <div class="stats" id="stats"></div>
+</header>
+<div class="notice" id="notice"><strong>Generated practice routes, not DVSA test routes.</strong> Automated checks use Mapbox routing data and OpenStreetMap; they do not prove a road was driven. "Approved" means you accepted the evidence. "Road-verified" appears only after a physical drive is recorded.</div>
+<div class="layout">
+  <section class="panel" aria-label="Candidate routes">
+    <div class="filters" role="group" aria-label="Filter routes" id="filters"></div>
+    <div class="list" id="list"><p class="muted" style="padding:12px">Loading candidates…</p></div>
+    <div class="batch" id="batch" hidden></div>
+  </section>
+  <section aria-label="Map" style="min-width:0">
+    <div class="mapwrap panel">
+      <canvas id="map" aria-label="Route map"></canvas>
+      <div class="mapctl">
+        <button id="zin" aria-label="Zoom in">+</button>
+        <button id="zout" aria-label="Zoom out">−</button>
+        <button id="fit" aria-label="Fit route" title="Fit route">⤢</button>
+      </div>
+      <div class="legend" id="legend"></div>
+      <div class="attrib">Map data © OpenStreetMap contributors · Routes: Mapbox</div>
+    </div>
+    <div class="panel" style="margin-top:12px;padding:12px" id="matrixPanel">
+      <h3>Overlap between candidates</h3>
+      <p class="muted" style="margin:4px 0 8px;font-size:.8rem">Share of the row route's length that runs along the column route. Above 60% is flagged; above 85% the lower-scoring route is rejected as a duplicate.</p>
+      <div class="scroll-x" id="matrix"></div>
+    </div>
+  </section>
+  <section class="panel detail" id="detail" aria-label="Route evidence"><p class="muted">Select a route.</p></section>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+const S = { data: null, roads: null, routes: [], byId: {}, selected: null, compare: null, step: null,
+  filter: "all", checked: new Set(), decisions: [], db: null, user: null, isOwner: false, me: null, pending: null };
+const $ = (id) => document.getElementById(id);
+const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const CLASS_LABEL = { ready_for_review: "Ready for review", needs_investigation: "Needs investigation", rejected: "Rejected" };
+const DECISION_LABEL = { approve: "Approved", reject: "Rejected", request_changes: "Changes requested", suspend: "Suspended" };
+
+function toast(text) { const t = $("toast"); t.textContent = text; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => t.hidden = true, 2600); }
+
+function decode(str) {
+  const pts = []; let i = 0, lat = 0, lon = 0;
+  while (i < str.length) {
+    for (const axis of [0, 1]) {
+      let shift = 0, result = 0, b;
+      do { b = str.charCodeAt(i++) - 63; result |= (b & 31) << shift; shift += 5; } while (b >= 32);
+      const d = result & 1 ? ~(result >> 1) : result >> 1;
+      if (axis === 0) lat += d; else lon += d;
+    }
+    pts.push([lat / 1e5, lon / 1e5]);
+  }
+  return pts;
+}
+const wx = (lon) => (lon + 180) / 360;
+const wy = (lat) => { const s = Math.sin(lat * Math.PI / 180); return 0.5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI); };
+
+// Review state: the latest decision for the route, and whether it applies to this version.
+function reviewOf(route) {
+  const list = S.decisions.filter((d) => d.routeId === route.id).sort((a, b) => (a.at || "").localeCompare(b.at || ""));
+  const latest = list[list.length - 1];
+  return { history: list, latest, current: latest && latest.hash === route.contentHash && latest.version === route.version };
+}
+function published(route) { return (S.data.published.published || []).some((p) => p.id === route.id && p.contentHash === route.contentHash); }
+function approvable(route) {
+  const r = reviewOf(route);
+  return route.classification === "ready_for_review" && route.checks.every((c) => c.outcome === "pass") && !(r.current && r.latest.decision === "approve");
+}
+
+async function load() {
+  const centre = $("centre").value;
+  const [data, roads] = await Promise.all([
+    fetch(`data/${centre}.json`).then((r) => r.json()),
+    fetch(`data/${centre}-roads.json`).then((r) => r.ok ? r.json() : null).catch(() => null)]);
+  S.data = data; S.roads = roads;
+  S.routes = data.routes.filter((r) => r.geometry).map((r) => ({ ...r, line: decode(r.geometry) }))
+    .concat(data.routes.filter((r) => !r.geometry));
+  S.routes.sort((a, b) => (a.id < b.id ? -1 : 1));
+  S.byId = Object.fromEntries(S.routes.map((r) => [r.id, r]));
+  if (roads) prepareRoads();
+  S.selected = S.selected && S.byId[S.selected.id] || S.routes.find((r) => r.classification === "ready_for_review") || S.routes[0];
+  renderAll(); fitRoute();
+}
+
+async function connect() {
+  const claude = window.claude;
+  if (!claude?.use) { renderAll(); return; }
+  const [db, user] = await Promise.all([claude.use("db"), claude.use("user")]);
+  S.db = db; S.user = user;
+  if (user) { S.isOwner = await user.isOwner(); S.me = await user.id(); }
+  if (db) {
+    db.collection("decisions").onSnapshot((snap) => { S.decisions = snap.docs.map((d) => ({ docId: d.id, ...d.data() })); renderAll(); },
+      () => toast("Review decisions could not be loaded"));
+  }
+  renderAll();
+}
+
+async function decide(routes, decision, note) {
+  if (!S.db) { toast("Decisions need the review database; open this page in claude.ai"); return; }
+  if (!S.isOwner) { toast("Only the route library owner can record decisions"); return; }
+  const at = new Date().toISOString().replace(/\.\d{3}Z$/, "Z");
+  let done = 0;
+  for (const route of routes) {
+    if (decision === "approve" && !approvable(route)) continue;
+    try {
+      await S.db.collection("decisions").add({ routeId: route.id, version: route.version, hash: route.contentHash, decision,
+        note: note || "", at, by: S.me || "", byOwner: true, centreId: route.centreId, classification: route.classification });
+      done++;
+    } catch (e) { toast(`Not saved: ${e?.message || e?.code || "refused"}`); return; }
+  }
+  S.checked.clear(); S.pending = null;
+  toast(`${DECISION_LABEL[decision]} · ${done} route${done === 1 ? "" : "s"}`);
+  renderAll();
+}
+
+function renderStats() {
+  const count = (fn) => S.routes.filter(fn).length;
+  const approved = count((r) => { const v = reviewOf(r); return v.current && v.latest.decision === "approve"; });
+  $("stats").innerHTML = [
+    `<span class="pill neutral">${S.routes.length} candidates</span>`,
+    `<span class="pill ready">${count((r) => r.classification === "ready_for_review")} ready</span>`,
+    `<span class="pill needs_investigation">${count((r) => r.classification === "needs_investigation")} investigate</span>`,
+    `<span class="pill rejected">${count((r) => r.classification === "rejected")} rejected</span>`,
+    `<span class="pill approved">${approved} approved</span>`,
+    `<span class="pill info">${(S.data.published.published || []).length} in app build</span>`,
+    `<span class="pill neutral">0 road-verified</span>`].join("");
+}
+
+function renderFilters() {
+  const opts = [["all", "All"], ["ready_for_review", "Ready"], ["needs_investigation", "Investigate"], ["rejected", "Rejected"], ["approved", "Approved"]];
+  $("filters").innerHTML = opts.map(([k, t]) => `<button data-f="${k}" aria-pressed="${S.filter === k}">${t}</button>`).join("");
+}
+
+function visibleRoutes() {
+  return S.routes.filter((r) => S.filter === "all" ? true : S.filter === "approved"
+    ? (reviewOf(r).current && reviewOf(r).latest.decision === "approve") : r.classification === S.filter);
+}
+
+function reviewPill(route) {
+  const v = reviewOf(route);
+  if (!v.latest) return `<span class="pill neutral">Not reviewed</span>`;
+  if (!v.current) return `<span class="pill neutral">Earlier version ${esc(DECISION_LABEL[v.latest.decision]).toLowerCase()}</span>`;
+  return `<span class="pill ${v.latest.decision === "approve" ? "approved" : v.latest.decision === "reject" ? "rejected" : "needs_investigation"}">${esc(DECISION_LABEL[v.latest.decision])}</span>`;
+}
+
+function renderList() {
+  const rows = visibleRoutes();
+  $("list").innerHTML = rows.length ? rows.map((r) => `
+    <div class="row" data-id="${r.id}" aria-current="${S.selected?.id === r.id}">
+      <input type="checkbox" id="pick-${r.id}" aria-label="Select ${esc(r.title || r.id)} for batch approval" ${S.checked.has(r.id) ? "checked" : ""} ${approvable(r) ? "" : "disabled"}>
+      <div>
+        <div class="title">${esc(r.title || r.id)}</div>
+        <div class="meta"><span class="mono muted">${esc(r.id)} v${r.version ?? "?"}</span>
+          ${r.durationSeconds ? `<span class="num muted">${Math.round(r.durationSeconds / 60)} min</span>` : ""}
+          ${r.score != null ? `<span class="num muted">score ${r.score}</span>` : ""}</div>
+        <div class="meta"><span class="pill ${r.classification}">${CLASS_LABEL[r.classification] || r.classification}</span>${reviewPill(r)}</div>
+      </div>
+    </div>`).join("") : `<p class="muted" style="padding:12px">No routes in this view.</p>`;
+  const picked = [...S.checked].map((id) => S.byId[id]).filter(Boolean);
+  const batch = $("batch");
+  batch.hidden = picked.length === 0;
+  if (picked.length) {
+    batch.innerHTML = S.pending?.batch
+      ? `<div class="confirm" style="width:100%">Approve ${picked.length} route${picked.length > 1 ? "s" : ""} for the app library? <button class="primary" id="batchYes">Approve ${picked.length}</button><button id="batchNo">Cancel</button></div>`
+      : `<span><b>${picked.length}</b> selected</span><button class="primary" id="batchGo" ${S.isOwner ? "" : "disabled"}>Approve selected</button><button id="batchClear">Clear</button>`;
+  }
+}
+
+function pct(x) { return `${Math.round((x || 0) * 100)}%`; }
+
+function renderDetail() {
+  const r = S.selected, el = $("detail");
+  if (!r) { el.innerHTML = `<p class="muted">Select a route.</p>`; return; }
+  if (!r.geometry) { el.innerHTML = `<h2>${esc(r.id)}</h2><p>${esc((r.reasons || []).join(" "))}</p>`; return; }
+  const sit = r.situations || {}, v = reviewOf(r);
+  const turns = (sit.leftTurns || 0) + (sit.rightTurns || 0);
+  const chips = [
+    `${sit.roundabouts} roundabouts`, `${sit.trafficSignals} signals`, `${sit.leftTurns} left · ${sit.rightTurns} right turns`,
+    ...Object.entries(sit.speedLimitMetres || {}).map(([k, m]) => `${k}: ${(m / 1000).toFixed(1)} km`),
+    ...Object.entries(sit.roadClassMetres || {}).slice(0, 5).map(([k, m]) => `${k.replace("_", " ")} ${(m / 1000).toFixed(1)} km`),
+    sit.stopSigns ? `${sit.stopSigns} stop signs` : "", sit.railwayCrossings ? `${sit.railwayCrossings} level crossings` : ""].filter(Boolean);
+  const overlaps = Object.entries(r.overlaps || {}).sort((a, b) => b[1] - a[1]).slice(0, 5);
+  const canApprove = approvable(r) && S.isOwner;
+  const checksHtml = (r.checks || []).map((c) => `
+    <div class="check ${c.outcome}"><div class="head"><span>${esc(c.name)}</span><span class="pill ${c.outcome === "pass" ? "ready" : c.outcome === "warn" ? "needs_investigation" : "rejected"}">${c.outcome}</span></div>
+      <div>${esc(c.detail)}</div>${(c.incidents || []).map((i) => `<div class="muted">• ${esc(i.type)}: ${esc(i.description)}</div>`).join("")}
+      <div class="src">${esc(c.source)} · <span class="mono">${esc(c.checkedAt)}</span></div></div>`).join("");
+  const probes = (r.recoveryProbes || []).map((p, i) => `<li data-probe="${i}"><span>${p.ok ? "✓" : "✗"} Missed: ${esc(p.missedInstruction)}<br><span class="muted">${esc(p.reason)}${p.connectorSeconds ? ` · back on route in ${Math.round(p.connectorSeconds / 60)} min` : ""}</span></span><span class="num muted">→ cp ${p.targetCheckpoint ?? "–"}</span></li>`).join("");
+  const steps = (r.steps || []).map((s, i) => `<li data-step="${i}" aria-current="${S.step === i}"><span>${esc(s.instruction)}</span><span class="num muted">${s.distance >= 1000 ? (s.distance / 1609.344).toFixed(1) + " mi" : Math.round(s.distance * 1.0936) + " yd"}</span></li>`).join("");
+  const history = v.history.slice().reverse().map((d) => `<div>${esc(DECISION_LABEL[d.decision])} · v${d.version} · <span class="mono">${esc(d.at)}</span>${d.note ? ` · “${esc(d.note)}”` : ""}${d.hash !== r.contentHash ? ` <span class="muted">(earlier version)</span>` : ""}</div>`).join("") || `<div class="muted">No decisions yet.</div>`;
+  el.innerHTML = `
+    <div><h2>${esc(r.title)}</h2>
+      <div class="chips" style="margin-top:6px"><span class="pill ${r.classification}">${CLASS_LABEL[r.classification]}</span>${reviewPill(r)}
+      ${published(r) ? `<span class="pill info">In app build</span>` : ""}<span class="pill neutral">${r.fieldVerified ? "Road-verified" : "Not road-verified"}</span></div>
+      <div class="mono muted" style="font-size:.75rem;margin-top:6px">${esc(r.id)} · version ${r.version} · ${esc(r.contentHash)} · generated ${esc(r.generatedAt || "")}</div></div>
+    <div class="kv">
+      <div><b class="num">${Math.round(r.durationSeconds / 60)} min</b><span>Mapbox estimate</span></div>
+      <div><b class="num">${(r.distanceMetres / 1609.344).toFixed(1)} mi</b><span>Distance</span></div>
+      <div><b class="num">${r.checkpoints.length}</b><span>Checkpoints</span></div>
+      <div><b class="num">${r.score}</b><span>Quality score /100</span></div>
+      <div><b class="num">${pct(r.selfOverlap)}</b><span>Repeats itself</span></div>
+      <div><b class="num">${turns}</b><span>Turns</span></div>
+    </div>
+    <div class="decide" id="decide">
+      <h3>Your decision</h3>
+      <label for="note" class="muted" style="font-size:.8rem">Note (optional; required to request changes)</label>
+      <textarea id="note" placeholder="For example: avoid the school run on Hutton Road"></textarea>
+      ${S.pending && !S.pending.batch ? `<div class="confirm">${esc(DECISION_LABEL[S.pending.decision])} version ${r.version}? <button class="primary" id="oneYes">Confirm</button><button id="oneNo">Cancel</button></div>` : `
+      <div class="buttons">
+        <button class="primary" data-decide="approve" ${canApprove ? "" : "disabled"}>Approve</button>
+        <button class="danger" data-decide="reject" ${S.isOwner ? "" : "disabled"}>Reject</button>
+        <button data-decide="request_changes" ${S.isOwner ? "" : "disabled"}>Request changes</button>
+        ${v.current && v.latest.decision === "approve" ? `<button class="danger" data-decide="suspend" ${S.isOwner ? "" : "disabled"}>Suspend</button>` : ""}
+        <button data-decide="regenerate" ${S.isOwner ? "" : "disabled"}>Ask to regenerate</button>
+      </div>`}
+      <div class="muted" style="font-size:.78rem">${!S.db ? "Open in claude.ai to record decisions." : !S.isOwner ? "Only the library owner can record decisions." :
+        approvable(r) ? "Approval allows this exact version into the next app build. It does not mark the route as road-verified." :
+        "Approve is available only for Ready for review routes with every check passing."}</div>
+      <h3 style="margin-top:4px">History</h3><div class="history">${history}</div>
+    </div>
+    <div><h3>Driving situations</h3><div class="chips" style="margin-top:6px">${chips.map((c) => `<span class="pill neutral">${esc(c)}</span>`).join("")}</div>
+      <p class="muted" style="font-size:.8rem;margin:6px 0 0">Main roads: ${esc((sit.mainRoads || []).join(", "))}</p></div>
+    <div><h3>Validation</h3><div class="checks" style="margin-top:6px">${checksHtml}</div></div>
+    <div><h3>Missed-turn tests</h3><ul class="steps" style="margin-top:6px">${probes || "<li>None</li>"}</ul></div>
+    <div><h3>Most similar routes</h3><div class="chips" style="margin-top:6px">${overlaps.map(([id, x]) => `<button data-compare="${id}" aria-pressed="${S.compare?.id === id}" style="padding:3px 8px;font-size:.78rem">${esc(id)} · ${pct(x)}</button>`).join("")}</div>
+      <p class="muted" style="font-size:.78rem;margin:6px 0 0">${S.compare ? `Comparing with ${esc(S.compare.id)} (purple dashes). Tap it again to stop.` : "Tap one to overlay it on the map."}</p></div>
+    <div><h3>Directions from Mapbox</h3><ol class="steps" style="margin-top:6px">${steps}</ol></div>`;
+}
+
+function renderMatrix() {
+  const rs = S.routes.filter((r) => r.overlaps);
+  if (!rs.length) { $("matrix").innerHTML = ""; return; }
+  const short = (id) => id.replace(/^.*-g/, "g");
+  $("matrix").innerHTML = `<table class="matrix"><tr><th></th>${rs.map((r) => `<th>${short(r.id)}</th>`).join("")}</tr>${rs.map((r) => `<tr><th>${short(r.id)}</th>${rs.map((c) => {
+    if (c.id === r.id) return "<td>—</td>";
+    const x = r.overlaps[c.id] || 0;
+    const tone = x > 0.85 ? "var(--bad-bg)" : x > 0.6 ? "var(--warn-bg)" : x > 0.3 ? "var(--info-bg)" : "transparent";
+    return `<td style="background:${tone}" title="${r.id} along ${c.id}">${Math.round(x * 100)}</td>`; }).join("")}</tr>`).join("")}</table>`;
+}
+
+function renderLegend() {
+  $("legend").innerHTML = `<span><i style="background:var(--route)"></i>Route</span><span><i style="background:var(--compare)"></i>Compared</span><span><i style="background:var(--probe)"></i>Missed-turn test</span><span>● start/finish · ○ checkpoint</span>`;
+}
+
+function renderAll() { if (!S.data) return; renderStats(); renderFilters(); renderList(); renderDetail(); renderMatrix(); renderLegend(); draw(); }
+
+// ---------- Map ----------
+const canvas = $("map"), ctx = canvas.getContext("2d");
+const view = { cx: 0.5, cy: 0.5, scale: 2e5 };
+const ROAD_STYLE = [ // by OSM class index: width px, colour token, casing
+  [5, "--road-major", true], [4.5, "--road-major", true], [4, "--road-a", true], [3.4, "--road-a", true], [2.8, "--road-b", true],
+  [2, "--road-minor", true], [1.6, "--road-minor", false], [1.4, "--road-minor", false], [1.2, "--rail", false]];
+function prepareRoads() {
+  S.roads.items = S.roads.roads.map((r) => ({ k: r.k, n: r.n, pts: decode(r.g).map(([la, lo]) => [wx(lo), wy(la)]) }));
+}
+function colour(token) { return getComputedStyle(document.documentElement).getPropertyValue(token).trim(); }
+function toScreen(px, py) { return [(px - view.cx) * view.scale + canvas.clientWidth / 2, (py - view.cy) * view.scale + canvas.clientHeight / 2]; }
+function polyline(pts) { ctx.beginPath(); pts.forEach(([x, y], i) => { const [sx, sy] = toScreen(x, y); i ? ctx.lineTo(sx, sy) : ctx.moveTo(sx, sy); }); }
+function routeWorld(route) { return route.worldLine ||= route.line.map(([la, lo]) => [wx(lo), wy(la)]); }
+
+function draw() {
+  const dpr = window.devicePixelRatio || 1, w = canvas.clientWidth, h = canvas.clientHeight;
+  if (!w || !h) return;
+  if (canvas.width !== Math.round(w * dpr)) { canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr); }
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.fillStyle = colour("--map-bg"); ctx.fillRect(0, 0, w, h);
+  ctx.lineCap = "round"; ctx.lineJoin = "round";
+  const zoomish = Math.log2(view.scale / 2e5);
+  if (S.roads?.items) {
+    for (const pass of ["casing", "fill"]) {
+      for (let k = ROAD_STYLE.length - 1; k >= 0; k--) {
+        const [width, token, casing] = ROAD_STYLE[k];
+        if (k >= 5 && zoomish < 0.4) continue;
+        if (pass === "casing" && !casing) continue;
+        ctx.strokeStyle = pass === "casing" ? colour("--road-edge") : colour(token);
+        ctx.lineWidth = Math.max(0.6, width * Math.min(1.6, Math.max(0.5, 0.6 + zoomish * 0.35))) + (pass === "casing" ? 1.6 : 0);
+        if (k === 8) ctx.setLineDash([6, 4]); else ctx.setLineDash([]);
+        ctx.beginPath();
+        for (const r of S.roads.items) if (r.k === k) r.pts.forEach(([x, y], i) => { const [sx, sy] = toScreen(x, y); i ? ctx.lineTo(sx, sy) : ctx.moveTo(sx, sy); });
+        ctx.stroke();
+      }
+    }
+    ctx.setLineDash([]);
+    if (zoomish > 0.8) labelRoads();
+  }
+  const r = S.selected;
+  if (S.compare?.line) { ctx.setLineDash([10, 7]); ctx.strokeStyle = colour("--compare"); ctx.lineWidth = 5; polyline(routeWorld(S.compare)); ctx.stroke(); ctx.setLineDash([]); }
+  if (r?.line) {
+    const pts = routeWorld(r);
+    ctx.strokeStyle = colour("--panel"); ctx.lineWidth = 9; polyline(pts); ctx.stroke();
+    ctx.strokeStyle = colour("--route"); ctx.lineWidth = 5.5; polyline(pts); ctx.stroke();
+    arrows(pts);
+    (r.recoveryProbes || []).forEach((p) => {
+      if (!p.connector) return;
+      const c = decode(p.connector).map(([la, lo]) => [wx(lo), wy(la)]);
+      ctx.setLineDash([4, 5]); ctx.strokeStyle = colour("--probe"); ctx.lineWidth = 3; polyline(c); ctx.stroke(); ctx.setLineDash([]);
+      const [sx, sy] = toScreen(wx(p.at[1]), wy(p.at[0]));
+      ctx.strokeStyle = colour("--probe"); ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(sx - 6, sy - 6); ctx.lineTo(sx + 6, sy + 6); ctx.moveTo(sx + 6, sy - 6); ctx.lineTo(sx - 6, sy + 6); ctx.stroke();
+    });
+    r.checkpoints.forEach((c, i) => {
+      const [sx, sy] = toScreen(wx(c.longitude), wy(c.latitude));
+      const end = i === 0 || i === r.checkpoints.length - 1;
+      ctx.beginPath(); ctx.arc(sx, sy, end ? 9 : 5.5, 0, Math.PI * 2);
+      ctx.fillStyle = end ? colour("--route") : colour("--panel"); ctx.fill();
+      ctx.lineWidth = 2.5; ctx.strokeStyle = end ? colour("--panel") : colour("--route"); ctx.stroke();
+      if (!end && zoomish > 0.6) { ctx.fillStyle = colour("--ink"); ctx.font = `600 11px ${colour("--mono")}`; ctx.fillText(String(i), sx + 7, sy - 6); }
+    });
+    if (S.step != null && r.steps[S.step]) {
+      const [la, lo] = r.steps[S.step].location; const [sx, sy] = toScreen(wx(lo), wy(la));
+      ctx.beginPath(); ctx.arc(sx, sy, 13, 0, Math.PI * 2); ctx.strokeStyle = colour("--info"); ctx.lineWidth = 3; ctx.stroke();
+    }
+  }
+}
+function arrows(pts) {
+  ctx.fillStyle = colour("--panel"); let acc = 0;
+  for (let i = 1; i < pts.length; i++) {
+    const [ax, ay] = toScreen(...pts[i - 1]), [bx, by] = toScreen(...pts[i]);
+    const len = Math.hypot(bx - ax, by - ay); acc += len;
+    if (acc < 90 || len < 1) continue; acc = 0;
+    const ang = Math.atan2(by - ay, bx - ax), mx = (ax + bx) / 2, my = (ay + by) / 2;
+    ctx.save(); ctx.translate(mx, my); ctx.rotate(ang); ctx.beginPath(); ctx.moveTo(4, 0); ctx.lineTo(-3, -3); ctx.lineTo(-3, 3); ctx.closePath(); ctx.fill(); ctx.restore();
+  }
+}
+function labelRoads() {
+  ctx.font = `600 11px ${colour("--display")}`; ctx.textAlign = "center"; const seen = new Set();
+  for (const r of S.roads.items) {
+    if (!r.n || seen.has(r.n) || r.pts.length < 2) continue;
+    const mid = r.pts[Math.floor(r.pts.length / 2)]; const [sx, sy] = toScreen(...mid);
+    if (sx < 0 || sy < 0 || sx > canvas.clientWidth || sy > canvas.clientHeight) continue;
+    seen.add(r.n); ctx.lineWidth = 3; ctx.strokeStyle = colour("--map-bg"); ctx.strokeText(r.n, sx, sy); ctx.fillStyle = colour("--muted"); ctx.fillText(r.n, sx, sy);
+  }
+  ctx.textAlign = "start";
+}
+function fitRoute() {
+  const pts = [...(S.selected?.line ? routeWorld(S.selected) : []), ...(S.compare?.line ? routeWorld(S.compare) : [])];
+  if (!pts.length) return;
+  const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
+  const minx = Math.min(...xs), maxx = Math.max(...xs), miny = Math.min(...ys), maxy = Math.max(...ys);
+  view.cx = (minx + maxx) / 2; view.cy = (miny + maxy) / 2;
+  view.scale = Math.min((canvas.clientWidth - 60) / (maxx - minx || 1e-6), (canvas.clientHeight - 60) / (maxy - miny || 1e-6));
+  draw();
+}
+function zoomAt(f, sx = canvas.clientWidth / 2, sy = canvas.clientHeight / 2) {
+  const px = (sx - canvas.clientWidth / 2) / view.scale + view.cx, py = (sy - canvas.clientHeight / 2) / view.scale + view.cy;
+  view.scale = Math.min(5e7, Math.max(2e4, view.scale * f));
+  view.cx = px - (sx - canvas.clientWidth / 2) / view.scale; view.cy = py - (sy - canvas.clientHeight / 2) / view.scale; draw();
+}
+const pointers = new Map(); let pinch = null;
+canvas.addEventListener("pointerdown", (e) => { canvas.setPointerCapture(e.pointerId); pointers.set(e.pointerId, [e.offsetX, e.offsetY]); if (pointers.size === 2) { const [a, b] = [...pointers.values()]; pinch = Math.hypot(a[0] - b[0], a[1] - b[1]); } });
+canvas.addEventListener("pointermove", (e) => {
+  if (!pointers.has(e.pointerId)) return;
+  const prev = pointers.get(e.pointerId); pointers.set(e.pointerId, [e.offsetX, e.offsetY]);
+  if (pointers.size === 2 && pinch) { const [a, b] = [...pointers.values()]; const d = Math.hypot(a[0] - b[0], a[1] - b[1]); zoomAt(d / pinch, (a[0] + b[0]) / 2, (a[1] + b[1]) / 2); pinch = d; return; }
+  view.cx -= (e.offsetX - prev[0]) / view.scale; view.cy -= (e.offsetY - prev[1]) / view.scale; draw();
+});
+const lift = (e) => { pointers.delete(e.pointerId); if (pointers.size < 2) pinch = null; };
+canvas.addEventListener("pointerup", lift); canvas.addEventListener("pointercancel", lift);
+canvas.addEventListener("wheel", (e) => { e.preventDefault(); zoomAt(Math.exp(-e.deltaY * 0.0015), e.offsetX, e.offsetY); }, { passive: false });
+$("zin").onclick = () => zoomAt(1.5); $("zout").onclick = () => zoomAt(1 / 1.5); $("fit").onclick = fitRoute;
+new ResizeObserver(() => draw()).observe(canvas);
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
+new MutationObserver(draw).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+
+// ---------- Interaction ----------
+document.addEventListener("click", (e) => {
+  const t = e.target;
+  const f = t.closest("[data-f]"); if (f) { S.filter = f.dataset.f; renderAll(); return; }
+  if (t.matches(".row input")) { t.checked ? S.checked.add(t.closest(".row").dataset.id) : S.checked.delete(t.closest(".row").dataset.id); S.pending = null; renderList(); return; }
+  const row = t.closest(".row"); if (row) { S.selected = S.byId[row.dataset.id]; S.compare = null; S.step = null; S.pending = null; renderAll(); fitRoute(); return; }
+  const step = t.closest("[data-step]"); if (step) { S.step = +step.dataset.step; const [la, lo] = S.selected.steps[S.step].location; view.cx = wx(lo); view.cy = wy(la); view.scale = Math.max(view.scale, 1.2e6); renderDetail(); draw(); return; }
+  const probe = t.closest("[data-probe]"); if (probe) { const p = S.selected.recoveryProbes[+probe.dataset.probe]; view.cx = wx(p.at[1]); view.cy = wy(p.at[0]); view.scale = Math.max(view.scale, 6e5); draw(); return; }
+  const cmp = t.closest("[data-compare]"); if (cmp) { S.compare = S.compare?.id === cmp.dataset.compare ? null : S.byId[cmp.dataset.compare]; renderDetail(); fitRoute(); return; }
+  const d = t.closest("[data-decide]");
+  if (d) {
+    const note = $("note")?.value.trim() || "";
+    if (d.dataset.decide === "request_changes" && !note) { toast("Add a note describing the change"); $("note").focus(); return; }
+    if (d.dataset.decide === "regenerate") { requestRegeneration(S.selected, note); return; }
+    S.pending = { decision: d.dataset.decide, note }; renderDetail(); return;
+  }
+  if (t.id === "oneYes") { const p = S.pending; decide([S.selected], p.decision, p.note); return; }
+  if (t.id === "oneNo") { S.pending = null; renderDetail(); return; }
+  if (t.id === "batchGo") { S.pending = { batch: true }; renderList(); return; }
+  if (t.id === "batchYes") { decide([...S.checked].map((id) => S.byId[id]), "approve", "Batch approval"); return; }
+  if (t.id === "batchNo") { S.pending = null; renderList(); return; }
+  if (t.id === "batchClear") { S.checked.clear(); S.pending = null; renderList(); return; }
+});
+
+async function requestRegeneration(route, note) {
+  if (!S.db || !S.isOwner) { toast("Only the library owner can ask for regeneration"); return; }
+  try {
+    await S.db.collection("decisions").add({ routeId: route.id, version: route.version, hash: route.contentHash, decision: "request_changes",
+      note: note ? `Regenerate: ${note}` : "Regenerate this route", regenerate: true,
+      at: new Date().toISOString().replace(/\.\d{3}Z$/, "Z"), by: S.me || "", byOwner: true, centreId: route.centreId, classification: route.classification });
+    toast("Regeneration requested. Claude regenerates it on the next run.");
+  } catch (e) { toast(`Not saved: ${e?.message || e?.code || "refused"}`); }
+}
+
+$("centre").addEventListener("change", load);
+load().catch((e) => { $("list").innerHTML = `<p style="padding:12px">Could not load the route library (${esc(e.message)}).</p>`; });
+connect();
+</script>

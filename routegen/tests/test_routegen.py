@@ -70,6 +70,31 @@ class GeoTests(unittest.TestCase):
         self.assertLess(geo.self_overlap([ll(0, 0), ll(1000, 0), ll(1000, 1000), ll(0, 1000)]), 0.05)
 
 
+    def test_centre_zone_is_ignored(self):
+        # Leaving and returning along the same road near the centre is not repetition.
+        lollipop = [ll(0, 0), ll(0, 600), ll(1500, 1500), ll(-1500, 1500), ll(0, 600), ll(0, 0)]
+        self.assertGreater(geo.self_overlap(lollipop), 0.05)
+        self.assertLess(geo.self_overlap(lollipop, exclude=(ll(0, 0), 800)), 0.02)
+        shared = [ll(0, 0), ll(0, 700), ll(2000, 2000)]
+        other = [ll(0, 0), ll(0, 700), ll(-2000, 2000)]
+        self.assertLess(geo.overlap(shared, other, exclude=(ll(0, 0), 800)), 0.05)
+
+
+class CheckpointTests(unittest.TestCase):
+    def test_long_roundabout_step_does_not_leave_a_gap(self):
+        route = FakeMapbox().directions([ll(0, 0), ll(6000, 0)])["routes"][0]
+        step = route["legs"][0]["steps"][1]
+        step["maneuver"]["type"] = "roundabout"
+        step["distance"] = 4000
+        _, _, alongs = g.place_checkpoints(route)
+        gaps = [b - a for a, b in zip([0] + alongs, alongs + [6000])]
+        self.assertLess(max(gaps), 1300)
+
+    def test_titles_skip_start_road_and_spelling_variants(self):
+        a = {"mainRoads": ["Warley Hill", "Nags Head Lane", "Nag's Head Lane", "Eagle Way"]}
+        self.assertEqual(g.route_title(a, "Warley Hill"), "Nags Head Lane and Eagle Way")
+
+
 class ValidateTests(unittest.TestCase):
     def route(self):
         return FakeMapbox().directions([ll(0, 0), ll(3000, 0), ll(3000, 3000), ll(0, 0)])["routes"][0]

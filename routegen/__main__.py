@@ -20,6 +20,10 @@ def main(argv=None):
     base = sub.add_parser("basemap", help="fetch OpenStreetMap roads covering the library")
     base.add_argument("--centre", default="brentwood")
     base.add_argument("--library", default="route-library")
+    dash = sub.add_parser("dashboard-data", help="bundle the library for the review dashboard")
+    dash.add_argument("--centre", default="brentwood")
+    dash.add_argument("--library", default="route-library")
+    dash.add_argument("--out", required=True)
     pub = sub.add_parser("publish", help="apply review decisions through the publication gate")
     pub.add_argument("--centre", default="brentwood")
     pub.add_argument("--library", default="route-library")
@@ -48,6 +52,17 @@ def main(argv=None):
             data["testCentreCandidates"] = {"error": str(error)}
         (pathlib.Path(args.library) / args.centre / "basemap.json").write_text(json.dumps(data, separators=(",", ":")))
         print(json.dumps({"roads": len(data["roads"]), "bbox": data["bbox"]}))
+    elif args.cmd == "dashboard-data":
+        base = pathlib.Path(args.library) / args.centre
+        index = json.loads((base / "library.json").read_text())
+        published = json.loads((base / "published.json").read_text()) if (base / "published.json").exists() else {"published": [], "refused": []}
+        out = pathlib.Path(args.out)
+        out.mkdir(parents=True, exist_ok=True)
+        (out / f"{args.centre}.json").write_text(json.dumps(
+            {"library": index, "routes": library.load_routes(args.library, args.centre), "published": published}, separators=(",", ":")))
+        if (base / "basemap.json").exists():
+            (out / f"{args.centre}-roads.json").write_text((base / "basemap.json").read_text())
+        print(json.dumps({"routes": len(index["routes"]), "out": str(out)}))
     elif args.cmd == "publish":
         routes = library.load_routes(args.library, args.centre)
         decisions = json.loads(pathlib.Path(args.decisions).read_text())

@@ -6,18 +6,33 @@ import json
 from . import geo, validate as v
 from .mapbox import MapboxError, now
 
-GENERATOR_VERSION = "1.0"
+GENERATOR_VERSION = "1.1"
+# Every loop leaves and returns past the centre; that shared stretch does not
+# count as repetition or as similarity between routes.
+CENTRE_ZONE = 800.0
 CENTRES = {
     "brentwood": {"id": "brentwood", "name": "Brentwood", "address": "89 Warley Hill, Brentwood, Essex",
-                  "postcode": "CM14 5JN", "approximate": [51.61054, 0.2969],
-                  "positionSource": "Postcode CM14 5JN centre (OpenStreetMap Nominatim), snapped to the nearest road by Mapbox"},
+                  "postcode": "CM14 5JN", "approximate": [51.61054, 0.2969], "road": "Warley Hill",
+                  "positionSource": "Nearest point on Warley Hill (Mapbox Tilequery) to the CM14 5JN postcode centre (OpenStreetMap Nominatim); not surveyed"},
 }
 # Preferred road classes for loop via-points: through roads, not cul-de-sacs.
 VIA_CLASSES = ["secondary", "tertiary", "primary", "trunk", "street"]
 
 
-def snap(mapbox, point):
-    """Nearest drivable road position, with its name and snap distance."""
+def snap(mapbox, point, road=None):
+    """Start position: the nearest point on the centre's own road when known,
+    otherwise the nearest drivable road. Returns (point, road name, metres moved)."""
+    if road:
+        try:
+            body = mapbox.tilequery(point, radius=400, limit=50)
+            named = [f for f in body.get("features", []) if f.get("properties", {}).get("name") == road
+                     and f.get("geometry", {}).get("type") == "Point"]
+            if named:
+                best = min(named, key=lambda f: f["properties"].get("tilequery", {}).get("distance", 1e9))
+                lon, lat = best["geometry"]["coordinates"]
+                point = (lat, lon)
+        except MapboxError:
+            pass
     body = mapbox.directions([point, geo.destination(point, 90, 500)])
     w = body["waypoints"][0]
     return (w["location"][1], w["location"][0]), w.get("name", ""), round(w.get("distance", 0), 1)
@@ -71,7 +86,9 @@ def place_checkpoints(route, spacing=1000.0, extra=()):
     for step in v.steps_of(route):
         loc = step["maneuver"]["location"]
         _, along, _ = geo.project((loc[1], loc[0]), line)
-        span = step.get("distance", 0) if step["maneuver"].get("type") in v.ROUNDABOUT_TYPES else 0
+        # A roundabout step runs on to the next manoeuvre, which may be kilometres
+        # away; block only the roundabout itself.
+        span = min(200, step.get("distance", 0)) if step["maneuver"].get("type") in v.ROUNDABOUT_TYPES else 0
         blocked.append((along - 45, along + span + 45))
     count = min(22, max(2, round(total / spacing)))
     targets = sorted([total * i / count for i in range(1, count)] + list(extra))
@@ -122,8 +139,13 @@ def reproduce(mapbox, route):
 
 
 def route_title(analysis, start_road):
-    roads = [r for r in analysis["mainRoads"] if r and r != start_road][:2]
-    return " and ".join(roads) if roads else "Local roads"
+    key = lambda name: "".join(ch for ch in name.lower() if ch.isalnum())
+    roads, seen = [], {key(start_road or "")}
+    for road in analysis["mainRoads"]:
+        if road and key(road) not in seen:
+            seen.add(key(road))
+            roads.append(road)
+    return " and ".join(roads[:2]) if roads else "Local roads"
 
 
 def content_hash(checkpoints, headings):
@@ -133,7 +155,7 @@ def content_hash(checkpoints, headings):
 
 def generate(mapbox, centre_id, count=15, only=None, attempt=0):
     centre = CENTRES[centre_id]
-    start, start_road, snapped = snap(mapbox, tuple(centre["approximate"]))
+    start, start_road, snapped = snap(mapbox, tuple(centre["approximate"]), centre.get("road"))
     sectors = [round(360 * i / count) for i in range(count)]
     drafts = []
     for n, theta in enumerate(sectors, start=1):
@@ -149,9 +171,11 @@ def generate(mapbox, centre_id, count=15, only=None, attempt=0):
             except MapboxError as error:
                 options.append((9.0, None, str(error)))
                 continue
-            repeat = geo.self_overlap(v.geometry_of(route))
-            options.append((fit + repeat * 2, (route, vias, radius, spread, repeat), None))
-            if repeat <= 0.08 and fit <= 0.15:
+            repeat = geo.self_overlap(v.geometry_of(route), exclude=(start, CENTRE_ZONE))
+            a = v.analyse(route)
+            unsafe = a["uTurns"] or a["restrictedFlags"] or sum(m for k, m in a["roadClassMetres"].items() if k in v.UNSUITABLE) > 0
+            options.append((fit + repeat * 2 + (5 if unsafe else 0), (route, vias, radius, spread, repeat), None))
+            if repeat <= 0.08 and fit <= 0.15 and not unsafe:
                 break
         options.sort(key=lambda o: o[0])
         _, picked, error = options[0]
@@ -197,7 +221,7 @@ def validate_all(mapbox, generated, existing=None):
             "id": d["id"], "centreId": centre["id"], "sector": d["sector"],
             "title": route_title(analysis, generated["startRoad"]),
             "distanceMetres": round(app_route["distance"]), "durationSeconds": round(app_route["duration"]),
-            "geometry": geo.encode_polyline(line), "selfOverlap": round(geo.self_overlap(line), 3),
+            "geometry": geo.encode_polyline(line), "selfOverlap": round(geo.self_overlap(line, exclude=(generated["start"], CENTRE_ZONE)), 3),
             "checkpoints": [{"name": n, "latitude": round(p[0], 6), "longitude": round(p[1], 6), "heading": round(h, 1)}
                             for n, p, h in zip(names, d["checkpoints"], d["headings"])],
             "contentHash": content_hash(d["checkpoints"], d["headings"]),
@@ -206,14 +230,15 @@ def validate_all(mapbox, generated, existing=None):
                            "viaSpreadDegrees": d["spread"], "vias": [[round(p[0], 6), round(p[1], 6)] for p in d["vias"]]},
             "fieldVerified": False,
         })
-    compare([r for r in routes if "geometry" in r], existing or [])
+    compare([r for r in routes if "geometry" in r], existing or [], generated["start"])
     return routes
 
 
-def compare(routes, existing):
+def compare(routes, existing, start):
     lines = {r["id"]: geo.decode_polyline(r["geometry"]) for r in routes + existing}
     for r in routes:
-        r["overlaps"] = {o: round(geo.overlap(lines[r["id"]], lines[o]), 3) for o in lines if o != r["id"]}
+        r["overlaps"] = {o: round(geo.overlap(lines[r["id"]], lines[o], exclude=(start, CENTRE_ZONE)), 3)
+                         for o in lines if o != r["id"]}
     at = now()
     provisional = {}
     for r in routes:
