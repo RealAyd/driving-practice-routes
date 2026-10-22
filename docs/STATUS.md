@@ -79,3 +79,13 @@ Fixed in 9099269. "You've missed a turn. Finding a way back to your practice rou
 Validated by https://github.com/RealAyd/driving-practice-routes/actions/runs/39689486154: missed-turn message at 216 s and back-on-route at 299 s, both spoken in full. Uploaded as build 9 by https://github.com/RealAyd/driving-practice-routes/actions/runs/39691107093. Simulator speech completion is evidence of the app's speech logic, not of audibility on a phone; that still needs the owner's listening test.
 
 Owner device check, build 9 (22 October 2026): during the synthetic missed-turn rehearsal the phone said "You've missed a turn" followed by "Finding a way back to your practice route", then the connector directions. The back-on-route message on the device is not yet confirmed. Positions were synthetic; real-road GPS recovery is still outstanding.
+
+## Route generation and approval proof of concept (22 October 2026, branch `route-library`)
+
+Process and rules: [ROUTE_LIBRARY.md](ROUTE_LIBRARY.md).
+
+- Implemented and tested: `routegen` generator, validator, versioned library, revalidation and publication gate. 18 Python tests, run in CI on every push to the branch.
+- Real output: Brentwood batch v1.2 (generator 1.2) from Mapbox Directions on 22 October 2026, 435 Mapbox requests in the free tier. 15 candidates: 4 Ready for review, 7 Needs investigation (mostly live Mapbox roadworks), 4 Rejected (U-turns, motorway-junction flag, 38% self-repetition). Stored in `route-library/brentwood/`.
+- Dashboard: private claude.ai page https://claude.ai/artifact/Kffh9LXv8xBPh3X56ozEV3. It has an OpenStreetMap street map, evidence, approve/reject/request changes/suspend/regenerate, batch approval and decision history. Decisions are writable only by the owner; an Editor-level test write was refused by the server.
+- App: generated candidate g14 loaded in the native navigation engine in a simulator test build (17 checkpoints accepted, 16 sections, ready), labelled "Test only · not approved" (https://github.com/RealAyd/driving-practice-routes/actions/runs/39852832744). The Woodman Road recovery proof still passed in the same run. The release packaging check refuses test-only and unapproved generated routes.
+- Not yet done: no route approved, published or in a TestFlight build; nothing road-verified. Published routes reach the app through the bundle at build time; a live remote library needs public hosting (not set up).
