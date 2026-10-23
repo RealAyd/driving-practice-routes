@@ -143,7 +143,12 @@ class PipelineTests(unittest.TestCase):
         routes = g.validate_all(fake, generated)
         with tempfile.TemporaryDirectory() as tmp:
             index = library.write(tmp, generated, routes, [])
-            again = g.revalidation(fake, index, library.load_routes(tmp, "brentwood"))
+            stored = library.load_routes(tmp, "brentwood")
+            # Stored values are rounded; an older fingerprint must survive revalidation unchanged.
+            for r in stored:
+                r["checkpoints"][1]["heading"] = round(r["checkpoints"][1]["heading"] + 0.04, 1)
+                (pathlib.Path(tmp) / "brentwood" / "routes" / f"{r['id']}.json").write_text(json.dumps(r))
+            again = g.revalidation(fake, index, stored)
             rechecked = g.validate_all(fake, again)
             index2 = library.write(tmp, again, rechecked, [])
             self.assertEqual([r["version"] for r in index2["routes"]], [1, 1])

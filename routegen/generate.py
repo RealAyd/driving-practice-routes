@@ -155,7 +155,8 @@ def route_title(analysis, start_road):
 
 
 def content_hash(checkpoints, headings):
-    data = json.dumps([[round(p[0], 6), round(p[1], 6), round(h)] for p, h in zip(checkpoints, headings)])
+    """Identity of a route version: its checkpoints exactly as stored."""
+    data = json.dumps([[round(p[0], 6), round(p[1], 6), round(h, 1)] for p, h in zip(checkpoints, headings)])
     return hashlib.sha256(data.encode()).hexdigest()[:16]
 
 
@@ -213,9 +214,10 @@ def revalidation(mapbox, index, stored):
         reviewed = {"geometry": {"coordinates": [[lon, lat] for lat, lon in geo.decode_polyline(r["geometry"])]},
                     "distance": r["distanceMetres"]}
         gen = r.get("generation", {})
+        # Revalidation never changes a route, so it keeps its stored identity.
         drafts.append({"id": r["id"], "sector": r.get("sector"), "loop": reviewed, "vias": [tuple(p) for p in gen.get("vias", [])],
                        "radius": gen.get("loopRadiusMetres", 0), "spread": gen.get("viaSpreadDegrees", 0),
-                       "checkpoints": cps, "headings": hs, "app": body})
+                       "checkpoints": cps, "headings": hs, "app": body, "contentHash": r["contentHash"]})
     return {"centre": {k: centre[k] for k in ("id", "name", "address", "postcode", "approximate", "positionSource") if k in centre} | ({"road": centre["road"]} if "road" in centre else {}),
             "start": tuple(centre["start"]), "startRoad": centre.get("startRoad", ""),
             "startSnapMetres": centre.get("startSnapMetres", 0), "drafts": drafts}
@@ -256,7 +258,7 @@ def validate_all(mapbox, generated, existing=None):
             "geometry": geo.encode_polyline(line), "selfOverlap": round(geo.self_overlap(line, exclude=(generated["start"], CENTRE_ZONE)), 3),
             "checkpoints": [{"name": n, "latitude": round(p[0], 6), "longitude": round(p[1], 6), "heading": round(h, 1)}
                             for n, p, h in zip(names, d["checkpoints"], d["headings"])],
-            "contentHash": content_hash(d["checkpoints"], d["headings"]),
+            "contentHash": d.get("contentHash") or content_hash(d["checkpoints"], d["headings"]),
             "situations": analysis, "steps": v.steps_for_display(app_route), "checks": checks, "recoveryProbes": probes,
             "generation": {"generatorVersion": GENERATOR_VERSION, "sectorBearing": d["sector"], "loopRadiusMetres": round(d["radius"]),
                            "viaCount": len(d["vias"]),
