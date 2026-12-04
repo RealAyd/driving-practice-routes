@@ -1,0 +1,7 @@
+# Generation requests
+
+Centres the owner asked to generate, from learners' requests (4 December 2026). One `[generate centre=<id>]` commit per centre; results are reviewed in Route Review before anything is published. Each centre uses roughly 310 Mapbox Directions and 225 Tilequery requests.
+
+| Centre | Registry id | Requested |
+| --- | --- | --- |
+| Norwich (Peachman Way) | norwich-peachman-way | 2026-12-04 |
