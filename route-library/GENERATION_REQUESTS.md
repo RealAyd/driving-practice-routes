@@ -13,3 +13,4 @@ Centres the owner asked to generate, from learners' requests (4 December 2026). 
 | Bristol (Avonmouth) | bristol-avonmouth | 2026-12-04 |
 | Camborne | camborne | 2026-12-04 |
 | Derby (Alvaston) | derby-alvaston | 2026-12-04 |
+| Durham | durham | 2026-12-04 |
