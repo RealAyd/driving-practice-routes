@@ -671,32 +671,29 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate, A
                 var origin = Waypoint(coordinate: location.coordinate)
                 if location.course >= 0 && location.speed >= 2 { origin.heading = location.course; origin.headingAccuracy = 45 }
                 let routing = provider.mapboxNavigation.routingProvider()
-                let fetches = targets.map { target -> Task<NavigationRoutes, Error> in
+                // One request at a time. Three concurrent requests (run 47410270669)
+                // left recovery waiting indefinitely with no response or failure.
+                var responses: [(RecoveryTarget, NavigationRoutes?, timedOut: Bool)] = []
+                for target in targets {
                     // Mapbox speaks "You have arrived at <name>" shortly before the rejoin point.
                     var destination = Waypoint(coordinate: target.point.coordinate, name: "your practice route")
                     destination.heading = target.heading; destination.headingAccuracy = 40
                     let options = self.routeOptions([origin, destination])
                     options.initialManeuverAvoidanceRadius = max(80, max(0, location.speed) * 8)
-                    return routing.calculateRoutes(options: options)
-                }
-                var responses: [(RecoveryTarget, NavigationRoutes?)] = []
-                for (target, fetch) in zip(targets, fetches) {
-                    let result = await fetch.result
-                    guard !Task.isCancelled, self.generation == requestGeneration, self.driving else {
-                        fetches.forEach { $0.cancel() }; return
-                    }
-                    if case .success(let routes) = result { responses.append((target, routes)) } else { responses.append((target, nil)) }
+                    let outcome = await Self.routes(routing.calculateRoutes(options: options), timeout: Self.connectorRequestTimeout)
+                    guard !Task.isCancelled, self.generation == requestGeneration, self.driving else { return }
+                    responses.append((target, outcome.routes, outcome.timedOut))
                 }
                 // Judge every connector against where the car is now, after the
-                // slowest response, not where it was when the requests were sent.
+                // last response, not where it was when the requests were sent.
                 if let current = self.latest {
                     let fix = self.qualityFix(current), now = Date().timeIntervalSince1970
                     let seconds = Int(Date().timeIntervalSince(self.startedAt))
-                    for (target, routes) in responses {
+                    for (target, routes, timedOut) in responses {
                         guard let routes else {
                             self.connectorLog.append(ConnectorCandidate(seconds: seconds, targetLeg: target.leg, roads: [],
                                 lengthMetres: 0, durationSeconds: 0, retracedMetres: nil, reversedPracticeMetres: nil,
-                                skippedPracticeMetres: nil, score: nil, outcome: "request_failed", points: nil))
+                                skippedPracticeMetres: nil, score: nil, outcome: timedOut ? "request_timed_out" : "request_failed", points: nil))
                             continue
                         }
                         let route = routes.mainRoute.route
@@ -752,6 +749,24 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate, A
             if self.rehearsal { self.failReplay("no_acceptable_mapbox_connector") }
         }
     }
+    /// A connector request that never answers must not leave recovery waiting
+    /// with guidance muted. The SDK awaits the native router's callback with no
+    /// timeout, and cancelling its task does not end that wait, so the timeout
+    /// races the request instead of relying on cancellation.
+    static let connectorRequestTimeout: TimeInterval = 12
+    private static func routes(_ fetch: Task<NavigationRoutes, Error>, timeout: TimeInterval) async -> (routes: NavigationRoutes?, timedOut: Bool) {
+        let once = ResumeOnce()
+        return await withCheckedContinuation { (continuation: CheckedContinuation<(routes: NavigationRoutes?, timedOut: Bool), Never>) in
+            Task {
+                let routes = try? await fetch.value
+                if once.claim() { continuation.resume(returning: (routes, false)) }
+            }
+            Task {
+                try? await Task.sleep(nanoseconds: UInt64(timeout * 1_000_000_000))
+                if once.claim() { fetch.cancel(); continuation.resume(returning: (nil, true)) }
+            }
+        }
+    }
     private static func roads(_ route: MapboxDirections.Route) -> [String] {
         var roads: [String] = []
         for name in route.legs.flatMap(\.steps).compactMap({ $0.names?.first }) where roads.last != name { roads.append(name) }
@@ -788,10 +803,12 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate, A
         if location.speed >= 2 { options.initialManeuverAvoidanceRadius = max(80, location.speed * 8) }
         let requestGeneration = generation
         approachTask = Task { [weak self] in
-            let result = await provider.mapboxNavigation.routingProvider().calculateRoutes(options: options).result
+            // A request that never answers would otherwise block every retry.
+            let outcome = await Self.routes(provider.mapboxNavigation.routingProvider().calculateRoutes(options: options),
+                                            timeout: Self.connectorRequestTimeout)
             guard let self, !Task.isCancelled, self.generation == requestGeneration, self.driving, self.approaching else { return }
             self.approachTask = nil
-            if case .success(let routes) = result, let current = self.latest {
+            if let routes = outcome.routes, let current = self.latest {
                 let route = routes.mainRoute.route
                 let points = route.shape?.coordinates.map(\.point) ?? []
                 let uturn = route.legs.flatMap(\.steps).contains { $0.maneuverDirection == .uTurn }
@@ -1032,6 +1049,17 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate, A
             }
         }
         return Path(points)
+    }
+}
+
+/// Lets exactly one of several racing tasks resume a continuation.
+final class ResumeOnce: @unchecked Sendable {
+    private let lock = NSLock()
+    private var claimed = false
+    func claim() -> Bool {
+        lock.lock(); defer { lock.unlock() }
+        if claimed { return false }
+        claimed = true; return true
     }
 }
 
