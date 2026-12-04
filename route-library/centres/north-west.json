@@ -74,8 +74,8 @@
     -2.505766
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Gibfield Park Avenue",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -117,7 +117,7 @@
    ],
    "wheelchairAccess": true,
    "osmNearestRoad": "Gibfield Park Avenue",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Gibfield Park Avenue, Atherton', 'Manchester']."
+   "notes": "road: address 'Gibfield Park Avenue, Atherton' names Gibfield Park Avenue (the tool skips address parts containing 'Park' unless they end in Road/Street/Lane/Way/Drive); OSM nearest road at the pin is also 'Gibfield Park Avenue' (same spelling)."
   },
   {
    "id": "barrow-in-furness",
@@ -212,6 +212,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -221,7 +236,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": null
+   "osmNearestRoad": null,
+   "notes": "road: kept 'Commercial Road' from the address (Nominatim search: Commercial Road, BB3 0DB, same postcode and spelling, about 100 m from the pin). Nominatim reverse at the pin gives an unnamed unclassified road at zoom 17 (BB3 0FE) and a car park addressed to Mary Leaver Way at zoom 18, so osmNearestRoad is empty."
   },
   {
    "id": "blackpool",
@@ -268,6 +284,14 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -276,7 +300,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "The Pavilions"
+   "osmNearestRoad": "The Pavilions",
+   "notes": "road: OSM nearest road at the pin is 'The Pavilions', the road inside the development; kept 'Avroe Crescent' from the address (Nominatim search: Avroe Crescent, FY4 2DP, same postcode and spelling, about 100 m from the pin)."
   },
   {
    "id": "bolton-manchester",
@@ -323,6 +348,14 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -331,7 +364,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "Back Weston Street South"
+   "osmNearestRoad": "Back Weston Street South",
+   "notes": "road: OSM nearest road at the pin is 'Back Weston Street South', a back lane; kept 'Weston Street' from the address (Nominatim search: Weston Street, BL3 2AU, same spelling, about 30 m from the pin)."
   },
   {
    "id": "bredbury-manchester",
@@ -404,8 +438,8 @@
     -2.28568
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Smith Street",
-   "status": "active",
+   "road": null,
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -435,6 +469,22 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/BL9%206HH",
+     "title": "postcodes.io (ONS Postcode Directory, OGL) postcode centroid",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "notes"
+     ]
     }
    ],
    "testTypes": [
@@ -442,7 +492,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Bridge Street"
+   "osmNearestRoad": "Bridge Street",
+   "notes": "Sources disagree on the street. The finder address is 'Smith Street, Bury' (BL9 6HH), but Nominatim search finds no Smith Street within about 1.3 km of the pin (the nearest OSM Smith Street is a service road in Ramsbottom, BL0 9PB, about 5 km away). The finder pin is 11 m from Bridge Street (OSM nearest road, Nominatim reverse zoom 17 and 18, BL9 6BT) and 17 m from the BL9 6HH postcode centroid (postcodes.io). Was active with road 'Smith Street'; road cleared because that street could not be found in OpenStreetMap. Owner to confirm whether the centre is on Bridge Street or OSM is missing Smith Street."
   },
   {
    "id": "carlisle",
@@ -489,6 +540,14 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -497,7 +556,8 @@
     "motorcycle module 2 (on-road)"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "Port Road Business Park"
+   "osmNearestRoad": "Port Road Business Park",
+   "notes": "road: OSM nearest road at the pin is 'Port Road Business Park', the estate road; kept 'Port Road' from the address (Nominatim search: Port Road, CA2 7AW, secondary road, same spelling, about 300 m from the pin)."
   },
   {
    "id": "carlisle-lgv-cars",
@@ -524,9 +584,24 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "notes"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/CA3%208ES",
+     "title": "postcodes.io (ONS Postcode Directory, OGL) postcode in Carlisle used to start the finder search",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "notes"
+     ]
     }
    ],
-   "notes": "No postcode found for the place name; give a --hint."
+   "notes": "DVSA name 'Carlisle LGV (Cars)' (DRT122F data to October-2026). Searching the GOV.UK finder from CA3 8ES (Carlisle, postcodes.io; `complete --hint`) lists no centre with that exact name. It lists 'Carlisle LGV' at 'Kingstown Industrial Estate, Carlisle', CA3 0HA, test types car, lorry and bus: a near-identical name without the '(Cars)' suffix. Left needs_review for the owner to confirm that 'Carlisle LGV' is this centre; the finder address also names no street."
   },
   {
    "id": "chadderton",
@@ -542,8 +617,8 @@
     -2.169366
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Broadgate",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -581,7 +656,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Broadgate",
-   "notes": "Set `road`: the street the centre is on could not be read from ['9 Broadgate, Broadway Business Park, Chadderton', 'Oldham']."
+   "notes": "road: address '9 Broadgate, Broadway Business Park' names Broadgate (a one-word street name the tool cannot read); OSM nearest road at the pin is also 'Broadgate' (same spelling)."
   },
   {
    "id": "cheetham-hill-manchester",
@@ -652,8 +727,8 @@
     -2.932348
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Chester Gates",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -676,6 +751,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -686,7 +769,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": null,
-   "notes": "Set `road`: the street the centre is on could not be read from ['Unit 16, Telford Court, Dunkirk Trading Estate, Chester Gates Dunkirk', 'Chester']."
+   "notes": "road: address 'Unit 16, Telford Court, Dunkirk Trading Estate, Chester Gates Dunkirk'. Nominatim search finds no road called Telford Court. Nominatim reverse at the pin (zoom 16 and 17) gives only an unnamed unclassified road in Chester Gates Industrial Estate (CH1 6LT), so osmNearestRoad is empty. The address names Chester Gates, which OSM maps as a named road (unclassified, CH1 6LT, same postcode as the finder, about 150 m from the pin); road set to 'Chester Gates'."
   },
   {
    "id": "chorley",
@@ -895,6 +978,14 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -903,7 +994,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Murley Moss"
+   "osmNearestRoad": "Murley Moss",
+   "notes": "road: OSM nearest road at the pin is 'Murley Moss' (the site name in the address; OSM maps it as a residential road and footways); kept 'Oxenholme Road' from the address (Nominatim search: Oxenholme Road, LA9 7RL, same postcode and spelling, about 70 m from the pin)."
   },
   {
    "id": "kirkham-lgv",
@@ -930,9 +1022,24 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "notes"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/PR4%202SD",
+     "title": "postcodes.io (ONS Postcode Directory, OGL) postcode in Kirkham used to start the finder search",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "notes"
+     ]
     }
    ],
-   "notes": "No DVSA data since May-2023 but not marked closed; probably closed. Confirm with the finder."
+   "notes": "DVSA DRT122F has no data since May-2023 but does not mark it closed. The GOV.UK finder (searched from PR4 2SD, Kirkham, postcodes.io) still lists 'Kirkham LGV' at 'Freckleton Lane, Kirkham', PR4 2RP, for motorcycle module 1 (off-road), motorcycle module 2 (on-road) and lorry and bus only: no car tests. Not closed (still listed); left needs_review because it is listed without car tests (owner decides the policy)."
   },
   {
    "id": "macclesfield",
@@ -1034,6 +1141,14 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -1042,7 +1157,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Water Street"
+   "osmNearestRoad": "Water Street",
+   "notes": "road: OSM nearest road at the pin is 'Water Street', a different street; kept 'Commercial Road' from the address (Nominatim search: Commercial Road, BB9 9BT, same postcode and spelling, about 40 m from the pin)."
   },
   {
    "id": "norris-green-liverpool",
@@ -1137,6 +1253,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1145,7 +1268,7 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": null
+   "osmNearestRoad": "Felix Road"
   },
   {
    "id": "preston",
@@ -1247,13 +1370,22 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
     "car"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Crawford Street"
+   "osmNearestRoad": "Crawford Street",
+   "notes": "road: OSM nearest road at the pin is 'Crawford Street', a different street; kept 'Moss Bridge Road' from the address (Nominatim search: Moss Bridge Road, OL16 5EA, same spelling, about 190 m from the pin)."
   },
   {
    "id": "sale-manchester",
@@ -1269,8 +1401,8 @@
     -2.320199
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Poplar Grove",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -1293,6 +1425,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1301,8 +1440,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": null,
-   "notes": "Set `road`: the street the centre is on could not be read from ['36 - 38 Poplar Grove', 'Sale']."
+   "osmNearestRoad": "Poplar Grove",
+   "notes": "road: address '36 - 38 Poplar Grove' names Poplar Grove (the tool does not read 'Grove' as a street suffix); OSM nearest road at the pin is also 'Poplar Grove' (same spelling)."
   },
   {
    "id": "southport-liverpool",
@@ -1485,8 +1624,8 @@
     -3.097892
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Arrowe Park Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -1525,7 +1664,7 @@
    ],
    "wheelchairAccess": true,
    "osmNearestRoad": "Arrowe Park Road",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Arrowe Park Rd', 'Upton']."
+   "notes": "road: address gives 'Arrowe Park Rd'; same street as OSM nearest road at the pin 'Arrowe Park Road', OSM spelling used (the tool skips address parts containing 'Park' unless they end in a full Road/Street/Lane/Way/Drive)."
   },
   {
    "id": "wallasey",
@@ -1572,6 +1711,14 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -1579,7 +1726,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "Union Street"
+   "osmNearestRoad": "Union Street",
+   "notes": "road: OSM nearest road at the pin is 'Union Street', a different street; kept 'King Street' from the address (Nominatim search: King Street, Wallasey, CH44 0BY, same spelling, about 160 m from the pin)."
   },
   {
    "id": "warrington",
@@ -1649,91 +1797,7 @@
     -2.258269
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
-   "dvsaLastDataMonth": "October-2026",
-   "sources": [
-    {
-     "url": "https://www.gov.uk/find-driving-test-centre",
-     "retrieved": "2026-12-04",
-     "fields": [
-      "address",
-      "postcode",
-      "approximate",
-      "testTypes"
-     ]
-    },
-    {
-     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
-     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
-     "retrieved": "2026-12-04",
-     "fields": [
-      "dvsaName",
-      "country",
-      "region",
-      "closed"
-     ]
-    },
-    {
-     "url": "https://nominatim.openstreetmap.org/reverse",
-     "retrieved": "2026-12-04",
-     "fields": [
-      "osmNearestRoad"
-     ]
-    }
-   ],
-   "testTypes": [
-    "car",
-    "ADI part 3"
-   ],
-   "wheelchairAccess": false,
-   "osmNearestRoad": "Christie Way",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Unit 11, Christie Park', 'West Didsbury']."
-  },
-  {
-   "id": "widnes",
-   "dvsaName": "Widnes",
-   "name": "Widnes",
-   "country": "England",
-   "region": "North West",
-   "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "needs_review",
-   "dvsaLastDataMonth": "October-2026",
-   "sources": [
-    {
-     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
-     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
-     "retrieved": "2026-12-04",
-     "fields": [
-      "dvsaName",
-      "country",
-      "region",
-      "closed"
-     ]
-    }
-   ],
-   "notes": "Not listed by the GOV.UK finder near the place name (searched 48 results; e.g. ['Atherton (Manchester)', 'Bolton (Manchester)', 'Warrington', 'Bury (Manchester)', 'Sale (Manchester)']). Possibly closed or renamed."
-  },
-  {
-   "id": "workington",
-   "dvsaName": "Workington",
-   "name": "Workington",
-   "country": "England",
-   "region": "North West",
-   "operator": "DVSA",
-   "address": "Unit 10-11, Moss Bay House, 40 Peart Rd, Derwent Howe Industrial Estate, Workington",
-   "postcode": "CA14 3YT",
-   "approximate": [
-    54.634719,
-    -3.569755
-   ],
-   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Peart Road",
+   "road": "Christie Way",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -1764,6 +1828,114 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    }
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Christie Way",
+   "notes": "road: address 'Unit 11, Christie Park, West Didsbury' names no street; OSM nearest road at the pin is 'Christie Way' (Nominatim reverse zoom 17 and 18, M21 7QY, same postcode as the finder; Nominatim search places Christie Way about 50 m from the pin), so road set from OSM."
+  },
+  {
+   "id": "widnes",
+   "dvsaName": "Widnes",
+   "name": "Widnes",
+   "country": "England",
+   "region": "North West",
+   "operator": "DVSA",
+   "address": null,
+   "postcode": null,
+   "approximate": null,
+   "positionSource": null,
+   "road": null,
+   "status": "needs_review",
+   "dvsaLastDataMonth": "October-2026",
+   "sources": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "dvsaName",
+      "country",
+      "region",
+      "closed"
+     ]
+    },
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "notes"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/WA8%207EA",
+     "title": "postcodes.io (ONS Postcode Directory, OGL) postcode in Widnes used to start the finder search",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "notes"
+     ]
+    }
+   ],
+   "notes": "DVSA name 'Widnes' (DRT122F data to October-2026). Searching the GOV.UK finder from WA8 7EA (Widnes, postcodes.io) lists no centre named exactly 'Widnes'; it lists 'Widnes (Liverpool)' at 'Everite Road, Widnes', WA8 8PT, test types car, ADI part 2, ADI part 3. Near-identical name; left needs_review for the owner to confirm they are the same centre."
+  },
+  {
+   "id": "workington",
+   "dvsaName": "Workington",
+   "name": "Workington",
+   "country": "England",
+   "region": "North West",
+   "operator": "DVSA",
+   "address": "Unit 10-11, Moss Bay House, 40 Peart Rd, Derwent Howe Industrial Estate, Workington",
+   "postcode": "CA14 3YT",
+   "approximate": [
+    54.634719,
+    -3.569755
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Peart Road",
+   "status": "active",
+   "dvsaLastDataMonth": "October-2026",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "approximate",
+      "notes",
+      "postcode",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "dvsaName",
+      "country",
+      "region",
+      "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1771,7 +1943,8 @@
     "motorcycle module 2 (on-road)"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "Peart Road"
+   "osmNearestRoad": "Peart Road",
+   "notes": "GOV.UK finder notice (retrieved 2026-12-04): 'From Friday 14 August 2026, Workington Test Centre is temporarily moving. All tests will be conducted from: Allerdale House Workington CA14 3YJ'. The finder still lists the centre at the Peart Rd address and map pin recorded here; address, postcode, position and road have not been changed to the temporary site. Owner to decide whether practice routes should start from the temporary site while the notice stands."
   }
  ],
  "source": {
