@@ -127,12 +127,18 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "car",
-    "motorcycle module 2 (on-road)",
-    "You can access this test centre if you use a wheelchair"
+    "motorcycle module 2 (on-road)"
    ],
    "wheelchairAccess": true,
    "osmNearestRoad": "Benning Court",
@@ -175,6 +181,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -444,8 +457,8 @@
     -2.46931
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Peverell Avenue West",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -468,6 +481,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -475,8 +495,7 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Peverell Avenue West",
-   "notes": "Set `road`: the street the centre is on could not be read from ['66 Peverell Avenue West, Poundbury', 'Dorchester']."
+   "osmNearestRoad": "Peverell Avenue West"
   },
   {
    "id": "exeter",
@@ -535,14 +554,27 @@
    "country": "England",
    "region": "South West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "needs_review",
+   "address": "Grace Road, Marsh Barton, Exeter",
+   "postcode": "EX2 8PU",
+   "approximate": [
+    50.704962,
+    -3.531553
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Grace Road",
+   "status": "active",
    "dvsaLastDataMonth": "February-2025",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -553,9 +585,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
-   "notes": "No DVSA data since February-2025 but not marked closed; probably closed. Confirm with the finder."
+   "testTypes": [
+    "lorry and bus",
+    "Related content Book your driving test Change your driving test appointment Driving test: cars Explore the topic Driving tests and learning to drive or ride Teaching people to drive Is this page useful? Maybe Yes this page is useful No this page is not useful Thank you for your feedback Report a problem with this page Help us improve GOV.UK Do not include personal or financial information like your National Insurance number or credit card details"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Grace Road West"
   },
   {
    "id": "gloucester",
@@ -614,14 +658,27 @@
    "country": "England",
    "region": "South West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
+   "address": "Town Hall, St Marys, Isles of Scilly",
+   "postcode": "TR21 0LW",
+   "approximate": [
+    49.91437,
+    -6.315366
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": null,
    "status": "needs_review",
    "dvsaLastDataMonth": "September-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -632,9 +689,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
-   "notes": "No postcode found for the place name; give a --hint."
+   "notes": "Set `road`: the street the centre is on could not be read from ['Town Hall, St Marys', 'Isles of Scilly'].",
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "The Parade"
   },
   {
    "id": "launceston",
@@ -837,14 +906,27 @@
    "country": "England",
    "region": "South West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "needs_review",
+   "address": "Agaton Fort, Agaton Fort Road, Plymouth",
+   "postcode": "PL5 2QZ",
+   "approximate": [
+    50.415115,
+    -4.174186
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Agaton Fort Road",
+   "status": "active",
    "dvsaLastDataMonth": "November-2024",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -855,9 +937,18 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
-   "notes": "No DVSA data since November-2024 but not marked closed; probably closed. Confirm with the finder."
+   "testTypes": [],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Budshead Road"
   },
   {
    "id": "poole",
@@ -896,6 +987,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -1014,14 +1112,27 @@
    "country": "England",
    "region": "South West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
+   "address": "Chisledon Camp, Chisledon, Swindon",
+   "postcode": "SN4 0FH",
+   "approximate": [
+    51.501087,
+    -1.734521
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": null,
    "status": "needs_review",
    "dvsaLastDataMonth": "June-2024",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -1032,9 +1143,22 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
-   "notes": "No DVSA data since June-2024 but not marked closed; probably closed. Confirm with the finder."
+   "notes": "Set `road`: the street the centre is on could not be read from ['Chisledon Camp, Chisledon', 'Swindon'].",
+   "testTypes": [
+    "lorry and bus",
+    "DVSA will make arrangements for you at this test centre if you have a disability"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Ladysmith Road"
   },
   {
    "id": "taunton",
