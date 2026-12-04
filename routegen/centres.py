@@ -181,8 +181,13 @@ def _test_types(listed):
     ...", "Workington Test Centre is temporarily moving"); cut it off."""
     types = []
     for item in listed.split(","):
-        item = re.split(r"\s+(?=(?!ADI\b)[A-Z])", item.strip())[0]
-        if item and (item[0].islower() or item.startswith("ADI")):
+        # A notice is a capitalised word followed by at least two more words.
+        # Short codes the finder uses ("SC", "ADI part 3") are kept.
+        item = item.strip()
+        if item[:1].isupper() and len(item.split()) >= 4 and not item.startswith("ADI"):
+            continue
+        item = re.split(r"\s+(?=[A-Z]\w*\s+\w+\s+\w+)", item)[0]
+        if item:
             types.append(item)
     return types
 
