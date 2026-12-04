@@ -168,7 +168,9 @@ def parse_finder(page):
             "addressLines": [x for x in street + locality if x],
             "postcode": postcode if postcode and POSTCODE.match(postcode) else None,
             "position": [round(float(loc.group(1)), 6), round(float(loc.group(2)), 6)] if loc else None,
-            "testTypes": [t.strip() for t in tests.group(1).split(",")] if tests else [],
+            # The wheelchair sentence can follow the list without a full stop.
+            "testTypes": [t.strip() for t in re.split(r"\s+You can(?:not)? ", tests.group(1))[0].split(",")
+                          if t.strip()] if tests else [],
             "wheelchairAccess": "if you use a wheelchair" in text and "cannot access" not in text,
         })
     return results
@@ -203,7 +205,7 @@ def place_postcode(name, country=None, region=None):
     places = json.loads(_opener().open(url, timeout=30).read()).get("result") or []
     def rank(p):
         return (p.get("country") != country if country else 0,
-                p.get("region") != region if region and country == "England" else 0,
+                (p.get("region") or "").lower() != region.lower() if region and country == "England" else 0,
                 p.get("local_type") not in ("City", "Town", "Suburban Area", "Village"),
                 p.get("name_1", "").lower() != name.lower())
     for place in sorted(places, key=rank)[:1]:
@@ -216,7 +218,8 @@ def place_postcode(name, country=None, region=None):
 
 
 STREET = re.compile(r"\b(road|rd|street|st|lane|ln|avenue|ave|way|drive|dr|hill|place|crescent|close|terrace|row|"
-                    r"parade|boulevard|walk|wynd|brae|gate|bank|broadway|square|circus|green|mews|rise|vale|view|court)\.?$", re.I)
+                    r"parade|boulevard|walk|wynd|brae|gate|bank|broadway|square|circus|green|mews|rise|vale|view|court|approach|batt)\.?"
+                    r"(\s+(?:north|south|east|west))?$", re.I)
 ABBREVIATIONS = {"rd": "Road", "st": "Street", "ln": "Lane", "ave": "Avenue", "dr": "Drive"}
 
 
@@ -224,15 +227,22 @@ def street_from_address(lines):
     """The first address part that reads as a street, without a house number.
     Abbreviations are expanded so the name can match map data."""
     for part in (p.strip() for line in lines for p in line.split(",")):
-        name = re.sub(r"^(unit|units|suite|plot)?\s*[0-9][0-9a-z\-/]*\s+", "", part, flags=re.I).strip()
+        # "Driving Test Centre Bridlington Units 23 & 24 Enterprise Way" -> "Enterprise Way"
+        name = re.sub(r"^.*?\b(unit|units|suite|plot)\s+[0-9][0-9a-z\-/]*(\s*(&|and|-)\s*[0-9][0-9a-z\-/]*)*\s+",
+                      "", part, flags=re.I)
+        name = re.sub(r"^[0-9][0-9a-z\-/]*\s+", "", name, flags=re.I).strip()
         if re.search(r"\b(house|estate|park|centre|center|court|floor|dvsa|business|industrial)\b", name, re.I) \
                 and not re.search(r"\b(road|street|lane|way|drive)\b", name, re.I):
             continue
         match = STREET.search(name)
         if match and len(name.split()) >= 2:
             word = match.group(1).lower()
-            return name[:match.start()] + ABBREVIATIONS.get(word, name[match.start():match.end()].rstrip("."))
+            return (name[:match.start()] + ABBREVIATIONS.get(word, match.group(1))
+                    + (match.group(2) or ""))
     return None
+
+
+NOMINATIM = "https://nominatim.openstreetmap.org/reverse"
 
 
 def osm_nearest_road(position, pause=1.0):
@@ -293,6 +303,7 @@ def complete(path, ids=None, hints=None, lookup=None, today=None, log=print, nea
                                                                   record.get("country"), record.get("region"))
             if not postcode:
                 data["centres"][i] = dict(record, status="needs_review", notes="No postcode found for the place name; give a --hint.")
+                log(f"{record['id']}: needs_review (no postcode for the place name)")
                 path.write_text(json.dumps(data, indent=1) + "\n"); continue
             for found in lookup(postcode):
                 seen.setdefault(_key(found["name"]), dict(found, searchedFrom=postcode))
@@ -305,6 +316,9 @@ def complete(path, ids=None, hints=None, lookup=None, today=None, log=print, nea
             updated = record_from_finder(record, found, today)
             if found["position"] and nearest_road:
                 updated["osmNearestRoad"] = nearest_road(found["position"])
+                if updated["osmNearestRoad"]:
+                    updated["sources"].append({"url": NOMINATIM, "retrieved": updated["sources"][0]["retrieved"],
+                                               "fields": ["osmNearestRoad"]})
             if not found["postcode"] or not found["position"]:
                 updated.update(status="needs_review", notes="Finder entry has no postcode or map position.")
             elif not updated.get("road"):

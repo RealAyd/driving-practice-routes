@@ -29,12 +29,22 @@ class FinderTests(unittest.TestCase):
         self.assertTrue(b["wheelchairAccess"])
         self.assertFalse(found[1]["wheelchairAccess"])
 
+    def test_wheelchair_sentence_is_not_a_test_type(self):
+        page = ('<div id="results"><li class="place-list__item"><h3>Beverley LGV</h3>'
+                '<p>This test centre provides these types of tests: lorry, bus You can access this test centre '
+                'if you use a wheelchair.</p></li></div>')
+        self.assertEqual(centres.parse_finder(page)[0]["testTypes"], ["lorry", "bus"])
+
     def test_street_from_real_finder_addresses(self):
         cases = {("Unit 20, Newburn Bridge Industrial Estate, Mainsforth Terrace",): "Mainsforth Terrace",
                  ("1st Floor Enna House, Whitfield Court Industrial Estate, St Johns Rd", "Meadowfield"): "St Johns Road",
                  ("DVSA, High Point Business Park, Yarm Road", "Darlington"): "Yarm Road",
                  ("89 Warley Hill", "Brentwood"): "Warley Hill",
-                 ("Roxburgh House, Green Batt", "Alnwick"): None}
+                 ("Roxburgh House, Green Batt", "Alnwick"): "Green Batt",
+                 ("Cross Street West", "Halifax"): "Cross Street West",
+                 ("The Old Fire Station", "Gipton Approach"): "Gipton Approach",
+                 ("Driving Test Centre Bridlington Units 23 & 24 Enterprise Way", "Bridlington"): "Enterprise Way",
+                 ("Unit 4, Glenaden Complex", "Altnagelvin Ind Estate"): None}
         for lines, road in cases.items():
             self.assertEqual(centres.street_from_address(list(lines)), road, lines)
 
@@ -64,9 +74,9 @@ class RegistryTests(unittest.TestCase):
             self.assertIn(expected, text)
 
     def test_unready_centre_cannot_be_generated(self):
-        unverified = next(r for r in centres.load() if r["status"] == "unverified")
+        unready = next(r for r in centres.load() if r["status"] != "active")
         with self.assertRaises(ValueError):
-            g.centre_for_generation(unverified["id"])
+            g.centre_for_generation(unready["id"])
         with self.assertRaises(KeyError):
             g.centre_for_generation("no-such-centre")
 
