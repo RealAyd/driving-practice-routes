@@ -1,0 +1,988 @@
+{
+ "id": "bredbury-manchester-g02",
+ "centreId": "bredbury-manchester",
+ "sector": 24,
+ "title": "Ashton Road and Stockport Road East",
+ "distanceMetres": 9507,
+ "durationSeconds": 1724,
+ "geometry": "gibeI|y}KBt@\\~HTjGHrABl@@RBf@BZNt@Cf@?`@BlA?x@aANu@JyARq@Hs@f@c@dAi@pBSr@GTEPOh@}@jDQp@k@tBU|@w@bDCLAFWnAKv@FFBJBL?FALGPCBGDKAKMAECM?U[]KMIIo@q@uA{A\\uAaBiBiAgAs@a@Gh@EREPU^GH[b@Y^MRG\\IIGCE@E?YIMMQKICE?ABa@~EEb@AP@l@D`C?TCR@X?Z@F?DjBI@b@?PB~@BlB@XbAITSf@{@\\eALu@R}AzAwF\\oAVaAtAzAn@p@HHJLZ\\FOBEFEF?F@Jw@XwABMv@cDT}@j@uBPq@|@kDNi@DQFURs@h@qBb@eAr@g@p@IxASt@K`AO?y@CmA?a@Bg@??Ou@C[Cg@ASCm@IsAUkG]_IKeCKyBWcHKsCfB?TBH@jAJlBXzBd@^B^ZLHVFPBJ?J@HFFHFIDAN@ZBb@BRDdAVN@fAH`AL`@DP@PBXBj@FfAF`@C^Md@Mf@Gr@Cz@K^YZUFERQLWBG@WAkAEYCYMaAOaBMgAAIMc@Ia@UyBCYAQC[CmA?w@UiCIw@SwBKkAa@iE_@_CW{AG_@e@qCO_A[kBG]G]Km@EYCIe@sCEa@YcD[mDMgBU{CS_CIwAScDWmDCg@Iy@[sBuAiFYV_@`@MXGZA`@@f@Bv@?V?HEb@K`@OVKJQHq@Zs@ZuAp@OHgBbAOHSJqAv@k@^o@~@KLOVKV[]g@cALe@Di@Cc@EYg@eAXk@DO@Sd@Pd@FN@AN?F@D@Hx@bEj@_@VOx@g@b@UfBcANItAq@r@[p@[PIJKNWJa@Dc@?a@Cw@Ag@@a@F[LY^a@XWtAhFZrBHx@Bf@VlDRbDHvAR~BTzCLfBZlDXbDD`@??d@rCBHDXJl@F\\F\\ZjBN~@l@pDVzA^~B`@hEJjARvBHv@ThCL`ANzA@NBVP|BB`@@f@@HLfAN`BL`ABXT~@T|@HZDTMDUHQD_@HiAT{@JmA\\E?mAHa@BgAGk@Gk@GQAa@EaAMgAIOAq@By@@ODKJ]d@GZKRMLODOCKGKMGQEWAYOq@AESm@c@c@{Be@mBYkAKIAUCgB?JrCVbHJxBFnA",
+ "selfOverlap": 0.375,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.428844,
+   "longitude": -2.123993,
+   "heading": 261.3
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.431604,
+   "longitude": -2.134633,
+   "heading": 295.6
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.434102,
+   "longitude": -2.133579,
+   "heading": 320.9
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.435208,
+   "longitude": -2.135232,
+   "heading": 280.9
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.433712,
+   "longitude": -2.136898,
+   "heading": 110.9
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.428365,
+   "longitude": -2.128598,
+   "heading": 99.9
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.424039,
+   "longitude": -2.121889,
+   "heading": 186.4
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.422908,
+   "longitude": -2.112993,
+   "heading": 66.7
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.425568,
+   "longitude": -2.103106,
+   "heading": 270.6
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.427507,
+   "longitude": -2.104709,
+   "heading": 341.4
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 53.428536,
+   "longitude": -2.105602,
+   "heading": 320.4
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 53.4279,
+   "longitude": -2.104965,
+   "heading": 157.8
+  },
+  {
+   "name": "Checkpoint 12",
+   "latitude": 53.423688,
+   "longitude": -2.109989,
+   "heading": 246.7
+  },
+  {
+   "name": "Checkpoint 13",
+   "latitude": 53.422766,
+   "longitude": -2.121921,
+   "heading": 355.9
+  },
+  {
+   "name": "Bredbury (Manchester) test centre",
+   "latitude": 53.428844,
+   "longitude": -2.123993,
+   "heading": 261.2
+  }
+ ],
+ "contentHash": "dd35785d8aa1f377",
+ "situations": {
+  "roundabouts": 4,
+  "trafficSignals": 10,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 9,
+  "rightTurns": 12,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "street": 3768,
+   "primary": 3574,
+   "tertiary": 1189,
+   "trunk": 976,
+   "unknown": 0
+  },
+  "speedLimitMetres": {
+   "20 mph": 2198,
+   "30 mph": 7308
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Ashton Road",
+   "Stockport Road East",
+   "Lingard Lane",
+   "Middlesex Road",
+   "Mill Lane",
+   "Hyde Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive west on Lingard Lane.",
+   "name": "Lingard Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 379,
+   "duration": 47,
+   "location": [
+    53.428844,
+    -2.123993
+   ]
+  },
+  {
+   "instruction": "Turn right onto Middlesex Road.",
+   "name": "Middlesex Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 533,
+   "duration": 86,
+   "location": [
+    53.428361,
+    -2.129615
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Middlesex Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.431604,
+    -2.134633
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Middlesex Road.",
+   "name": "Middlesex Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 49,
+   "duration": 8,
+   "location": [
+    53.431604,
+    -2.134633
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto The Link.",
+   "name": "The Link",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 188,
+   "duration": 32,
+   "location": [
+    53.43178,
+    -2.135315
+   ]
+  },
+  {
+   "instruction": "Turn right onto Lapwing Lane.",
+   "name": "Lapwing Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 33,
+   "duration": 6,
+   "location": [
+    53.432875,
+    -2.134464
+   ]
+  },
+  {
+   "instruction": "Turn left onto Northway.",
+   "name": "Northway",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 144,
+   "duration": 25,
+   "location": [
+    53.432727,
+    -2.134034
+   ]
+  },
+  {
+   "instruction": "Turn left onto Blackberry Lane.",
+   "name": "Blackberry Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 51,
+   "duration": 13,
+   "location": [
+    53.433851,
+    -2.132972
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Blackberry Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.434102,
+    -2.133579
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Blackberry Lane.",
+   "name": "Blackberry Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 58,
+   "duration": 10,
+   "location": [
+    53.434102,
+    -2.133579
+   ]
+  },
+  {
+   "instruction": "Turn right onto Brigadier Road.",
+   "name": "Brigadier Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 152,
+   "duration": 26,
+   "location": [
+    53.434481,
+    -2.134166
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Brigadier Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.435208,
+    -2.135232
+   ]
+  },
+  {
+   "instruction": "Drive west on Brigadier Road.",
+   "name": "Brigadier Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 101,
+   "duration": 17,
+   "location": [
+    53.435208,
+    -2.135232
+   ]
+  },
+  {
+   "instruction": "Turn left onto Cadet Street.",
+   "name": "Cadet Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 61,
+   "duration": 10,
+   "location": [
+    53.435184,
+    -2.136749
+   ]
+  },
+  {
+   "instruction": "Turn right onto Blackberry Lane.",
+   "name": "Blackberry Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 85,
+   "duration": 15,
+   "location": [
+    53.434637,
+    -2.1367
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lapwing Lane.",
+   "name": "Lapwing Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 130,
+   "duration": 25,
+   "location": [
+    53.434582,
+    -2.137973
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lapwing Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.433712,
+    -2.136898
+   ]
+  },
+  {
+   "instruction": "Drive east on Lapwing Lane.",
+   "name": "Lapwing Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 187,
+   "duration": 32,
+   "location": [
+    53.433712,
+    -2.136898
+   ]
+  },
+  {
+   "instruction": "Turn right onto The Link.",
+   "name": "The Link",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 121,
+   "duration": 21,
+   "location": [
+    53.432875,
+    -2.134464
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Middlesex Road.",
+   "name": "Middlesex Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 606,
+   "duration": 102,
+   "location": [
+    53.431955,
+    -2.135443
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lingard Lane.",
+   "name": "Lingard Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 71,
+   "duration": 10,
+   "location": [
+    53.428361,
+    -2.129615
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lingard Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.428361,
+    -2.128557
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Lingard Lane.",
+   "name": "Lingard Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 524,
+   "duration": 91,
+   "location": [
+    53.428361,
+    -2.128557
+   ]
+  },
+  {
+   "instruction": "Turn right onto A6017/Ashton Road.",
+   "name": "Ashton Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 321,
+   "duration": 70,
+   "location": [
+    53.429121,
+    -2.120778
+   ]
+  },
+  {
+   "instruction": "Enter Bredbury Interchange and take the 2nd exit onto Ashton Road/A560.",
+   "name": "Ashton Road",
+   "type": "rotary",
+   "modifier": "straight",
+   "distance": 255,
+   "duration": 53,
+   "location": [
+    53.426287,
+    -2.121459
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ashton Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.424039,
+    -2.121889
+   ]
+  },
+  {
+   "instruction": "Drive south on Ashton Road/A560.",
+   "name": "Ashton Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 243,
+   "duration": 33,
+   "location": [
+    53.424039,
+    -2.121889
+   ]
+  },
+  {
+   "instruction": "Keep left to stay on A560.",
+   "name": "Ashton Road",
+   "type": "fork",
+   "modifier": "slight left",
+   "distance": 619,
+   "duration": 128,
+   "location": [
+    53.421888,
+    -2.12158
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ashton Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.422908,
+    -2.112993
+   ]
+  },
+  {
+   "instruction": "Drive east on Stockport Road East/A560. Continue on A560.",
+   "name": "Stockport Road East",
+   "type": "depart",
+   "modifier": "",
+   "distance": 791,
+   "duration": 137,
+   "location": [
+    53.422908,
+    -2.112993
+   ]
+  },
+  {
+   "instruction": "Turn left onto Mill Lane.",
+   "name": "Mill Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 111,
+   "duration": 28,
+   "location": [
+    53.425187,
+    -2.101784
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mill Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.425568,
+    -2.103106
+   ]
+  },
+  {
+   "instruction": "Drive west on Mill Lane.",
+   "name": "Mill Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 251,
+   "duration": 39,
+   "location": [
+    53.425568,
+    -2.103106
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mill Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.427507,
+    -2.104709
+   ]
+  },
+  {
+   "instruction": "Drive north on Mill Lane.",
+   "name": "Mill Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 130,
+   "duration": 20,
+   "location": [
+    53.427507,
+    -2.104709
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mill Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.428536,
+    -2.105603
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Mill Lane.",
+   "name": "Mill Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 23,
+   "duration": 4,
+   "location": [
+    53.428536,
+    -2.105603
+   ]
+  },
+  {
+   "instruction": "Turn right onto Meadow Close.",
+   "name": "Meadow Close",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 51,
+   "duration": 8,
+   "location": [
+    53.428678,
+    -2.105842
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Meadow Close.",
+   "name": "Meadow Close",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 83,
+   "duration": 14,
+   "location": [
+    53.429024,
+    -2.105352
+   ]
+  },
+  {
+   "instruction": "Turn right onto Botany Road.",
+   "name": "Botany Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 33,
+   "duration": 5,
+   "location": [
+    53.429168,
+    -2.104289
+   ]
+  },
+  {
+   "instruction": "Turn right onto Lambeth Grove.",
+   "name": "Lambeth Grove",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 52,
+   "duration": 8,
+   "location": [
+    53.428995,
+    -2.103891
+   ]
+  },
+  {
+   "instruction": "Turn right onto Wood Grove.",
+   "name": "Wood Grove",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 86,
+   "duration": 14,
+   "location": [
+    53.42854,
+    -2.104033
+   ]
+  },
+  {
+   "instruction": "Turn left onto Mill Lane.",
+   "name": "Mill Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 42,
+   "duration": 10,
+   "location": [
+    53.428244,
+    -2.105212
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mill Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.4279,
+    -2.104966
+   ]
+  },
+  {
+   "instruction": "Drive south on Mill Lane.",
+   "name": "Mill Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 408,
+   "duration": 75,
+   "location": [
+    53.4279,
+    -2.104966
+   ]
+  },
+  {
+   "instruction": "Turn right onto Hyde Road/A560. Continue on A560.",
+   "name": "Hyde Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 570,
+   "duration": 84,
+   "location": [
+    53.425187,
+    -2.101784
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hyde Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.423699,
+    -2.109946
+   ]
+  },
+  {
+   "instruction": "Drive west on Stockport Road East/A560. Continue on A560.",
+   "name": "Stockport Road East",
+   "type": "depart",
+   "modifier": "",
+   "distance": 813,
+   "duration": 242,
+   "location": [
+    53.423699,
+    -2.109946
+   ]
+  },
+  {
+   "instruction": "Turn right onto Ashton Road/A560.",
+   "name": "Ashton Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 172,
+   "duration": 35,
+   "location": [
+    53.421249,
+    -2.121439
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ashton Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.422766,
+    -2.121921
+   ]
+  },
+  {
+   "instruction": "Drive north on Ashton Road/A560.",
+   "name": "Ashton Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 366,
+   "duration": 45,
+   "location": [
+    53.422766,
+    -2.121921
+   ]
+  },
+  {
+   "instruction": "Enter Bredbury Interchange and take the 2nd exit onto A6017/Ashton Road.",
+   "name": "Ashton Road",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 401,
+   "duration": 59,
+   "location": [
+    53.425994,
+    -2.122009
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lingard Lane.",
+   "name": "Lingard Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 215,
+   "duration": 35,
+   "location": [
+    53.429121,
+    -2.120778
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lingard Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.428844,
+    -2.123993
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "396 geometry points over 14 connected sections; largest checkpoint snap 3.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-04T23:36:28Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-04T23:36:28Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "29 min, 5.9 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-04T23:36:28Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "4 roundabouts, 10 signal-controlled junctions, 21 turns, 2 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-04T23:36:28Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-04T23:36:28Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "fail",
+   "detail": "checkpoints reproduce only 95% of the route (3.2% length change)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-04T23:36:28Z",
+   "blocking": true
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-04T23:36:28Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 38% of its own roads; shares 68% with bredbury-manchester-g05",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-04T23:36:50Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.428361,
+    -2.129615
+   ],
+   "missedInstruction": "Turn right onto Middlesex Road.",
+   "wrongExitBearing": 251,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 134,
+   "connectorMetres": 866,
+   "connector": "qebeIpb_L?LVNL`@FRBFHX`@jAp@fA@B@^_Aq@_@w@]{@Ku@IcAKaDI[aANu@JyARq@Hs@f@c@dAi@pBSr@GTEPOh@}@jDQp@k@tBU|@w@bDCLAF"
+  },
+  {
+   "at": [
+    53.435184,
+    -2.136749
+   ],
+   "missedInstruction": "Turn left onto Cadet Street.",
+   "wrongExitBearing": 267,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 6,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    53.429121,
+    -2.120778
+   ],
+   "missedInstruction": "Turn right onto A6017/Ashton Road.",
+   "wrongExitBearing": 356,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 297,
+   "connectorMetres": 1984,
+   "connector": "knbeIhf}KQ@m@DgB\\q@Jy@CuACkAe@cAgA}BiBa@]QSk@sAu@{BZc@ZkBLo@\\iBNs@VsAViATw@\\U^KjCHnADhDJb@@fCBx@Fl@B`ADf@BXRZRR`@Np@Jn@@l@AvACx@AvBEnDAzA?`@E~DlBXzBd@^B^ZLHVFPBJ?J@HFFHFIDAN@ZBb@BRDdAVN@fAH`AL`@DP@PB"
+  },
+  {
+   "at": [
+    53.42854,
+    -2.104033
+   ],
+   "missedInstruction": "Turn right onto Wood Grove.",
+   "wrongExitBearing": 182,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 11,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 11,
+   "reason": "legal forward connector to checkpoint 11",
+   "connectorSeconds": 67,
+   "connectorMetres": 390,
+   "connector": "adbeIt|yK`@EPd@Nv@JjAb@Uo@eDOJQDk@FeANYAAN?F@D@Hx@bEj@_@VO"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 24,
+  "loopRadiusMetres": 1195,
+  "viaCount": 2,
+  "viaSpreadDegrees": 55,
+  "vias": [
+   [
+    53.435106,
+    -2.13455
+   ],
+   [
+    53.43049,
+    -2.106638
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "bredbury-manchester-g01": 0.162,
+  "bredbury-manchester-g03": 0.537,
+  "bredbury-manchester-g04": 0.491,
+  "bredbury-manchester-g05": 0.676,
+  "bredbury-manchester-g06": 0.537,
+  "bredbury-manchester-g07": 0.486,
+  "bredbury-manchester-g08": 0.491,
+  "bredbury-manchester-g09": 0.213,
+  "bredbury-manchester-g10": 0.028,
+  "bredbury-manchester-g11": 0.0,
+  "bredbury-manchester-g12": 0.0,
+  "bredbury-manchester-g13": 0.0,
+  "bredbury-manchester-g14": 0.0,
+  "bredbury-manchester-g15": 0.0
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Valid for the iOS navigation engine: checkpoints reproduce only 95% of the route (3.2% length change)",
+  "Similarity to other routes and self-repetition: repeats 38% of its own roads; shares 68% with bredbury-manchester-g05"
+ ],
+ "score": 60.2,
+ "version": 1,
+ "generatedAt": "2026-12-04T23:36:50Z"
+}
