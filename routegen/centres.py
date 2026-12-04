@@ -240,7 +240,7 @@ def place_postcode(name, country=None, region=None):
 
 
 STREET = re.compile(r"\b(road|rd|street|st|lane|ln|avenue|ave|way|drive|dr|hill|place|crescent|close|terrace|row|"
-                    r"parade|boulevard|walk|wynd|brae|gate|bank|broadway|square|circus|green|mews|rise|vale|view|court|approach|batt|drove|grove)\.?"
+                    r"parade|boulevard|walk|wynd|brae|gate|bank|broadway|square|circus|green|mews|rise|vale|view|court|approach|batt|drove|grove|parkway)\.?"
                     r"(\s+(?:north|south|east|west))?$", re.I)
 ABBREVIATIONS = {"rd": "Road", "st": "Street", "ln": "Lane", "ave": "Avenue", "dr": "Drive"}
 

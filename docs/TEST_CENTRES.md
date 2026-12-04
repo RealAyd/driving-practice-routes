@@ -66,3 +66,36 @@ Never invent an address, postcode or position. Every value must come from a list
 ## Generating routes for a centre
 
 Each centre's generation uses several hundred Mapbox requests (Brentwood: 435). Generate centre by centre, within the account's free allowance, and only with the owner's agreement. On the `route-library` branch, a commit message containing `[generate centre=<id>]` runs generation for that centre. The generator refuses any centre that is not `active` and complete.
+
+## Registry status (4 December 2026)
+
+385 centres: 317 `active`, 27 `needs_review`, 41 `closed`. Every region has been completed with the procedure above; `check` reports 0 problems. `active` still means desk-checked from public sources, not visited. Nothing has been generated for any centre except Brentwood.
+
+### Decisions for the owner
+
+1. **Lorry/bus-only centres.** The finder lists these for lorry, bus or motorcycle tests but not car: `watnall`, `norwich-jupiter-road`, `enfield-brancroft-way`, `greenham`, `kirkham-lgv`, `inverness-seafield-road`, `exeter-lgv`, `plymouth-lgv`, `swindon-lgv`, `beverley-lgv`. Some still have recent DVSA car data. Either close them for car practice or keep them for review. (`medway-ambley-road` is lorry and bus with a notice that car tests will begin.)
+2. **Finder name differs from the DVSA name** (very likely the same centre): `greenford-horsenden-lane` ("Greenford (London)"), `carlisle-lgv-cars` ("Carlisle LGV"), `widnes` ("Widnes (Liverpool)"), `birmingham-cocks-moors` ("Birmingham (Cocks Moors Woods Leisure Centre)"), `dunfermline-vine` ("Dunfermline"), `medway-ambley-road` ("Medway Ambely Road (Formally Gillingham LGV)"). Confirming them makes them active.
+3. **`ashford-london-middlesex`** is closed in DVSA data but the finder still lists it for car tests.
+4. **Workington** has tests at a temporary site (Allerdale House, CA14 3YJ) from 14 August 2026; the record keeps the usual address.
+5. **Numbered roads.** Benbecula (B892), Isle of Mull (A849), Isle of Tiree (B8065) and Launceston (B3362) are active with a road number because OpenStreetMap has no road name there.
+6. **Non-English street names.** Stornoway (Sràid a' Chidhe) and Pwllheli (Ffordd Caerdydd) use the Gaelic or Welsh name OpenStreetMap gives. Check the name Mapbox returns before generating there.
+
+### Other records needing review
+
+Each record's `notes` gives the evidence.
+
+| Centre | File | Reason |
+| --- | --- | --- |
+| `chesterfield` | east-midlands | Address street (Approach Road) not in OpenStreetMap |
+| `grantham-somerby` | east-midlands | Address says Blue Harbour; OpenStreetMap has Cold Harbour |
+| `bury-manchester` | north-west | Address says Smith Street; none in OpenStreetMap nearby |
+| `londonderry` | northern-ireland | Address names no street; two candidates |
+| `cookstown` | northern-ireland | Postcode centre 1.5 km from nidirect's map point |
+| `omagh` | northern-ireland | Mullaghmena Park vs OpenStreetMap Mullaghmenagh Park Road |
+| `dunoon` | scotland | Finder pin 2.6 km from the mapped centre; finder postcode probably wrong |
+| `isle-of-skye-portree` | scotland | Finder gives no postcode |
+| `wick` | scotland | No named road at the centre |
+| `weston-super-mare` | south-west | Sunnyside Road or Sunnyside Road North |
+| `bangor` | wales | No named road at the centre |
+
+The finder also lists car test centres that are not in DVSA's car data and so are not in the registry: Isle of Skye (Broadford), South Uist and Lairg.

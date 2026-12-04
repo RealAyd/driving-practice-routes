@@ -36,7 +36,7 @@ def main(argv=None):
     cen.add_argument("action", choices=["check", "lookup", "complete", "summary"])
     cen.add_argument("--postcode", help="lookup: list the GOV.UK finder results near this postcode")
     cen.add_argument("--file", help="complete: the region file in route-library/centres/")
-    cen.add_argument("--ids", nargs="*", help="complete: only these centre ids (also re-checks completed ones)")
+    cen.add_argument("--ids", nargs="*", help="complete: only these centre ids, space- or comma-separated (also re-checks completed ones)")
     cen.add_argument("--hint", nargs="*", default=[], help="complete: id=POSTCODE to search from for a centre")
     args = p.parse_args(argv)
 
@@ -101,7 +101,7 @@ def main(argv=None):
             print(json.dumps(centres.finder_lookup(args.postcode), indent=1))
         elif args.action == "complete":
             hints = dict(h.split("=", 1) for h in args.hint)
-            centres.complete(pathlib.Path(centres.REGISTRY) / args.file, ids=set(args.ids or []), hints=hints)
+            centres.complete(pathlib.Path(centres.REGISTRY) / args.file, ids={i for arg in args.ids or [] for i in arg.split(",") if i}, hints=hints)
     elif args.cmd == "publish":
         routes = library.load_routes(args.library, args.centre)
         decisions = json.loads(pathlib.Path(args.decisions).read_text())
