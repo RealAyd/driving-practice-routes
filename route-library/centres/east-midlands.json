@@ -9,14 +9,27 @@
    "country": "England",
    "region": "East Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Ground Floor, Sherwood House, Off Coxmoor Road, Sutton-in-Ashfield",
+   "postcode": "NG17 5LA",
+   "approximate": [
+    53.125559,
+    -1.236104
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Coxmoor Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -27,8 +40,25 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "B6139",
+   "notes": "road corrected from 'Off Coxmoor Road' (address 'Off Coxmoor Road'). OpenStreetMap's nearest road at the pin has only the ref B6139; kept the address street, Coxmoor Road, which OpenStreetMap has about 190 m from the pin. The address names no other access road."
   },
   {
    "id": "boston",
@@ -37,14 +67,27 @@
    "country": "England",
    "region": "East Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Redstone Industrial Estate, Unit 2, Plot 3, Boston",
+   "postcode": "PE21 8AL",
+   "approximate": [
+    52.969944,
+    -0.030904
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Redstone Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -55,8 +98,25 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Redstone Road",
+   "notes": "The address names no street (Redstone Industrial Estate, Unit 2, Plot 3). road set from OpenStreetMap: Redstone Road is the nearest road at the pin and runs through Redstone Industrial Estate."
   },
   {
    "id": "buxton",
@@ -65,14 +125,27 @@
    "country": "England",
    "region": "East Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "The Dairy, 7 Green Lane, Buxton",
+   "postcode": "SK17 9DS",
+   "approximate": [
+    53.252936,
+    -1.915107
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Green Lane",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -83,8 +156,22 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Green Lane"
   },
   {
    "id": "chesterfield",
@@ -93,14 +180,27 @@
    "country": "England",
    "region": "East Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Bus Garage, Approach Road, Stonegravels, Chesterfield",
+   "postcode": "S41 7LT",
+   "approximate": [
+    53.244355,
+    -1.426052
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Approach Road",
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -111,8 +211,25 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Sheffield Road",
+   "notes": "The finder address street 'Approach Road' (Bus Garage, Approach Road, Stonegravels, S41 7LT) is not in OpenStreetMap: Nominatim finds no Approach Road in Chesterfield or Derbyshire, and the pin is on Sheffield Road. road is the unconfirmed address value; confirm which street the centre is reached from before making it active."
   },
   {
    "id": "derby-alvaston",
@@ -121,14 +238,27 @@
    "country": "England",
    "region": "East Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Off Belmore Way, Alvaston, Derby",
+   "postcode": "DE21 7AY",
+   "approximate": [
+    52.901789,
+    -1.431049
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Belmore Way",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -139,8 +269,25 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Quintin Road",
+   "notes": "road corrected from 'Off Belmore Way' (address 'Off Belmore Way, Alvaston'). OpenStreetMap's nearest road at the pin is Quintin Road; kept the address street, Belmore Way (in OpenStreetMap about 170 m from the pin), as the address names no access road."
   },
   {
    "id": "diamond-newark",
@@ -154,9 +301,16 @@
    "approximate": null,
    "positionSource": null,
    "road": null,
-   "status": "needs_review",
+   "status": "closed",
    "dvsaLastDataMonth": "August-2022",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "status"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -169,7 +323,7 @@
      ]
     }
    ],
-   "notes": "No DVSA data since August-2022 but not marked closed; probably closed. Confirm with the finder."
+   "notes": "Closed: DVSA DRT122F has no data since August-2022, and the GOV.UK finder searched from NG24 1EE (central Newark) on 2026-12-04 lists no Diamond (Newark) or other Newark centre among the 10 nearest."
   },
   {
    "id": "grantham-somerby",
@@ -178,14 +332,27 @@
    "country": "England",
    "region": "East Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
+   "address": "Spitalgate Airfield, Blue Harbour, Grantham",
+   "postcode": "NG31 7TX",
+   "approximate": [
+    52.901113,
+    -0.588281
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": null,
-   "status": "unverified",
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -196,8 +363,24 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Cold Harbour",
+   "notes": "Sources disagree on the street: the finder address is 'Spitalgate Airfield, Blue Harbour' (NG31 7TX), but OpenStreetMap has no Blue Harbour; the road at the pin is Cold Harbour (Old Somerby, NG31 7TX). road left unset."
   },
   {
    "id": "hinckley",
@@ -206,14 +389,27 @@
    "country": "England",
    "region": "East Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "33 Brookside, Hinckley",
+   "postcode": "LE10 2TG",
+   "approximate": [
+    52.533744,
+    -1.37015
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Brookside",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -224,8 +420,24 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Brookside",
+   "notes": "road set from the address '33 Brookside' (the parser does not read 'Brookside'); OpenStreetMap gives Brookside at the pin."
   },
   {
    "id": "kettering",
@@ -234,14 +446,27 @@
    "country": "England",
    "region": "East Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Orion Way, Kettering Business Park, Kettering",
+   "postcode": "NN15 6NL",
+   "approximate": [
+    52.378339,
+    -0.72321
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Orion Way",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -252,8 +477,24 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 1 (off-road)",
+    "motorcycle module 2 (on-road)",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Orion Way"
   },
   {
    "id": "leicester-cannock-street",
@@ -262,14 +503,27 @@
    "country": "England",
    "region": "East Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "40 Cannock Street, Barkbythorpe Road, Troon Industrial Estate, Leicester",
+   "postcode": "LE4 9HT",
+   "approximate": [
+    52.663547,
+    -1.080357
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Cannock Street",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -280,8 +534,23 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "lorry and bus",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Cannock Street"
   },
   {
    "id": "leicester-wigston",
@@ -290,14 +559,27 @@
    "country": "England",
    "region": "East Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Tigers Road, off Saffron Road, South Wigston, Leicester",
+   "postcode": "LE18 4WS",
+   "approximate": [
+    52.583734,
+    -1.140518
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Tigers Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -308,8 +590,25 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 1 (off-road)",
+    "motorcycle module 2 (on-road)",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Tigers Road"
   },
   {
    "id": "lincoln",
@@ -318,14 +617,27 @@
    "country": "England",
    "region": "East Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Earlsfield Close, Off Sadler Road, Lincoln",
+   "postcode": "LN6 3RT",
+   "approximate": [
+    53.203848,
+    -0.612566
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Earlsfield Close",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -336,8 +648,25 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 1 (off-road)",
+    "motorcycle module 2 (on-road)",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Earlsfield Close"
   },
   {
    "id": "loughborough",
@@ -346,14 +675,27 @@
    "country": "England",
    "region": "East Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Ark Business Centre, Gordon Road, Loughborough",
+   "postcode": "LE11 1JP",
+   "approximate": [
+    52.78067,
+    -1.200933
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Gordon Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -364,8 +706,23 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Station Boulevard",
+   "notes": "OpenStreetMap's nearest road at the pin is Station Boulevard; kept the address street, Gordon Road (in OpenStreetMap about 50 m from the pin)."
   },
   {
    "id": "louth",
@@ -374,14 +731,27 @@
    "country": "England",
    "region": "East Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Meridian Leisure Centre, Wood Lane, Louth",
+   "postcode": "LN11 8RS",
+   "approximate": [
+    53.363451,
+    0.015501
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Wood Lane",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -392,8 +762,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Wood Lane"
   },
   {
    "id": "melton-mowbray",
@@ -402,14 +785,27 @@
    "country": "England",
    "region": "East Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Melton Mowbray Driving Test Centre, Phoenix House Nottingham Road, Melton Mowbray",
+   "postcode": "LE13 0UL",
+   "approximate": [
+    52.769639,
+    -0.893234
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Nottingham Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -420,8 +816,23 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Nottingham Road",
+   "notes": "road corrected from 'Phoenix House Nottingham Road' (building name run into the street in the address); OpenStreetMap gives Nottingham Road at the pin."
   },
   {
    "id": "northampton",
@@ -430,14 +841,27 @@
    "country": "England",
    "region": "East Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Gladstone Business Centre, Gladstone Road, Northampton",
+   "postcode": "NN5 7QA",
+   "approximate": [
+    52.250458,
+    -0.91235
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Gladstone Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -448,8 +872,23 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Gladstone Road"
   },
   {
    "id": "nottingham-chilwell",
@@ -458,14 +897,27 @@
    "country": "England",
    "region": "East Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Unit 24, Eldon Business Park, Eldon Road, Beeston",
+   "postcode": "NG9 6DZ",
+   "approximate": [
+    52.904606,
+    -1.238236
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Eldon Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -476,8 +928,23 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Eldon Road"
   },
   {
    "id": "nottingham-colwick",
@@ -486,14 +953,27 @@
    "country": "England",
    "region": "East Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Private Road No 5, Colwick Industrial Estate, Nottingham",
+   "postcode": "NG4 2JU",
+   "approximate": [
+    52.956914,
+    -1.070058
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Private Road No. 5",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -504,8 +984,25 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 1 (off-road)",
+    "motorcycle module 2 (on-road)"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Private Road No. 5",
+   "notes": "road set from the address 'Private Road No 5', spelt as OpenStreetMap gives it at the pin ('Private Road No. 5')."
   },
   {
    "id": "skegness",
@@ -514,14 +1011,27 @@
    "country": "England",
    "region": "East Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "MKM Stadium, Skegness Town Football Club, Wainfleet Road, Skegness",
+   "postcode": "PE25 2EL",
+   "approximate": [
+    53.143618,
+    0.323427
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Wainfleet Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -532,8 +1042,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Wainfleet Road"
   },
   {
    "id": "watnall",
@@ -542,14 +1065,27 @@
    "country": "England",
    "region": "East Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
+   "address": "Driving Test Centre Watnall LGV, Fernwood House, Fernwood Drive, Main Road, Watnall",
+   "postcode": "NG16 1LA",
+   "approximate": [
+    53.007315,
+    -1.252237
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": null,
    "status": "needs_review",
    "dvsaLastDataMonth": "February-2025",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -562,7 +1098,12 @@
      ]
     }
    ],
-   "notes": "No DVSA data since February-2025 but not marked closed; probably closed. Confirm with the finder."
+   "notes": "Not a car test centre now: the GOV.UK finder (searched from NG16 1GL on 2026-12-04) lists Watnall as 'Driving Test Centre Watnall LGV', NG16 1LA, for lorry and bus tests only, and DVSA DRT122F car data stops at February-2025 without marking it closed. Decide whether to mark it closed for car tests; do not make it active. road left unset.",
+   "testTypes": [
+    "lorry and bus",
+    "DVSA will make arrangements for you at this test centre if you have a disability"
+   ],
+   "wheelchairAccess": false
   },
   {
    "id": "wellingborough",
@@ -571,14 +1112,27 @@
    "country": "England",
    "region": "East Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Glamis Hall, Goldsmith Road, Wellingborough",
+   "postcode": "NN8 3RU",
+   "approximate": [
+    52.301935,
+    -0.723378
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Goldsmith Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -589,8 +1143,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Goldsmith Road"
   },
   {
    "id": "worksop",
@@ -599,14 +1166,27 @@
    "country": "England",
    "region": "East Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Unit 4, The Point, Coach Road, Shireoaks, Worksop",
+   "postcode": "S81 8BW",
+   "approximate": [
+    53.323194,
+    -1.159342
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Coach Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -617,8 +1197,23 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Coach Road"
   }
  ],
  "source": {

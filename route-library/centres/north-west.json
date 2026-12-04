@@ -67,14 +67,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
+   "address": "Gibfield Park Avenue, Atherton, Manchester",
+   "postcode": "M46 0SU",
+   "approximate": [
+    53.530149,
+    -2.505766
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": null,
-   "status": "unverified",
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -86,7 +99,18 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 1 (off-road)",
+    "motorcycle module 2 (on-road)",
+    "lorry and bus",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Gibfield Park Avenue",
+   "notes": "Set `road`: the street the centre is on could not be read from ['Gibfield Park Avenue, Atherton', 'Manchester']."
   },
   {
    "id": "barrow-in-furness",
@@ -95,14 +119,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Trinity Enterprise Centre, Unit 11 Ironworks Road, Barrow-In-Furness",
+   "postcode": "LA14 2PN",
+   "approximate": [
+    54.11833,
+    -3.241846
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Ironworks Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -114,7 +151,14 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Ironworks Road"
   },
   {
    "id": "blackburn-with-darwen",
@@ -123,14 +167,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Blackburn Interchange, Commercial Road, Off Junction 4 M65, Blackburn, Darwen",
+   "postcode": "BB3 0DB",
+   "approximate": [
+    53.713506,
+    -2.477028
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Commercial Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -142,7 +199,15 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 1 (off-road)",
+    "motorcycle module 2 (on-road)",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": null
   },
   {
    "id": "blackpool",
@@ -151,14 +216,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Unit 8, The Pavilions, Avroe Crescent, Blackpool",
+   "postcode": "FY4 2DP",
+   "approximate": [
+    53.77723,
+    -3.034648
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Avroe Crescent",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -170,7 +248,14 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "The Pavilions"
   },
   {
    "id": "bolton-manchester",
@@ -179,14 +264,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Weston Street, Bolton",
+   "postcode": "BL3 2AW",
+   "approximate": [
+    53.565161,
+    -2.423098
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Weston Street",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -198,7 +296,14 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Back Weston Street South"
   },
   {
    "id": "bredbury-manchester",
@@ -207,14 +312,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Lingard Lane, Bredbury, Stockport",
+   "postcode": "SK6 2QT",
+   "approximate": [
+    53.428996,
+    -2.124032
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Lingard Lane",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -226,7 +344,16 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 1 (off-road)",
+    "motorcycle module 2 (on-road)",
+    "lorry and bus",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Lingard Lane"
   },
   {
    "id": "bury-manchester",
@@ -235,14 +362,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Smith Street, Bury",
+   "postcode": "BL9 6HH",
+   "approximate": [
+    53.599199,
+    -2.28568
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Smith Street",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -254,7 +394,13 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Bridge Street"
   },
   {
    "id": "carlisle",
@@ -263,14 +409,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Port Road Business Park, Port Road, Carlisle",
+   "postcode": "CA2 7AF",
+   "approximate": [
+    54.896749,
+    -2.952801
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Port Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -282,7 +441,14 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 1 (off-road)",
+    "motorcycle module 2 (on-road)"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Port Road Business Park"
   },
   {
    "id": "carlisle-lgv-cars",
@@ -296,7 +462,7 @@
    "approximate": null,
    "positionSource": null,
    "road": null,
-   "status": "unverified",
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -310,7 +476,8 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "notes": "No postcode found for the place name; give a --hint."
   },
   {
    "id": "chadderton",
@@ -319,14 +486,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
+   "address": "9 Broadgate, Broadway Business Park, Chadderton, Oldham",
+   "postcode": "OL9 9XA",
+   "approximate": [
+    53.532168,
+    -2.169366
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": null,
-   "status": "unverified",
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -338,7 +518,14 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Broadgate",
+   "notes": "Set `road`: the street the centre is on could not be read from ['9 Broadgate, Broadway Business Park, Chadderton', 'Oldham']."
   },
   {
    "id": "cheetham-hill-manchester",
@@ -347,14 +534,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Alderglen Road, Cheetham, Manchester",
+   "postcode": "M8 0AL",
+   "approximate": [
+    53.500897,
+    -2.242266
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Alderglen Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -366,7 +566,14 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Alderglen Road"
   },
   {
    "id": "chester",
@@ -375,14 +582,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
+   "address": "Unit 16, Telford Court, Dunkirk Trading Estate, Chester Gates Dunkirk, Chester",
+   "postcode": "CH1 6LT",
+   "approximate": [
+    53.24673,
+    -2.932348
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": null,
-   "status": "unverified",
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -394,7 +614,16 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": null,
+   "notes": "Set `road`: the street the centre is on could not be read from ['Unit 16, Telford Court, Dunkirk Trading Estate, Chester Gates Dunkirk', 'Chester']."
   },
   {
    "id": "chorley",
@@ -403,14 +632,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Rossall Road, Chorley",
+   "postcode": "PR6 0BT",
+   "approximate": [
+    53.657511,
+    -2.618544
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Rossall Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -422,7 +664,13 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Rossall Road"
   },
   {
    "id": "crewe",
@@ -431,14 +679,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "6 Nile Street, Crewe",
+   "postcode": "CW2 7LL",
+   "approximate": [
+    53.08984,
+    -2.444069
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Nile Street",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -450,7 +711,12 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Nile Street"
   },
   {
    "id": "heysham",
@@ -459,14 +725,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Office 106 Lancaster Training Services, 5 Penrod Way, Heysham",
+   "postcode": "LA3 2UZ",
+   "approximate": [
+    54.03692,
+    -2.902032
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Penrod Way",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -478,7 +757,14 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Penrod Way"
   },
   {
    "id": "kendal-oxenholme-road",
@@ -487,14 +773,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Lake District National Park Authority, Murley Moss, Oxenholme Road, Kendal",
+   "postcode": "LA9 7RL",
+   "approximate": [
+    54.311318,
+    -2.734583
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Oxenholme Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -506,7 +805,14 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Murley Moss"
   },
   {
    "id": "kirkham-lgv",
@@ -544,14 +850,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Unit 4 Bailey Court, Green Street, Macclesfield",
+   "postcode": "SK10 1JQ",
+   "approximate": [
+    53.258082,
+    -2.120354
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Green Street",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -563,7 +882,14 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Green Street"
   },
   {
    "id": "nelson",
@@ -572,14 +898,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Ground Floor Units 103,104, 105, Pendle Business Centre, Commercial Road, Nelson",
+   "postcode": "BB9 9BT",
+   "approximate": [
+    53.834707,
+    -2.210355
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Commercial Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -591,7 +930,14 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Water Street"
   },
   {
    "id": "norris-green-liverpool",
@@ -600,14 +946,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Falklands Approach, Parthenon Drive, Norris Green",
+   "postcode": "L11 5BR",
+   "approximate": [
+    53.444053,
+    -2.930239
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Parthenon Drive",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -619,7 +978,14 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Falklands Approach"
   },
   {
    "id": "northwich",
@@ -628,14 +994,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "4 Felix Road, Winnington, Northwich",
+   "postcode": "CW8 4BU",
+   "approximate": [
+    53.259611,
+    -2.526007
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Felix Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -647,7 +1026,14 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Felix Road"
   },
   {
    "id": "preston",
@@ -656,14 +1042,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Chain Caul Road, Preston",
+   "postcode": "PR2 2PD",
+   "approximate": [
+    53.760419,
+    -2.75093
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Chain Caul Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -675,7 +1074,14 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Chain Caul Road"
   },
   {
    "id": "rochdale-manchester",
@@ -684,14 +1090,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Room G10, Globe House Business, Moss Bridge Road, Rochdale",
+   "postcode": "OL16 5EB",
+   "approximate": [
+    53.609471,
+    -2.13878
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Moss Bridge Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -703,7 +1122,12 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Crawford Street"
   },
   {
    "id": "sale-manchester",
@@ -712,14 +1136,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
+   "address": "36 - 38 Poplar Grove, Sale",
+   "postcode": "M33 7ER",
+   "approximate": [
+    53.419437,
+    -2.320199
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": null,
-   "status": "unverified",
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -731,7 +1168,15 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Poplar Grove",
+   "notes": "Set `road`: the street the centre is on could not be read from ['36 - 38 Poplar Grove', 'Sale']."
   },
   {
    "id": "southport-liverpool",
@@ -740,14 +1185,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Eastbank House, Eastbank Street, Southport",
+   "postcode": "PR8 1HE",
+   "approximate": [
+    53.644046,
+    -3.003778
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Eastbank Street",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -759,7 +1217,14 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Eastbank Street"
   },
   {
    "id": "speke-liverpool",
@@ -768,14 +1233,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Unit 3 Dakota Business Park, Skyhawk Avenue, Speke, Liverpool",
+   "postcode": "L19 2QR",
+   "approximate": [
+    53.348919,
+    -2.884954
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Skyhawk Avenue",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -787,7 +1265,14 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Skyhawk Avenue"
   },
   {
    "id": "st-helens-liverpool",
@@ -796,14 +1281,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "1 Navigation Road, off Pocket Nook Street, St Helens, Liverpool",
+   "postcode": "WA9 1NS",
+   "approximate": [
+    53.458068,
+    -2.723107
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Navigation Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -815,7 +1313,16 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 1 (off-road)",
+    "motorcycle module 2 (on-road)",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Navigation Road"
   },
   {
    "id": "upton",
@@ -824,14 +1331,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
+   "address": "Arrowe Park Rd, Upton",
+   "postcode": "CH49 0UF",
+   "approximate": [
+    53.379559,
+    -3.097892
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": null,
-   "status": "unverified",
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -843,7 +1363,15 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Arrowe Park Road",
+   "notes": "Set `road`: the street the centre is on could not be read from ['Arrowe Park Rd', 'Upton']."
   },
   {
    "id": "wallasey",
@@ -852,14 +1380,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "17c King Street, Wallasey",
+   "postcode": "CH44 8AT",
+   "approximate": [
+    53.418827,
+    -3.027371
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "King Street",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -871,7 +1412,13 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Union Street"
   },
   {
    "id": "warrington",
@@ -880,14 +1427,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Warrington Borough Council Orford Day Centre, Festival Avenue, Warrington",
+   "postcode": "WA2 9EP",
+   "approximate": [
+    53.409965,
+    -2.57928
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Festival Avenue",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -899,7 +1459,13 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Festival Avenue"
   },
   {
    "id": "west-didsbury-manchester",
@@ -908,14 +1474,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
+   "address": "Unit 11, Christie Park, West Didsbury",
+   "postcode": "M21 7QY",
+   "approximate": [
+    53.424688,
+    -2.258269
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": null,
-   "status": "unverified",
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -927,7 +1506,14 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Christie Way",
+   "notes": "Set `road`: the street the centre is on could not be read from ['Unit 11, Christie Park', 'West Didsbury']."
   },
   {
    "id": "widnes",
@@ -941,7 +1527,7 @@
    "approximate": null,
    "positionSource": null,
    "road": null,
-   "status": "unverified",
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -955,7 +1541,8 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "notes": "Not listed by the GOV.UK finder near the place name (searched 48 results; e.g. ['Atherton (Manchester)', 'Bolton (Manchester)', 'Warrington', 'Bury (Manchester)', 'Sale (Manchester)']). Possibly closed or renamed."
   },
   {
    "id": "workington",
@@ -964,14 +1551,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Unit 10-11, Moss Bay House, 40 Peart Rd, Derwent Howe Industrial Estate, Workington",
+   "postcode": "CA14 3YT",
+   "approximate": [
+    54.634719,
+    -3.569755
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Peart Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -983,7 +1583,15 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "From Friday 14 August 2026",
+    "Workington Test Centre is temporarily moving"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Peart Road"
   }
  ],
  "source": {

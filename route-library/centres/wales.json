@@ -38,14 +38,27 @@
    "country": "Wales",
    "region": "Wales",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Station Road, Abergavenny",
+   "postcode": "NP7 5HT",
+   "approximate": [
+    51.815977,
+    -3.010604
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Station Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -57,7 +70,13 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Station Road"
   },
   {
    "id": "aberystwyth-park-avenue",
@@ -66,14 +85,27 @@
    "country": "Wales",
    "region": "Wales",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
+   "address": "Aberystwyth Football Club, Park Avenue, Aberystwyth",
+   "postcode": "SY23 1PG",
+   "approximate": [
+    52.410313,
+    -4.080996
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": null,
-   "status": "unverified",
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -85,7 +117,14 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": null,
+   "notes": "Set `road`: the street the centre is on could not be read from ['Aberystwyth Football Club, Park Avenue', 'Aberystwyth']."
   },
   {
    "id": "bala",
@@ -94,14 +133,27 @@
    "country": "Wales",
    "region": "Wales",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
+   "address": "Unit 4, Penllyn Workshops, Bala",
+   "postcode": "LL23 7SP",
+   "approximate": [
+    52.908905,
+    -3.600095
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": null,
-   "status": "unverified",
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -113,7 +165,13 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Heol Aran",
+   "notes": "Set `road`: the street the centre is on could not be read from ['Unit 4, Penllyn Workshops', 'Bala']."
   },
   {
    "id": "bangor",
@@ -122,14 +180,27 @@
    "country": "Wales",
    "region": "Wales",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
+   "address": "Llandegai Industrial Estate, Llandygai, Bangor",
+   "postcode": "LL57 4YH",
+   "approximate": [
+    53.218388,
+    -4.110703
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": null,
-   "status": "unverified",
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -141,7 +212,16 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 1 (off-road)",
+    "motorcycle module 2 (on-road)",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": null,
+   "notes": "Set `road`: the street the centre is on could not be read from ['Llandegai Industrial Estate, Llandygai', 'Bangor']."
   },
   {
    "id": "barry",
@@ -150,14 +230,27 @@
    "country": "Wales",
    "region": "Wales",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Unit 16, Business Support Centre, Hood Road, Innovation Quarter, The Waterfront, Barry",
+   "postcode": "CF62 5QN",
+   "approximate": [
+    51.399711,
+    -3.279136
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Hood Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -169,7 +262,13 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Hood Road"
   },
   {
    "id": "brecon",
@@ -178,14 +277,27 @@
    "country": "Wales",
    "region": "Wales",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Camden Road, Brecon",
+   "postcode": "LD3 7RT",
+   "approximate": [
+    51.944577,
+    -3.380273
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Camden Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -197,7 +309,13 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Camden Road"
   },
   {
    "id": "bridgend",
@@ -206,14 +324,27 @@
    "country": "Wales",
    "region": "Wales",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Crown Building, Angel Street, Bridgend",
+   "postcode": "CF31 4AD",
+   "approximate": [
+    51.504955,
+    -3.579431
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Angel Street",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -225,7 +356,15 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Angel Street"
   },
   {
    "id": "cardiff-llanishen",
@@ -234,14 +373,27 @@
    "country": "Wales",
    "region": "Wales",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
+   "address": "Cardiff (Llanishen), Cardiff Business Park, Cardiff",
+   "postcode": "CF14 5GF",
+   "approximate": [
+    51.522711,
+    -3.191414
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": null,
-   "status": "unverified",
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -253,7 +405,15 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Lambourne Crescent",
+   "notes": "Set `road`: the street the centre is on could not be read from ['Cardiff (Llanishen), Cardiff Business Park', 'Cardiff']."
   },
   {
    "id": "cardigan",
@@ -262,14 +422,27 @@
    "country": "Wales",
    "region": "Wales",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Crown Buildings, Napier Street, Cardigan",
+   "postcode": "SA43 1ED",
+   "approximate": [
+    52.08512,
+    -4.657826
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Napier Street",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -281,7 +454,12 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Napier Street"
   },
   {
    "id": "carmarthen",
@@ -290,14 +468,27 @@
    "country": "Wales",
    "region": "Wales",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Ty Myrddin, Crown Building, Old Station Road, Carmarthen",
+   "postcode": "SA31 1LP",
+   "approximate": [
+    51.856169,
+    -4.302599
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Old Station Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -309,7 +500,12 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Dan-y-Banc"
   },
   {
    "id": "lampeter",
@@ -376,14 +572,27 @@
    "country": "Wales",
    "region": "Wales",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Toft Place, Llanerch, Llanelli",
+   "postcode": "SA15 3SB",
+   "approximate": [
+    51.686072,
+    -4.155526
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Toft Place",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -395,7 +604,13 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Toft Place"
   },
   {
    "id": "llantrisant",
@@ -404,14 +619,27 @@
    "country": "Wales",
    "region": "Wales",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "School Road, Miskin, Llantrisant",
+   "postcode": "CF72 8YR",
+   "approximate": [
+    51.524185,
+    -3.365064
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "School Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -423,7 +651,15 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "lorry and bus",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "School Road"
   },
   {
    "id": "merthyr-tydfil",
@@ -432,14 +668,27 @@
    "country": "Wales",
    "region": "Wales",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
+   "address": "Merthyr Industrial Park, Pentrebach, Merthyr Tydfil",
+   "postcode": "CF48 4DR",
+   "approximate": [
+    51.720113,
+    -3.355604
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": null,
-   "status": "unverified",
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -451,7 +700,15 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Merthyr Road",
+   "notes": "Set `road`: the street the centre is on could not be read from ['Merthyr Industrial Park, Pentrebach', 'Merthyr Tydfil']."
   },
   {
    "id": "monmouth",
@@ -460,14 +717,27 @@
    "country": "Wales",
    "region": "Wales",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Old Dixton Road, Monmouth",
+   "postcode": "NP25 3DP",
+   "approximate": [
+    51.813489,
+    -2.709469
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Old Dixton Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -479,7 +749,13 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Old Dixton Road"
   },
   {
    "id": "newport-gwent",
@@ -488,14 +764,27 @@
    "country": "Wales",
    "region": "Wales",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Stephenson Street, off Corporation Rd, Liswerry, Newport",
+   "postcode": "NP19 4XH",
+   "approximate": [
+    51.570439,
+    -2.972426
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Stephenson Street",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -507,7 +796,15 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 1 (off-road)",
+    "motorcycle module 2 (on-road)",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Stephenson Street"
   },
   {
    "id": "newtown",
@@ -516,14 +813,27 @@
    "country": "Wales",
    "region": "Wales",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
+   "address": "Ladywell House, Newtown",
+   "postcode": "SY16 1JB",
+   "approximate": [
+    52.51321,
+    -3.315935
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": null,
-   "status": "unverified",
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -535,7 +845,14 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Park Street",
+   "notes": "Set `road`: the street the centre is on could not be read from ['Ladywell House', 'Newtown']."
   },
   {
    "id": "pembroke-dock",
@@ -544,14 +861,27 @@
    "country": "Wales",
    "region": "Wales",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
+   "address": "The Captain Superintendents Building, Royal Dockyard, Pembroke Dock",
+   "postcode": "SA72 6TD",
+   "approximate": [
+    51.694986,
+    -4.952595
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": null,
-   "status": "unverified",
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -563,7 +893,15 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "DVSA will make arrangements for you at this test centre if you have a disability"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Admiralty Way",
+   "notes": "Set `road`: the street the centre is on could not be read from ['The Captain Superintendents Building, Royal Dockyard', 'Pembroke Dock']."
   },
   {
    "id": "pwllheli",
@@ -572,14 +910,27 @@
    "country": "Wales",
    "region": "Wales",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "33A Cardiff Road, Pwllheli",
+   "postcode": "LL53 5NT",
+   "approximate": [
+    52.880744,
+    -4.42333
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Cardiff Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -591,7 +942,13 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Heol Hamdden"
   },
   {
    "id": "rhyl",
@@ -600,14 +957,27 @@
    "country": "Wales",
    "region": "Wales",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Victoria Road, Rhyl",
+   "postcode": "LL18 2EL",
+   "approximate": [
+    53.314837,
+    -3.485485
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Victoria Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -619,7 +989,15 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Victoria Road"
   },
   {
    "id": "swansea",
@@ -628,14 +1006,27 @@
    "country": "Wales",
    "region": "Wales",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Burrows Rd, off Langdon Rd, Kings Dock, St Thomas, Swansea",
+   "postcode": "SA1 8QY",
+   "approximate": [
+    51.62041,
+    -3.923675
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Burrows Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -647,7 +1038,16 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 1 (off-road)",
+    "motorcycle module 2 (on-road)",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Langdon Road"
   },
   {
    "id": "wrexham",
@@ -656,14 +1056,27 @@
    "country": "Wales",
    "region": "Wales",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
+   "address": "Ground Floor, 1 Birchall House, Wrexham Technology Park, Wrexham",
+   "postcode": "LL13 7YP",
+   "approximate": [
+    53.048685,
+    -3.013859
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": null,
-   "status": "unverified",
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -675,7 +1088,14 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Croesnewydd Road Roundabout",
+   "notes": "Set `road`: the street the centre is on could not be read from ['Ground Floor, 1 Birchall House, Wrexham Technology Park', 'Wrexham']."
   }
  ],
  "source": {
