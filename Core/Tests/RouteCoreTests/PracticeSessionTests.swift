@@ -202,4 +202,73 @@ final class PracticeSessionTests: XCTestCase {
         XCTAssertTrue(s.skipped.isEmpty)
         XCTAssertEqual(s.recoveryTargets().first?.leg, 1)
     }
+
+    // Regression: a real car keeps moving while Mapbox calculates the
+    // connector. At 13 m/s a 2.7 s request puts it 35 m beyond the request
+    // origin; the connector must still be accepted from where the car now is.
+    func testMovingCarIsAcceptedPartWayAlongConnector() throws {
+        var s = try session(); deviate(&s)
+        let target = s.recoveryTargets()[0]
+        let path = Path([p(70, 120), p(200, 120), p(260), p(300)])
+        let moved = fix(105, 120, t: 18.7, course: 90, speed: 13)
+        XCTAssertNotNil(s.assessConnector(path, target: target, from: moved, now: 18.7, duration: 90, containsUTurn: false))
+        XCTAssertTrue(s.acceptConnector(path, target: target, from: moved, now: 18.7, duration: 90, containsUTurn: false))
+        XCTAssertEqual(s.connectorAlong, 35, accuracy: 1)
+        XCTAssertEqual(s.update(fix(150, 120, t: 22), now: 22), .none)
+        _ = s.update(fix(210, 100, t: 25), now: 25)
+        _ = s.update(fix(260, t: 28), now: 28)
+        _ = s.update(fix(285, t: 30), now: 30)
+        XCTAssertEqual(s.update(fix(295, t: 31), now: 31), .rejoined(1))
+    }
+    func testConnectorRejectedWhenCarIsNotOnItsOpeningStretch() throws {
+        var s = try session(); deviate(&s)
+        let target = s.recoveryTargets()[0]
+        let path = Path([p(70, 120), p(200, 120), p(260), p(300)])
+        // Heading the other way along the same road.
+        XCTAssertNil(s.assessConnector(path, target: target, from: fix(105, 120, t: 18, course: 270, speed: 13),
+                                       now: 18, duration: 90, containsUTurn: false))
+        // Already on a different road.
+        XCTAssertNil(s.assessConnector(path, target: target, from: fix(110, 200, t: 18, course: 0, speed: 13),
+                                       now: 18, duration: 90, containsUTurn: false))
+        XCTAssertEqual(s.phase, .planning, "assessment never changes the session")
+        XCTAssertNil(s.connector)
+    }
+    // A legal connector with no U-turn can still loop round and drive back
+    // along the road the learner wrongly entered. It must rank below a forward
+    // connector even when Mapbox lists it first.
+    func testLoopBackAlongWrongRoadRanksBelowForwardConnector() throws {
+        var s = try session(); deviate(&s)
+        let target = s.recoveryTargets()[0]
+        let car = fix(70, 120, t: 16)
+        let forward = Path([p(70, 120), p(200, 120), p(260), p(300)])
+        let loop = Path([p(70, 120), p(250, 120), p(250, 200), p(200, 200), p(200, 125),
+                         p(20, 125), p(20, 0), p(300)])
+        let f = try XCTUnwrap(s.assessConnector(forward, target: target, from: car, now: 16, duration: forward.length / 10, containsUTurn: false))
+        let l = try XCTUnwrap(s.assessConnector(loop, target: target, from: car, now: 16, duration: loop.length / 10, containsUTurn: false))
+        XCTAssertEqual(f.retracedMetres, 0)
+        XCTAssertGreaterThan(l.retracedMetres, 120, "back along the wrong road")
+        XCTAssertLessThan(f.score, l.score)
+        XCTAssertEqual(f.skippedPracticeMetres, l.skippedPracticeMetres)
+        XCTAssertEqual(f.reversedPracticeMetres, 0)
+    }
+    // Retrace is only counted against the opposite direction: a long straight
+    // road and a crossing road are not retracing.
+    func testRetraceIgnoresSameDirectionAndCrossings() {
+        let straight = Path([p(0), p(500)])
+        XCTAssertEqual(ConnectorQuality.retracedMetres(straight, trail: [p(-100), p(0)]), 0)
+        let cross = Path([p(0, -100), p(0, 100)])
+        XCTAssertLessThanOrEqual(ConnectorQuality.retracedMetres(cross, trail: [p(-100), p(100)]), 10)
+        let back = Path([p(100), p(0)])
+        XCTAssertGreaterThanOrEqual(ConnectorQuality.retracedMetres(back, trail: [p(0), p(100)]), 90)
+    }
+    func testReversedPracticeMetres() throws {
+        let legs = [Path([p(0), p(300)]), Path([p(300), p(600)])]
+        XCTAssertEqual(ConnectorQuality.reversedMetres(Path([p(500), p(350)]), against: legs), 160, accuracy: 10)
+        XCTAssertEqual(ConnectorQuality.reversedMetres(Path([p(350), p(500)]), against: legs), 0)
+    }
+    func testSamplesSkipDuplicatePoints() {
+        let samples = Path([p(0), p(0), p(0, 50)]).samples(every: 10)
+        XCTAssertEqual(samples.count, 5, "0, 10, 20, 30 and 40 m of a 50 m path")
+        XCTAssertTrue(samples.allSatisfy { angleDifference($0.bearing, 0) < 1 })
+    }
 }

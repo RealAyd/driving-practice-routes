@@ -48,15 +48,41 @@ struct ConnectorEvidence: Codable {
     let instructions: [String]
     let lengthMetres: Int
     let points: [[Double]]
+    /// Where the moving car was on the connector when it was accepted.
+    let startAlongMetres: Int
+    let retracedMetres: Int
+    let score: Int
 }
+/// One connector Mapbox offered during a recovery attempt, and why it was or
+/// was not used. Geometry is kept only for the synthetic rehearsal.
+struct ConnectorCandidate: Codable {
+    let seconds: Int
+    let targetLeg: Int
+    let roads: [String]
+    let lengthMetres: Int
+    let durationSeconds: Int
+    let retracedMetres: Int?
+    let reversedPracticeMetres: Int?
+    let skippedPracticeMetres: Int?
+    let score: Int?
+    var outcome: String
+    let points: [[Double]]?
+}
+/// Shareable report for supervised road tests. It records what the app decided
+/// and said, never the device's GPS trail or the Mapbox token.
 struct TestEvidence: Codable {
     let pilot = "brentwood-warley-eagle-v1"
+    let appVersion: String
+    let appBuild: String
+    let routeId: String?
     let simulated: Bool
     let missedTurnRehearsal: Bool
     let endedAt: Date
     let completedLegs: [Int]
     let skipped: [SkippedSection]
     let events: [TestEvent]
+    let speech: [SpokenRecord]
+    let connectorCandidates: [ConnectorCandidate]
 }
 
 @MainActor
@@ -82,10 +108,16 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate, A
     private var voiceOff: Bool { !NavigationPreferences.current.voice }
     /// Mapbox's own voice stays muted; the app speaks its filtered instructions.
     private var guidanceMuted = true
-    /// Arrival sentences are silent at internal checkpoints of the practice route.
+    /// Arrival sentences are silent at internal checkpoints of the practice
+    /// route, and on a connector, where "You're back on your practice route"
+    /// replaces the SDK's premature "You have arrived" about 70 yards early.
     private var atIntermediateLeg: Bool {
-        guard !approaching, let session, case .following = session.phase else { return false }
-        return session.leg < session.original.count - 1
+        guard !approaching, let session else { return false }
+        switch session.phase {
+        case .following: return session.leg < session.original.count - 1
+        case .connecting: return true
+        default: return false
+        }
     }
     private(set) var provider: MapboxNavigationProvider?
     private(set) var originalRoutes: NavigationRoutes?
@@ -138,6 +170,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate, A
     private var priorityUtterances: Set<ObjectIdentifier> = []
     private var spokenIndex: [ObjectIdentifier: Int] = [:]
     private var spokenLog: [SpokenRecord] = []
+    private var connectorLog: [ConnectorCandidate] = []
     private var generation = UUID()
     private var lastRecoveryAttempt = Date.distantPast
 
@@ -318,7 +351,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate, A
         check = RecoveryCheck(); enteredWrongRoad = false; maxOriginalSeparation = 0
         maximumActiveLegSeparation = 0; maximumHeadingDifference = 0; replaySnapshots = []
         connectorEvidence = nil; resetApproach(); approachPath = nil; approachTrace = nil; approachInstructions = []
-        spokenLog = []; spokenIndex = [:]; priorityUtterances = []
+        spokenLog = []; spokenIndex = [:]; priorityUtterances = []; connectorLog = []
         updateMilestoneDisplay()
         record("started"); driving = true; sdkOffRoute = false
         practiceBegan = false; speedWatch = SpeedWatch(); speedLimitText = nil; overSpeedLimit = false
@@ -470,7 +503,9 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate, A
             if rehearsal && !enteredWrongRoad { failReplay("premature_deviation_before_wrong_road"); return }
             canInjectMissedTurn = false
             if rehearsal {
-                traceState = .holding
+                // Keep driving along the wrong road while Mapbox calculates, as
+                // a real car does; the connector must be accepted from wherever
+                // the car has reached by then.
                 guard mark(.deviationConfirmed) else { return }
             }
             record("deviation_confirmed")
@@ -616,6 +651,12 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate, A
         guidanceMuted = true
         announcements.stopSpeaking(at: .immediate)
     }
+    /// Asks Mapbox for a connector to each eligible forward checkpoint at once,
+    /// then chooses the best for a learner rather than the first legal one.
+    /// Each request yields one route only: alternatives are not requested,
+    /// because the SDK may switch guidance to an alternative by itself
+    /// (MapboxNavigator.rerouteControllerWantsSwitchToAlternative is not gated
+    /// by detectsReroute) while the practice session tracks a different path.
     private func recover() {
         recoveryTask?.cancel()
         lastRecoveryAttempt = Date()
@@ -625,42 +666,84 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate, A
         let requestGeneration = generation
         recoveryTask = Task { [weak self] in
             guard let self else { return }
-            for target in targets {
-                guard !Task.isCancelled, self.generation == requestGeneration, self.driving,
-                      let location = self.latest, self.qualityFix(location).usable(now: Date().timeIntervalSince1970) else { break }
+            var chosen: (assessment: ConnectorAssessment, routes: NavigationRoutes, index: Int)?
+            if let location = self.latest, self.qualityFix(location).usable(now: Date().timeIntervalSince1970), !targets.isEmpty {
                 var origin = Waypoint(coordinate: location.coordinate)
                 if location.course >= 0 && location.speed >= 2 { origin.heading = location.course; origin.headingAccuracy = 45 }
-                // Mapbox speaks "You have arrived at <name>" shortly before the rejoin point.
-                var destination = Waypoint(coordinate: target.point.coordinate, name: "your practice route")
-                destination.heading = target.heading; destination.headingAccuracy = 40
-                let options = self.routeOptions([origin, destination])
-                options.initialManeuverAvoidanceRadius = max(80, max(0, location.speed) * 8)
-                let result = await provider.mapboxNavigation.routingProvider().calculateRoutes(options: options).result
-                guard !Task.isCancelled, self.generation == requestGeneration, self.driving else { return }
-                guard case .success(let routes) = result, let current = self.latest else { continue }
-                let route = routes.mainRoute.route
+                let routing = provider.mapboxNavigation.routingProvider()
+                let fetches = targets.map { target -> Task<NavigationRoutes, Error> in
+                    // Mapbox speaks "You have arrived at <name>" shortly before the rejoin point.
+                    var destination = Waypoint(coordinate: target.point.coordinate, name: "your practice route")
+                    destination.heading = target.heading; destination.headingAccuracy = 40
+                    let options = self.routeOptions([origin, destination])
+                    options.initialManeuverAvoidanceRadius = max(80, max(0, location.speed) * 8)
+                    return routing.calculateRoutes(options: options)
+                }
+                var responses: [(RecoveryTarget, NavigationRoutes?)] = []
+                for (target, fetch) in zip(targets, fetches) {
+                    let result = await fetch.result
+                    guard !Task.isCancelled, self.generation == requestGeneration, self.driving else {
+                        fetches.forEach { $0.cancel() }; return
+                    }
+                    if case .success(let routes) = result { responses.append((target, routes)) } else { responses.append((target, nil)) }
+                }
+                // Judge every connector against where the car is now, after the
+                // slowest response, not where it was when the requests were sent.
+                if let current = self.latest {
+                    let fix = self.qualityFix(current), now = Date().timeIntervalSince1970
+                    let seconds = Int(Date().timeIntervalSince(self.startedAt))
+                    for (target, routes) in responses {
+                        guard let routes else {
+                            self.connectorLog.append(ConnectorCandidate(seconds: seconds, targetLeg: target.leg, roads: [],
+                                lengthMetres: 0, durationSeconds: 0, retracedMetres: nil, reversedPracticeMetres: nil,
+                                skippedPracticeMetres: nil, score: nil, outcome: "request_failed", points: nil))
+                            continue
+                        }
+                        let route = routes.mainRoute.route
+                        let path = Path(route.shape?.coordinates.map(\.point) ?? [])
+                        let uturn = route.legs.flatMap(\.steps).contains { $0.maneuverDirection == .uTurn }
+                        let assessment = self.session?.assessConnector(path, target: target, from: fix, now: now,
+                            duration: route.expectedTravelTime, containsUTurn: uturn)
+                        self.connectorLog.append(ConnectorCandidate(seconds: seconds, targetLeg: target.leg,
+                            roads: Self.roads(route), lengthMetres: Int(path.length.rounded()),
+                            durationSeconds: Int(route.expectedTravelTime.rounded()),
+                            retracedMetres: assessment.map { Int($0.retracedMetres.rounded()) },
+                            reversedPracticeMetres: assessment.map { Int($0.reversedPracticeMetres.rounded()) },
+                            skippedPracticeMetres: assessment.map { Int($0.skippedPracticeMetres.rounded()) },
+                            score: assessment.map { Int($0.score.rounded()) },
+                            outcome: assessment == nil ? (uturn ? "rejected_u_turn" : "rejected") : "ranked_lower",
+                            points: self.rehearsal ? path.points.map { [$0.latitude, $0.longitude] } : nil))
+                        if let assessment, chosen == nil || assessment.score < chosen!.assessment.score {
+                            chosen = (assessment, routes, self.connectorLog.count - 1)
+                        }
+                    }
+                }
+            }
+            guard !Task.isCancelled, self.generation == requestGeneration, self.driving else { return }
+            if let chosen, let current = self.latest {
+                let route = chosen.routes.mainRoute.route
                 let points = route.shape?.coordinates.map(\.point) ?? []
-                let uturn = route.legs.flatMap(\.steps).contains { $0.maneuverDirection == .uTurn }
+                let target = chosen.assessment.target
                 if self.session?.acceptConnector(Path(points), target: target, from: self.qualityFix(current),
-                    now: Date().timeIntervalSince1970, duration: route.expectedTravelTime, containsUTurn: uturn) == true {
+                    now: Date().timeIntervalSince1970, duration: route.expectedTravelTime, containsUTurn: false) == true {
+                    self.connectorLog[chosen.index].outcome = "chosen"
                     self.sdkOffRoute = false
-                    provider.mapboxNavigation.tripSession().startActiveGuidance(with: routes, startLegIndex: 0)
+                    provider.mapboxNavigation.tripSession().startActiveGuidance(with: chosen.routes, startLegIndex: 0)
                     self.guidanceMuted = self.voiceOff || self.gpsSuspended
                     if self.rehearsal {
-                        let steps = route.legs.flatMap(\.steps)
-                        var roads: [String] = []
-                        for name in steps.compactMap({ $0.names?.first }) where roads.last != name { roads.append(name) }
-                        self.connectorEvidence = ConnectorEvidence(targetLeg: target.leg, roads: roads,
-                            instructions: steps.map(\.instructions),
+                        self.connectorEvidence = ConnectorEvidence(targetLeg: target.leg, roads: Self.roads(route),
+                            instructions: route.legs.flatMap(\.steps).map(\.instructions),
                             lengthMetres: Int(Path(points).length.rounded()),
-                            points: points.map { [$0.latitude, $0.longitude] })
+                            points: points.map { [$0.latitude, $0.longitude] },
+                            startAlongMetres: Int((self.session?.connectorAlong ?? 0).rounded()),
+                            retracedMetres: Int(chosen.assessment.retracedMetres.rounded()),
+                            score: Int(chosen.assessment.score.rounded()))
                         guard self.mark(.connectorAccepted) else { return }
-                        self.traceState = .connector; self.traceAlong = 0
+                        self.traceState = .connector; self.traceAlong = self.session?.connectorAlong ?? 0
                     }
                     self.record("connector_accepted_to_\(target.leg)"); self.updateStatus(); return
                 }
             }
-            guard !Task.isCancelled, self.generation == requestGeneration, self.driving else { return }
             self.session?.hold()
             if self.rehearsal { self.traceState = .holding }
             provider.mapboxNavigation.tripSession().setToIdle()
@@ -668,6 +751,11 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate, A
             self.record("recovery_unavailable")
             if self.rehearsal { self.failReplay("no_acceptable_mapbox_connector") }
         }
+    }
+    private static func roads(_ route: MapboxDirections.Route) -> [String] {
+        var roads: [String] = []
+        for name in route.legs.flatMap(\.steps).compactMap({ $0.names?.first }) where roads.last != name { roads.append(name) }
+        return roads
     }
 
     private func resetApproach() {
@@ -824,7 +912,9 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate, A
         let speech = AVSpeechUtterance(string: text); speech.voice = AVSpeechSynthesisVoice(language: "en-GB")
         let id = ObjectIdentifier(speech)
         if priority { priorityUtterances.insert(id) }
-        if rehearsal {
+        // Logged on every drive so a supervised road test shows what was said
+        // and whether it finished; the text contains no position.
+        if spokenLog.count < 500 {
             spokenIndex[id] = spokenLog.count
             spokenLog.append(SpokenRecord(seconds: Int(Date().timeIntervalSince(startedAt)), text: text, priority: priority, outcome: "pending"))
         }
@@ -888,6 +978,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate, A
             let approachInstructions: [String]
             let speech: [SpokenRecord]
             let connector: ConnectorEvidence?
+            let connectorCandidates: [ConnectorCandidate]
         }
         let state = check.passed ? "passed" : check.failure != nil ? "failed" : "running"
         let report = Report(state: state, milestones: check.milestones.map(\.rawValue),
@@ -901,7 +992,8 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate, A
                             approachPoints: approachPath?.points.map { [$0.latitude, $0.longitude] } ?? [],
                             approachInstructions: approachInstructions,
                             speech: spokenLog,
-                            connector: connectorEvidence)
+                            connector: connectorEvidence,
+                            connectorCandidates: connectorLog)
         guard let directory = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first else { return }
         try? JSONEncoder().encode(report).write(to: directory.appendingPathComponent("recovery-check.json"), options: .atomic)
     }
@@ -922,7 +1014,12 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate, A
     }
     private func saveEvidence() {
         guard let session else { return }
-        let report = TestEvidence(simulated: simulated, missedTurnRehearsal: rehearsal, endedAt: Date(), completedLegs: session.visitedLegs.sorted(), skipped: session.skipped, events: events)
+        let info = Bundle.main.infoDictionary
+        let report = TestEvidence(appVersion: info?["CFBundleShortVersionString"] as? String ?? "?",
+                                  appBuild: info?["CFBundleVersion"] as? String ?? "?", routeId: currentRoute?.id,
+                                  simulated: simulated, missedTurnRehearsal: rehearsal, endedAt: Date(),
+                                  completedLegs: session.visitedLegs.sorted(), skipped: session.skipped, events: events,
+                                  speech: spokenLog, connectorCandidates: connectorLog)
         let url = FileManager.default.temporaryDirectory.appendingPathComponent("Routes-pilot-\(UUID().uuidString).json")
         do { try JSONEncoder().encode(report).write(to: url, options: .atomic); evidenceURL = url }
         catch { status = "Test ended, but the event report could not be saved." }

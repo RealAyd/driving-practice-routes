@@ -32,7 +32,7 @@ CONNECTOR = [(60, 0), (200, 0), (200, -150), (0, -150), (0, -200)]
 APPROACH = [(-800, 700), (0, 700), (0, 400)]
 
 
-def report(deviation_x=60, approach=APPROACH):
+def report(deviation_x=60, approach=APPROACH, connector_shape=None, retraced=0):
     """A synthetic run shaped like the mapped Woodman Road rehearsal."""
     snaps, events, t = [], [{"seconds": 0, "event": "started", "leg": 0}], 0
 
@@ -62,10 +62,12 @@ def report(deviation_x=60, approach=APPROACH):
             break
         snap("wrong_turn", x, y, leg)
     start = (snaps[-1]["latitude"], snaps[-1]["longitude"])
-    snap("holding", deviation_x, 0, 1)
-    connector = [(deviation_x, 0)] + CONNECTOR[1:]
+    seconds = t - 1
+    for moved in (12, 24):  # still driving while Mapbox calculates
+        snap("wrong_turn", deviation_x + moved, 0, 1)
+    connector = [(deviation_x, 0)] + (connector_shape or CONNECTOR)[1:]
     events.append({"seconds": t, "event": "connector_accepted_to_2", "leg": 1})
-    path = walk(connector, 8)[1:]
+    path = [p for p in walk(connector, 8) if not (p[1] == 0 and p[0] <= deviation_x + 24)]
     for i, (x, y) in enumerate(path):
         snap("connector", x, y, 1, "rejoined(2)" if i == len(path) - 1 else "none")
     events.append({"seconds": t, "event": "rejoined_original", "leg": 2})
@@ -89,7 +91,15 @@ def report(deviation_x=60, approach=APPROACH):
         ],
         "connector": {"targetLeg": 2, "roads": ["Woodman Road", "Queen Street", "Warley Hill"],
                       "instructions": ["Drive east on Woodman Road.", "Turn right onto Queen Street."],
-                      "lengthMetres": 600, "points": [list(start)] + [list(ll(*p)) for p in connector[1:]]},
+                      "lengthMetres": 600, "points": [list(start)] + [list(ll(*p)) for p in connector[1:]],
+                      "startAlongMetres": 24, "retracedMetres": retraced, "score": 80},
+        "connectorCandidates": [
+            {"seconds": seconds, "targetLeg": 2, "roads": ["Woodman Road", "Queen Street"], "lengthMetres": 600,
+             "retracedMetres": retraced, "score": 80, "outcome": "chosen",
+             "points": [list(start)] + [list(ll(*p)) for p in connector[1:]]},
+            {"seconds": seconds, "targetLeg": 3, "roads": ["Woodman Road"], "lengthMetres": 900,
+             "retracedMetres": 0, "score": 120, "outcome": "ranked_lower", "points": None},
+        ],
     }
 
 
@@ -188,6 +198,34 @@ class RecoveryEvidenceTests(unittest.TestCase):
             if s["coreEvent"] == "approach_arrived":
                 s["coreEvent"] = "approach"
         self.assertIn("guided arrival", " ".join(self.check(r)))
+
+    def test_parked_car_during_connector_planning_fails(self):
+        r = report()
+        dev = next(i for i, s in enumerate(r["matchSnapshots"]) if s["coreEvent"] == "needsRecovery")
+        for s in r["matchSnapshots"][dev + 1:dev + 3]:
+            s["latitude"], s["longitude"] = r["matchSnapshots"][dev]["latitude"], r["matchSnapshots"][dev]["longitude"]
+        self.assertIn("parked while the connector", " ".join(self.check(r)))
+
+    def test_choosing_a_worse_ranked_connector_fails(self):
+        r = report()
+        r["connectorCandidates"][1]["score"] = 50
+        self.assertIn("better-ranked connector", " ".join(self.check(r)))
+        r = report()
+        r["connectorCandidates"][0]["outcome"] = "ranked_lower"
+        self.assertIn("one chosen connector", " ".join(self.check(r)))
+
+    def test_loop_back_along_wrong_road_is_measured_independently(self):
+        # Round a crescent and back west along the wrong road, then south to the route.
+        loop = [(60, 0), (250, 0), (250, 80), (200, 80), (200, 5), (5, 5), (0, -200)]
+        r = report(connector_shape=loop, retraced=0)
+        failures, summary = validate(r, self.checkpoints)
+        self.assertIn("geometry shows", " ".join(failures), "an understated app measure is caught")
+        self.assertGreater(summary["connector_retraced_m"], 100)
+        r = report(connector_shape=loop, retraced=round(summary["connector_retraced_m"]))
+        failures, summary = validate(r, self.checkpoints)
+        self.assertEqual(failures, [])
+        self.assertIn("back along road already used", summary["connector_quality_warning"])
+        self.assertEqual(validate(report(), self.checkpoints)[1]["connector_retraced_m"], 0)
 
     def test_bundled_route_seed_has_finish(self):
         checkpoints = load_checkpoints()

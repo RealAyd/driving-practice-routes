@@ -65,6 +65,33 @@ def max_turn_degrees(line, spacing=10.0):
     return max(turns, default=0.0)
 
 
+def samples(line, spacing=10.0):
+    """(point, bearing, along) every spacing metres; mirrors Path.samples in RouteCore."""
+    out, offset = [], 0.0
+    segs = [(a, b, distance(a, b)) for a, b in zip(line, line[1:]) if distance(a, b) > 0.01]
+    d = 0.0
+    for a, b, length in segs:
+        while d <= offset + length:
+            t = (d - offset) / length
+            out.append(((a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t), bearing(a, b), d))
+            d += spacing
+        offset += length
+    return out
+
+
+def retraced_metres(line, start_along=0.0, trail=(), spacing=10.0):
+    """Connector metres driven back along road already used, in the opposite
+    direction: the car's own trail or an earlier part of the connector. This is
+    the loop-back-along-the-wrong-road pattern that has no U-turn manoeuvre."""
+    own, previous = samples(line, spacing), samples(list(trail), spacing) if len(trail) > 1 else []
+
+    def opposite(e, s):
+        diff = abs(e[1] - s[1]) % 360
+        return distance(e[0], s[0]) <= 15 and min(diff, 360 - diff) >= 135
+    return spacing * sum(1 for s in own if s[2] >= start_along and (
+        any(e[2] <= s[2] - 40 and opposite(e, s) for e in own) or any(opposite(e, s) for e in previous)))
+
+
 def validate(report, checkpoints, junction=WOODMAN_JUNCTION):
     """Return (failures, summary). An empty failure list means proven recovery."""
     failures, summary = [], {}
@@ -205,6 +232,47 @@ def validate(report, checkpoints, junction=WOODMAN_JUNCTION):
     if off:
         fail(f"vehicle was off the accepted connector at {off[:5]} s")
     summary["connector_max_separation_from_original_m"] = round(max((separation(s) for s in following), default=0))
+
+    # 2b. A real car keeps moving while the connector is calculated; the
+    # rehearsal must too, and the connector must be accepted from where it got to.
+    first_connector = next((i for i in range(dev, rejoin + 1) if snaps[i]["traceStage"] == "connector"), rejoin)
+    planning = snaps[dev + 1:first_connector]
+    moved = max((distance(d_point, (s["latitude"], s["longitude"])) for s in planning), default=0.0)
+    summary.update(planning_seconds=(planning[-1]["seconds"] - d_snap["seconds"]) if planning else 0,
+                   moved_while_planning_m=round(moved),
+                   connector_start_along_m=connector.get("startAlongMetres"))
+    if len(planning) >= 2 and moved < 5:
+        fail("the car was parked while the connector was calculated; a real car keeps moving")
+    if any(s["traceStage"] != "wrong_turn" for s in planning):
+        fail("unexpected trace stage while the connector was calculated")
+
+    # 2c. Learner quality: recompute retrace from geometry, and prove the app
+    # chose the best of the connectors Mapbox offered, not the first legal one.
+    trail = [(s["latitude"], s["longitude"]) for s in snaps[:first_connector]
+             if s["traceStage"] == "wrong_turn" and separation(s) > CORRIDOR_METRES]
+    start_along = project((snaps[first_connector]["latitude"], snaps[first_connector]["longitude"]), connector_line)[1]
+    retrace = retraced_metres(connector_line, max(0.0, start_along - 10), trail)
+    summary["connector_retraced_m"] = round(retrace)
+    claimed = connector.get("retracedMetres")
+    if claimed is None or abs(claimed - retrace) > 60:
+        fail(f"app reported {claimed} m of retrace; geometry shows {retrace:.0f} m")
+    if retrace > 100:
+        summary["connector_quality_warning"] = (f"connector drives {retrace:.0f} m back along road already used "
+                                                "(loop back along the wrong road); no better connector was offered")
+    candidates = report.get("connectorCandidates", [])
+    chosen = [c for c in candidates if c.get("outcome") == "chosen"]
+    summary["connector_candidates"] = [{k: c.get(k) for k in ("targetLeg", "roads", "lengthMetres", "retracedMetres", "score", "outcome")}
+                                       for c in candidates]
+    if len(chosen) != 1:
+        fail(f"expected one chosen connector candidate, found {len(chosen)}")
+    else:
+        attempt = [c for c in candidates if c.get("seconds") == chosen[0].get("seconds")]
+        scored = [c["score"] for c in attempt if c.get("score") is not None]
+        points = chosen[0].get("points") or []
+        if chosen[0].get("targetLeg") != target_leg or not points or distance(tuple(points[-1]), connector_line[-1]) > 1:
+            fail("the chosen candidate is not the connector that was driven")
+        if not scored or chosen[0].get("score") != min(scored):
+            fail(f"a better-ranked connector was offered but not chosen (scores {scored})")
 
     # 3. Rejoin onto the unchanged original route at the forward checkpoint.
     r_snap = snaps[rejoin]
