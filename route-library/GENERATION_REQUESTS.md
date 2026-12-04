@@ -17,3 +17,4 @@ Centres the owner asked to generate, from learners' requests (4 December 2026). 
 | Glasgow (Baillieston) | glasgow-baillieston | 2026-12-04 |
 | Grimsby (Coldwater) | grimsby-coldwater | 2026-12-04 |
 | Herne Bay | herne-bay | 2026-12-04 |
+| Hull | hull | 2026-12-04 |
