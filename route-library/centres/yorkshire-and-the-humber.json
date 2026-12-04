@@ -96,14 +96,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "West Road, Barnsley",
+   "postcode": "S75 2DH",
+   "approximate": [
+    53.554529,
+    -1.502392
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "West Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -114,8 +127,23 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "West Road"
   },
   {
    "id": "beverley-lgv",
@@ -124,14 +152,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Old Beck Road, Off Groveshill Road, Beverley",
+   "postcode": "HU17 0JG",
+   "approximate": [
+    53.843455,
+    -0.404425
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Old Beck Road",
+   "status": "needs_review",
    "dvsaLastDataMonth": "March-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -142,8 +183,22 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "lorry and bus"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Meadley Court",
+   "notes": "The GOV.UK finder lists 'Beverley LGV' (Old Beck Road, Off Groveshill Road, HU17 0JG; searched from HU17 8AP) but for lorry and bus tests only, no car tests, and DVSA DRT122F car data stops at March-2026 while other centres run to October-2026. Not closed, but apparently no longer a car test centre: decide whether it belongs in the car registry. Also OSM nearest road at the pin is 'Meadley Court' and Nominatim finds no Old Beck Road in Beverley, so `road` is unconfirmed. testTypes: removed the finder parser's stray 'You can access this test centre if you use a wheelchair' entry."
   },
   {
    "id": "bradford-heaton",
@@ -152,14 +207,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "15 Farfield Street, Heaton, Bradford",
+   "postcode": "BD9 5AS",
+   "approximate": [
+    53.808919,
+    -1.783754
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Farfield Street",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -170,8 +238,22 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Farfield Street"
   },
   {
    "id": "bradford-thornbury",
@@ -180,14 +262,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "The Courtyard, Midpoint, Thornbury, Bradford",
+   "postcode": "BD3 7AY",
+   "approximate": [
+    53.798922,
+    -1.703856
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "The Courtyard",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -198,8 +293,25 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "The Courtyard",
+   "notes": "road: address 'The Courtyard, Midpoint, Thornbury' gives no conventional street; OSM nearest road at the pin is a road named 'The Courtyard' (Nominatim reverse, zoom 17 and 18, postcode BD3 7AY matching the finder), so road set to 'The Courtyard'. OSM places the pin just inside the Leeds boundary (Farsley)."
   },
   {
    "id": "bridlington",
@@ -208,14 +320,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Driving Test Centre Bridlington Units 23 & 24 Enterprise Way, Bessingby Industrial Estate,, Bridlington",
+   "postcode": "YO16 4SF",
+   "approximate": [
+    54.081352,
+    -0.211583
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Enterprise Way",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -226,8 +351,24 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Enterprise Way",
+   "notes": "road: the tool read 'Driving Test Centre Bridlington Units 23 & 24 Enterprise Way' from the address; the street is Enterprise Way, which is also the OSM nearest road at the pin (same spelling)."
   },
   {
    "id": "doncaster",
@@ -236,14 +377,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Unit 10 & 11 Heather Court, Shaw Wood Business Park, Shaw Wood Way, Doncaster",
+   "postcode": "DN2 5YL",
+   "approximate": [
+    53.542927,
+    -1.086594
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Shaw Wood Way",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -254,8 +408,22 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Shaw Lane",
+   "notes": "road: OSM nearest road at the pin is 'Shaw Lane', a different street; kept 'Shaw Wood Way' from the address (OSM has Shaw Wood Way at Edenthorpe, same spelling, beside the pin)."
   },
   {
    "id": "grimsby-coldwater",
@@ -264,14 +432,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Estate Road 1, South Humberside Trading Estate, Pyewipe, Grimsby",
+   "postcode": "DN31 2TB",
+   "approximate": [
+    53.58041,
+    -0.116271
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Estate Road No 1",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -282,8 +463,27 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "lorry and bus",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Estate Road No 1",
+   "notes": "road: address gives 'Estate Road 1'; same street as OSM nearest road 'Estate Road No 1' (Nominatim search: Estate Road No 1, South Humberside Industrial Estate, DN31 2TB), OSM spelling used."
   },
   {
    "id": "halifax",
@@ -292,14 +492,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "11 Cross Street West, Pellon, Halifax",
+   "postcode": "HX2 0HA",
+   "approximate": [
+    53.729858,
+    -1.891439
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Cross Street West",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -310,8 +523,25 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Cross Street West",
+   "notes": "road: address '11 Cross Street West, Pellon' names Cross Street West (the tool did not read 'West' as a street suffix); OSM nearest road at the pin is also 'Cross Street West'."
   },
   {
    "id": "heckmondwike",
@@ -320,14 +550,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Tower Buildings, High Street, Heckmondwike",
+   "postcode": "WF16 0AS",
+   "approximate": [
+    53.707419,
+    -1.671319
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "High Street",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -338,8 +581,22 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "High Street"
   },
   {
    "id": "horsforth",
@@ -348,14 +605,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Room 013 Woodside House, 261 Low Lane, Horsforth, Leeds",
+   "postcode": "LS18 5NY",
+   "approximate": [
+    53.839962,
+    -1.621766
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Low Lane",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -366,8 +636,24 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Low Lane"
   },
   {
    "id": "huddersfield",
@@ -376,14 +662,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Board Room 1 and Board Room 2, Chestnut Centre, 2A Chestnut Street, Huddersfield",
+   "postcode": "HD2 1HJ",
+   "approximate": [
+    53.668381,
+    -1.767806
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Chestnut Street",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -394,8 +693,23 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Chestnut Street"
   },
   {
    "id": "hull",
@@ -404,14 +718,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Reservoir Road, Off Clough Rd, Kingston upon Hull, Hull",
+   "postcode": "HU6 7PY",
+   "approximate": [
+    53.767706,
+    -0.335592
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Clough Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -422,8 +749,27 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 1 (off-road)",
+    "motorcycle module 2 (on-road)",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Clough Road",
+   "notes": "road: address 'Reservoir Road, Off Clough Rd' names Clough Road as the access road, and OSM nearest road at the pin is 'Clough Road'; road set to the access road per the procedure. Reservoir Road also exists in OSM about 200 m from the pin if the reviewer prefers the side street."
   },
   {
    "id": "knaresborough",
@@ -432,14 +778,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Ground Floor Unit 9, Grimbald Crag Court, St James Business Park, Knaresborough",
+   "postcode": "HG5 8QB",
+   "approximate": [
+    54.001161,
+    -1.443541
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Grimbald Crag Close",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -450,8 +809,25 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Grimbald Crag Close",
+   "notes": "road: address 'Ground Floor Unit 9, Grimbald Crag Court, St James Business Park' names no street; OSM has no road called Grimbald Crag Court, and its nearest road at the pin is 'Grimbald Crag Close' (residential road in St James Retail Park, about 100 m away), so road set from OSM."
   },
   {
    "id": "leeds",
@@ -465,9 +841,16 @@
    "approximate": null,
    "positionSource": null,
    "road": null,
-   "status": "needs_review",
+   "status": "closed",
    "dvsaLastDataMonth": "March-2021",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "status"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -480,7 +863,7 @@
      ]
     }
    ],
-   "notes": "No DVSA data since March-2021 but not marked closed; probably closed. Confirm with the finder."
+   "notes": "Closed: not listed by the GOV.UK finder on 2026-12-04 (searched from LS1 3AJ, central Leeds, and LS8 3DN, Fearnville; Leeds centres listed are Leeds (The Old Fire Station), Leeds (Colton Mill) and Horsforth), and DVSA DRT122F has no data since March-2021."
   },
   {
    "id": "leeds-colton-mill",
@@ -489,14 +872,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Part Ground Floor, Unit 1, Colton Mill Office Park, Bullerthorpe Lane, Leeds",
+   "postcode": "LS15 9JN",
+   "approximate": [
+    53.791921,
+    -1.430186
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Bullerthorpe Lane",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -507,8 +903,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Bullerthorpe Lane"
   },
   {
    "id": "leeds-fearnville",
@@ -522,9 +931,16 @@
    "approximate": null,
    "positionSource": null,
    "road": null,
-   "status": "unverified",
+   "status": "closed",
    "dvsaLastDataMonth": "August-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "status"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -536,7 +952,8 @@
       "closed"
      ]
     }
-   ]
+   ],
+   "notes": "Closed: not listed by the GOV.UK finder on 2026-12-04, searched from LS8 3DN in Fearnville itself and from LS1 3AJ (Leeds centres listed are Leeds (The Old Fire Station), Leeds (Colton Mill) and Horsforth), and DVSA DRT122F data stops at August-2026 while other centres run to October-2026. Not yet marked [z] in DRT122F; the nearest listed centre is Leeds (The Old Fire Station), Gipton Approach, LS9 6NL."
   },
   {
    "id": "leeds-the-old-fire-station",
@@ -545,14 +962,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "The Old Fire station,, Gipton Approach,, Leeds",
+   "postcode": "LS9 6NL",
+   "approximate": [
+    53.80265,
+    -1.494014
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Gipton Approach",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -563,8 +993,25 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Fire Station Houses",
+   "notes": "road: address 'The Old Fire station,, Gipton Approach,, Leeds' names Gipton Approach (the tool did not read 'Approach' as a street suffix); OSM has Gipton Approach at the finder postcode LS9 6NL beside the pin. OSM nearest road at the pin is 'Fire Station Houses', a different, minor road; kept the street from the address."
   },
   {
    "id": "malton",
@@ -573,14 +1020,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "3 Milton Avenue, Malton",
+   "postcode": "YO17 7LB",
+   "approximate": [
+    54.140723,
+    -0.790669
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Milton Avenue",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -591,8 +1051,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Milton Avenue"
   },
   {
    "id": "northallerton",
@@ -601,14 +1074,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Elder House, East Road, Northallerton",
+   "postcode": "DL6 1NU",
+   "approximate": [
+    54.340256,
+    -1.432095
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "East Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -619,8 +1105,22 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Elder Road",
+   "notes": "road: OSM nearest road at the pin is 'Elder Road', a different street; kept 'East Road' from the address (OSM has East Road, DL6 1NU, at the pin)."
   },
   {
    "id": "pontefract",
@@ -629,14 +1129,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "7 Flemming Court, Whistler Drive, Castleford",
+   "postcode": "WF10 5HW",
+   "approximate": [
+    53.70771,
+    -1.34073
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Whistler Drive",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -647,8 +1160,23 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Whistler Drive"
   },
   {
    "id": "rotherham",
@@ -657,14 +1185,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Mangham Way, Off Mangham Rd, Rotherham",
+   "postcode": "S61 4RL",
+   "approximate": [
+    53.442277,
+    -1.358004
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Mangham Way",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -675,8 +1216,24 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 1 (off-road)",
+    "motorcycle module 2 (on-road)",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Mangham Way"
   },
   {
    "id": "scarborough",
@@ -685,14 +1242,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "10/11 Falsegrave Community Resource Centre, Scarborough",
+   "postcode": "YO12 4AY",
+   "approximate": [
+    54.261815,
+    -0.416976
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Ingle Close",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -703,8 +1273,25 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Ingle Close",
+   "notes": "road: address '10/11 Falsegrave Community Resource Centre, Scarborough' names no street; OSM nearest road at the pin is 'Ingle Close' (service road, Nominatim reverse zoom 17 and 18, postcode YO12 4AY matching the finder), so road set from OSM."
   },
   {
    "id": "scunthorpe",
@@ -713,14 +1300,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Onward Way, off Warren Road, Scunthorpe, Humberside",
+   "postcode": "DN15 6XH",
+   "approximate": [
+    53.599491,
+    -0.643182
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Warren Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -731,8 +1331,27 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 1 (off-road)",
+    "motorcycle module 2 (on-road)",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Warren Road",
+   "notes": "road: address 'Onward Way, off Warren Road' names Warren Road as the access road, and OSM nearest road at the pin is 'Warren Road' (Nominatim reverse zoom 17 and 18). Nominatim search finds no Onward Way in North Lincolnshire, so road set to the access road."
   },
   {
    "id": "sheffield-handsworth",
@@ -741,14 +1360,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Orgreave Way, Handsworth, Sheffield",
+   "postcode": "S13 9LT",
+   "approximate": [
+    53.369024,
+    -1.365139
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Orgreave Way",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -759,8 +1391,25 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "lorry and bus",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Orgreave Drive",
+   "notes": "road: OSM nearest road at the pin is 'Orgreave Drive', a different street; kept 'Orgreave Way' from the address (OSM has Orgreave Way, S13 9LT, beside the pin)."
   },
   {
    "id": "sheffield-middlewood-road",
@@ -769,14 +1418,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "508, Middlewood Road, Sheffield",
+   "postcode": "S6 1TQ",
+   "approximate": [
+    53.418233,
+    -1.511971
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Middlewood Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -787,8 +1449,23 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Winn Gardens",
+   "notes": "road: OSM nearest road at the pin is 'Winn Gardens', a different street; kept 'Middlewood Road' from the address (OSM has Middlewood Road beside the pin, same spelling)."
   },
   {
    "id": "skipton",
@@ -797,14 +1474,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Foundry House, Carleton Road, Skipton",
+   "postcode": "BD23 2BE",
+   "approximate": [
+    53.953879,
+    -2.023083
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Carleton Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -815,8 +1505,23 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": null,
+   "notes": "road: Nominatim reverse geocoding gives no road at the pin (only Burnside, BD23 2BP); kept 'Carleton Road' from the address (OSM has Carleton Road, BD23 2BE, about 100 m from the pin, same spelling)."
   },
   {
    "id": "steeton",
@@ -825,14 +1530,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Station Road, Steeton, Keighley",
+   "postcode": "BD20 6RW",
+   "approximate": [
+    53.899463,
+    -1.95075
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Station Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -843,8 +1561,26 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 1 (off-road)",
+    "motorcycle module 2 (on-road)",
+    "lorry and bus",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Steeton Grove",
+   "notes": "road: OSM nearest road at the pin is 'Steeton Grove', a different street; kept 'Station Road' from the address (OSM has Station Road in Steeton beside the pin, same spelling)."
   },
   {
    "id": "wakefield",
@@ -853,14 +1589,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Mothers Way, Silkwood Park, Ossett",
+   "postcode": "WF5 9TR",
+   "approximate": [
+    53.683486,
+    -1.546145
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Mothers Way",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -871,8 +1620,24 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 1 (off-road)",
+    "motorcycle module 2 (on-road)",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Mothers Way"
   },
   {
    "id": "walton-lgv",
@@ -881,14 +1646,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Wighill Lane, Walton, Wetherby",
+   "postcode": "LS23 7DU",
+   "approximate": [
+    53.921586,
+    -1.322137
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Wighill Lane",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -899,8 +1677,24 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 1 (off-road)",
+    "motorcycle module 2 (on-road)",
+    "lorry and bus"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Wighill Lane"
   },
   {
    "id": "whitby",
@@ -909,14 +1703,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Unit F11, St Hilda's Business Centre, Green Lane, Whitby",
+   "postcode": "YO22 4ET",
+   "approximate": [
+    54.482413,
+    -0.608066
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Green Lane",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -927,8 +1734,22 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "The Ropery",
+   "notes": "road: OSM nearest road at the pin is 'The Ropery', a different street; kept 'Green Lane' from the address (OSM has Green Lane, Whitby, beside the pin, same spelling)."
   },
   {
    "id": "york",
@@ -937,14 +1758,27 @@
    "country": "England",
    "region": "Yorkshire and The Humber",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "unverified",
+   "address": "Arabesque House (Unit 2), Monks Cross Drive, Huntington, York",
+   "postcode": "YO32 9GW",
+   "approximate": [
+    53.988865,
+    -1.049283
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Monks Cross Drive",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -955,8 +1789,23 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
-   ]
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Monks Cross Drive"
   }
  ],
  "source": {

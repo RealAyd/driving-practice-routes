@@ -74,8 +74,8 @@
     -1.705357
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Green Batt",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -98,13 +98,22 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
     "car"
    ],
    "wheelchairAccess": false,
-   "notes": "Set `road`: the street the centre is on could not be read from ['Roxburgh House, Green Batt', 'Alnwick'].",
+   "notes": "road: address 'Roxburgh House, Green Batt, Alnwick' names Green Batt as the street (the tool did not read 'Batt' as a street suffix); OSM nearest road at the pin is also 'Green Batt'. Set road to 'Green Batt' and made active; the finder lists the centre under its DVSA name 'Alnwick'.",
    "osmNearestRoad": "Green Batt"
   },
   {
@@ -145,6 +154,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -154,7 +171,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": null
+   "osmNearestRoad": null,
+   "notes": "road: kept 'Northumberland Street' from the address. Nominatim reverse geocoding gives no road at the pin (zoom 17 and 18, only Tweedmouth TD15 2UY), and Nominatim search finds no Northumberland Street in Berwick-upon-Tweed, so the OSM spelling could not be cross-checked."
   },
   {
    "id": "blyth",
@@ -194,6 +212,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -202,7 +228,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Ridley Avenue"
+   "osmNearestRoad": "Ridley Avenue",
+   "notes": "road: OSM nearest road at the pin is 'Ridley Avenue', a different street; kept 'Freehold Street' from the address (OSM has Freehold Street in Blyth, same spelling)."
   },
   {
    "id": "darlington",
@@ -242,6 +269,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -269,7 +304,7 @@
     -1.610106
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "St Johns Road",
+   "road": "St. John's Road",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -293,6 +328,15 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -301,7 +345,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Whitfield Court"
+   "osmNearestRoad": "Whitfield Court",
+   "notes": "road: address gives 'St Johns Rd'; OSM nearest road at the pin is 'Whitfield Court' (estate road inside Whitfield Court Industrial Estate). Kept the street from the address, spelt as OSM names it at Meadowfield: 'St. John's Road' (Nominatim structured search, way about 160 m from the pin, DH7 8RJ)."
   },
   {
    "id": "gateshead",
@@ -341,6 +386,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -367,7 +420,7 @@
     -1.609708
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Sandy lane",
+   "road": "Sandy Lane",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -391,6 +444,15 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -400,7 +462,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "Sandy Lane"
+   "osmNearestRoad": "Sandy Lane",
+   "notes": "road: address gives 'Sandy lane'; same street as OSM nearest road 'Sandy Lane', OSM spelling used."
   },
   {
    "id": "hartlepool",
@@ -439,6 +502,14 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -486,13 +557,22 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "car"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "Eilansgate"
+   "osmNearestRoad": "Eilansgate",
+   "notes": "road: OSM nearest road at the pin is 'Eilansgate', a different street; kept 'Haugh Lane' from the address (OSM has Haugh Lane in Hexham about 300 m from the pin, same spelling)."
   },
   {
    "id": "middlesbrough",
@@ -532,6 +612,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -556,7 +644,7 @@
     -1.426674
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "River Bank Road",
+   "road": "Riverbank Road",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -580,6 +668,15 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -588,7 +685,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "Riverbank Road"
+   "osmNearestRoad": "Riverbank Road",
+   "notes": "road: address gives 'River Bank Road'; same street as OSM nearest road 'Riverbank Road', OSM spelling used."
   }
  ],
  "source": {
