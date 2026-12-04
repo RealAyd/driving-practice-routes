@@ -2,7 +2,962 @@
  "country": "Northern Ireland",
  "region": "Northern Ireland",
  "operator": "DVA",
- "note": "Northern Ireland practical tests are run by DVA, not DVSA, and are not in DRT122F. Populate from nidirect with sources.",
- "centres": [],
- "source": null
+ "note": "Northern Ireland practical tests are run by DVA, not DVSA, and are not in DRT122F. Centres that nidirect lists as conducting practical car tests; Mallusk (no car tests) and Londonderry Newbuildings (car and trailer only) are excluded. Centre locations only, not official DVA test routes.",
+ "centres": [
+  {
+   "id": "ballymena",
+   "dvsaName": null,
+   "name": "Ballymena",
+   "country": "Northern Ireland",
+   "region": "Northern Ireland",
+   "operator": "DVA",
+   "address": "Pennybridge Ind Estate, Larne Road, Ballycraigy, Ballymena",
+   "postcode": "BT42 3ER",
+   "approximate": [
+    54.851911,
+    -6.257304
+   ],
+   "positionSource": "postcodes.io (ONS Postcode Directory) centroid of BT42 3ER, retrieved 2026-12-04; not surveyed",
+   "road": "Larne Road",
+   "osmNearestRoad": "Pennybridge Industrial Estate",
+   "testTypes": [
+    "Cars",
+    "Motorcycles",
+    "Off Road Motorcycle Manoeuvres",
+    "Category F - Tractor Test",
+    "Category G – Road roller",
+    "Category H – Tracked vehicle",
+    "Category K – Mowing machine or pedestrian controlled vehicle"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://www.nidirect.gov.uk/articles/driving-and-vehicle-test-centres",
+     "title": "nidirect (DVA): Driving and vehicle test centres (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "name",
+      "address",
+      "postcode",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/BT42%203ER",
+     "title": "postcodes.io (ONS Postcode Directory)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "approximate"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=17&lat=54.851911&lon=-6.257304",
+     "title": "OpenStreetMap Nominatim reverse geocoding (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=gb&limit=5&q=Larne%20Road%2C%20Ballymena",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    }
+   ],
+   "notes": "Road is the street named in the nidirect address (Larne Road, same spelling in OpenStreetMap). OpenStreetMap's nearest road at the postcode centroid is the estate access road 'Pennybridge Industrial Estate'; the address names the estate, not an access road, so the address street is kept."
+  },
+  {
+   "id": "balmoral",
+   "dvsaName": null,
+   "name": "Balmoral",
+   "country": "Northern Ireland",
+   "region": "Northern Ireland",
+   "operator": "DVA",
+   "address": "66 Balmoral Road, Malone Lower, Belfast",
+   "postcode": "BT12 6QL",
+   "approximate": [
+    54.57332,
+    -5.963118
+   ],
+   "positionSource": "postcodes.io (ONS Postcode Directory) centroid of BT12 6QL, retrieved 2026-12-04; not surveyed",
+   "road": "Balmoral Road",
+   "osmNearestRoad": "Balmoral Road",
+   "testTypes": [
+    "Cars (and trailer)",
+    "LGV Cat C1 (and trailer)",
+    "Buses Cat D (and trailer)",
+    "LGV Cat C (and trailer)",
+    "Minibus Cat D1 (and trailer)",
+    "ADI Part 2",
+    "LGV Cat C Module 4 - verbal theory and practical demonstration",
+    "Bus Cat D Module 4 - verbal theory and practical demonstration",
+    "Extended Practical Driving Test (category B)",
+    "Taxi Driver Test"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://www.nidirect.gov.uk/articles/driving-and-vehicle-test-centres",
+     "title": "nidirect (DVA): Driving and vehicle test centres (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "name",
+      "address",
+      "postcode",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/BT12%206QL",
+     "title": "postcodes.io (ONS Postcode Directory)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "approximate"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=17&lat=54.573320&lon=-5.963118",
+     "title": "OpenStreetMap Nominatim reverse geocoding (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=gb&limit=5&q=Balmoral%20Road%2C%20Belfast",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    }
+   ],
+   "notes": "nidirect lists practical tests as 'Cars (and trailer)' (read as car tests with and without trailer) and 'Extended Practical Driving Test (category B)'."
+  },
+  {
+   "id": "larne",
+   "dvsaName": null,
+   "name": "Larne",
+   "country": "Northern Ireland",
+   "region": "Northern Ireland",
+   "operator": "DVA",
+   "address": "Ballyboley Road, Ballyloran, Larne",
+   "postcode": "BT40 2SY",
+   "approximate": [
+    54.852907,
+    -5.844307
+   ],
+   "positionSource": "postcodes.io (ONS Postcode Directory) centroid of BT40 2SY, retrieved 2026-12-04; not surveyed",
+   "road": "Ballyboley Road",
+   "osmNearestRoad": null,
+   "testTypes": [
+    "Cars",
+    "Motorcycles"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://www.nidirect.gov.uk/articles/driving-and-vehicle-test-centres",
+     "title": "nidirect (DVA): Driving and vehicle test centres (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "name",
+      "address",
+      "postcode",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/BT40%202SY",
+     "title": "postcodes.io (ONS Postcode Directory)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "approximate"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=17&lat=54.852907&lon=-5.844307",
+     "title": "OpenStreetMap Nominatim reverse geocoding (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=gb&limit=5&q=Ballyboley%20Road%2C%20Larne",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    }
+   ],
+   "notes": "Nominatim reverse lookup at the postcode centroid returned no road; Nominatim search confirms 'Ballyboley Road', Larne, with the same spelling (a mapped point of it is about 300 m from the centroid)."
+  },
+  {
+   "id": "lisburn",
+   "dvsaName": null,
+   "name": "Lisburn",
+   "country": "Northern Ireland",
+   "region": "Northern Ireland",
+   "operator": "DVA",
+   "address": "1 Enterprise Crescent, Ballinderry Road, Knockmore, Lisburn",
+   "postcode": "BT28 2BP",
+   "approximate": [
+    54.51292,
+    -6.075875
+   ],
+   "positionSource": "postcodes.io (ONS Postcode Directory) centroid of BT28 2BP, retrieved 2026-12-04; not surveyed",
+   "road": "Enterprise Crescent",
+   "osmNearestRoad": "Lisburn Enterprise Centre",
+   "testTypes": [
+    "Cars",
+    "Motorcycles",
+    "Category F - Tractor Test"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://www.nidirect.gov.uk/articles/driving-and-vehicle-test-centres",
+     "title": "nidirect (DVA): Driving and vehicle test centres (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "name",
+      "address",
+      "postcode",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/BT28%202BP",
+     "title": "postcodes.io (ONS Postcode Directory)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "approximate"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=17&lat=54.512920&lon=-6.075875",
+     "title": "OpenStreetMap Nominatim reverse geocoding (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=gb&limit=5&q=Enterprise%20Crescent%2C%20Lisburn",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    }
+   ],
+   "notes": "Road is the numbered street in the nidirect address (1 Enterprise Crescent), same spelling in OpenStreetMap, about 90 m from the postcode centroid. OpenStreetMap's nearest named way at the centroid is 'Lisburn Enterprise Centre'."
+  },
+  {
+   "id": "armagh",
+   "dvsaName": null,
+   "name": "Armagh",
+   "country": "Northern Ireland",
+   "region": "Northern Ireland",
+   "operator": "DVA",
+   "address": "47 Hamiltonsbawn Road, Ballynahome More, Armagh",
+   "postcode": "BT60 1HW",
+   "approximate": [
+    54.349333,
+    -6.631859
+   ],
+   "positionSource": "postcodes.io (ONS Postcode Directory) centroid of BT60 1HW, retrieved 2026-12-04; not surveyed",
+   "road": "Hamiltonsbawn Road",
+   "osmNearestRoad": null,
+   "testTypes": [
+    "Cars",
+    "Motorcycles"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://www.nidirect.gov.uk/articles/driving-and-vehicle-test-centres",
+     "title": "nidirect (DVA): Driving and vehicle test centres (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "name",
+      "address",
+      "postcode",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/BT60%201HW",
+     "title": "postcodes.io (ONS Postcode Directory)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "approximate"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=17&lat=54.349333&lon=-6.631859",
+     "title": "OpenStreetMap Nominatim reverse geocoding (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=gb&limit=5&q=Hamiltonsbawn%20Road%2C%20Armagh",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    }
+   ],
+   "notes": "Nominatim reverse lookup at the postcode centroid returned no road; Nominatim search confirms 'Hamiltonsbawn Road', Armagh, with the same spelling."
+  },
+  {
+   "id": "craigavon",
+   "dvsaName": null,
+   "name": "Craigavon",
+   "country": "Northern Ireland",
+   "region": "Northern Ireland",
+   "operator": "DVA",
+   "address": "3 Diviny Drive, Carn Ind Estate, Tarsan, Craigavon",
+   "postcode": "BT63 5RY",
+   "approximate": [
+    54.44909,
+    -6.413389
+   ],
+   "positionSource": "postcodes.io (ONS Postcode Directory) centroid of BT63 5RY, retrieved 2026-12-04; not surveyed",
+   "road": "Divinity Drive",
+   "osmNearestRoad": "Divinity Drive",
+   "testTypes": [
+    "Cars (and trailer)",
+    "Motorcycles",
+    "LGV Cat C1 (and trailer)",
+    "Buses Cat D (and trailer)",
+    "LGV Cat C (and trailer)",
+    "Minibus Cat D1 (and trailer)",
+    "LGV Cat C Module 4 - verbal theory and practical demonstration",
+    "Bus Cat D Module 4 - verbal theory and practical demonstration",
+    "Off Road Motorcycle Manoeuvres",
+    "Extended Practical Driving Test (category B)",
+    "AMI Part 2",
+    "AMI Part 3",
+    "Taxi Driver Test",
+    "Category F - Tractor Test"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://www.nidirect.gov.uk/articles/driving-and-vehicle-test-centres",
+     "title": "nidirect (DVA): Driving and vehicle test centres (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "name",
+      "address",
+      "postcode",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/BT63%205RY",
+     "title": "postcodes.io (ONS Postcode Directory)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "approximate"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=17&lat=54.449090&lon=-6.413389",
+     "title": "OpenStreetMap Nominatim reverse geocoding (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=gb&limit=5&q=Divinity%20Drive%2C%20Craigavon",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    }
+   ],
+   "notes": "nidirect spells the street 'Diviny Drive'; OpenStreetMap has no 'Diviny Drive' in Craigavon and gives 'Divinity Drive' as the nearest road at the postcode centroid (Carn industrial area). Treated as the same street with a spelling difference, so the OpenStreetMap spelling is used. nidirect lists 'Cars (and trailer)' (read as car tests with and without trailer)."
+  },
+  {
+   "id": "downpatrick",
+   "dvsaName": null,
+   "name": "Downpatrick",
+   "country": "Northern Ireland",
+   "region": "Northern Ireland",
+   "operator": "DVA",
+   "address": "Cloonagh Road, Flying Horse Road, Ballymote Upper, Downpatrick",
+   "postcode": "BT30 6DU",
+   "approximate": [
+    54.316321,
+    -5.703758
+   ],
+   "positionSource": "postcodes.io (ONS Postcode Directory) centroid of BT30 6DU, retrieved 2026-12-04; not surveyed",
+   "road": "Cloonagh Road",
+   "osmNearestRoad": "Cloonagh Road",
+   "testTypes": [
+    "Cars",
+    "Motorcycles",
+    "Off Road Motorcycle Manoeuvres"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://www.nidirect.gov.uk/articles/driving-and-vehicle-test-centres",
+     "title": "nidirect (DVA): Driving and vehicle test centres (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "name",
+      "address",
+      "postcode",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/BT30%206DU",
+     "title": "postcodes.io (ONS Postcode Directory)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "approximate"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=17&lat=54.316321&lon=-5.703758",
+     "title": "OpenStreetMap Nominatim reverse geocoding (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=gb&limit=5&q=Cloonagh%20Road%2C%20Downpatrick",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    }
+   ],
+   "notes": "nidirect's address names Cloonagh Road then Flying Horse Road; the first street is used and is also OpenStreetMap's nearest road at the postcode centroid."
+  },
+  {
+   "id": "hydebank",
+   "dvsaName": null,
+   "name": "Hydebank",
+   "country": "Northern Ireland",
+   "region": "Northern Ireland",
+   "operator": "DVA",
+   "address": "4 Hospital Road, Ballydollaghan, Belfast",
+   "postcode": "BT8 8JL",
+   "approximate": [
+    54.541829,
+    -5.928804
+   ],
+   "positionSource": "postcodes.io (ONS Postcode Directory) centroid of BT8 8JL, retrieved 2026-12-04; not surveyed",
+   "road": "Hospital Road",
+   "osmNearestRoad": "Hospital Road",
+   "testTypes": [
+    "Cars",
+    "Motorcycles"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://www.nidirect.gov.uk/articles/driving-and-vehicle-test-centres",
+     "title": "nidirect (DVA): Driving and vehicle test centres (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "name",
+      "address",
+      "postcode",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/BT8%208JL",
+     "title": "postcodes.io (ONS Postcode Directory)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "approximate"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=17&lat=54.541829&lon=-5.928804",
+     "title": "OpenStreetMap Nominatim reverse geocoding (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=gb&limit=5&q=Hospital%20Road%2C%20Belfast",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "newry",
+   "dvsaName": null,
+   "name": "Newry",
+   "country": "Northern Ireland",
+   "region": "Northern Ireland",
+   "operator": "DVA",
+   "address": "51 Rathfriland Road, Carneyhough, Newry",
+   "postcode": "BT34 1LD",
+   "approximate": [
+    54.188039,
+    -6.315293
+   ],
+   "positionSource": "postcodes.io (ONS Postcode Directory) centroid of BT34 1LD, retrieved 2026-12-04; not surveyed",
+   "road": "Rathfriland Road",
+   "osmNearestRoad": "Rathfriland Road",
+   "testTypes": [
+    "Cars",
+    "Motorcycles",
+    "Extended Practical Driving Test (category B)"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://www.nidirect.gov.uk/articles/driving-and-vehicle-test-centres",
+     "title": "nidirect (DVA): Driving and vehicle test centres (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "name",
+      "address",
+      "postcode",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/BT34%201LD",
+     "title": "postcodes.io (ONS Postcode Directory)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "approximate"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=17&lat=54.188039&lon=-6.315293",
+     "title": "OpenStreetMap Nominatim reverse geocoding (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=gb&limit=5&q=Rathfriland%20Road%2C%20Newry",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "newtownards",
+   "dvsaName": null,
+   "name": "Newtownards",
+   "country": "Northern Ireland",
+   "region": "Northern Ireland",
+   "operator": "DVA",
+   "address": "Jubilee Road, Scrabo, Newtownards",
+   "postcode": "BT23 4XP",
+   "approximate": [
+    54.584352,
+    -5.709802
+   ],
+   "positionSource": "postcodes.io (ONS Postcode Directory) centroid of BT23 4XP, retrieved 2026-12-04; not surveyed",
+   "road": "Jubilee Road",
+   "osmNearestRoad": "1",
+   "testTypes": [
+    "Cars",
+    "Motorcycles",
+    "Taxi Driver Test",
+    "Cat F Tractor Test"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://www.nidirect.gov.uk/articles/driving-and-vehicle-test-centres",
+     "title": "nidirect (DVA): Driving and vehicle test centres (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "name",
+      "address",
+      "postcode",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/BT23%204XP",
+     "title": "postcodes.io (ONS Postcode Directory)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "approximate"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=17&lat=54.584352&lon=-5.709802",
+     "title": "OpenStreetMap Nominatim reverse geocoding (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=gb&limit=5&q=Jubilee%20Road%2C%20Newtownards",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    }
+   ],
+   "notes": "Nominatim reverse lookup at the postcode centroid returned the unhelpful road name '1'; Nominatim search confirms 'Jubilee Road', Newtownards, with the same spelling, within about 100 m of the centroid."
+  },
+  {
+   "id": "enniskillen",
+   "dvsaName": null,
+   "name": "Enniskillen",
+   "country": "Northern Ireland",
+   "region": "Northern Ireland",
+   "operator": "DVA",
+   "address": "22 Coa Road, Chanterhill, Enniskillen",
+   "postcode": "BT74 4AD",
+   "approximate": [
+    54.356192,
+    -7.613077
+   ],
+   "positionSource": "postcodes.io (ONS Postcode Directory) centroid of BT74 4AD, retrieved 2026-12-04; not surveyed",
+   "road": "Coa Road",
+   "osmNearestRoad": "Coa Road",
+   "testTypes": [
+    "Cars",
+    "Motorcycles"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://www.nidirect.gov.uk/articles/driving-and-vehicle-test-centres",
+     "title": "nidirect (DVA): Driving and vehicle test centres (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "name",
+      "address",
+      "postcode",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/BT74%204AD",
+     "title": "postcodes.io (ONS Postcode Directory)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "approximate"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=17&lat=54.356192&lon=-7.613077",
+     "title": "OpenStreetMap Nominatim reverse geocoding (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=gb&limit=5&q=Coa%20Road%2C%20Enniskillen",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coleraine",
+   "dvsaName": null,
+   "name": "Coleraine",
+   "country": "Northern Ireland",
+   "region": "Northern Ireland",
+   "operator": "DVA",
+   "address": "2 Loughan Hill Ind Estate, Gateside Road, Loughan Hill, Coleraine",
+   "postcode": "BT52 2NJ",
+   "approximate": [
+    55.14598,
+    -6.649223
+   ],
+   "positionSource": "postcodes.io (ONS Postcode Directory) centroid of BT52 2NJ, retrieved 2026-12-04; not surveyed",
+   "road": "Gateside Road",
+   "osmNearestRoad": "Bushmills Road Roundabout",
+   "testTypes": [
+    "Cars (and trailer)",
+    "Motorcycles",
+    "Buses Cat D",
+    "Minibus Cat D1",
+    "Bus Cat D Module 4 - verbal theory and practical demonstration",
+    "Taxi Driver Test",
+    "LGV Cat C1 (and trailer)",
+    "LGV Cat C (and trailer)",
+    "LGV Cat C Module 4 - Verbal Theory and Practical Demonstration",
+    "Category F – Tractor test"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "url": "https://www.nidirect.gov.uk/articles/driving-and-vehicle-test-centres",
+     "title": "nidirect (DVA): Driving and vehicle test centres (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "name",
+      "address",
+      "postcode",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/BT52%202NJ",
+     "title": "postcodes.io (ONS Postcode Directory)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "approximate"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=17&lat=55.145980&lon=-6.649223",
+     "title": "OpenStreetMap Nominatim reverse geocoding (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=gb&limit=5&q=Gateside%20Road%2C%20Coleraine",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    }
+   ],
+   "notes": "Road is the street in the nidirect address (Gateside Road, same spelling in OpenStreetMap). OpenStreetMap's nearest road at the postcode centroid is 'Bushmills Road Roundabout'; the centroid is about 590 m from the centre of nidirect's Google Maps link. nidirect lists 'Cars (and trailer)' (read as car tests with and without trailer)."
+  },
+  {
+   "id": "londonderry",
+   "dvsaName": null,
+   "name": "Londonderry",
+   "country": "Northern Ireland",
+   "region": "Northern Ireland",
+   "operator": "DVA",
+   "address": "Unit 4, Glenaden Complex, Altnagelvin Ind Estate, Londonderry",
+   "postcode": "BT47 2ED",
+   "approximate": [
+    54.981675,
+    -7.30304
+   ],
+   "positionSource": "postcodes.io (ONS Postcode Directory) centroid of BT47 2ED, retrieved 2026-12-04; not surveyed",
+   "road": null,
+   "osmNearestRoad": "Altnagelvin Industrial Estate",
+   "testTypes": [
+    "Cars",
+    "Motorcycles",
+    "ADI Part 2",
+    "ADI Part 3",
+    "Extended Practical Driving Test (category B) Extended Practical Driving Test (category A)",
+    "Category F - Tractor test"
+   ],
+   "status": "needs_review",
+   "sources": [
+    {
+     "url": "https://www.nidirect.gov.uk/articles/driving-and-vehicle-test-centres",
+     "title": "nidirect (DVA): Driving and vehicle test centres (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "name",
+      "address",
+      "postcode",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/BT47%202ED",
+     "title": "postcodes.io (ONS Postcode Directory)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "approximate"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=17&lat=54.981675&lon=-7.303040",
+     "title": "OpenStreetMap Nominatim reverse geocoding (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=gb&limit=5&q=Glenaden%20Complex%2C%20Londonderry",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "notes"
+     ]
+    }
+   ],
+   "notes": "Set `road`: the nidirect address names no street (Unit 4, Glenaden Complex, Altnagelvin Ind Estate). OpenStreetMap disagrees on the candidate: its nearest road at the postcode centroid is a way named 'Altnagelvin Industrial Estate', while its 'Glenaden Complex' building (way 793210225, BT47 2ED) is addressed to 'Trench Road'. Not resolved without a further source. nidirect lists two centres named 'Londonderry'; this is the Glenaden Complex one (no vehicle tests; practical car tests). The other, Newbuildings Ind Estate, Victoria Road, BT47 2SX, lists only 'Car and trailer' practical tests, not car tests, so it is not included."
+  },
+  {
+   "id": "cookstown",
+   "dvsaName": null,
+   "name": "Cookstown",
+   "country": "Northern Ireland",
+   "region": "Northern Ireland",
+   "operator": "DVA",
+   "address": "Sandholes Road, Coolkeeghan, Cookstown",
+   "postcode": "BT80 9AR",
+   "approximate": [
+    54.627074,
+    -6.758268
+   ],
+   "positionSource": "postcodes.io (ONS Postcode Directory) centroid of BT80 9AR, retrieved 2026-12-04; not surveyed",
+   "road": "Sandholes Road",
+   "osmNearestRoad": "Sandholes Road",
+   "testTypes": [
+    "Cars",
+    "Motorcycles"
+   ],
+   "status": "needs_review",
+   "sources": [
+    {
+     "url": "https://www.nidirect.gov.uk/articles/driving-and-vehicle-test-centres",
+     "title": "nidirect (DVA): Driving and vehicle test centres (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "name",
+      "address",
+      "postcode",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/BT80%209AR",
+     "title": "postcodes.io (ONS Postcode Directory)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "approximate"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=17&lat=54.627074&lon=-6.758268",
+     "title": "OpenStreetMap Nominatim reverse geocoding (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=gb&limit=5&q=Sandholes%20Road%2C%20Cookstown",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    }
+   ],
+   "notes": "Position unclear: the postcodes.io centroid of BT80 9AR is about 1.5 km from the centre of nidirect's Google Maps link for this centre (54.6151306, -6.7688621). Both points are on Sandholes Road in OpenStreetMap, so the road is sourced, but where along it the centre is cannot be settled from these sources; confirm the position before generating."
+  },
+  {
+   "id": "omagh",
+   "dvsaName": null,
+   "name": "Omagh",
+   "country": "Northern Ireland",
+   "region": "Northern Ireland",
+   "operator": "DVA",
+   "address": "2 Mullaghmena Park, Mullaghmenagh Upper, Omagh",
+   "postcode": "BT78 5PW",
+   "approximate": [
+    54.610055,
+    -7.328335
+   ],
+   "positionSource": "postcodes.io (ONS Postcode Directory) centroid of BT78 5PW, retrieved 2026-12-04; not surveyed",
+   "road": null,
+   "osmNearestRoad": "Mullaghmenagh Park Road",
+   "testTypes": [
+    "Cars (and trailer)",
+    "Motorcycles",
+    "Buses Cat D",
+    "Minibus Cat D1",
+    "Bus Cat D Module 4 - verbal theory and practical demonstration",
+    "Off Road Motorcycle Manoeuvres",
+    "Taxi Driver Test"
+   ],
+   "status": "needs_review",
+   "sources": [
+    {
+     "url": "https://www.nidirect.gov.uk/articles/driving-and-vehicle-test-centres",
+     "title": "nidirect (DVA): Driving and vehicle test centres (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "name",
+      "address",
+      "postcode",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/BT78%205PW",
+     "title": "postcodes.io (ONS Postcode Directory)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "approximate"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=17&lat=54.610055&lon=-7.328335",
+     "title": "OpenStreetMap Nominatim reverse geocoding (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=gb&limit=5&q=Mullaghmena%20Park%2C%20Omagh",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "notes"
+     ]
+    }
+   ],
+   "notes": "Set `road`: nidirect gives '2 Mullaghmena Park'; OpenStreetMap has no 'Mullaghmena Park' in Omagh, and its nearest road at the postcode centroid is 'Mullaghmenagh Park Road' (Gortrush Industrial Estate). Probably the same street, but the names differ by more than spelling ('Park' vs 'Park Road'), so not assumed. nidirect lists 'Cars (and trailer)' (read as car tests with and without trailer)."
+  }
+ ],
+ "source": {
+  "url": "https://www.nidirect.gov.uk/articles/driving-and-vehicle-test-centres",
+  "title": "nidirect (DVA): Driving and vehicle test centres, linked from GOV.UK Find a driving test centre as https://www.nidirect.gov.uk/articles/test-centre-locations (Open Government Licence v3.0)",
+  "retrieved": "2026-12-04",
+  "fields": [
+   "name",
+   "address",
+   "postcode",
+   "testTypes"
+  ]
+ }
 }
