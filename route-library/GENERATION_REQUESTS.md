@@ -9,3 +9,4 @@ Centres the owner asked to generate, from learners' requests (4 December 2026). 
 | Bodmin | bodmin | 2026-12-04 |
 | Aberdeen North | aberdeen-north | 2026-12-04 |
 | Blackpool | blackpool | 2026-12-04 |
+| Bredbury (Stockport) | bredbury-manchester | 2026-12-04 |
