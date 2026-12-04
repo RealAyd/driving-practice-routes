@@ -1,0 +1,605 @@
+{
+ "country": "England",
+ "region": "North East",
+ "centres": [
+  {
+   "id": "elswick",
+   "dvsaName": "Elswick",
+   "name": "Elswick",
+   "country": "England",
+   "region": "North East",
+   "operator": "DVSA",
+   "address": null,
+   "postcode": null,
+   "approximate": null,
+   "positionSource": null,
+   "road": null,
+   "status": "closed",
+   "dvsaLastDataMonth": "March-2022",
+   "sources": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "dvsaName",
+      "country",
+      "region",
+      "closed"
+     ]
+    }
+   ],
+   "notes": "Marked closed ([z]) in DVSA DRT122F; last data month March-2022."
+  },
+  {
+   "id": "south-shields",
+   "dvsaName": "South Shields",
+   "name": "South Shields",
+   "country": "England",
+   "region": "North East",
+   "operator": "DVSA",
+   "address": null,
+   "postcode": null,
+   "approximate": null,
+   "positionSource": null,
+   "road": null,
+   "status": "closed",
+   "dvsaLastDataMonth": "March-2022",
+   "sources": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "dvsaName",
+      "country",
+      "region",
+      "closed"
+     ]
+    }
+   ],
+   "notes": "Marked closed ([z]) in DVSA DRT122F; last data month March-2022."
+  },
+  {
+   "id": "alnwick",
+   "dvsaName": "Alnwick",
+   "name": "Alnwick",
+   "country": "England",
+   "region": "North East",
+   "operator": "DVSA",
+   "address": "Roxburgh House, Green Batt, Alnwick",
+   "postcode": "NE66 1JX",
+   "approximate": [
+    55.411821,
+    -1.705357
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": null,
+   "status": "needs_review",
+   "dvsaLastDataMonth": "October-2026",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "dvsaName",
+      "country",
+      "region",
+      "closed"
+     ]
+    }
+   ],
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": false,
+   "notes": "Set `road`: the street the centre is on could not be read from ['Roxburgh House, Green Batt', 'Alnwick'].",
+   "osmNearestRoad": "Green Batt"
+  },
+  {
+   "id": "berwick-on-tweed",
+   "dvsaName": "Berwick-On-Tweed",
+   "name": "Berwick-On-Tweed",
+   "country": "England",
+   "region": "North East",
+   "operator": "DVSA",
+   "address": "Tweedmouth Ind. Estate, Northumberland Street, Berwick-upon-Tweed",
+   "postcode": "TD15 2UY",
+   "approximate": [
+    55.763235,
+    -2.016319
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Northumberland Street",
+   "status": "active",
+   "dvsaLastDataMonth": "October-2026",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "dvsaName",
+      "country",
+      "region",
+      "closed"
+     ]
+    }
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)",
+    "lorry and bus",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": null
+  },
+  {
+   "id": "blyth",
+   "dvsaName": "Blyth",
+   "name": "Blyth",
+   "country": "England",
+   "region": "North East",
+   "operator": "DVSA",
+   "address": "Unit 3 Sextant House, Freehold Street, Blyth",
+   "postcode": "NE24 3BA",
+   "approximate": [
+    55.124587,
+    -1.502316
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Freehold Street",
+   "status": "active",
+   "dvsaLastDataMonth": "October-2026",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "dvsaName",
+      "country",
+      "region",
+      "closed"
+     ]
+    }
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Ridley Avenue"
+  },
+  {
+   "id": "darlington",
+   "dvsaName": "Darlington",
+   "name": "Darlington",
+   "country": "England",
+   "region": "North East",
+   "operator": "DVSA",
+   "address": "DVSA, High Point Business Park, Yarm Road, Darlington",
+   "postcode": "DL1 4PW",
+   "approximate": [
+    54.518793,
+    -1.512449
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Yarm Road",
+   "status": "active",
+   "dvsaLastDataMonth": "October-2026",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "dvsaName",
+      "country",
+      "region",
+      "closed"
+     ]
+    }
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 1 (off-road)",
+    "motorcycle module 2 (on-road)",
+    "lorry and bus",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Yarm Road"
+  },
+  {
+   "id": "durham",
+   "dvsaName": "Durham",
+   "name": "Durham",
+   "country": "England",
+   "region": "North East",
+   "operator": "DVSA",
+   "address": "1st Floor Enna House, Whitfield Court Industrial Estate, St Johns Rd, Meadowfield",
+   "postcode": "DH7 8XL",
+   "approximate": [
+    54.746715,
+    -1.610106
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "St Johns Road",
+   "status": "active",
+   "dvsaLastDataMonth": "October-2026",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "dvsaName",
+      "country",
+      "region",
+      "closed"
+     ]
+    }
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Whitfield Court"
+  },
+  {
+   "id": "gateshead",
+   "dvsaName": "Gateshead",
+   "name": "Gateshead",
+   "country": "England",
+   "region": "North East",
+   "operator": "DVSA",
+   "address": "Waterside Drive, Dunston, Gateshead",
+   "postcode": "NE11 9HU",
+   "approximate": [
+    54.957261,
+    -1.656443
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Waterside Drive",
+   "status": "active",
+   "dvsaLastDataMonth": "October-2026",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "dvsaName",
+      "country",
+      "region",
+      "closed"
+     ]
+    }
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 1 (off-road)",
+    "motorcycle module 2 (on-road)",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Waterside Drive"
+  },
+  {
+   "id": "gosforth",
+   "dvsaName": "Gosforth",
+   "name": "Gosforth",
+   "country": "England",
+   "region": "North East",
+   "operator": "DVSA",
+   "address": "Sandy lane, Gosforth, Newcastle Upon Tyne",
+   "postcode": "NE3 5HB",
+   "approximate": [
+    55.042322,
+    -1.609708
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Sandy lane",
+   "status": "active",
+   "dvsaLastDataMonth": "October-2026",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "dvsaName",
+      "country",
+      "region",
+      "closed"
+     ]
+    }
+   ],
+   "testTypes": [
+    "car",
+    "lorry and bus",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Sandy Lane"
+  },
+  {
+   "id": "hartlepool",
+   "dvsaName": "Hartlepool",
+   "name": "Hartlepool",
+   "country": "England",
+   "region": "North East",
+   "operator": "DVSA",
+   "address": "Unit 20, Newburn Bridge Industrial Estate, Mainsforth Terrace, Hartlepool",
+   "postcode": "TS25 1TZ",
+   "approximate": [
+    54.67672,
+    -1.201247
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Mainsforth Terrace",
+   "status": "active",
+   "dvsaLastDataMonth": "October-2026",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "dvsaName",
+      "country",
+      "region",
+      "closed"
+     ]
+    }
+   ],
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Mainsforth Terrace"
+  },
+  {
+   "id": "hexham",
+   "dvsaName": "Hexham",
+   "name": "Hexham",
+   "country": "England",
+   "region": "North East",
+   "operator": "DVSA",
+   "address": "St Andrews House, Haugh Lane, Hexham",
+   "postcode": "NE46 3EW",
+   "approximate": [
+    54.974545,
+    -2.109479
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Haugh Lane",
+   "status": "active",
+   "dvsaLastDataMonth": "October-2026",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "dvsaName",
+      "country",
+      "region",
+      "closed"
+     ]
+    }
+   ],
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Eilansgate"
+  },
+  {
+   "id": "middlesbrough",
+   "dvsaName": "Middlesbrough",
+   "name": "Middlesbrough",
+   "country": "England",
+   "region": "North East",
+   "operator": "DVSA",
+   "address": "Maxwell Road, Cleveland, Middlesbrough",
+   "postcode": "TS3 8TE",
+   "approximate": [
+    54.571764,
+    -1.189971
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Maxwell Road",
+   "status": "active",
+   "dvsaLastDataMonth": "October-2026",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "dvsaName",
+      "country",
+      "region",
+      "closed"
+     ]
+    }
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Maxwell Road"
+  },
+  {
+   "id": "sunderland",
+   "dvsaName": "Sunderland",
+   "name": "Sunderland",
+   "country": "England",
+   "region": "North East",
+   "operator": "DVSA",
+   "address": "River Bank Road, North Hylton Road Industrial Estate, Sunderland",
+   "postcode": "SR5 3JJ",
+   "approximate": [
+    54.921457,
+    -1.426674
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "River Bank Road",
+   "status": "active",
+   "dvsaLastDataMonth": "October-2026",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "dvsaName",
+      "country",
+      "region",
+      "closed"
+     ]
+    }
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Riverbank Road"
+  }
+ ],
+ "source": {
+  "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+  "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+  "retrieved": "2026-12-04",
+  "fields": [
+   "dvsaName",
+   "country",
+   "region",
+   "closed"
+  ]
+ }
+}

@@ -5,6 +5,8 @@ and existing TestFlight builds are not changed until integration is validated.
 
 ## Flow for a test centre
 
+Centres come from the UK test centre registry: see [TEST_CENTRES.md](TEST_CENTRES.md).
+
 Select centre → generate candidates → automatic validation → review exceptions →
 approve eligible routes → publication gate → app build → monitor (revalidate).
 

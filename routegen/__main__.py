@@ -5,7 +5,7 @@ import os
 import pathlib
 import sys
 
-from . import generate as g, geo, library, osm, publish
+from . import centres, generate as g, geo, library, osm, publish
 
 
 def main(argv=None):
@@ -32,6 +32,12 @@ def main(argv=None):
     pub.add_argument("--library", default="route-library")
     pub.add_argument("--decisions", required=True)
     pub.add_argument("--ios-resources", help="also export published routes to the iOS app bundle")
+    cen = sub.add_parser("centres", help="UK test centre registry: check, look up and complete")
+    cen.add_argument("action", choices=["check", "lookup", "complete", "summary"])
+    cen.add_argument("--postcode", help="lookup: list the GOV.UK finder results near this postcode")
+    cen.add_argument("--file", help="complete: the region file in route-library/centres/")
+    cen.add_argument("--ids", nargs="*", help="complete: only these centre ids (also re-checks completed ones)")
+    cen.add_argument("--hint", nargs="*", default=[], help="complete: id=POSTCODE to search from for a centre")
     args = p.parse_args(argv)
 
     if args.cmd == "generate":
@@ -76,6 +82,26 @@ def main(argv=None):
         if (base / "basemap.json").exists():
             (out / f"{args.centre}-roads.json").write_text((base / "basemap.json").read_text())
         print(json.dumps({"routes": len(index["routes"]), "out": str(out)}))
+    elif args.cmd == "centres":
+        if args.action == "check":
+            records = centres.load()
+            problems = centres.check(records)
+            for problem in problems:
+                print(problem)
+            print(json.dumps({"centres": len(records), "problems": len(problems)}))
+            return 1 if problems else 0
+        if args.action == "summary":
+            records = centres.load()
+            by = {}
+            for r in records:
+                by.setdefault(r["_file"], {}).setdefault(r["status"], 0)
+                by[r["_file"]][r["status"]] += 1
+            print(json.dumps({"files": by, "generationReady": sum(centres.generation_ready(r) for r in records)}, indent=1))
+        elif args.action == "lookup":
+            print(json.dumps(centres.finder_lookup(args.postcode), indent=1))
+        elif args.action == "complete":
+            hints = dict(h.split("=", 1) for h in args.hint)
+            centres.complete(pathlib.Path(centres.REGISTRY) / args.file, ids=set(args.ids or []), hints=hints)
     elif args.cmd == "publish":
         routes = library.load_routes(args.library, args.centre)
         decisions = json.loads(pathlib.Path(args.decisions).read_text())

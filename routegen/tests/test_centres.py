@@ -1,0 +1,94 @@
+import json
+import pathlib
+import tempfile
+import unittest
+
+from routegen import centres, generate as g
+
+FIXTURE = (pathlib.Path(__file__).parent / "finder_results_cm14.html").read_text()
+
+
+def seed(**kw):
+    record = {"id": "basildon", "dvsaName": "Basildon", "name": "Basildon", "country": "England",
+              "region": "East of England", "operator": "DVSA", "address": None, "postcode": None,
+              "approximate": None, "positionSource": None, "road": None, "status": "unverified",
+              "sources": [{"url": "https://assets.publishing.service.gov.uk/x.ods", "retrieved": "2026-12-04"}]}
+    record.update(kw)
+    return record
+
+
+class FinderTests(unittest.TestCase):
+    def test_parses_official_finder_results(self):
+        found = centres.parse_finder(FIXTURE)
+        self.assertEqual([f["name"] for f in found], ["Brentwood (London)", "Hornchurch (London)"])
+        b = found[0]
+        self.assertEqual(b["addressLines"], ["89 Warley Hill", "Brentwood"])
+        self.assertEqual(b["postcode"], "CM14 5JN")
+        self.assertEqual(b["position"], [51.610503, 0.297012])
+        self.assertEqual(b["testTypes"], ["car", "ADI part 2", "ADI part 3"])
+        self.assertTrue(b["wheelchairAccess"])
+        self.assertFalse(found[1]["wheelchairAccess"])
+
+    def test_street_from_real_finder_addresses(self):
+        cases = {("Unit 20, Newburn Bridge Industrial Estate, Mainsforth Terrace",): "Mainsforth Terrace",
+                 ("1st Floor Enna House, Whitfield Court Industrial Estate, St Johns Rd", "Meadowfield"): "St Johns Road",
+                 ("DVSA, High Point Business Park, Yarm Road", "Darlington"): "Yarm Road",
+                 ("89 Warley Hill", "Brentwood"): "Warley Hill",
+                 ("Roxburgh House, Green Batt", "Alnwick"): None}
+        for lines, road in cases.items():
+            self.assertEqual(centres.street_from_address(list(lines)), road, lines)
+
+    def test_record_takes_street_not_town(self):
+        hornchurch = centres.parse_finder(FIXTURE)[1]
+        record = centres.record_from_finder(seed(id="hornchurch-london", dvsaName="Hornchurch (London)"), hornchurch, "2026-12-04")
+        self.assertEqual(record["road"], "Station Lane")
+        self.assertEqual(record["postcode"], "RM12 6JX")
+        self.assertIn("not surveyed", record["positionSource"])
+
+
+class RegistryTests(unittest.TestCase):
+    def test_committed_registry_is_valid_and_keeps_brentwood(self):
+        records = centres.load()
+        self.assertEqual(centres.check(records), [])
+        self.assertGreater(len(records), 300)
+        brentwood = next(r for r in records if r["id"] == "brentwood")
+        self.assertTrue(centres.generation_ready(brentwood))
+        self.assertEqual(g.centre_for_generation("brentwood")["approximate"], [51.61054, 0.2969])
+
+    def test_check_rejects_incomplete_active_and_bad_values(self):
+        bad = [seed(status="active"), seed(id="Bad Id", dvsaName="X", postcode="cm14 5jn"),
+               seed(id="far", dvsaName="Far", approximate=[40.0, 2.0]), seed(id="nr", dvsaName="NR", status="needs_review"),
+               seed(id="official", dvsaName="O", officialRoute=True)]
+        text = "\n".join(centres.check(bad))
+        for expected in ("missing address", "lower-case", "standard form", "outside the UK", "needs a note", "official"):
+            self.assertIn(expected, text)
+
+    def test_unready_centre_cannot_be_generated(self):
+        unverified = next(r for r in centres.load() if r["status"] == "unverified")
+        with self.assertRaises(ValueError):
+            g.centre_for_generation(unverified["id"])
+        with self.assertRaises(KeyError):
+            g.centre_for_generation("no-such-centre")
+
+    def test_complete_matches_exact_name_and_flags_the_rest(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = pathlib.Path(tmp) / "east-of-england.json"
+            path.write_text(json.dumps({"centres": [
+                seed(id="hornchurch-london", dvsaName="Hornchurch (London)", name="Hornchurch (London)"),
+                seed(id="nowhere", dvsaName="Nowhere", name="Nowhere")]}))
+            calls = []
+            def lookup(postcode):
+                calls.append(postcode)
+                return centres.parse_finder(FIXTURE)
+            data = centres.complete(path, hints={"hornchurch-london": "RM12 6JX", "nowhere": "CM14 5JN"},
+                                    lookup=lookup, today="2026-12-04", log=lambda *_: None, nearest_road=None)
+            hornchurch, nowhere = data["centres"]
+            self.assertEqual(hornchurch["status"], "active")
+            self.assertEqual(hornchurch["approximate"], [51.559275, 0.220933])
+            self.assertEqual(nowhere["status"], "needs_review")
+            self.assertIn("Not listed", nowhere["notes"])
+            self.assertEqual(centres.check([dict(r, _file="t") for r in data["centres"]]), [])
+
+
+if __name__ == "__main__":
+    unittest.main()

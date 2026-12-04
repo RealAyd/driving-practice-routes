@@ -18,6 +18,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 -m unittest discover -s routegen/tests -t . -v
+      - name: Test centre registry is valid
+        run: python3 -m routegen centres check
 
   generate:
     needs: tests
@@ -36,25 +38,29 @@ jobs:
           import os, re
           m = re.search(r"\[generate([^\]]*)\]", os.environ["COMMIT_MESSAGE"])
           words = (m.group(1) if m else "").split()
-          ids = [w for w in words if re.fullmatch(r"[a-z]+-g\d\d", w)]
+          ids = [w for w in words if re.fullmatch(r"[a-z0-9-]+-g\d\d", w)]
           attempt = next((w.split("=", 1)[1] for w in words if re.fullmatch(r"attempt=\d+", w)), "0")
+          # One centre per request: [generate centre=<registry id>]. Each centre costs
+          # several hundred Mapbox requests; keep within the account's free allowance.
+          centre = next((w.split("=", 1)[1] for w in words if re.fullmatch(r"centre=[a-z0-9-]+", w)), "brentwood")
           print("only=" + " ".join(ids))
           print("attempt=" + attempt)
+          print("centre=" + centre)
           PY
-      - name: Revalidate the committed Brentwood library without changing routes
+      - name: Revalidate the committed library for the centre without changing routes
         if: contains(github.event.head_commit.message, '[revalidate]')
         run: |
           set -o pipefail
-          python3 -m routegen revalidate --centre brentwood | tee generation-summary.json
-      - name: Generate and validate Brentwood candidates with Mapbox
+          python3 -m routegen revalidate --centre "${{ steps.request.outputs.centre }}" | tee generation-summary.json
+      - name: Generate and validate candidates for the centre with Mapbox
         if: contains(github.event.head_commit.message, '[generate')
         run: |
           set -o pipefail
           if [ -n "${{ steps.request.outputs.only }}" ]; then ONLY="--only ${{ steps.request.outputs.only }}"; fi
-          python3 -m routegen generate --centre brentwood --attempt "${{ steps.request.outputs.attempt }}" $ONLY | tee generation-summary.json
+          python3 -m routegen generate --centre "${{ steps.request.outputs.centre }}" --attempt "${{ steps.request.outputs.attempt }}" $ONLY | tee generation-summary.json
       - name: Fetch OpenStreetMap roads for the review map
         if: contains(github.event.head_commit.message, '[generate')
-        run: python3 -m routegen basemap --centre brentwood
+        run: python3 -m routegen basemap --centre "${{ steps.request.outputs.centre }}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

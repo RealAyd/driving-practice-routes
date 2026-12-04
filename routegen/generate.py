@@ -10,11 +10,17 @@ GENERATOR_VERSION = "1.2"
 # Every loop leaves and returns past the centre; that shared stretch does not
 # count as repetition or as similarity between routes.
 CENTRE_ZONE = 800.0
-CENTRES = {
-    "brentwood": {"id": "brentwood", "name": "Brentwood", "address": "89 Warley Hill, Brentwood, Essex",
-                  "postcode": "CM14 5JN", "approximate": [51.61054, 0.2969], "road": "Warley Hill",
-                  "positionSource": "Nearest point on Warley Hill (Mapbox Tilequery) to the CM14 5JN postcode centre (OpenStreetMap Nominatim); not surveyed"},
-}
+def centre_for_generation(centre_id):
+    """The centre's record from the registry; only complete, active centres."""
+    from . import centres
+    for record in centres.load():
+        if record["id"] == centre_id:
+            if not centres.generation_ready(record):
+                raise ValueError(f"{centre_id} is not ready for route generation (status {record['status']})")
+            return centres.as_generator_centre(record)
+    raise KeyError(f"{centre_id} is not in the test centre registry")
+
+
 # Preferred road classes for loop via-points: through roads, not cul-de-sacs.
 VIA_CLASSES = ["secondary", "tertiary", "primary", "trunk", "street"]
 
@@ -161,7 +167,7 @@ def content_hash(checkpoints, headings):
 
 
 def generate(mapbox, centre_id, count=15, only=None, attempt=0):
-    centre = CENTRES[centre_id]
+    centre = centre_for_generation(centre_id)
     start, start_road, snapped = snap(mapbox, tuple(centre["approximate"]), centre.get("road"))
     sectors = [round(360 * i / count) for i in range(count)]
     drafts = []
