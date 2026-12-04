@@ -27,9 +27,16 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "status"
+     ]
     }
    ],
-   "notes": "Marked closed ([z]) in DVSA DRT122F; last data month March-2022."
+   "notes": "Marked closed ([z]) in DVSA DRT122F; last data month March-2022. The GOV.UK finder (retrieved 2026-12-04) still lists 'Ashford (London Middlesex)' at 18/19 Fir Tree Place, Church Road, TW15 2PJ, for car and ADI part 3 tests; kept closed on the DVSA closure marker, but the two sources disagree."
   },
   {
    "id": "high-wycombe",
@@ -45,8 +52,8 @@
     -0.771242
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "John Hall Way",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -69,9 +76,17 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
-   "notes": "Set `road`: the street the centre is on could not be read from ['Holiday Inn, Junction 4, Handy Cross Roundabout', 'High Wycombe'].",
+   "notes": "DVSA DRT122F lists 'High Wycombe' twice (closed with data to April-2022; open with data to October-2026). The GOV.UK finder (retrieved 2026-12-04, searched from HP11 2AG) lists High Wycombe at Holiday Inn, Junction 4, Handy Cross Roundabout, for car tests, so this record is the open centre. The address names no street; `road` is John Hall Way, OpenStreetMap's nearest road at the finder pin.",
    "testTypes": [
     "car"
    ],
@@ -174,6 +189,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -197,8 +219,8 @@
     -0.842688
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Smeaton Close",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -221,16 +243,23 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
     "car",
-    "motorcycle module 2 (on-road)",
-    "You can access this test centre if you use a wheelchair"
+    "motorcycle module 2 (on-road)"
    ],
    "wheelchairAccess": true,
    "osmNearestRoad": "Smeaton Close",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Unit 9 Ground Floor, Bell Business Park', 'Aylesbury']."
+   "notes": "The address names no street (Bell Business Park); `road` is Smeaton Close, OpenStreetMap's nearest road at the finder pin. testTypes corrected: the wheelchair sentence had been read as a test type."
   },
   {
    "id": "banbury",
@@ -270,6 +299,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -294,8 +330,8 @@
     -1.112622
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Brighton Hill",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -318,6 +354,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -326,7 +370,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Brighton Hill",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Brighton Hill Centre', 'Basingstoke']."
+   "notes": "The address names no street (Brighton Hill Centre); `road` is Brighton Hill, the OpenStreetMap highway at the finder pin."
   },
   {
    "id": "bletchley",
@@ -366,6 +410,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -375,7 +426,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "Church Green Road"
+   "osmNearestRoad": "Church Green Road",
+   "notes": "OpenStreetMap's nearest road at the finder pin is Church Green Road, a different street; `road` keeps Wilton Avenue from the finder address."
   },
   {
    "id": "burgess-hill",
@@ -391,7 +443,7 @@
     -0.152148
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Off Charles Avenue",
+   "road": "Charles Avenue",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -415,6 +467,20 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -424,7 +490,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "William Way"
+   "osmNearestRoad": "William Way",
+   "notes": "Address names the access road ('Off Charles Avenue, Victoria Industrial Estate'); `road` is Charles Avenue (spelling confirmed by an OpenStreetMap Nominatim search). OpenStreetMap's nearest road at the pin is William Way, inside the estate."
   },
   {
    "id": "canterbury",
@@ -463,6 +530,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -509,6 +583,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -558,6 +639,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -606,6 +694,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -613,7 +708,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "The Pavillions"
+   "osmNearestRoad": "The Pavillions",
+   "notes": "OpenStreetMap's nearest name at the pin is 'The Pavillions' (the building); `road` keeps Brighton Road from the finder address."
   },
   {
    "id": "culham-lgv",
@@ -627,7 +723,7 @@
    "approximate": null,
    "positionSource": null,
    "road": null,
-   "status": "needs_review",
+   "status": "closed",
    "dvsaLastDataMonth": "May-2024",
    "sources": [
     {
@@ -640,9 +736,16 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "status"
+     ]
     }
    ],
-   "notes": "No DVSA data since May-2024 but not marked closed; probably closed. Confirm with the finder."
+   "notes": "Closed for car tests: the GOV.UK finder (retrieved 2026-12-04, searched from OX14 4NN) still lists Culham LGV (No 1 Site, Abingdon, OX14 3DA) but for lorry and bus tests only, and DVSA DRT122F has no car data since May-2024."
   },
   {
    "id": "eastbourne",
@@ -681,6 +784,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -731,6 +841,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -780,6 +897,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -789,7 +913,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Palting Way"
+   "osmNearestRoad": "Palting Way",
+   "notes": "OpenStreetMap's nearest road at the finder pin is Palting Way, a different street; `road` keeps Trinity Road from the finder address."
   },
   {
    "id": "gillingham",
@@ -829,6 +954,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -854,8 +986,8 @@
     -1.290952
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Off Buckner Croke Way",
-   "status": "active",
+   "road": "Buckner-Croke Way",
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -865,7 +997,8 @@
       "address",
       "postcode",
       "approximate",
-      "testTypes"
+      "testTypes",
+      "status"
      ]
     },
     {
@@ -878,11 +1011,23 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
-   "testTypes": [],
+   "testTypes": [
+    "motorcycle module 1 (off-road)",
+    "motorcycle module 2 (on-road)",
+    "lorry and bus"
+   ],
    "wheelchairAccess": false,
-   "osmNearestRoad": null
+   "osmNearestRoad": null,
+   "notes": "Sources disagree: the GOV.UK finder (retrieved 2026-12-04) lists Greenham for motorcycle module 1, motorcycle module 2 and lorry and bus tests, not car, but DVSA DRT122F car availability has data to October-2026. Confirm it offers car tests before making it active. Address names the access road ('Off Buckner Croke Way'); `road` uses the OpenStreetMap spelling Buckner-Croke Way (Nominatim search). The nearest way at the pin is unnamed. testTypes re-read from the finder page (the parser missed a list without a full stop)."
   },
   {
    "id": "guildford",
@@ -898,7 +1043,7 @@
     -0.56543
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Off Moorfield Road",
+   "road": "Moorfield Road",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -922,6 +1067,20 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -931,7 +1090,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "Carters Close"
+   "osmNearestRoad": "Carters Close",
+   "notes": "Address names the access road ('Slyfield Industrial Estate, Off Moorfield Road'); `road` is Moorfield Road (spelling confirmed by an OpenStreetMap Nominatim search). OpenStreetMap's nearest road at the pin is Carters Close, inside the estate."
   },
   {
    "id": "hastings-ore",
@@ -947,7 +1107,7 @@
     0.597789
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Ivy House Lane",
+   "road": "Ivyhouse Lane",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -971,6 +1131,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -979,7 +1147,8 @@
     "lorry and bus"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Ivyhouse Lane"
+   "osmNearestRoad": "Ivyhouse Lane",
+   "notes": "`road` respelt from the finder address's 'Ivy House Lane' to the OpenStreetMap spelling 'Ivyhouse Lane' (same street)."
   },
   {
    "id": "herne-bay",
@@ -1019,6 +1188,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1029,7 +1205,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "The Boulevard"
+   "osmNearestRoad": "The Boulevard",
+   "notes": "OpenStreetMap's nearest road at the finder pin is The Boulevard, a different street; `road` keeps Margate Road from the finder address. The address also names Thanet Way."
   },
   {
    "id": "lancing",
@@ -1043,7 +1220,7 @@
    "approximate": null,
    "positionSource": null,
    "road": null,
-   "status": "needs_review",
+   "status": "closed",
    "dvsaLastDataMonth": "March-2021",
    "sources": [
     {
@@ -1056,9 +1233,16 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "status"
+     ]
     }
    ],
-   "notes": "No DVSA data since March-2021 but not marked closed; probably closed. Confirm with the finder."
+   "notes": "Not listed by the GOV.UK finder (retrieved 2026-12-04, searched from BN15 8AA in Lancing: nearest results Worthing, Worthing LGV, Burgess Hill) and DVSA DRT122F has no data since March-2021."
   },
   {
    "id": "lee-on-the-solent",
@@ -1074,7 +1258,7 @@
     -1.200621
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Daedalus Argus Gate Daedalus Drive",
+   "road": "Daedalus Drive",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -1098,6 +1282,20 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -1107,7 +1305,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Bayntun Drive"
+   "osmNearestRoad": "Bayntun Drive",
+   "notes": "Address line 'Daedalus Argus Gate Daedalus Drive' was read whole; `road` is Daedalus Drive (an OpenStreetMap Nominatim search finds it about 150 m from the pin). OpenStreetMap's nearest road at the pin is Bayntun Drive."
   },
   {
    "id": "maidstone",
@@ -1147,6 +1346,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1164,11 +1370,14 @@
    "country": "England",
    "region": "South East",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
+   "address": "Driving Test Centre Gillingham LGV, Ambley Road, Gillingham",
+   "postcode": "ME8 0SJ",
+   "approximate": [
+    51.361689,
+    0.577753
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Ambley Road",
    "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -1182,9 +1391,31 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
-   "notes": "No postcode found for the place name; give a --hint."
+   "notes": "Name mismatch: the GOV.UK finder (retrieved 2026-12-04, searched from TN23 1DE) lists 'Medway Ambely Road (Formally Gillingham LGV)' at Ambley Road, ME8 0SJ, test types 'lorry and bus' with the notice 'From Monday 6 July, Gillingham LGV test centre will be renamed to Medway Ambley Road and will begin to conduct some car driving tests'. DVSA DRT122F has car data to October-2026. Address, position and road (Ambley Road, also OpenStreetMap's road at the pin) are from that entry. Confirm the finder name refers to this centre, then set active.",
+   "testTypes": [
+    "lorry and bus"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Ambley Road"
   },
   {
    "id": "newport-isle-of-wight",
@@ -1200,8 +1431,8 @@
     -1.295768
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Monks Brook",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -1224,6 +1455,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -1233,7 +1472,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Monks Brook",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Innovation Centre, St Cross Business Park, Newport', 'Newport']."
+   "notes": "The address names no street (Innovation Centre, St Cross Business Park); `road` is Monks Brook, the OpenStreetMap highway at the finder pin. The finder spells the name 'Newport (Isle Of Wight)'."
   },
   {
    "id": "oxford-cowley",
@@ -1273,6 +1512,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1294,7 +1540,7 @@
    "approximate": null,
    "positionSource": null,
    "road": null,
-   "status": "needs_review",
+   "status": "closed",
    "dvsaLastDataMonth": "February-2021",
    "sources": [
     {
@@ -1307,9 +1553,16 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "status"
+     ]
     }
    ],
-   "notes": "No DVSA data since February-2021 but not marked closed; probably closed. Confirm with the finder."
+   "notes": "Closed for car tests: the GOV.UK finder (retrieved 2026-12-04, searched from OX14 4NN) still lists Oxford (Kassam Stadium) (Grenoble Road, OX4 4XP) but for motorcycle module 1 and 2 tests only, and DVSA DRT122F has no car data since February-2021."
   },
   {
    "id": "portsmouth",
@@ -1349,6 +1602,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1356,7 +1616,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "M275"
+   "osmNearestRoad": "M275",
+   "notes": "OpenStreetMap's nearest road at the pin is the M275; `road` keeps Southampton Road from the finder address."
   },
   {
    "id": "reading",
@@ -1396,6 +1657,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1404,7 +1672,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Worton Drive"
+   "osmNearestRoad": "Worton Drive",
+   "notes": "OpenStreetMap's nearest road at the finder pin is Worton Drive, a different street; `road` keeps Imperial Way from the finder address."
   },
   {
    "id": "redhill-aerodrome",
@@ -1443,6 +1712,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -1492,6 +1768,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1539,6 +1822,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -1588,6 +1878,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1636,6 +1933,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1644,7 +1948,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Meadow Road"
+   "osmNearestRoad": "Meadow Road",
+   "notes": "OpenStreetMap's nearest road at the finder pin is Meadow Road, a different street; `road` keeps Upper Grosvenor Road from the finder address."
   },
   {
    "id": "winchester",
@@ -1684,6 +1989,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1692,7 +2004,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "Cedar Court"
+   "osmNearestRoad": "Cedar Court",
+   "notes": "OpenStreetMap's nearest name at the pin is Cedar Court; `road` keeps Christchurch Road from the finder address."
   },
   {
    "id": "worthing",
@@ -1732,11 +2045,19 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Field Place"
+   "osmNearestRoad": "Field Place",
+   "notes": "The GOV.UK finder entry (retrieved 2026-12-04) gives no test types, only access information; DVSA DRT122F car data runs to October-2026."
   }
  ],
  "source": {

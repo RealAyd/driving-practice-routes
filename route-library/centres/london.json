@@ -248,7 +248,7 @@
     -0.18659
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "- 17 Western Parade",
+   "road": "Western Parade",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -272,6 +272,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -280,7 +288,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Western Parade"
+   "osmNearestRoad": "Western Parade",
+   "notes": "`road` corrected from the misread '- 17 Western Parade' (address '15 - 17 Western Parade'); OpenStreetMap gives Western Parade at the pin."
   },
   {
    "id": "belvedere-london",
@@ -319,6 +328,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -368,6 +384,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -414,6 +437,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -422,7 +452,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Connaught Avenue"
+   "osmNearestRoad": "Connaught Avenue",
+   "notes": "OpenStreetMap's nearest road at the finder pin is Connaught Avenue, a different street; `road` keeps Station Road from the finder address."
   },
   {
    "id": "enfield-brancroft-way",
@@ -439,7 +470,7 @@
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": "Brancroft Way",
-   "status": "active",
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -449,7 +480,8 @@
       "address",
       "postcode",
       "approximate",
-      "testTypes"
+      "testTypes",
+      "status"
      ]
     },
     {
@@ -462,13 +494,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "lorry and bus"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Mollison Avenue"
+   "osmNearestRoad": "Mollison Avenue",
+   "notes": "Sources disagree: the GOV.UK finder (retrieved 2026-12-04) lists Enfield (Brancroft Way) for lorry and bus tests only, but DVSA DRT122F car availability has data to October-2026. Confirm it offers car tests before making it active. OpenStreetMap's nearest road at the finder pin is Mollison Avenue, a different street; `road` keeps Brancroft Way from the finder address."
   },
   {
    "id": "enfield-innova-business-park",
@@ -508,6 +548,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -534,8 +581,8 @@
     0.162579
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Crabtree Manorway North",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -558,6 +605,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -568,7 +623,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Crabtree Manorway North",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Crabtree, Manor Way North', 'Erith']."
+   "notes": "Address reads 'Crabtree, Manor Way North'; `road` set to the OpenStreetMap name at the pin, Crabtree Manorway North (same street)."
   },
   {
    "id": "goodmayes-london",
@@ -608,6 +663,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -625,11 +687,14 @@
    "country": "England",
    "region": "London",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
+   "address": "96 Horsenden Lane North, Greenford",
+   "postcode": "UB6 7QH",
+   "approximate": [
+    51.550265,
+    -0.330971
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Horsenden Lane North",
    "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -643,9 +708,32 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
-   "notes": "Not listed by the GOV.UK finder near the place name (searched 28 results; e.g. ['Barnet (London)', 'Borehamwood (London)', 'Mill Hill (London)', 'Hendon (London)', 'Wood Green (London)']). Possibly closed or renamed."
+   "notes": "Name mismatch: the GOV.UK finder (retrieved 2026-12-04, searched from UB6 9FJ in Greenford) has no 'Greenford (Horsenden Lane)' but lists 'Greenford (London)' at 96 Horsenden Lane North, UB6 7QH, for car and ADI part 3 tests. Address, position and road are from that entry and very likely the same centre; DVSA DRT122F (data to October-2026) has no 'Greenford (London)'. Confirm the name, then set active.",
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Horsenden Lane North"
   },
   {
    "id": "hendon-london",
@@ -685,13 +773,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "car"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Boulevard Drive"
+   "osmNearestRoad": "Boulevard Drive",
+   "notes": "OpenStreetMap's nearest road at the finder pin is Boulevard Drive, a different street; `road` keeps Aviation Drive from the finder address."
   },
   {
    "id": "hornchurch-london",
@@ -730,6 +826,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -779,6 +882,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -802,7 +912,7 @@
     -0.247012
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Bunns Lane",
+   "road": "Bunn's Lane",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -826,6 +936,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -834,7 +952,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Bunn's Lane"
+   "osmNearestRoad": "Bunn's Lane",
+   "notes": "`road` respelt from the finder address's 'Bunns Lane' to the OpenStreetMap spelling 'Bunn's Lane' (same street)."
   },
   {
    "id": "mitcham-london",
@@ -850,7 +969,7 @@
     -0.135957
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Redhouse Road",
+   "road": "Red House Road",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -874,6 +993,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -883,7 +1010,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Red House Road"
+   "osmNearestRoad": "Red House Road",
+   "notes": "`road` respelt from the finder address's 'Redhouse Road' to the OpenStreetMap spelling 'Red House Road' (same street)."
   },
   {
    "id": "morden-london",
@@ -922,6 +1050,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -970,6 +1105,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -978,7 +1120,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Burlington Close"
+   "osmNearestRoad": "Burlington Close",
+   "notes": "OpenStreetMap's nearest road at the finder pin is Burlington Close, a different street; `road` keeps Tolcarne Drive from the finder address."
   },
   {
    "id": "sidcup-london",
@@ -1018,6 +1161,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1026,7 +1176,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Five Arches Business centre"
+   "osmNearestRoad": "Five Arches Business centre",
+   "notes": "OpenStreetMap's nearest name at the pin is 'Five Arches Business centre' (inside the estate); `road` keeps Maidstone Road from the finder address."
   },
   {
    "id": "southall-london",
@@ -1065,6 +1216,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -1111,6 +1269,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -1161,13 +1326,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "car"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Dalbys Crescent"
+   "osmNearestRoad": "Dalbys Crescent",
+   "notes": "OpenStreetMap's nearest road at the finder pin is Dalbys Crescent, a different street; `road` keeps Selby Road from the finder address."
   },
   {
    "id": "uxbridge-london",
@@ -1183,7 +1356,7 @@
     -0.485568
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Off Cowley Mill Road",
+   "road": "Cowley Mill Road",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -1207,6 +1380,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -1215,7 +1395,8 @@
     "motorcycle module 2 (on-road)"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": null
+   "osmNearestRoad": null,
+   "notes": "Address names the access road ('Off Cowley Mill Road'); `road` is Cowley Mill Road, spelling confirmed by an OpenStreetMap Nominatim search. The nearest way at the pin is unnamed in OpenStreetMap."
   },
   {
    "id": "wanstead-london",
@@ -1255,6 +1436,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1262,7 +1450,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Wellesley Road"
+   "osmNearestRoad": "Wellesley Road",
+   "notes": "OpenStreetMap's nearest road at the finder pin is Wellesley Road, a different street; `road` keeps Hermon Hill from the finder address."
   },
   {
    "id": "west-wickham-london",
@@ -1301,6 +1490,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -1349,13 +1545,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "car"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Olympus Grove"
+   "osmNearestRoad": "Olympus Grove",
+   "notes": "OpenStreetMap's nearest road at the finder pin is Olympus Grove, a different street; `road` keeps Lordship Lane from the finder address."
   },
   {
    "id": "yeading-london",
@@ -1395,6 +1599,20 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -1402,7 +1620,8 @@
     "lorry and bus"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Willow Tree Lane"
+   "osmNearestRoad": "Willow Tree Lane",
+   "notes": "Address is 'Cygnet Way, Willow Tree Lane'; OpenStreetMap's nearest road at the pin is Willow Tree Lane. `road` keeps Cygnet Way, the first street in the address (an OpenStreetMap Nominatim search finds Cygnet Way about 200 m from the pin)."
   }
  ],
  "source": {
