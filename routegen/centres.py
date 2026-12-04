@@ -21,6 +21,7 @@ import http.cookiejar
 import json
 import pathlib
 import re
+import sys
 import time
 import urllib.parse
 import urllib.request
@@ -239,7 +240,7 @@ def place_postcode(name, country=None, region=None):
 
 
 STREET = re.compile(r"\b(road|rd|street|st|lane|ln|avenue|ave|way|drive|dr|hill|place|crescent|close|terrace|row|"
-                    r"parade|boulevard|walk|wynd|brae|gate|bank|broadway|square|circus|green|mews|rise|vale|view|court|approach|batt|drove)\.?"
+                    r"parade|boulevard|walk|wynd|brae|gate|bank|broadway|square|circus|green|mews|rise|vale|view|court|approach|batt|drove|grove)\.?"
                     r"(\s+(?:north|south|east|west))?$", re.I)
 ABBREVIATIONS = {"rd": "Road", "st": "Street", "ln": "Lane", "ave": "Avenue", "dr": "Drive"}
 
@@ -253,10 +254,15 @@ def street_from_address(lines):
                       "", part, flags=re.I)
         name = re.sub(r"^(off\s+)?[0-9][0-9a-z/]*(\s*[-–&]\s*[0-9][0-9a-z/]*)*\s+", "", name, flags=re.I)
         name = re.sub(r"^off\s+", "", name, flags=re.I).strip()
-        if re.search(r"\b(house|estate|park|centre|center|court|floor|dvsa|business|industrial)\b", name, re.I) \
-                and not re.search(r"\b(road|street|lane|way|drive)\b", name, re.I):
-            continue
+        # "Ground Floor Wedgnock House Wedgnock Lane" -> "Wedgnock Lane"
+        name = re.sub(r"^.*\b(house|floor|building)\s+(?=\S+\s+\S)", "", name, flags=re.I)
         match = STREET.search(name)
+        # A building, estate or park name is not a street, unless a street word
+        # ends it ("Gibfield Park Avenue", "Arrowe Park Rd").
+        if (re.search(r"\b(house|estate|park|centre|center|court|floor|dvsa|business|industrial)\b", name, re.I)
+                and not (match and match.group(1).lower() not in ("court", "green", "view", "gate", "bank"))
+                and not re.search(r"\b(road|street|lane|way|drive)\b", name, re.I)):
+            continue
         if match and len(name.split()) >= 2:
             word = match.group(1).lower()
             return (name[:match.start()] + ABBREVIATIONS.get(word, match.group(1))
@@ -270,12 +276,20 @@ NOMINATIM = "https://nominatim.openstreetmap.org/reverse"
 def osm_nearest_road(position, pause=1.0):
     """Name of the road nearest a position (OpenStreetMap Nominatim, 1 request/s)."""
     polite("nominatim.openstreetmap.org", max(pause, 1.1))
-    url = ("https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=17&lat=%f&lon=%f" % tuple(position))
-    try:
-        body = json.loads(_opener().open(url, timeout=30).read())
-    except (urllib.error.URLError, ValueError):
-        return None
-    return (body.get("address") or {}).get("road")
+    url = (NOMINATIM + "?format=jsonv2&zoom=17&lat=%f&lon=%f" % tuple(position))
+    for attempt in range(2):
+        try:
+            body = json.loads(_opener().open(url, timeout=30).read())
+            return (body.get("address") or {}).get("road")
+        except urllib.error.HTTPError as error:
+            # Nominatim answers 429 or 629 when it wants clients to slow down.
+            if error.code in (429, 629) and attempt == 0:
+                time.sleep(10); polite("nominatim.openstreetmap.org", 1.1); continue
+            print(f"warning: Nominatim HTTP {error.code} at {position}; osmNearestRoad left empty", file=sys.stderr)
+            return None
+        except (urllib.error.URLError, ValueError) as error:
+            print(f"warning: Nominatim failed at {position} ({error}); osmNearestRoad left empty", file=sys.stderr)
+            return None
 
 
 def record_from_finder(seed, found, today=None):
@@ -338,11 +352,15 @@ def complete(path, ids=None, hints=None, lookup=None, today=None, log=print, nea
             updated = record_from_finder(record, found, today)
             if found["position"] and nearest_road:
                 updated["osmNearestRoad"] = nearest_road(found["position"])
-                if updated["osmNearestRoad"]:
+                if updated["osmNearestRoad"] and not any(src.get("url", "").startswith(NOMINATIM)
+                                                         for src in updated["sources"]):
                     updated["sources"].append({"url": NOMINATIM, "retrieved": updated["sources"][0]["retrieved"],
                                                "fields": ["osmNearestRoad"]})
             if not found["postcode"] or not found["position"]:
                 updated.update(status="needs_review", notes="Finder entry has no postcode or map position.")
+            elif not any(t.lower() == "car" for t in found["testTypes"]):
+                updated.update(status="needs_review",
+                               notes=f"The GOV.UK finder lists no car tests here ({found['testTypes'] or 'none listed'}).")
             elif not updated.get("road"):
                 updated.update(status="needs_review", notes=f"Set `road`: the street the centre is on could not be read from {found['addressLines']}.")
             else:

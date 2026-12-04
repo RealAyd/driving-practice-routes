@@ -50,6 +50,11 @@ class FinderTests(unittest.TestCase):
                  ("103 - 105 Carnarvon Road", "Clacton-on-Sea"): "Carnarvon Road",
                  ("Off Coxmoor Road", "Sutton-in-Ashfield"): "Coxmoor Road",
                  ("Unit 3, Second Drove", "Peterborough"): "Second Drove",
+                 ("Gibfield Park Avenue, Atherton", "Manchester"): "Gibfield Park Avenue",
+                 ("Arrowe Park Rd", "Upton"): "Arrowe Park Road",
+                 ("36 - 38 Poplar Grove", "Sale"): "Poplar Grove",
+                 ("Ground Floor Wedgnock House Wedgnock Lane", "Warwick"): "Wedgnock Lane",
+                 ("Unit 16, Telford Court, Dunkirk Trading Estate", "Chester"): None,
                  ("Unit 4, Glenaden Complex", "Altnagelvin Ind Estate"): None}
         for lines, road in cases.items():
             self.assertEqual(centres.street_from_address(list(lines)), road, lines)
@@ -104,6 +109,25 @@ class RegistryTests(unittest.TestCase):
             self.assertEqual(nowhere["status"], "needs_review")
             self.assertIn("Not listed", nowhere["notes"])
             self.assertEqual(centres.check([dict(r, _file="t") for r in data["centres"]]), [])
+
+    def test_complete_requires_car_tests(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = pathlib.Path(tmp) / "east-of-england.json"
+            path.write_text(json.dumps({"centres": [
+                seed(id="hornchurch-london", dvsaName="Hornchurch (London)", name="Hornchurch (London)")]}))
+            def lookup(postcode):
+                return [dict(f, testTypes=["lorry", "bus"]) for f in centres.parse_finder(FIXTURE)]
+            data = centres.complete(path, hints={"hornchurch-london": "RM12 6JX"}, lookup=lookup,
+                                    today="2026-12-04", log=lambda *_: None, nearest_road=lambda _: "Station Lane")
+            record = data["centres"][0]
+            self.assertEqual(record["status"], "needs_review")
+            self.assertIn("no car tests", record["notes"])
+            # Rerunning does not duplicate the Nominatim source.
+            path.write_text(json.dumps(data))
+            again = centres.complete(path, ids={"hornchurch-london"}, hints={"hornchurch-london": "RM12 6JX"},
+                                     lookup=lookup, today="2026-12-04", log=lambda *_: None,
+                                     nearest_road=lambda _: "Station Lane")["centres"][0]
+            self.assertEqual(sum(s["url"].startswith(centres.NOMINATIM) for s in again["sources"]), 1)
 
 
 if __name__ == "__main__":
