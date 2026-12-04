@@ -1,0 +1,864 @@
+{
+ "id": "wellingborough-g04",
+ "centreId": "wellingborough",
+ "sector": 72,
+ "title": "London Road and Queensway",
+ "distanceMetres": 11763,
+ "durationSeconds": 1726,
+ "geometry": "cff~HdhlC~@B~@Df@?p@A|@MOgFMqECi@Ag@@_By@Gc@IKAk@Me@Mm@SsAs@q@g@WU_@[oA_BkCmC[]wB}BaAeAqAuA_@_@WYaAcAkAiAs@Y_@A]Ba@Je@Nc@Fg@Dq@?MBM@ODCDEBE@ECECCGAIEICAQMKI]MQIy@[c@Kg@Gi@Gw@E_@Ek@GuBUQC}ASUEaAIy@Eg@C_@@o@Dq@LkAf@A@OJe@\\s@p@m@j@]ZeCrBcBz@w@Vw@X?JAJCFEFEBGAGCCICMWBcAAgAPOFQDUDG}@]{Fo@iMEu@Es@OsC?_Ba@aIMaBIoACq@IsBAc@CoBGSKa@OUEAECIIEOCOAQ?QBOFQHKLEX{@F]@k@u@kLqAiQ}CgXh@Yl@YFCTKRI`@Ob@MvA[PM?SBQHMJEJ?FHFLNI`@WNMRQ\\a@Ze@Vc@Rg@?AlA{CnAcDPc@dAeCf@sAFk@@y@Lc@b@k@p@u@TShAcA~AkBn@q@n@s@\\g@j@y@fAqBVm@Ry@??XeBPeBLDx@\\r@`@h@`@bBjAz@j@ZXTRh@t@PXNPLc@P_@nBsC|BuDLI`AxB^bA`@x@\\l@r@v@h@b@BDpAz@xBv@fAd@FBFB\\Nf@Tr@Vt@\\pBt@VJDBNDD@F?\\EDAb@KPELERIf@YPMPMlBcAx@G^_@t@a@tAk@DC\\MCr@AJIvC?PBJFHHF^DVG\\Uv@g@DCFCH?JBNTTn@`@hA^z@\\l@X\\B?FAB?DCJIFSH[Xu@^i@h@i@t@m@\\[~@s@h@_@`@[BALOBOHI@ADEHBzByBv@{@X[n@q@d@e@@Af@i@b@g@lAqAfDqDpBuBHKp@m@FU@?PKDCJEVIt@WFAPGj@S^EYXKDc@R[JSFc@NWF_@NK@q@l@IJSR}A`BgDpDmApAc@f@g@h@A@e@d@o@p@YZw@z@{BxBEL??GFCBMBMNDPF@DR?@BJ?JT|@l@jB~AfG\\xAFzAIpBIj@Mj@ALC`@^^BDxAlANLBDFDLJVVPRt@x@fBpBdAfA|@v@rA~@h@Zj@Z\\NtAf@ZHn@Ln@J~ATAHAbCAb@AzAC|C?~AM|NAxAGnE?l@AV?NG|FIfC[lDKbAAHOvAoAzHO|@kA`GAJmBdJi@fCU~@Wx@Qb@]j@_@l@GTEFCDABIJEFGJMPOROPOHOVILKPa@n@Y`@g@x@KNcBpCABw@rAU\\m@`Am@~@YZWZwA`BqA`AmBt@k@Ts@RkAX}@Lk@BoA?A~A@f@Bh@LpENfF}@Lq@@g@?_AE_AC",
+ "selfOverlap": 0.055,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 52.301935,
+   "longitude": -0.723391,
+   "heading": 182.4
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 52.305568,
+   "longitude": -0.716298,
+   "heading": 32.2
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 52.313981,
+   "longitude": -0.715278,
+   "heading": 329.7
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 52.318256,
+   "longitude": -0.708927,
+   "heading": 79.7
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 52.319131,
+   "longitude": -0.696134,
+   "heading": 163.8
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 52.312668,
+   "longitude": -0.687391,
+   "heading": 113.1
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 52.305657,
+   "longitude": -0.689135,
+   "heading": 197.2
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 52.298631,
+   "longitude": -0.689437,
+   "heading": 152.0
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 52.293981,
+   "longitude": -0.684804,
+   "heading": 327.6
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 52.295873,
+   "longitude": -0.694282,
+   "heading": 212.4
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 52.291991,
+   "longitude": -0.704137,
+   "heading": 272.6
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 52.295908,
+   "longitude": -0.716487,
+   "heading": 318.2
+  },
+  {
+   "name": "Wellingborough test centre",
+   "latitude": 52.301935,
+   "longitude": -0.723391,
+   "heading": 2.4
+  }
+ ],
+ "contentHash": "95e23a59172b70b8",
+ "situations": {
+  "roundabouts": 4,
+  "trafficSignals": 19,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 8,
+  "rightTurns": 8,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 6338,
+   "primary": 2872,
+   "trunk": 1460,
+   "street": 735,
+   "secondary": 358,
+   "unknown": 0
+  },
+  "speedLimitMetres": {
+   "20 mph": 1698,
+   "30 mph": 4448,
+   "40 mph": 1493,
+   "60 mph": 792
+  },
+  "unknownSpeedLimitMetres": 3333,
+  "highSpeedMetres": 792,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "London Road",
+   "Queensway",
+   "Kingsway",
+   "Gleneagles Drive",
+   "Nest Farm Road",
+   "Northen Way"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Goldsmith Road.",
+   "name": "Goldsmith Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 156,
+   "duration": 30,
+   "location": [
+    52.301935,
+    -0.723391
+   ]
+  },
+  {
+   "instruction": "Turn left onto Burns Road.",
+   "name": "Burns Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 212,
+   "duration": 40,
+   "location": [
+    52.300541,
+    -0.723357
+   ]
+  },
+  {
+   "instruction": "Turn left onto Queensway.",
+   "name": "Queensway",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 613,
+   "duration": 77,
+   "location": [
+    52.30071,
+    -0.720259
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Queensway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.305568,
+    -0.716298
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Queensway.",
+   "name": "Queensway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 310,
+   "duration": 36,
+   "location": [
+    52.305568,
+    -0.716298
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Gleneagles Drive.",
+   "name": "Gleneagles Drive",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 670,
+   "duration": 83,
+   "location": [
+    52.30818,
+    -0.715614
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Gleneagles Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.313981,
+    -0.715278
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Gleneagles Drive.",
+   "name": "Gleneagles Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 257,
+   "duration": 28,
+   "location": [
+    52.313981,
+    -0.715278
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Gleneagles Drive.",
+   "name": "Gleneagles Drive",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 162,
+   "duration": 19,
+   "location": [
+    52.316091,
+    -0.716771
+   ]
+  },
+  {
+   "instruction": "Turn right onto A509/Niort Way.",
+   "name": "Niort Way",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 561,
+   "duration": 76,
+   "location": [
+    52.317403,
+    -0.717043
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Niort Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.318256,
+    -0.708927
+   ]
+  },
+  {
+   "instruction": "Drive east on A509/Niort Way.",
+   "name": "Niort Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 141,
+   "duration": 25,
+   "location": [
+    52.318256,
+    -0.708927
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Northen Way/A510.",
+   "name": "Northen Way",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 759,
+   "duration": 70,
+   "location": [
+    52.318544,
+    -0.706984
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 81,
+   "duration": 17,
+   "location": [
+    52.319821,
+    -0.696523
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.319131,
+    -0.696134
+   ]
+  },
+  {
+   "instruction": "Drive south.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 102,
+   "duration": 12,
+   "location": [
+    52.319131,
+    -0.696134
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Nest Farm Road.",
+   "name": "Nest Farm Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 878,
+   "duration": 107,
+   "location": [
+    52.318248,
+    -0.695773
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Nest Farm Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.312672,
+    -0.687405
+   ]
+  },
+  {
+   "instruction": "Drive east on Nest Farm Road.",
+   "name": "Nest Farm Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 74,
+   "duration": 10,
+   "location": [
+    52.312672,
+    -0.687405
+   ]
+  },
+  {
+   "instruction": "Turn right onto Nest Lane.",
+   "name": "Nest Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 283,
+   "duration": 34,
+   "location": [
+    52.312448,
+    -0.686378
+   ]
+  },
+  {
+   "instruction": "Turn left onto Cross Road.",
+   "name": "Cross Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 212,
+   "duration": 29,
+   "location": [
+    52.31019,
+    -0.688222
+   ]
+  },
+  {
+   "instruction": "Turn right onto Finedon Road/A5128. Continue on A5128.",
+   "name": "Finedon Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 412,
+   "duration": 72,
+   "location": [
+    52.308767,
+    -0.686175
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Finedon Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.305657,
+    -0.689136
+   ]
+  },
+  {
+   "instruction": "Drive south on Cannon Street/A5128. Continue on A5128.",
+   "name": "Cannon Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 501,
+   "duration": 129,
+   "location": [
+    52.305657,
+    -0.689136
+   ]
+  },
+  {
+   "instruction": "Turn right onto Midland Road/A5128.",
+   "name": "Midland Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 96,
+   "duration": 15,
+   "location": [
+    52.301382,
+    -0.688303
+   ]
+  },
+  {
+   "instruction": "Move left onto Commercial Way/A5193. Continue on A5193.",
+   "name": "Commercial Way",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 105,
+   "duration": 22,
+   "location": [
+    52.301354,
+    -0.689622
+   ]
+  },
+  {
+   "instruction": "Turn right onto Castle Way/A5193.",
+   "name": "Castle Way",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 132,
+   "duration": 26,
+   "location": [
+    52.300458,
+    -0.689275
+   ]
+  },
+  {
+   "instruction": "Turn left onto London Road/A5193.",
+   "name": "London Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 147,
+   "duration": 28,
+   "location": [
+    52.299659,
+    -0.690683
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "London Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.298631,
+    -0.689437
+   ]
+  },
+  {
+   "instruction": "Drive southeast on London Road/A5193.",
+   "name": "London Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 796,
+   "duration": 140,
+   "location": [
+    52.298631,
+    -0.689437
+   ]
+  },
+  {
+   "instruction": "Make a sharp right to stay on London Road/A5193.",
+   "name": "London Road",
+   "type": "continue",
+   "modifier": "sharp right",
+   "distance": 185,
+   "duration": 48,
+   "location": [
+    52.29245,
+    -0.683836
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "London Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.293981,
+    -0.684805
+   ]
+  },
+  {
+   "instruction": "Drive northwest on London Road/A5193.",
+   "name": "London Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 500,
+   "duration": 78,
+   "location": [
+    52.293981,
+    -0.684805
+   ]
+  },
+  {
+   "instruction": "Turn left onto Broadway/B571.",
+   "name": "Broadway",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 358,
+   "duration": 60,
+   "location": [
+    52.297763,
+    -0.688726
+   ]
+  },
+  {
+   "instruction": "Turn left onto Doddington Road.",
+   "name": "Doddington Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 122,
+   "duration": 25,
+   "location": [
+    52.296828,
+    -0.69339
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Doddington Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.295873,
+    -0.694282
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Doddington Road.",
+   "name": "Doddington Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 497,
+   "duration": 60,
+   "location": [
+    52.295873,
+    -0.694282
+   ]
+  },
+  {
+   "instruction": "Turn right onto Kingsway.",
+   "name": "Kingsway",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 483,
+   "duration": 58,
+   "location": [
+    52.291805,
+    -0.697053
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kingsway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.291991,
+    -0.704137
+   ]
+  },
+  {
+   "instruction": "Drive west on Kingsway.",
+   "name": "Kingsway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 980,
+   "duration": 129,
+   "location": [
+    52.291991,
+    -0.704137
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kingsway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.295908,
+    -0.716487
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Queensway.",
+   "name": "Queensway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 613,
+   "duration": 66,
+   "location": [
+    52.295908,
+    -0.716487
+   ]
+  },
+  {
+   "instruction": "Turn left onto Burns Road.",
+   "name": "Burns Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 212,
+   "duration": 41,
+   "location": [
+    52.30071,
+    -0.720259
+   ]
+  },
+  {
+   "instruction": "Turn right onto Goldsmith Road.",
+   "name": "Goldsmith Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 156,
+   "duration": 35,
+   "location": [
+    52.300541,
+    -0.723357
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Goldsmith Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.301935,
+    -0.723391
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "442 geometry points over 12 connected sections; largest checkpoint snap 1.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-04T23:25:08Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-04T23:25:08Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "29 min, 7.3 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-04T23:25:08Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "4 roundabouts, 19 signal-controlled junctions, 16 turns, 4 speed-limit bands, 5 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-04T23:25:08Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-04T23:25:08Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "13 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 1.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-04T23:25:08Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-04T23:25:08Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 6% of its own roads; shares 40% with wellingborough-g07",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-04T23:25:25Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    52.30071,
+    -0.720259
+   ],
+   "missedInstruction": "Turn left onto Queensway.",
+   "wrongExitBearing": 180,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 175,
+   "connectorMetres": 1228,
+   "connector": "a{e~HntkCN?|@MjAYK{@Ik@Kq@[uA[eAW{@Ym@CC_@e@Ma@Mo@C_@E]?_AwCH?h@P|OCfACXKAk@Me@Mm@SsAs@q@g@WU_@[oA_BkCmC[]wB}BaAeAqAuA_@_@"
+  },
+  {
+   "at": [
+    52.312448,
+    -0.686378
+   ],
+   "missedInstruction": "Turn right onto Nest Lane.",
+   "wrongExitBearing": 18,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 279,
+   "connectorMetres": 2022,
+   "connector": "_kh~Hv_eCgBEyAKiEm@qAs@gAs@kA_AuByBkAPEBEBG?IAGGGKEMAM?I?EBOBMFIFGHAF?HDHJ@DBF|@x@tBxBjA~@fAr@pAr@hEl@xAJrBDx@N^RLDx@\\r@`@h@`@bBjAz@j@ZXTRh@t@PXNPLc@P_@nBsC|BuDLI`AxB^bA`@x@\\l@r@v@h@b@BDpAz@xBv@fAd@FBFB\\Nf@T"
+  },
+  {
+   "at": [
+    52.301382,
+    -0.688303
+   ],
+   "missedInstruction": "Turn right onto Midland Road/A5128.",
+   "wrongExitBearing": 96,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 259,
+   "connectorMetres": 1309,
+   "connector": "gbf~HlgeCJyDByBBk@?iBAcBG{ASwDuDjAdArLB`@?L@JA^G^IXGLEFSRSLv@~ItAk@DC\\MCr@AJIvC?PBJFHHF^DVG\\Uv@g@DCFCH?JBNTTn@`@hA^z@\\l@X\\B?FAB?DCJIFSH[Xu@^i@h@i@t@m@"
+  },
+  {
+   "at": [
+    52.297763,
+    -0.688726
+   ],
+   "missedInstruction": "Turn left onto Broadway/B571.",
+   "wrongExitBearing": 63,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 291,
+   "connectorMetres": 1589,
+   "connector": "yme~HxjeCEUCc@WyCc@sDOeAaDr@qB^^~GFhAFf@J`@HPLVPXRPXHn@BX?RBFFH`@Hb@DX~@s@h@_@`@[BALOBOHI@ADEHBzByBv@{@X[n@q@d@e@@Af@i@b@g@lAqAfDqDpBuBHKp@m@FU@?PKDCJEVIt@WFAPGj@S^EYXKDc@R[JSFc@NWF_@NK@q@l@IJSR"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 72,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    52.31883,
+    -0.702025
+   ],
+   [
+    52.294274,
+    -0.685108
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "wellingborough-g01": 0.112,
+  "wellingborough-g02": 0.107,
+  "wellingborough-g03": 0.297,
+  "wellingborough-g05": 0.138,
+  "wellingborough-g06": 0.06,
+  "wellingborough-g07": 0.401,
+  "wellingborough-g08": 0.156,
+  "wellingborough-g09": 0.156,
+  "wellingborough-g10": 0.021,
+  "wellingborough-g11": 0.021,
+  "wellingborough-g12": 0.021,
+  "wellingborough-g13": 0.107,
+  "wellingborough-g14": 0.086,
+  "wellingborough-g15": 0.206
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 85.7,
+ "version": 1,
+ "generatedAt": "2026-12-04T23:25:25Z"
+}
