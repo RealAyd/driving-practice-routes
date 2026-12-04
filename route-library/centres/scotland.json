@@ -74,7 +74,7 @@
     -2.118127
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Campus 1 Balgownie Road",
+   "road": "Balgownie Road",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -98,6 +98,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -107,7 +122,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "Balgownie View"
+   "osmNearestRoad": "Balgownie View",
+   "notes": "road: the tool read 'Campus 1 Balgownie Road' from the address; the street is Balgownie Road (OSM tertiary road, AB22 8RT, about 230 m from the pin). OSM nearest road at the pin is 'Balgownie View', a different street; kept the street from the address. OSM also maps an 'Aberdeen North Driving Test Centre' on Cloverhill Road (AB23 8FE), 1.4 km from the finder pin; the finder address and pin are used."
   },
   {
    "id": "aberdeen-north-lgv",
@@ -121,7 +137,7 @@
    "approximate": null,
    "positionSource": null,
    "road": null,
-   "status": "needs_review",
+   "status": "closed",
    "dvsaLastDataMonth": "September-2024",
    "sources": [
     {
@@ -134,9 +150,24 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "closed"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/AB24%205HT",
+     "title": "postcodes.io (ONS Postcode Directory, OGL) postcode in Aberdeen used to start the finder search",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "searchedFrom"
+     ]
     }
    ],
-   "notes": "No DVSA data since September-2024 but not marked closed; probably closed. Confirm with the finder."
+   "notes": "Not listed by the GOV.UK finder (retrieved 2026-12-04) when searched from AB24 5HT (Aberdeen, postcodes.io) or from AB22 8GT (Aberdeen North, Bridge of Don): each search returns ten centres reaching to Montrose and Banff, and none is 'Aberdeen North LGV' (Aberdeen North itself now lists lorry and bus tests). DVSA DRT122F car data stops at September-2024 while other Scottish centres run to October-2026. Closed."
   },
   {
    "id": "aberdeen-south-cove",
@@ -175,6 +206,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -225,6 +263,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -270,6 +315,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -318,6 +370,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -364,13 +423,29 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "car"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": null
+   "osmNearestRoad": null,
+   "notes": "road: address 'Dundee Rd' gives Dundee Road (OSM primary road, DD11 2NQ, the finder's postcode, beside the pin). Nominatim reverse at zoom 17 gives an unnamed road at the pin, so osmNearestRoad is empty; zoom 18 gives Dundee Road."
   },
   {
    "id": "ayr",
@@ -410,6 +485,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -420,7 +510,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Forbes Drive"
+   "osmNearestRoad": "Forbes Drive",
+   "notes": "road: OSM nearest road at the pin is 'Forbes Drive', a different street; kept 'Boundary Road' from the address (OSM has Boundary Road, KA8 9SN, same spelling, beside the pin)."
   },
   {
    "id": "ballater",
@@ -460,6 +551,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -482,8 +580,8 @@
     -2.523017
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Castle Street",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -513,6 +611,14 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -520,7 +626,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Old Castle Gate",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Driving Test Centre Banff, Ground Floor Banff Castle', 'Banff']."
+   "notes": "road: address 'Driving Test Centre Banff, Ground Floor Banff Castle' names no street and Nominatim search finds no Banff Castle object. OSM nearest road at the pin is 'Old Castle Gate' (zoom 17, postcode AB45 1FE); at zoom 18 the pin falls on addresses in Castle Street with the finder's postcode AB45 1DL, and Nominatim search has Castle Street (primary road, AB45 1DL) about 20 m from the pin. Road set to 'Castle Street' from OSM."
   },
   {
    "id": "barra",
@@ -536,8 +642,8 @@
     -7.488351
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Main Street",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -567,9 +673,17 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
-   "notes": "Set `road`: the street the centre is on could not be read from ['The Pier, Castlebay', 'Isle of Barra'].",
+   "notes": "Finder searched from HS9 5XD (the finder's own postcode for this centre) because the tool's place-name postcode for 'Barra' (HS2 9LS) is on Lewis. road: address 'The Pier, Castlebay' names no street; OSM maps the Castlebay ferry terminal/pier on Main Street (HS9 5WZ), about 100 m south of the pin, so road set to 'Main Street'. OSM nearest road at the pin is 'The Square' (primary road, HS9 5XD, the finder's postcode), the adjacent street; use it instead if the reviewer prefers the pin.",
    "testTypes": [
     "car"
    ],
@@ -590,8 +704,8 @@
     -7.36253
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "B892",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -621,6 +735,14 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -628,7 +750,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "B892",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Balivanich Airport', 'Benbecula Island']."
+   "notes": "road: address 'Balivanich Airport' names no street. OSM maps the airport (Port Adhair Bheinn na Faoghla, HS7 5LA, the finder's postcode) on the B892, which is also the OSM nearest road at the pin (zoom 17 and 18). The B892 has a road number but no name in OSM; road set to 'B892' (as for Launceston's B3362)."
   },
   {
    "id": "bishopbriggs",
@@ -667,6 +789,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -714,13 +843,29 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
     "car"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Market Road"
+   "osmNearestRoad": "Market Road",
+   "notes": "road: OSM nearest road at the pin is 'Market Road', a different street; kept 'Mayish Road' from the address. Unconfirmed in OSM: Nominatim search finds no Mayish Road in Brodick (only the residential roads West Mayish and Mid Mayish, about 1 km west) and no Royal Mail delivery office near the pin."
   },
   {
    "id": "buckie",
@@ -760,13 +905,29 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "car"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Queen Street"
+   "osmNearestRoad": "Queen Street",
+   "notes": "road: OSM nearest road at the pin is 'Queen Street', a different street; kept 'East Cathcart Street' from the address (OSM has East Cathcart Street, same spelling, near the pin)."
   },
   {
    "id": "callander",
@@ -782,8 +943,8 @@
     -4.217383
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Bridge Street",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -813,6 +974,14 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -821,7 +990,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Manse Lane",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Callander Youth Hostel, 6 Bridgend', 'Callander']."
+   "notes": "road: address 'Callander Youth Hostel, 6 Bridgend' names Bridgend, but Nominatim search finds no road called Bridgend in Callander (only Bridgend Graveyard). OSM maps 'Callander Hostel' (tourism=hostel) on Bridge Street (FK17 8AF), about 110 m north of the pin, so road set to 'Bridge Street'. OSM nearest road at the pin is 'Manse Lane' (zoom 17; zoom 18 gives Callander Primary School, Manse Lane, FK17 8AG, the finder's postcode), a different street."
   },
   {
    "id": "campbeltown",
@@ -860,6 +1029,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -907,13 +1083,29 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
     "car"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "B736"
+   "osmNearestRoad": "B736",
+   "notes": "road: OSM nearest road at the pin is the B736, a different road; kept 'Buchan Street' from the address. Unconfirmed in OSM: Nominatim search finds no Buchan Street in Castle Douglas."
   },
   {
    "id": "crieff",
@@ -952,6 +1144,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -999,6 +1198,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1022,8 +1228,8 @@
     -4.573904
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Strathleven Drive",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -1053,6 +1259,14 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -1060,7 +1274,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Strathleven Drive",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Strathleven House Suite A4, Vale of Leven Industrial Estate', 'Dumbarton']."
+   "notes": "road: address 'Strathleven House Suite A4, Vale of Leven Industrial Estate' names no street. OSM maps the building 'Strathleven House' on Strathleven Drive, which is also the OSM nearest road at the pin (zoom 17 and 18); road set to 'Strathleven Drive'. OSM gives postcode G83 9PQ there, the finder G82 3PD."
   },
   {
    "id": "dumfries",
@@ -1100,15 +1314,30 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "car",
-    "motorcycle module 2 (on-road)",
-    "You can access this test centre if you use a wheelchair"
+    "motorcycle module 2 (on-road)"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "Millburn Place"
+   "osmNearestRoad": "Millburn Place",
+   "notes": "road: OSM nearest road at the pin is 'Millburn Place', a different street; kept 'Brooms Road' from the address (OSM has Brooms Road, same spelling, beside the pin). testTypes: removed the stray sentence 'You can access this test centre if you use a wheelchair' (wheelchairAccess stays true)."
   },
   {
    "id": "dundee",
@@ -1148,6 +1377,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1158,7 +1402,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Kilspindie Street"
+   "osmNearestRoad": "Kilspindie Street",
+   "notes": "road: OSM nearest road at the pin is 'Kilspindie Street' (DD2 3QH, the finder's postcode), a different street; kept 'Kilspindie Place' from the address (OSM has Kilspindie Place in Dunsinane Industrial Estate, DD2 3PW, about 200 m from the pin)."
   },
   {
    "id": "dunfermline-vine",
@@ -1167,44 +1412,15 @@
    "country": "Scotland",
    "region": "Scotland",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "needs_review",
-   "dvsaLastDataMonth": "October-2026",
-   "sources": [
-    {
-     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
-     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
-     "retrieved": "2026-12-04",
-     "fields": [
-      "dvsaName",
-      "country",
-      "region",
-      "closed"
-     ]
-    }
-   ],
-   "notes": "Not listed by the GOV.UK finder near the place name (searched 30 results; e.g. ['Aberdeen North', 'Aberdeen South (Cove)', 'Inverurie', 'Peterhead', 'Huntly']). Possibly closed or renamed."
-  },
-  {
-   "id": "dunoon",
-   "dvsaName": "Dunoon",
-   "name": "Dunoon",
-   "country": "Scotland",
-   "region": "Scotland",
-   "operator": "DVSA",
-   "address": "Dunoon Business Centre, Unit 20 Highland Avenue, Sandbank Business Park, Dunoon",
-   "postcode": "PA23 8BP",
+   "address": "Vine Conference Centre, 131 Garvock Hill, Dunfermline",
+   "postcode": "KY11 4JU",
    "approximate": [
-    55.952991,
-    -4.922479
+    56.07598,
+    -3.426368
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Highland Avenue",
-   "status": "active",
+   "road": "Garvock Hill",
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -1227,13 +1443,109 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/KY12%207ND",
+     "title": "postcodes.io (ONS Postcode Directory, OGL) postcode in Dunfermline used to start the finder search",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "searchedFrom"
+     ]
+    }
+   ],
+   "notes": "Name mismatch: the GOV.UK finder (retrieved 2026-12-04, searched from KY12 7ND, Dunfermline; the first run searched from an Aberdeen postcode) lists a centre named 'Dunfermline', not 'Dunfermline (Vine)', at 'Vine Conference Centre, 131 Garvock Hill', KY11 4JU, test types car, ADI part 2, ADI part 3. DVSA DRT122F has 'Dunfermline (Vine)' with car data to October-2026, and 'Dunfermline' marked closed since May-2019 (record `dunfermline`). OSM maps 'Dunfermline Driving Test Centre' and 'The Vine Conference Centre' at 131 Garvock Hill, KY11 4JU, beside the pin; road 'Garvock Hill' is from the address and is also the OSM nearest road at the pin. Everything is complete: confirm the finder's 'Dunfermline' is this centre, then set active.",
+   "osmNearestRoad": "Garvock Hill",
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false
+  },
+  {
+   "id": "dunoon",
+   "dvsaName": "Dunoon",
+   "name": "Dunoon",
+   "country": "Scotland",
+   "region": "Scotland",
+   "operator": "DVSA",
+   "address": "Dunoon Business Centre, Unit 20 Highland Avenue, Sandbank Business Park, Dunoon",
+   "postcode": "PA23 8BP",
+   "approximate": [
+    55.952991,
+    -4.922479
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Highland Avenue",
+   "status": "needs_review",
+   "dvsaLastDataMonth": "October-2026",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "dvsaName",
+      "country",
+      "region",
+      "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/PA23%208BP",
+     "title": "postcodes.io (ONS Postcode Directory, OGL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "postcode cross-check"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "car"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "George Street"
+   "osmNearestRoad": "George Street",
+   "notes": "Position and address disagree. The finder gives 'Dunoon Business Centre, Unit 20 Highland Avenue, Sandbank Business Park', PA23 8BP, but its pin is the centre of postcode PA23 8BP (postcodes.io) in Dunoon town, where OSM's nearest road is 'George Street'. OSM maps 'DVSA Dunoon Driving Test Centre, Unit 20, Highland Avenue', postcode PA23 8PB, at 55.97479,-4.93623, about 2.6 km north of the pin, and Highland Avenue (Ardnadam/Sandbank) is there. The finder postcode may have 8BP for 8PB. Needs an official position before routes can start here; road 'Highland Avenue' is from the address."
   },
   {
    "id": "duns",
@@ -1272,6 +1584,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -1319,13 +1638,29 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "car"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Whitemoss Grove"
+   "osmNearestRoad": "Whitemoss Grove",
+   "notes": "road: OSM nearest road at the pin is 'Whitemoss Grove', a different street; kept 'Calderwood Road' from the address (OSM has Calderwood Road, G74 3TP, same spelling, about 100 m from the pin)."
   },
   {
    "id": "edinburgh-currie",
@@ -1364,6 +1699,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -1413,6 +1755,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1423,7 +1780,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Motorcycle Module 1 Off Road Test Area"
+   "osmNearestRoad": "Motorcycle Module 1 Off Road Test Area",
+   "notes": "road: OSM nearest road at the pin is 'Motorcycle Module 1 Off Road Test Area', a named service area inside the centre, not a street; kept 'Newhailes Road' from the address (OSM has Newhailes Road, EH21 6SY, same spelling, beside the pin)."
   },
   {
    "id": "elgin",
@@ -1463,15 +1821,22 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "car",
-    "motorcycle module 2 (on-road)",
-    "You can access this test centre if you use a wheelchair"
+    "motorcycle module 2 (on-road)"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "Trinity Road"
+   "osmNearestRoad": "Trinity Road",
+   "notes": "testTypes: removed the stray sentence 'You can access this test centre if you use a wheelchair' (the fixed finder parser gives the same list); wheelchairAccess stays true."
   },
   {
    "id": "forfar",
@@ -1511,6 +1876,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1533,8 +1905,8 @@
     -5.105262
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Camanachd Crescent",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -1564,6 +1936,14 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -1571,7 +1951,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Camanachd Crescent",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Lochaber College, An Aird', 'Fort William']."
+   "notes": "road: address 'Lochaber College, An Aird' names no street: OSM has An \u00c0ird only as a district (place=suburb) and a stadium. OSM nearest road at the pin is 'Camanachd Crescent' (zoom 17 and 18, postcode PH33 6AN, same as the finder), so road set from OSM. Nominatim finds no 'Lochaber College'; the nearest college in OSM is 'UHI West Highland - Fort William Centre' on Carmichael Way (PH33 6FF), about 180 m west of the pin. If that is the same college, Carmichael Way may be the better start road."
   },
   {
    "id": "fraserburgh",
@@ -1611,13 +1991,29 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "car"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "South Harbour Road"
+   "osmNearestRoad": "South Harbour Road",
+   "notes": "road: OSM nearest road at the pin is 'South Harbour Road', a different street; kept 'Harbour Road' from the address (OSM has Harbour Road, AB43 9TB, same spelling, about 130 m from the pin)."
   },
   {
    "id": "gairloch",
@@ -1656,6 +2052,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -1703,6 +2106,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1748,6 +2158,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -1796,6 +2213,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1820,8 +2244,8 @@
     -4.113318
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Springhill Parkway",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -1851,6 +2275,14 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -1860,7 +2292,7 @@
    ],
    "wheelchairAccess": true,
    "osmNearestRoad": "Springhill Parkway",
-   "notes": "Set `road`: the street the centre is on could not be read from ['341 Springhill Parkway, Business Park', 'Glasgow']."
+   "notes": "road: address '341 Springhill Parkway' names Springhill Parkway (the tool does not read 'Parkway' as a street suffix); same as the OSM nearest road at the pin, and OSM maps 'Glasgow Baillieston Driving Test Centre' on Springhill Parkway (G69 6GA)."
   },
   {
    "id": "glasgow-shieldhall",
@@ -1899,6 +2331,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -1950,6 +2389,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1972,8 +2418,8 @@
     -3.74143
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Roseland Hall",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -1996,6 +2442,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -2006,7 +2467,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": null,
-   "notes": "Set `road`: the street the centre is on could not be read from ['Unit 7, Grangemouth Business Centre, 3 Roseland Hall', 'Grangemouth']."
+   "notes": "road: address 'Unit 7, Grangemouth Business Centre, 3 Roseland Hall' names Roseland Hall as the street; OSM has a road 'Roseland Hall' (unclassified, FK3 8WJ, the finder's postcode) about 100 m from the pin. Nominatim reverse gives no road name at the pin at zoom 17 (an unnamed primary road), so osmNearestRoad is empty."
   },
   {
    "id": "grantown-on-spey",
@@ -2045,6 +2506,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -2092,6 +2560,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -2114,8 +2589,8 @@
     -2.782794
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Herdmanflat",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -2145,6 +2620,14 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -2152,7 +2635,7 @@
    ],
    "wheelchairAccess": true,
    "osmNearestRoad": "A1",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Herdmanflatt', 'Haddington']."
+   "notes": "road: address 'Herdmanflatt' is the street; OSM spells it 'Herdmanflat' (residential road, EH41 3LN/3LW) and maps 'DVSA Haddington Driving Test Centre' on Herdmanflat with the finder's postcode EH41 3NG, about 130 m from the pin. OSM spelling used. OSM nearest road at the pin is the A1 (trunk road, zoom 17 and 18), a different road."
   },
   {
    "id": "hamilton",
@@ -2192,15 +2675,22 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "car",
-    "motorcycle module 2 (on-road)",
-    "You can access this test centre if you use a wheelchair"
+    "motorcycle module 2 (on-road)"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "Selkirk Street"
+   "osmNearestRoad": "Selkirk Street",
+   "notes": "testTypes: removed the stray sentence 'You can access this test centre if you use a wheelchair'; wheelchairAccess stays true."
   },
   {
    "id": "hawick",
@@ -2216,7 +2706,7 @@
     -2.766526
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Brunfoot Road",
+   "road": "Burnfoot Road",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -2240,6 +2730,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -2247,7 +2752,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Queen's Drive"
+   "osmNearestRoad": "Queen's Drive",
+   "notes": "road: the address spells it 'Brunfoot Road' (and names the 'Burnfoot Community Hub'); OSM has no Brunfoot Road but has Burnfoot Road (tertiary road, about 150 m from the pin), the same street: OSM spelling used. OSM nearest road at the pin is 'Queen's Drive', a different street."
   },
   {
    "id": "huntly",
@@ -2286,6 +2792,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -2333,6 +2846,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -2379,6 +2899,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -2387,7 +2922,8 @@
     "motorcycle module 2 (on-road)"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Henderson Drive"
+   "osmNearestRoad": "Henderson Drive",
+   "notes": "road: OSM nearest road at the pin is 'Henderson Drive', a different street; kept 'Longman Drive' from the address (OSM has Longman Drive, same spelling, about 250 m from the pin)."
   },
   {
    "id": "inverness-seafield-road",
@@ -2396,14 +2932,27 @@
    "country": "Scotland",
    "region": "Scotland",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
+   "address": "Longman Industrial Estate, Seafield Road, Inverness",
+   "postcode": "IV1 1SG",
+   "approximate": [
+    57.488034,
+    -4.213726
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Seafield Road",
    "status": "needs_review",
    "dvsaLastDataMonth": "October-2023",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -2414,9 +2963,31 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/IV1%201DA",
+     "title": "postcodes.io (ONS Postcode Directory, OGL) postcode in Inverness used to start the finder search",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "searchedFrom"
+     ]
     }
    ],
-   "notes": "No DVSA data since October-2023 but not marked closed; probably closed. Confirm with the finder."
+   "notes": "The GOV.UK finder (retrieved 2026-12-04, searched from IV1 1DA, Inverness) still lists 'Inverness (Seafield Road)' at 'Longman Industrial Estate, Seafield Road', IV1 1SG, for lorry and bus, ADI part 2 and ADI part 3 tests only: no car tests. DVSA DRT122F car data stops at October-2023 while other Scottish centres run to October-2026. Not closed, but apparently no longer a car test centre: the owner to decide whether lorry/bus-only centres belong in the car registry. Address, position and road (Seafield Road, also the OSM nearest road at the pin) are from that entry.",
+   "osmNearestRoad": "Seafield Road",
+   "testTypes": [
+    "lorry and bus",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false
   },
   {
    "id": "inverurie",
@@ -2432,8 +3003,8 @@
     -2.387728
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Harlaw Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -2463,6 +3034,14 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -2470,7 +3049,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Harlaw Road",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Garioch Indoor Bowling Centre, Harlaw Industrial Estate', 'Inverurie']."
+   "notes": "road: address 'Garioch Indoor Bowling Centre, Harlaw Industrial Estate' names no street. OSM maps 'Garioch Indoor Bowling Club' on Harlaw Road (AB51 4FR, the finder's postcode), which is also the OSM nearest road at the pin; road set to 'Harlaw Road'."
   },
   {
    "id": "irvine",
@@ -2510,6 +3089,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -2532,54 +3118,8 @@
     -6.285327
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Argyll and Bute Council Offices Jamieson Street",
+   "road": "Jamieson Street",
    "status": "active",
-   "dvsaLastDataMonth": "October-2026",
-   "sources": [
-    {
-     "url": "https://www.gov.uk/find-driving-test-centre",
-     "retrieved": "2026-12-04",
-     "fields": [
-      "address",
-      "postcode",
-      "approximate",
-      "testTypes"
-     ]
-    },
-    {
-     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
-     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
-     "retrieved": "2026-12-04",
-     "fields": [
-      "dvsaName",
-      "country",
-      "region",
-      "closed"
-     ]
-    }
-   ],
-   "testTypes": [
-    "car"
-   ],
-   "wheelchairAccess": false,
-   "osmNearestRoad": "Jamieson Street"
-  },
-  {
-   "id": "isle-of-mull",
-   "dvsaName": "Isle of Mull",
-   "name": "Isle of Mull",
-   "country": "Scotland",
-   "region": "Scotland",
-   "operator": "DVSA",
-   "address": "Post Office, Salen, Isle of Mull",
-   "postcode": "PA72 6JD",
-   "approximate": [
-    56.517265,
-    -5.944977
-   ],
-   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -2615,8 +3155,70 @@
     "car"
    ],
    "wheelchairAccess": false,
+   "osmNearestRoad": "Jamieson Street",
+   "notes": "road: the tool read 'Argyll and Bute Council Offices Jamieson Street' from the address; the street is Jamieson Street, also the OSM nearest road at the pin (same spelling)."
+  },
+  {
+   "id": "isle-of-mull",
+   "dvsaName": "Isle of Mull",
+   "name": "Isle of Mull",
+   "country": "Scotland",
+   "region": "Scotland",
+   "operator": "DVSA",
+   "address": "Post Office, Salen, Isle of Mull",
+   "postcode": "PA72 6JD",
+   "approximate": [
+    56.517265,
+    -5.944977
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "A849",
+   "status": "active",
+   "dvsaLastDataMonth": "October-2026",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "dvsaName",
+      "country",
+      "region",
+      "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    }
+   ],
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": false,
    "osmNearestRoad": "A849",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Post Office, Salen', 'Isle of Mull']."
+   "notes": "road: address 'Post Office, Salen' names no street. OSM maps 'Aros Post Office' (PA72 6JD, the finder's postcode) on the A849, which is also the OSM nearest road at the pin (zoom 17 and 18). The A849 has a road number but no name in OSM; road set to 'A849'."
   },
   {
    "id": "isle-of-skye-portree",
@@ -2656,17 +3258,31 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/IV51%209EH",
+     "title": "postcodes.io (ONS Postcode Directory, OGL) postcode in Portree used to start the finder search",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "searchedFrom"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "car",
     "motorcycle module 2 (on-road)",
-    "lorry and bus",
-    "DVSA will make arrangements for you at this test centre if you have a disability"
+    "lorry and bus"
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Ionad na Liseagaraidh",
-   "notes": "Finder entry has no postcode or map position."
+   "notes": "Finder entry has no postcode: searched again from IV51 9EH (Portree, postcodes.io) on 2026-12-04, the finder still lists 'Isle of Skye (Portree)' at 'Portree GVTS, Industrial Estate,, Home Farm Road, Lisigarry Place, Portree' with a map position but no postcode. The map position is present (the earlier note said it was missing). road: 'Home Farm Road' from the address (OSM has Home Farm Road about 250 m from the pin); OSM nearest road at the pin is 'Ionad na Liseagaraidh' in Portree Industrial Estate, apparently the Gaelic name of 'Lisigarry Place', which the address also names. testTypes: removed the disability-arrangements sentence. Needs a postcode from an official source."
   },
   {
    "id": "isle-of-tiree",
@@ -2682,8 +3298,8 @@
     -6.808593
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "B8065",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -2713,9 +3329,17 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
-   "notes": "Set `road`: the street the centre is on could not be read from ['The Scarinish Hotel', 'Isle of Tiree'].",
+   "notes": "Finder searched from PA77 6UH (the finder's own postcode for this centre) because the tool found no postcode for the place name 'Isle of Tiree'. road: address 'The Scarinish Hotel' names no street. OSM maps 'Scarinish Hotel' (PA77 6UH) on the B8065, which is also the OSM nearest road at the pin (zoom 17 and 18). The B8065 has a road number but no name in OSM; road set to 'B8065'.",
    "testTypes": [
     "car"
    ],
@@ -2760,6 +3384,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -2767,7 +3406,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": null
+   "osmNearestRoad": null,
+   "notes": "road: kept 'Lee Forbes Way' from the address. Unconfirmed in OSM: Nominatim search finds no Lee Forbes Way; OSM maps 'Lloyd Land Rover' (TD5 8DW, the finder's postcode) on Yetholm Road, and at the pin gives only an unnamed road in Pinnacle Hill Industrial Estate (zoom 17; Railway Brae at zoom 18), so osmNearestRoad is empty."
   },
   {
    "id": "kingussie",
@@ -2806,6 +3446,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -2852,6 +3499,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -2903,13 +3557,29 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "car"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Lochalsh Road"
+   "osmNearestRoad": "Lochalsh Road",
+   "notes": "road: OSM nearest road at the pin is 'Lochalsh Road', a different street; kept 'Stoney Road' from the address. OSM maps the fire station on Stoney Road (IV40 8FF), about 460 m east of the finder pin, which sits on the centre of postcode IV40 8BP (postcodes.io)."
   },
   {
    "id": "lanark",
@@ -2925,8 +3595,8 @@
     -3.747014
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Acorn Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -2956,6 +3626,14 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -2963,7 +3641,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Acorn Road",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Lanark Agricultural Centre', 'Lanark']."
+   "notes": "road: address 'Lanark Agricultural Centre' names no street. OSM maps the building 'Lanark Agricultural Centre' on Acorn Road (service road, ML11 9AX, the finder's postcode), which is also the OSM nearest road at the pin (zoom 17 and 18); road set to 'Acorn Road'."
   },
   {
    "id": "lerwick",
@@ -3003,6 +3681,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -3012,7 +3705,8 @@
     "lorry and bus"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": null
+   "osmNearestRoad": null,
+   "notes": "road: kept 'King Harald Street' from the address (OSM has King Harald Street, ZE1 0DJ, the finder's postcode, beside the pin). Nominatim reverse gives only an unnamed road at the pin (zoom 17 and 18), so osmNearestRoad is empty."
   },
   {
    "id": "livingston",
@@ -3028,8 +3722,8 @@
     -3.501299
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Grange Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -3059,6 +3753,14 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -3070,7 +3772,7 @@
    ],
    "wheelchairAccess": true,
    "osmNearestRoad": "Grange Road",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Houston Industrial Estate', 'Livingston']."
+   "notes": "road: address 'Houston Industrial Estate' names no street. OSM nearest road at the pin is 'Grange Road' (unclassified, zoom 17 and 18), so road set from OSM. OSM spells the estate 'Houstoun Industrial Estate'; the pin lies just east of its mapped boundary, beside Grange Road. OSM postcode at the pin EH54 5BY, finder EH54 5DE."
   },
   {
    "id": "lochgilphead",
@@ -3110,13 +3812,29 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "car"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": null
+   "osmNearestRoad": null,
+   "notes": "road: kept 'Manse Brae' from the address (OSM has Manse Brae, same spelling, beside the pin; zoom 18 gives Manse Brae). Nominatim reverse at zoom 17 gives an unnamed road, so osmNearestRoad is empty."
   },
   {
    "id": "mallaig",
@@ -3132,61 +3850,7 @@
     -5.830526
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
-   "dvsaLastDataMonth": "October-2026",
-   "sources": [
-    {
-     "url": "https://www.gov.uk/find-driving-test-centre",
-     "retrieved": "2026-12-04",
-     "fields": [
-      "address",
-      "postcode",
-      "approximate",
-      "testTypes"
-     ]
-    },
-    {
-     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
-     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
-     "retrieved": "2026-12-04",
-     "fields": [
-      "dvsaName",
-      "country",
-      "region",
-      "closed"
-     ]
-    },
-    {
-     "url": "https://nominatim.openstreetmap.org/reverse",
-     "retrieved": "2026-12-04",
-     "fields": [
-      "osmNearestRoad"
-     ]
-    }
-   ],
-   "testTypes": [
-    "car"
-   ],
-   "wheelchairAccess": false,
-   "osmNearestRoad": "Road to the Isles",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Mallaig and Morar Community Centre, West Bay', 'Mallaig']."
-  },
-  {
-   "id": "montrose",
-   "dvsaName": "Montrose",
-   "name": "Montrose",
-   "country": "Scotland",
-   "region": "Scotland",
-   "operator": "DVSA",
-   "address": "Driving Test Centre Montrose Montrose Fire Station 10 Garrison Road, Montrose",
-   "postcode": "DD10 8EE",
-   "approximate": [
-    56.70617,
-    -2.461069
-   ],
-   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Driving Test Centre Montrose Montrose Fire Station 10 Garrison Road",
+   "road": "Road to the Isles",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -3210,30 +3874,46 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
     "car"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Garrison Road"
+   "osmNearestRoad": "Road to the Isles",
+   "notes": "road: address 'Mallaig and Morar Community Centre, West Bay' names no street (OSM has West Bay as a car park). OSM maps 'Mallaig & Morar Community Centre' on Road to the Isles (PH41 4PX, the finder's postcode), which is also the OSM nearest road at the pin (zoom 17 and 18); road set to 'Road to the Isles'."
   },
   {
-   "id": "newton-stewart",
-   "dvsaName": "Newton Stewart",
-   "name": "Newton Stewart",
+   "id": "montrose",
+   "dvsaName": "Montrose",
+   "name": "Montrose",
    "country": "Scotland",
    "region": "Scotland",
    "operator": "DVSA",
-   "address": "Driving Test Centre Newton Stewart, The Crown Hotel, Newton Stewart",
-   "postcode": "DG8 6JW",
+   "address": "Driving Test Centre Montrose Montrose Fire Station 10 Garrison Road, Montrose",
+   "postcode": "DD10 8EE",
    "approximate": [
-    54.953098,
-    -4.481678
+    56.70617,
+    -2.461069
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Garrison Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -3269,8 +3949,70 @@
     "car"
    ],
    "wheelchairAccess": false,
+   "osmNearestRoad": "Garrison Road",
+   "notes": "road: the tool read 'Driving Test Centre Montrose Montrose Fire Station 10 Garrison Road' from the address; the street is Garrison Road, also the OSM nearest road at the pin (same spelling)."
+  },
+  {
+   "id": "newton-stewart",
+   "dvsaName": "Newton Stewart",
+   "name": "Newton Stewart",
+   "country": "Scotland",
+   "region": "Scotland",
+   "operator": "DVSA",
+   "address": "Driving Test Centre Newton Stewart, The Crown Hotel, Newton Stewart",
+   "postcode": "DG8 6JW",
+   "approximate": [
+    54.953098,
+    -4.481678
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Queen Street",
+   "status": "active",
+   "dvsaLastDataMonth": "October-2026",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "dvsaName",
+      "country",
+      "region",
+      "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    }
+   ],
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": false,
    "osmNearestRoad": "Wigtown Road",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Driving Test Centre Newton Stewart, The Crown Hotel', 'Newton Stewart']."
+   "notes": "road: address 'Driving Test Centre Newton Stewart, The Crown Hotel' names no street. OSM maps 'Crown Hotel' at 102 Queen Street (DG8 6JL) about 25 m from the pin, so road set to 'Queen Street'. OSM nearest road at the pin at zoom 17 is 'Wigtown Road', a different street."
   },
   {
    "id": "oban",
@@ -3310,6 +4052,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -3332,8 +4081,8 @@
     -2.974935
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Grainshore Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -3363,6 +4112,14 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -3373,7 +4130,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Grainshore Road",
-   "notes": "Set `road`: the street the centre is on could not be read from ['The Kirkwall Auction Mart, Hatston Industrial Estate, Kirkwall', 'Orkney']."
+   "notes": "Finder searched from KW15 1FL (the finder's own postcode for this centre) because the tool found no postcode for the place name 'Orkney'. road: address 'The Kirkwall Auction Mart, Hatston Industrial Estate' names no street. OSM maps 'Orkney Auction Mart' buildings on Grainshore Road (KW15 1FL), which is also the OSM nearest road at the pin (zoom 17 and 18); road set to 'Grainshore Road'."
   },
   {
    "id": "paisley",
@@ -3412,6 +4169,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -3460,13 +4224,29 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "car"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "George Terrace"
+   "osmNearestRoad": "George Terrace",
+   "notes": "road: OSM nearest road at the pin is 'George Terrace', a different street; kept 'Rosetta Road' from the address (OSM has Rosetta Road, same spelling, near the pin)."
   },
   {
    "id": "perth-arran-road",
@@ -3505,6 +4285,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -3553,15 +4340,30 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
     "car",
-    "motorcycle module 2 (on-road)",
-    "You can access this test centre if you use a wheelchair"
+    "motorcycle module 2 (on-road)"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "South Base Road"
+   "osmNearestRoad": "South Base Road",
+   "notes": "road: OSM nearest road at the pin is 'South Base Road', a different street; kept 'Burnside Road' from the address. Unconfirmed in OSM: Nominatim search finds no Burnside Road in Peterhead; OSM maps 'Burnside Business Centre' (AB42 3AW, the finder's postcode) at Invernettie Roundabout beside the pin. testTypes: removed the stray sentence 'You can access this test centre if you use a wheelchair' (the fixed finder parser gives the same list); wheelchairAccess stays true."
   },
   {
    "id": "pitlochry",
@@ -3600,6 +4402,13 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -3647,6 +4456,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -3693,15 +4509,22 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "car",
-    "motorcycle module 2 (on-road)",
-    "You can access this test centre if you use a wheelchair"
+    "motorcycle module 2 (on-road)"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "St Ninians Road"
+   "osmNearestRoad": "St Ninians Road",
+   "notes": "testTypes: removed the stray sentence 'You can access this test centre if you use a wheelchair' (the fixed finder parser gives the same list); wheelchairAccess stays true."
   },
   {
    "id": "stornoway",
@@ -3717,7 +4540,7 @@
     -6.391121
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Quay Street",
+   "road": "Sr\u00e0id a' Chidhe",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -3741,6 +4564,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -3749,7 +4587,8 @@
     "motorcycle module 2 (on-road)"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Sr\u00e0id a' Chidhe"
+   "osmNearestRoad": "Sr\u00e0id a' Chidhe",
+   "notes": "road: address '1 Quay Street' names Quay Street; OSM names the same street in Gaelic, \"Sr\u00e0id a' Chidhe\" (Nominatim search for Quay Street, Stornoway returns it, HS1 2XX, the finder's postcode, at the pin); OSM name used."
   },
   {
    "id": "stranraer",
@@ -3765,8 +4604,8 @@
     -5.021089
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Royal Crescent",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -3796,6 +4635,14 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -3804,7 +4651,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Royal Crescent",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Northwest Castle Hotel, Wigtownshire', 'Stranraer']."
+   "notes": "road: address 'Northwest Castle Hotel' names no street. OSM maps 'North West Castle' hotel on Royal Crescent (DG9 8EH, the finder's postcode), which is also the OSM nearest road at the pin (zoom 17); road set to 'Royal Crescent'. testTypes: the disability-arrangements sentence was dropped by the fixed finder parser."
   },
   {
    "id": "thurso",
@@ -3844,6 +4691,13 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -3866,7 +4720,7 @@
     -5.159376
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Lady Smith Street",
+   "road": "Ladysmith Street",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -3890,13 +4744,29 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "car"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Ladysmith Street"
+   "osmNearestRoad": "Ladysmith Street",
+   "notes": "road: address gives 'Lady Smith Street'; OSM spells the same street 'Ladysmith Street' (the OSM nearest road at the pin), OSM spelling used."
   },
   {
    "id": "wick",
@@ -3936,6 +4806,21 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -3945,7 +4830,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": null,
-   "notes": "Set `road`: the street the centre is on could not be read from ['Driving Test Centre Wick, Airport Industrial Estate', 'Wick']."
+   "notes": "Set `road`: address 'Driving Test Centre Wick, Airport Industrial Estate' names no street, and OSM has no named road at the pin: Nominatim reverse (zoom 17 and 18) gives only an unnamed unclassified road (Louisburgh, KW1 4QS, the finder's postcode). Nominatim search finds no 'Airport Industrial Estate' or driving test centre in Wick; Wick Airport is on the A99 about 900 m north. Everything else is complete; a reviewer must choose the start road."
   }
  ],
  "source": {
