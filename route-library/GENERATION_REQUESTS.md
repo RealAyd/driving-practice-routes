@@ -5,3 +5,4 @@ Centres the owner asked to generate, from learners' requests (4 December 2026). 
 | Centre | Registry id | Requested |
 | --- | --- | --- |
 | Norwich (Peachman Way) | norwich-peachman-way | 2026-12-04 |
+| Wellingborough | wellingborough | 2026-12-04 |
