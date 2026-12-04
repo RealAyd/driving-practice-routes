@@ -1009,7 +1009,7 @@
    "approximate": null,
    "positionSource": null,
    "road": null,
-   "status": "needs_review",
+   "status": "closed",
    "dvsaLastDataMonth": "May-2023",
    "sources": [
     {
@@ -1039,7 +1039,7 @@
      ]
     }
    ],
-   "notes": "DVSA DRT122F has no data since May-2023 but does not mark it closed. The GOV.UK finder (searched from PR4 2SD, Kirkham, postcodes.io) still lists 'Kirkham LGV' at 'Freckleton Lane, Kirkham', PR4 2RP, for motorcycle module 1 (off-road), motorcycle module 2 (on-road) and lorry and bus only: no car tests. Not closed (still listed); left needs_review because it is listed without car tests (owner decides the policy)."
+   "notes": "Closed for car practice by owner decision (2026-12-04): the GOV.UK finder lists no car tests at this centre. Evidence before the decision: DVSA DRT122F has no data since May-2023 but does not mark it closed. The GOV.UK finder (searched from PR4 2SD, Kirkham, postcodes.io) still lists 'Kirkham LGV' at 'Freckleton Lane, Kirkham', PR4 2RP, for motorcycle module 1 (off-road), motorcycle module 2 (on-road) and lorry and bus only: no car tests. Not closed (still listed); left needs_review because it is listed without car tests (owner decides the policy)."
   },
   {
    "id": "macclesfield",
@@ -1897,14 +1897,14 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": "Unit 10-11, Moss Bay House, 40 Peart Rd, Derwent Howe Industrial Estate, Workington",
-   "postcode": "CA14 3YT",
+   "address": "Allerdale House, Workington",
+   "postcode": "CA14 3YJ",
    "approximate": [
-    54.634719,
-    -3.569755
+    54.647118,
+    -3.551232
    ],
-   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Peart Road",
+   "positionSource": "postcodes.io (ONS Postcode Directory) centroid of CA14 3YJ, retrieved 2026-12-04; not surveyed",
+   "road": "William Street",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -1936,6 +1936,21 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/CA14%203YJ",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "approximate"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "road"
+     ],
+     "note": "zoom 18 at the CA14 3YJ centroid"
     }
    ],
    "testTypes": [
@@ -1943,8 +1958,19 @@
     "motorcycle module 2 (on-road)"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "Peart Road",
-   "notes": "GOV.UK finder notice (retrieved 2026-12-04): 'From Friday 14 August 2026, Workington Test Centre is temporarily moving. All tests will be conducted from: Allerdale House Workington CA14 3YJ'. The finder still lists the centre at the Peart Rd address and map pin recorded here; address, postcode, position and road have not been changed to the temporary site. Owner to decide whether practice routes should start from the temporary site while the notice stands."
+   "osmNearestRoad": null,
+   "notes": "Temporary site, by owner decision (2026-12-04): the GOV.UK finder notice says 'From Friday 14 August 2026, Workington Test Centre is temporarily moving. All tests will be conducted from: Allerdale House Workington CA14 3YJ'. Practice routes start from the temporary site while the notice stands; the usual site is kept in `permanentSite`. The finder gives no map pin for the temporary site, so the position is the postcode centroid. Nominatim reverse at that point gives 'Allerdale Borough Council, William Street, CA14 3YJ' (Allerdale House is the former Allerdale council office), so `road` is William Street. Restore `permanentSite` when the finder notice is removed.",
+   "permanentSite": {
+    "address": "Unit 10-11, Moss Bay House, 40 Peart Rd, Derwent Howe Industrial Estate, Workington",
+    "postcode": "CA14 3YT",
+    "approximate": [
+     54.634719,
+     -3.569755
+    ],
+    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+    "road": "Peart Road",
+    "osmNearestRoad": "Peart Road"
+   }
   }
  ],
  "source": {

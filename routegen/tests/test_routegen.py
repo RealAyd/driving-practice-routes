@@ -235,3 +235,25 @@ class PublishTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SnapTests(unittest.TestCase):
+    def fake(self, properties, waypoint_name):
+        class M:
+            def tilequery(self, point, radius=400, limit=50):
+                return {"features": [{"geometry": {"type": "Point", "coordinates": [point[1] + 0.001, point[0]]},
+                                      "properties": dict(properties, tilequery={"distance": 60})}]}
+            def directions(self, waypoints, **_):
+                p = waypoints[0]
+                return {"waypoints": [{"location": [p[1], p[0]], "name": waypoint_name, "distance": 3}]}
+        return M()
+
+    def test_welsh_or_numbered_road_name_matches(self):
+        for props in ({"name": "Cardiff Road", "name_cy": "Ffordd Caerdydd"}, {"ref": "A849"}):
+            road = props.get("name_cy") or props["ref"]
+            point, _, _ = g.snap(self.fake(props, "Somewhere"), START, road)
+            self.assertAlmostEqual(point[1], START[1] + 0.001)
+
+    def test_unknown_start_road_stops_generation(self):
+        with self.assertRaises(ValueError):
+            g.snap(self.fake({"name": "Other Road"}, "Other Road"), START, "Warley Hill")

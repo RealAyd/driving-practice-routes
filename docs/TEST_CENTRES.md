@@ -69,16 +69,28 @@ Each centre's generation uses several hundred Mapbox requests (Brentwood: 435). 
 
 ## Registry status (4 December 2026)
 
-385 centres: 317 `active`, 27 `needs_review`, 41 `closed`. Every region has been completed with the procedure above; `check` reports 0 problems. `active` still means desk-checked from public sources, not visited. Nothing has been generated for any centre except Brentwood.
+385 centres: 317 `active`, 17 `needs_review`, 51 `closed`. Every region has been completed with the procedure above; `check` reports 0 problems. `active` still means desk-checked from public sources, not visited. Nothing has been generated for any centre except Brentwood.
 
-### Decisions for the owner
+### Owner decisions (4 December 2026)
 
-1. **Lorry/bus-only centres.** The finder lists these for lorry, bus or motorcycle tests but not car: `watnall`, `norwich-jupiter-road`, `enfield-brancroft-way`, `greenham`, `kirkham-lgv`, `inverness-seafield-road`, `exeter-lgv`, `plymouth-lgv`, `swindon-lgv`, `beverley-lgv`. Some still have recent DVSA car data. Either close them for car practice or keep them for review. (`medway-ambley-road` is lorry and bus with a notice that car tests will begin.)
-2. **Finder name differs from the DVSA name** (very likely the same centre): `greenford-horsenden-lane` ("Greenford (London)"), `carlisle-lgv-cars` ("Carlisle LGV"), `widnes` ("Widnes (Liverpool)"), `birmingham-cocks-moors` ("Birmingham (Cocks Moors Woods Leisure Centre)"), `dunfermline-vine` ("Dunfermline"), `medway-ambley-road` ("Medway Ambely Road (Formally Gillingham LGV)"). Confirming them makes them active.
-3. **`ashford-london-middlesex`** is closed in DVSA data but the finder still lists it for car tests.
-4. **Workington** has tests at a temporary site (Allerdale House, CA14 3YJ) from 14 August 2026; the record keeps the usual address.
-5. **Numbered roads.** Benbecula (B892), Isle of Mull (A849), Isle of Tiree (B8065) and Launceston (B3362) are active with a road number because OpenStreetMap has no road name there.
-6. **Non-English street names.** Stornoway (Sràid a' Chidhe) and Pwllheli (Ffordd Caerdydd) use the Gaelic or Welsh name OpenStreetMap gives. Check the name Mapbox returns before generating there.
+1. **Lorry/bus-only centres are closed for car practice**: `watnall`, `norwich-jupiter-road`, `enfield-brancroft-way`, `greenham`, `kirkham-lgv`, `inverness-seafield-road`, `exeter-lgv`, `plymouth-lgv`, `swindon-lgv`, `beverley-lgv`. Rule from now on: a centre the finder lists without car tests is closed for car practice. `complete` already refuses to make such a centre active.
+2. **`ashford-london-middlesex`** stays closed, following DVSA, although the finder still listed it.
+3. **Workington** starts routes from its temporary site (Allerdale House, CA14 3YJ, on William Street). The usual site is kept in the record's `permanentSite`; restore it when the finder notice is removed.
+4. **Numbered roads are accepted** where OpenStreetMap gives no street name and the address names none: Benbecula (B892), Isle of Mull (A849), Isle of Tiree (B8065), Launceston (B3362). Each record's `notes` says why.
+5. **Start road check at generation.** The generator looks for the registry `road` in Mapbox by its name, its Welsh/Gaelic/English name variants or its road number. If Mapbox has no such road within 400 m, generation stops with a message, after one lookup, instead of starting routes on another road. This covers Stornoway (Sràid a' Chidhe) and Pwllheli (Ffordd Caerdydd).
+
+### Waiting for the owner
+
+**Finder name differs from the DVSA name.** DVSA's statistics and the GOV.UK finder sometimes name the same centre differently. These records are otherwise complete but are not made active automatically:
+
+| Record (DVSA name) | Finder name | Finder address |
+| --- | --- | --- |
+| Greenford (Horsenden Lane) | Greenford (London) | 96 Horsenden Lane North, UB6 7QH |
+| Carlisle LGV (Cars) | Carlisle LGV | Kingstown Industrial Estate, CA3 0HA |
+| Widnes | Widnes (Liverpool) | Everite Road, WA8 8PT |
+| Birmingham (Cocks Moors) | Birmingham (Cocks Moors Woods Leisure Centre) | Alcester Road South, B14 6ER |
+| Dunfermline (Vine) | Dunfermline | Vine Conference Centre, 131 Garvock Hill, KY11 4JU |
+| Medway Ambley Road | Medway Ambely Road (Formally Gillingham LGV) | Ambley Road, ME8 0SJ (lorry and bus; notice says car tests will begin) |
 
 ### Other records needing review
 

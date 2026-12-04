@@ -28,11 +28,15 @@ VIA_CLASSES = ["secondary", "tertiary", "primary", "trunk", "street"]
 def snap(mapbox, point, road=None):
     """Start position: the nearest point on the centre's own road when known,
     otherwise the nearest drivable road. Returns (point, road name, metres moved)."""
+    named = []
     if road:
         try:
             body = mapbox.tilequery(point, radius=400, limit=50)
-            named = [f for f in body.get("features", []) if f.get("properties", {}).get("name") == road
-                     and f.get("geometry", {}).get("type") == "Point"]
+            # Mapbox may hold a Welsh or Gaelic street under name_cy/name_gd,
+            # or a numbered road under ref.
+            named = [f for f in body.get("features", []) if f.get("geometry", {}).get("type") == "Point"
+                     and road in {v for k, v in f.get("properties", {}).items()
+                                  if k == "ref" or k == "name" or k.startswith("name_")}]
             if named:
                 best = min(named, key=lambda f: f["properties"].get("tilequery", {}).get("distance", 1e9))
                 lon, lat = best["geometry"]["coordinates"]
@@ -41,6 +45,10 @@ def snap(mapbox, point, road=None):
             pass
     body = mapbox.directions([point, geo.destination(point, 90, 500)])
     w = body["waypoints"][0]
+    if road and not named and w.get("name", "") != road:
+        # Starting on a different road would put every route in the wrong place.
+        raise ValueError(f"Mapbox has no road named {road!r} within 400 m of the centre; the nearest is "
+                         f"{w.get('name', '')!r}. Check the registry `road` before generating.")
     return (w["location"][1], w["location"][0]), w.get("name", ""), round(w.get("distance", 0), 1)
 
 

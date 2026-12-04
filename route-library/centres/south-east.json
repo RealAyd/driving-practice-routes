@@ -36,7 +36,7 @@
      ]
     }
    ],
-   "notes": "Marked closed ([z]) in DVSA DRT122F; last data month March-2022. The GOV.UK finder (retrieved 2026-12-04) still lists 'Ashford (London Middlesex)' at 18/19 Fir Tree Place, Church Road, TW15 2PJ, for car and ADI part 3 tests; kept closed on the DVSA closure marker, but the two sources disagree."
+   "notes": "Closed by owner decision (2026-12-04), following DVSA DRT122F, although the GOV.UK finder still listed it for car tests. Evidence: Marked closed ([z]) in DVSA DRT122F; last data month March-2022. The GOV.UK finder (retrieved 2026-12-04) still lists 'Ashford (London Middlesex)' at 18/19 Fir Tree Place, Church Road, TW15 2PJ, for car and ADI part 3 tests; kept closed on the DVSA closure marker, but the two sources disagree."
   },
   {
    "id": "high-wycombe",
@@ -987,7 +987,7 @@
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": "Buckner-Croke Way",
-   "status": "needs_review",
+   "status": "closed",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -1027,7 +1027,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": null,
-   "notes": "Sources disagree: the GOV.UK finder (retrieved 2026-12-04) lists Greenham for motorcycle module 1, motorcycle module 2 and lorry and bus tests, not car, but DVSA DRT122F car availability has data to October-2026. Confirm it offers car tests before making it active. Address names the access road ('Off Buckner Croke Way'); `road` uses the OpenStreetMap spelling Buckner-Croke Way (Nominatim search). The nearest way at the pin is unnamed. testTypes re-read from the finder page (the parser missed a list without a full stop)."
+   "notes": "Closed for car practice by owner decision (2026-12-04): the GOV.UK finder lists no car tests at this centre. Evidence before the decision: Sources disagree: the GOV.UK finder (retrieved 2026-12-04) lists Greenham for motorcycle module 1, motorcycle module 2 and lorry and bus tests, not car, but DVSA DRT122F car availability has data to October-2026. Confirm it offers car tests before making it active. Address names the access road ('Off Buckner Croke Way'); `road` uses the OpenStreetMap spelling Buckner-Croke Way (Nominatim search). The nearest way at the pin is unnamed. testTypes re-read from the finder page (the parser missed a list without a full stop)."
   },
   {
    "id": "guildford",
