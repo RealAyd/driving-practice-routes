@@ -27,9 +27,33 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "title": "GOV.UK Find a driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "not listed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "place name check"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/places?q=Shorecliffe",
+     "title": "postcodes.io places (ONS, OGL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "place name check"
+     ]
     }
    ],
-   "notes": "Marked closed ([z]) in DVSA DRT122F; last data month August-2021."
+   "notes": "Closed, and not a public car test centre. DVSA DRT122F lists it as '[z] Shorecliffe Training' (prefix = closed) under Wales/Wales, with only 7 data months between October-2019 and August-2021, every one showing no tests conducted ([n] in all waiting-time and tests-taken columns) and 0 to 5 standard test slots made available: consistent with an internal training site, not a public centre. No place called Shorecliffe exists in postcodes.io places or OpenStreetMap (Nominatim, GB); the nearest name is Shorncliffe, whose OSM entries include Shorncliffe Camp military barracks at Folkestone, Kent (England), so DVSA's Wales region label may be wrong, but no source confirms where the site is. The GOV.UK finder does not list it from Lampeter (SA48 7BA), Llandrindod Wells (LD1 5BD) or CT20 3SB (Shorncliffe Camp, Nominatim); no address, postcode or position is recorded."
   },
   {
    "id": "abergavenny",
@@ -69,6 +93,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -92,8 +124,8 @@
     -4.080996
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Park Avenue",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -116,6 +148,15 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -124,7 +165,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": null,
-   "notes": "Set `road`: the street the centre is on could not be read from ['Aberystwyth Football Club, Park Avenue', 'Aberystwyth']."
+   "notes": "road: address 'Aberystwyth Football Club, Park Avenue' names Park Avenue (the tool skipped it because 'Park' looks like an estate name). Nominatim reverse at zoom 17 gives only an unnamed road, so osmNearestRoad is empty; at zoom 18 the pin is on 'Park Avenue - Aberystwyth Town F.C.', Park Avenue, and OSM has Park Avenue (SY23 1PF) beside the pin, same spelling."
   },
   {
    "id": "bala",
@@ -140,8 +181,8 @@
     -3.600095
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Heol Aran",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -164,6 +205,15 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -171,7 +221,7 @@
    ],
    "wheelchairAccess": true,
    "osmNearestRoad": "Heol Aran",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Unit 4, Penllyn Workshops', 'Bala']."
+   "notes": "road: address 'Unit 4, Penllyn Workshops' names no street, and Nominatim finds no Penllyn Workshops. OSM nearest road at the pin is 'Heol Aran' (LL23 7SP, the same postcode as the finder), so road set from OSM, using the OSM name."
   },
   {
    "id": "bangor",
@@ -211,6 +261,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -221,7 +279,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": null,
-   "notes": "Set `road`: the street the centre is on could not be read from ['Llandegai Industrial Estate, Llandygai', 'Bangor']."
+   "notes": "Finder lists 'Bangor' at 'Llandegai Industrial Estate, Llandygai', LL57 4YH, with position, but the address names no street. Nominatim reverse at the pin gives an unnamed road (zoom 17) and a footpath named 'Llandegai #1' (zoom 18, highway=path), neither usable; the estate's named road in OSM is 'Ffordd Llandegai' (bus stops about 450 m east of the pin), but no source says the centre is on it. Set `road` once a source names the street."
   },
   {
    "id": "barry",
@@ -260,6 +318,14 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -308,6 +374,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -355,6 +429,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -380,8 +462,8 @@
     -3.191414
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Lambourne Crescent",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -404,6 +486,15 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -413,7 +504,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Lambourne Crescent",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Cardiff (Llanishen), Cardiff Business Park', 'Cardiff']."
+   "notes": "road: address 'Cardiff (Llanishen), Cardiff Business Park' names no street. OSM nearest road at the pin is 'Lambourne Crescent' (Nominatim search: CF14 5GF, the same postcode as the finder, at the pin), so road set from OSM."
   },
   {
    "id": "cardigan",
@@ -452,6 +543,14 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -499,13 +598,22 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "car"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Dan-y-Banc"
+   "osmNearestRoad": "Dan-y-Banc",
+   "notes": "road: OSM nearest road at the pin is 'Dan-y-Banc', a service road beside the building (OSM maps T\u0177 Myrddin on Dan-y-Banc); kept 'Old Station Road' from the address (OSM name 'Old Station Road', name:cy 'Heol Yr Hen Orsaf', SA31 1LP, the same postcode, about 80 m from the pin)."
   },
   {
    "id": "lampeter",
@@ -519,7 +627,7 @@
    "approximate": null,
    "positionSource": null,
    "road": null,
-   "status": "needs_review",
+   "status": "closed",
    "dvsaLastDataMonth": "July-2019",
    "sources": [
     {
@@ -532,9 +640,25 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "title": "GOV.UK Find a driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "not listed"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/SA48%207BA",
+     "title": "postcodes.io (ONS Postcode Directory, OGL) postcode in Lampeter used to start the finder search",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "searchedFrom"
+     ]
     }
    ],
-   "notes": "No DVSA data since July-2019 but not marked closed; probably closed. Confirm with the finder."
+   "notes": "Closed: DVSA DRT122F car data stops at July-2019 (other centres run to October-2026), and the GOV.UK finder does not list Lampeter when searched from Lampeter itself (SA48 7BA, postcodes.io); the nearest centres it lists are Carmarthen, Aberystwyth (Park Avenue) and Cardigan. Not marked [z] in DRT122F."
   },
   {
    "id": "llandrindod-wells",
@@ -548,7 +672,7 @@
    "approximate": null,
    "positionSource": null,
    "road": null,
-   "status": "needs_review",
+   "status": "closed",
    "dvsaLastDataMonth": "February-2020",
    "sources": [
     {
@@ -561,9 +685,25 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "title": "GOV.UK Find a driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "not listed"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/LD1%205BD",
+     "title": "postcodes.io (ONS Postcode Directory, OGL) postcode in Llandrindod Wells used to start the finder search",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "searchedFrom"
+     ]
     }
    ],
-   "notes": "No DVSA data since February-2020 but not marked closed; probably closed. Confirm with the finder."
+   "notes": "Closed: DVSA DRT122F car data stops at February-2020 (other centres run to October-2026), and the GOV.UK finder does not list Llandrindod Wells when searched from the town itself (LD1 5BD, postcodes.io); the nearest centres it lists are Newtown, Brecon and Hereford. Not marked [z] in DRT122F."
   },
   {
    "id": "llanelli",
@@ -602,6 +742,14 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -650,6 +798,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -675,8 +831,8 @@
     -3.355604
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Merthyr Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -699,6 +855,15 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -708,7 +873,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Merthyr Road",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Merthyr Industrial Park, Pentrebach', 'Merthyr Tydfil']."
+   "notes": "road: address 'Merthyr Industrial Park, Pentrebach' names no street. OSM nearest road at the pin is 'Merthyr Road' (primary road, Nominatim zoom 17 and 18); OSM maps Merthyr Tydfil Industrial Park (CF48 4DR, the same postcode) about 150 m from the pin. Road set from OSM."
   },
   {
    "id": "monmouth",
@@ -747,6 +912,14 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -795,6 +968,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -820,104 +1001,7 @@
     -3.315935
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
-   "dvsaLastDataMonth": "October-2026",
-   "sources": [
-    {
-     "url": "https://www.gov.uk/find-driving-test-centre",
-     "retrieved": "2026-12-04",
-     "fields": [
-      "address",
-      "postcode",
-      "approximate",
-      "testTypes"
-     ]
-    },
-    {
-     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
-     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
-     "retrieved": "2026-12-04",
-     "fields": [
-      "dvsaName",
-      "country",
-      "region",
-      "closed"
-     ]
-    }
-   ],
-   "testTypes": [
-    "car",
-    "ADI part 3"
-   ],
-   "wheelchairAccess": false,
-   "osmNearestRoad": "Park Street",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Ladywell House', 'Newtown']."
-  },
-  {
-   "id": "pembroke-dock",
-   "dvsaName": "Pembroke Dock",
-   "name": "Pembroke Dock",
-   "country": "Wales",
-   "region": "Wales",
-   "operator": "DVSA",
-   "address": "The Captain Superintendents Building, Royal Dockyard, Pembroke Dock",
-   "postcode": "SA72 6TD",
-   "approximate": [
-    51.694986,
-    -4.952595
-   ],
-   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
-   "dvsaLastDataMonth": "October-2026",
-   "sources": [
-    {
-     "url": "https://www.gov.uk/find-driving-test-centre",
-     "retrieved": "2026-12-04",
-     "fields": [
-      "address",
-      "postcode",
-      "approximate",
-      "testTypes"
-     ]
-    },
-    {
-     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
-     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
-     "retrieved": "2026-12-04",
-     "fields": [
-      "dvsaName",
-      "country",
-      "region",
-      "closed"
-     ]
-    }
-   ],
-   "testTypes": [
-    "car",
-    "motorcycle module 2 (on-road)",
-    "DVSA will make arrangements for you at this test centre if you have a disability"
-   ],
-   "wheelchairAccess": false,
-   "osmNearestRoad": "Admiralty Way",
-   "notes": "Set `road`: the street the centre is on could not be read from ['The Captain Superintendents Building, Royal Dockyard', 'Pembroke Dock']."
-  },
-  {
-   "id": "pwllheli",
-   "dvsaName": "Pwllheli",
-   "name": "Pwllheli",
-   "country": "Wales",
-   "region": "Wales",
-   "operator": "DVSA",
-   "address": "33A Cardiff Road, Pwllheli",
-   "postcode": "LL53 5NT",
-   "approximate": [
-    52.880744,
-    -4.42333
-   ],
-   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Cardiff Road",
+   "road": "Park Street",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -941,6 +1025,15 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -948,7 +1041,122 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Heol Hamdden"
+   "osmNearestRoad": "Park Street",
+   "notes": "road: address 'Ladywell House' names no street. OSM nearest road at the pin is 'Park Street', and OSM has a bus stop 'Ladywell House' on Park Street (SY16 1EF) beside the pin, so road set from OSM."
+  },
+  {
+   "id": "pembroke-dock",
+   "dvsaName": "Pembroke Dock",
+   "name": "Pembroke Dock",
+   "country": "Wales",
+   "region": "Wales",
+   "operator": "DVSA",
+   "address": "The Captain Superintendents Building, Royal Dockyard, Pembroke Dock",
+   "postcode": "SA72 6TD",
+   "approximate": [
+    51.694986,
+    -4.952595
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Admiralty Way",
+   "status": "active",
+   "dvsaLastDataMonth": "October-2026",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "dvsaName",
+      "country",
+      "region",
+      "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
+    }
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Admiralty Way",
+   "notes": "road: address 'The Captain Superintendents Building, Royal Dockyard' names no street. OSM nearest road at the pin is 'Admiralty Way' (SA72 6TD, the same postcode as the finder), so road set from OSM. testTypes: removed the disability-arrangements sentence the finder parser appended."
+  },
+  {
+   "id": "pwllheli",
+   "dvsaName": "Pwllheli",
+   "name": "Pwllheli",
+   "country": "Wales",
+   "region": "Wales",
+   "operator": "DVSA",
+   "address": "33A Cardiff Road, Pwllheli",
+   "postcode": "LL53 5NT",
+   "approximate": [
+    52.880744,
+    -4.42333
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Ffordd Caerdydd",
+   "status": "active",
+   "dvsaLastDataMonth": "October-2026",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "dvsaName",
+      "country",
+      "region",
+      "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
+    }
+   ],
+   "testTypes": [
+    "car",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Heol Hamdden",
+   "notes": "road: address '33A Cardiff Road'. In OSM the nearest section of that road to the pin (about 140 m north) is named 'Ffordd Caerdydd' (name:en 'Cardiff Road'); a further section is named 'Cardiff Road'. Road set to the OSM name at that location, 'Ffordd Caerdydd'. OSM nearest road at the pin is 'Heol Hamdden' (name:en 'Recreation Road'), where OSM also maps 'Pwllheli Test Centre'; kept the street from the address."
   },
   {
    "id": "rhyl",
@@ -988,6 +1196,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1013,7 +1229,7 @@
     -3.923675
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Burrows Road",
+   "road": "Langdon Road",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -1037,6 +1253,15 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -1047,7 +1272,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Langdon Road"
+   "osmNearestRoad": "Langdon Road",
+   "notes": "road: address 'Burrows Rd, off Langdon Rd, Kings Dock' names Langdon Road as the access road. OSM has no Burrows Road at Kings Dock (its only Burrows Road is in Mount Pleasant, about 2 km away), and the OSM nearest road at the pin is 'Langdon Road' (name:cy 'Heol Langdon'), so road set to the access road per the procedure."
   },
   {
    "id": "wrexham",
@@ -1063,8 +1289,8 @@
     -3.013859
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Croesnewydd Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -1087,6 +1313,15 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -1095,7 +1330,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Croesnewydd Road Roundabout",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Ground Floor, 1 Birchall House, Wrexham Technology Park', 'Wrexham']."
+   "notes": "road: address 'Ground Floor, 1 Birchall House, Wrexham Technology Park' names no street. OSM nearest road at the pin at zoom 17 is 'Croesnewydd Road Roundabout'; at zoom 18 the pin is a car park on Croesnewydd Road, Wrexham Technology Park, and OSM has Croesnewydd Road (LL13 7YP, the same postcode) about 85 m from the pin. Road set to 'Croesnewydd Road' from OSM."
   }
  ],
  "source": {

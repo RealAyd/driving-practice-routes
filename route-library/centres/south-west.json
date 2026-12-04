@@ -103,62 +103,7 @@
     -4.082943
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
-   "dvsaLastDataMonth": "October-2026",
-   "sources": [
-    {
-     "url": "https://www.gov.uk/find-driving-test-centre",
-     "retrieved": "2026-12-04",
-     "fields": [
-      "address",
-      "postcode",
-      "approximate",
-      "testTypes"
-     ]
-    },
-    {
-     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
-     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
-     "retrieved": "2026-12-04",
-     "fields": [
-      "dvsaName",
-      "country",
-      "region",
-      "closed"
-     ]
-    },
-    {
-     "url": "https://nominatim.openstreetmap.org/reverse",
-     "retrieved": "2026-12-04",
-     "fields": [
-      "osmNearestRoad"
-     ]
-    }
-   ],
-   "testTypes": [
-    "car",
-    "motorcycle module 2 (on-road)"
-   ],
-   "wheelchairAccess": true,
-   "osmNearestRoad": "Benning Court",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Unit 1A, Benning Court (off Riverside Road), Pottington Industrial Estate', 'Barnstaple']."
-  },
-  {
-   "id": "bodmin",
-   "dvsaName": "Bodmin",
-   "name": "Bodmin",
-   "country": "England",
-   "region": "South West",
-   "operator": "DVSA",
-   "address": "Driving Test Centre Bodmin Beatrice Road, Units 32 - 36, Walker Lines Offices, Beatrice Road, Bodmin",
-   "postcode": "PL31 1RD",
-   "approximate": [
-    50.459755,
-    -4.706175
-   ],
-   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Driving Test Centre Bodmin Beatrice Road",
+   "road": "Benning Court",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -189,6 +134,15 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -196,7 +150,72 @@
     "motorcycle module 2 (on-road)"
    ],
    "wheelchairAccess": true,
-   "osmNearestRoad": "Beatrice Road"
+   "osmNearestRoad": "Benning Court",
+   "notes": "road: address 'Unit 1A, Benning Court (off Riverside Road), Pottington Industrial Estate' names Benning Court as the street the unit is on (the tool could not read it because of the bracket); OSM nearest road at the pin is also 'Benning Court' (service road, EX31 1AB, same postcode as the finder). testTypes refreshed with the fixed finder parser."
+  },
+  {
+   "id": "bodmin",
+   "dvsaName": "Bodmin",
+   "name": "Bodmin",
+   "country": "England",
+   "region": "South West",
+   "operator": "DVSA",
+   "address": "Driving Test Centre Bodmin Beatrice Road, Units 32 - 36, Walker Lines Offices, Beatrice Road, Bodmin",
+   "postcode": "PL31 1RD",
+   "approximate": [
+    50.459755,
+    -4.706175
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Beatrice Road",
+   "status": "active",
+   "dvsaLastDataMonth": "October-2026",
+   "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
+     "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "dvsaName",
+      "country",
+      "region",
+      "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/reverse",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
+    }
+   ],
+   "testTypes": [
+    "car",
+    "motorcycle module 2 (on-road)"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Beatrice Road",
+   "notes": "road: the tool read 'Driving Test Centre Bodmin Beatrice Road' from the address; the street is Beatrice Road, which is also the OSM nearest road at the pin (same spelling)."
   },
   {
    "id": "bristol-avonmouth",
@@ -205,7 +224,7 @@
    "country": "England",
    "region": "South West",
    "operator": "DVSA",
-   "address": "Unit M6, Cabot Park, Merebank Road, Avonmouth,",
+   "address": "Unit M6, Cabot Park, Merebank Road, Avonmouth",
    "postcode": "BS11 8AQ",
    "approximate": [
     51.516477,
@@ -236,6 +255,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -243,7 +270,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Burcott Road"
+   "osmNearestRoad": "Burcott Road",
+   "notes": "road: OSM nearest road at the pin is 'Burcott Road', a different street (the pin is inside Cabot Park); kept 'Merebank Road' from the address (OSM has Merebank Road, BS11 8AQ, same postcode and spelling, about 240 m from the pin). Address: removed a trailing empty locality comma left by the finder parser."
   },
   {
    "id": "bristol-kingswood",
@@ -282,6 +310,14 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -334,6 +370,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -345,7 +389,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Carn Brea Avenue"
+   "osmNearestRoad": "Carn Brea Avenue",
+   "notes": "road: OSM nearest road at the pin is 'Carn Brea Avenue', a different street; kept 'Station Road' from the address (OSM has Station Road at Pool, same spelling, about 300 m from the pin)."
   },
   {
    "id": "cheltenham",
@@ -361,7 +406,7 @@
     -2.064917
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "All Saints Road",
+   "road": "All Saints' Road",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -385,6 +430,15 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -392,7 +446,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Selkirk Street"
+   "osmNearestRoad": "Selkirk Street",
+   "notes": "road: address gives 'All Saints Road'; OSM spells the same street 'All Saints\u2019 Road' with an apostrophe (Nominatim search, tertiary road GL52 2HF, about 200 m from the pin), OSM spelling used. OSM nearest road at the pin is 'Selkirk Street', a different street; kept the street from the address."
   },
   {
    "id": "chippenham",
@@ -408,8 +463,8 @@
     -2.143717
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "Cornbrash Park",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -432,6 +487,15 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -441,7 +505,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Cornbrash Park",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Unit 11, Cavalier Court, Bumpers Farm', 'Chippenham']."
+   "notes": "road: address 'Unit 11, Cavalier Court, Bumpers Farm' names no street. Nominatim finds no Cavalier Court in OSM; 'Bumpers Farm' in OSM is the trunk road/estate about 400 m north. OSM nearest road at the pin is 'Cornbrash Park' (service road in Bumpers Farm Industrial Estate, about 10 m from the pin), so road set from OSM."
   },
   {
    "id": "dorchester",
@@ -488,6 +552,14 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -495,7 +567,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Peverell Avenue West"
+   "osmNearestRoad": "Peverell Avenue West",
+   "notes": "road: address '66 Peverell Avenue West' names the street; same as OSM nearest road at the pin 'Peverell Avenue West' (read after the tool fix for direction suffixes)."
   },
   {
    "id": "exeter",
@@ -535,6 +608,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -562,7 +643,7 @@
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": "Grace Road",
-   "status": "active",
+   "status": "needs_review",
    "dvsaLastDataMonth": "February-2025",
    "sources": [
     {
@@ -592,14 +673,22 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
-    "lorry and bus",
-    "Related content Book your driving test Change your driving test appointment Driving test: cars Explore the topic Driving tests and learning to drive or ride Teaching people to drive Is this page useful? Maybe Yes this page is useful No this page is not useful Thank you for your feedback Report a problem with this page Help us improve GOV.UK Do not include personal or financial information like your National Insurance number or credit card details"
+    "lorry and bus"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Grace Road West"
+   "osmNearestRoad": "Grace Road West",
+   "notes": "The GOV.UK finder still lists 'Exeter LGV' (Grace Road, Marsh Barton, EX2 8PU; searched from TR21 0PZ) but for lorry and bus tests only, no car tests, and DVSA DRT122F car data stops at February-2025 while other centres run to October-2026. Not closed, but apparently no longer a car test centre: decide whether it belongs in the car registry. road: OSM names the street at the pin 'Grace Road West' (EX2 8PU), not 'Grace Road'; unconfirmed. testTypes: removed page text the finder parser appended after 'lorry and bus'."
   },
   {
    "id": "gloucester",
@@ -639,6 +728,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -649,7 +746,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": null
+   "osmNearestRoad": null,
+   "notes": "road: kept 'Falcon Close' from the address. Nominatim reverse gives only an unnamed residential road at the pin (zoom 17 and 18, Copeland Park, GL2 4LY), so osmNearestRoad is empty; Nominatim search finds Falcon Close (GL2 4LY, same postcode and spelling) about 50 m from the pin."
   },
   {
    "id": "isles-of-scilly",
@@ -665,8 +763,8 @@
     -6.315366
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "The Parade",
+   "status": "active",
    "dvsaLastDataMonth": "September-2026",
    "sources": [
     {
@@ -696,9 +794,26 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/TR21%200PZ",
+     "title": "postcodes.io (ONS Postcode Directory, OGL) postcode in Hugh Town used to start the finder search",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "searchedFrom"
+     ]
     }
    ],
-   "notes": "Set `road`: the street the centre is on could not be read from ['Town Hall, St Marys', 'Isles of Scilly'].",
+   "notes": "Found by searching the finder from TR21 0PZ (Hugh Town, St Mary's; postcodes.io) because the tool found no postcode for the place name. road: address 'Town Hall, St Marys' names no street; OSM nearest road at the pin is 'The Parade' (Nominatim reverse, TR21 0LP), so road set from OSM. DVSA DRT122F data runs to September-2026.",
    "testTypes": [
     "car"
    ],
@@ -719,8 +834,8 @@
     -4.333566
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "B3362",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -743,6 +858,15 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -752,7 +876,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "B3362",
-   "notes": "Set `road`: the street the centre is on could not be read from ['Suite 4 Sheers Barton Barns, Lawhitton', 'Launceston']."
+   "notes": "road: address 'Suite 4 Sheers Barton Barns, Lawhitton' names no street. OSM nearest road at the pin is the B3362, which has a road number but no name in OSM; Nominatim also maps 'Launceston DVLA Driving Test Centre' (amenity=driver_training, PL15 9NJ, same postcode) on the B3362 about 250 m from the finder pin. Road set to 'B3362' from OSM."
   },
   {
    "id": "newton-abbot",
@@ -792,6 +916,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -815,7 +947,7 @@
     -5.542122
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Alverton Terrace",
+   "road": "Alverton Road",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -839,6 +971,15 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -847,7 +988,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Alverton Road"
+   "osmNearestRoad": "Alverton Road",
+   "notes": "road: address '1 Alverton Terrace' names a terrace that OSM maps as a building (Alverton Terrace, TR18 4JD), not a road; the terrace fronts Alverton Road, which is the OSM nearest road at the pin (tertiary, about 40 m away). Road set to 'Alverton Road'."
   },
   {
    "id": "plymouth",
@@ -887,6 +1029,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -914,7 +1064,7 @@
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": "Agaton Fort Road",
-   "status": "active",
+   "status": "needs_review",
    "dvsaLastDataMonth": "November-2024",
    "sources": [
     {
@@ -944,11 +1094,22 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
-   "testTypes": [],
+   "testTypes": [
+    "lorry and bus"
+   ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Budshead Road"
+   "osmNearestRoad": "Budshead Road",
+   "notes": "The GOV.UK finder still lists 'Plymouth LGV' (Agaton Fort, Agaton Fort Road, PL5 2QZ; searched from TR21 0PZ and PL5 2QZ) but for lorry and bus tests only, no car tests, and DVSA DRT122F car data stops at November-2024 while other centres run to October-2026. Not closed, but apparently no longer a car test centre: decide whether it belongs in the car registry. testTypes read from the finder page by hand (the parser returned none because the list has no closing full stop). road: OSM nearest road at the pin is 'Budshead Road', not 'Agaton Fort Road'; unconfirmed."
   },
   {
    "id": "poole",
@@ -964,7 +1125,7 @@
     -1.975664
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "- 20 Harwell Road",
+   "road": "Harwell Road",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -995,6 +1156,15 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad",
+      "road"
+     ]
     }
    ],
    "testTypes": [
@@ -1006,7 +1176,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Harwell Road"
+   "osmNearestRoad": "Harwell Road",
+   "notes": "road: the tool read '- 20 Harwell Road' from '4 - 20 Harwell Road'; the street is Harwell Road, same as the OSM nearest road at the pin."
   },
   {
    "id": "salisbury",
@@ -1045,6 +1216,14 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -1093,6 +1272,14 @@
       "country",
       "region",
       "closed"
+     ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
      ]
     }
    ],
@@ -1150,12 +1337,27 @@
      "fields": [
       "osmNearestRoad"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/SN1%201QP",
+     "title": "postcodes.io (ONS Postcode Directory, OGL) postcode in Swindon town used to start the finder search",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "searchedFrom"
+     ]
     }
    ],
-   "notes": "Set `road`: the street the centre is on could not be read from ['Chisledon Camp, Chisledon', 'Swindon'].",
+   "notes": "The GOV.UK finder still lists 'Swindon LGV' (Chisledon Camp, Chisledon, SN4 0FH; searched from SN1 1QP) but for lorry and bus tests only, no car tests, and DVSA DRT122F car data stops at June-2024 while other centres run to October-2026. Not closed, but apparently no longer a car test centre: decide whether it belongs in the car registry. road not set: the address names no street and OSM nearest road at the pin is 'Ladysmith Road'. testTypes: removed the disability-arrangements sentence the parser appended.",
    "testTypes": [
-    "lorry and bus",
-    "DVSA will make arrangements for you at this test centre if you have a disability"
+    "lorry and bus"
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Ladysmith Road"
@@ -1174,7 +1376,7 @@
     -3.08043
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Off Venture Way",
+   "road": "Venture Way",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -1198,6 +1400,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1208,7 +1418,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Crown Close"
+   "osmNearestRoad": "Crown Close",
+   "notes": "road: the tool read 'Off Venture Way'; the address names Venture Way as the road the business park is off. OSM nearest road at the pin is 'Crown Close' (service road, TA2 8RX); kept the street from the address, spelt as OSM names it (Venture Way, TA2 8RX, about 80 m from the pin)."
   },
   {
    "id": "trowbridge",
@@ -1248,13 +1459,22 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
     "car"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Broadcloth Lane"
+   "osmNearestRoad": "Broadcloth Lane",
+   "notes": "road: OSM nearest road at the pin is 'Broadcloth Lane', a different street; kept 'Weavers Drive' from the address (OSM has Weavers Drive in Trowbridge, same spelling, about 130 m from the pin)."
   },
   {
    "id": "weston-super-mare",
@@ -1270,8 +1490,8 @@
     -2.972427
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Sunnyside Road",
-   "status": "active",
+   "road": null,
+   "status": "needs_review",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -1294,6 +1514,22 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
+    },
+    {
+     "url": "https://api.postcodes.io/postcodes/BS23%203PZ",
+     "title": "postcodes.io (ONS Postcode Directory, OGL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "postcode cross-check"
+     ]
     }
    ],
    "testTypes": [
@@ -1302,7 +1538,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Sunnyside Road North"
+   "osmNearestRoad": "Sunnyside Road North",
+   "notes": "Finder lists 'Weston-super-Mare' at 'Plot 11, Sunnyside Road, North Industrial Estate', BS23 3PZ. The address is ambiguous: OSM has both 'Sunnyside Road' (about 350 m south of the pin) and 'Sunnyside Road North' (the OSM nearest road at the pin, zoom 17; zoom 18 gives 105 Sunnyside Road North, BS23 3PA), so the address may mean Sunnyside Road North with a comma before 'Industrial Estate'. postcodes.io puts BS23 3PZ at 51.341069,-2.972677, beside the pin. Decide which road; everything else is complete."
   },
   {
    "id": "yeovil",
@@ -1342,6 +1579,14 @@
       "region",
       "closed"
      ]
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/",
+     "title": "OpenStreetMap Nominatim reverse geocoding and search (ODbL)",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "osmNearestRoad"
+     ]
     }
    ],
    "testTypes": [
@@ -1349,7 +1594,8 @@
     "ADI part 3"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Abbots Meade"
+   "osmNearestRoad": "Abbots Meade",
+   "notes": "road: OSM nearest road at the pin is 'Abbots Meade', a different street inside Abbey Manor Business Centre; kept 'Preston Road' from the address (OSM has Preston Road, BA20 2EQ, same spelling, about 200 m from the pin)."
   }
  ],
  "source": {
