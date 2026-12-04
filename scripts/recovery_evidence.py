@@ -241,8 +241,11 @@ def validate(report, checkpoints, junction=WOODMAN_JUNCTION):
     summary.update(planning_seconds=(planning[-1]["seconds"] - d_snap["seconds"]) if planning else 0,
                    moved_while_planning_m=round(moved),
                    connector_start_along_m=connector.get("startAlongMetres"))
-    if len(planning) >= 2 and moved < 5:
-        fail("the car was parked while the connector was calculated; a real car keeps moving")
+    # The app holds its decision for a simulated 3 s network delay; at rehearsal
+    # speed that is about 36 m, more than the 30 m the old acceptance allowed.
+    if moved < 25:
+        fail(f"the car moved only {moved:.0f} m while the connector was calculated; "
+             "a real car keeps moving and the connector must still be accepted")
     if any(s["traceStage"] != "wrong_turn" for s in planning):
         fail("unexpected trace stage while the connector was calculated")
 

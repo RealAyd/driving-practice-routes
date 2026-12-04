@@ -63,11 +63,11 @@ def report(deviation_x=60, approach=APPROACH, connector_shape=None, retraced=0):
         snap("wrong_turn", x, y, leg)
     start = (snaps[-1]["latitude"], snaps[-1]["longitude"])
     seconds = t - 1
-    for moved in (12, 24):  # still driving while Mapbox calculates
+    for moved in (12, 24, 36):  # still driving while Mapbox calculates
         snap("wrong_turn", deviation_x + moved, 0, 1)
     connector = [(deviation_x, 0)] + (connector_shape or CONNECTOR)[1:]
     events.append({"seconds": t, "event": "connector_accepted_to_2", "leg": 1})
-    path = [p for p in walk(connector, 8) if not (p[1] == 0 and p[0] <= deviation_x + 24)]
+    path = [p for p in walk(connector, 8) if not (p[1] == 0 and p[0] <= deviation_x + 36)]
     for i, (x, y) in enumerate(path):
         snap("connector", x, y, 1, "rejoined(2)" if i == len(path) - 1 else "none")
     events.append({"seconds": t, "event": "rejoined_original", "leg": 2})
@@ -92,7 +92,7 @@ def report(deviation_x=60, approach=APPROACH, connector_shape=None, retraced=0):
         "connector": {"targetLeg": 2, "roads": ["Woodman Road", "Queen Street", "Warley Hill"],
                       "instructions": ["Drive east on Woodman Road.", "Turn right onto Queen Street."],
                       "lengthMetres": 600, "points": [list(start)] + [list(ll(*p)) for p in connector[1:]],
-                      "startAlongMetres": 24, "retracedMetres": retraced, "score": 80},
+                      "startAlongMetres": 36, "retracedMetres": retraced, "score": 80},
         "connectorCandidates": [
             {"seconds": seconds, "targetLeg": 2, "roads": ["Woodman Road", "Queen Street"], "lengthMetres": 600,
              "retracedMetres": retraced, "score": 80, "outcome": "chosen",
@@ -202,9 +202,9 @@ class RecoveryEvidenceTests(unittest.TestCase):
     def test_parked_car_during_connector_planning_fails(self):
         r = report()
         dev = next(i for i, s in enumerate(r["matchSnapshots"]) if s["coreEvent"] == "needsRecovery")
-        for s in r["matchSnapshots"][dev + 1:dev + 3]:
+        for s in r["matchSnapshots"][dev + 1:dev + 4]:
             s["latitude"], s["longitude"] = r["matchSnapshots"][dev]["latitude"], r["matchSnapshots"][dev]["longitude"]
-        self.assertIn("parked while the connector", " ".join(self.check(r)))
+        self.assertIn("a real car keeps moving", " ".join(self.check(r)))
 
     def test_choosing_a_worse_ranked_connector_fails(self):
         r = report()

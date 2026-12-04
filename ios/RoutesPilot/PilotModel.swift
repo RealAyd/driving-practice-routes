@@ -684,6 +684,14 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate, A
                     guard !Task.isCancelled, self.generation == requestGeneration, self.driving else { return }
                     responses.append((target, outcome.routes, outcome.timedOut))
                 }
+                // The rehearsal reproduces mobile-network latency: CI responses
+                // arrive within a second, so without this the synthetic car never
+                // moves between request and decision (run 47413970392). After 3 s
+                // at 12 m/s it is about 36 m on, beyond the old 30 m limit.
+                if self.rehearsal {
+                    try? await Task.sleep(nanoseconds: Self.rehearsalNetworkDelay)
+                    guard !Task.isCancelled, self.generation == requestGeneration, self.driving else { return }
+                }
                 // Judge every connector against where the car is now, after the
                 // last response, not where it was when the requests were sent.
                 if let current = self.latest {
@@ -754,6 +762,7 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate, A
     /// timeout, and cancelling its task does not end that wait, so the timeout
     /// races the request instead of relying on cancellation.
     static let connectorRequestTimeout: TimeInterval = 12
+    static let rehearsalNetworkDelay: UInt64 = 3_000_000_000
     private static func routes(_ fetch: Task<NavigationRoutes, Error>, timeout: TimeInterval) async -> (routes: NavigationRoutes?, timedOut: Bool) {
         let once = ResumeOnce()
         return await withCheckedContinuation { (continuation: CheckedContinuation<(routes: NavigationRoutes?, timedOut: Bool), Never>) in
