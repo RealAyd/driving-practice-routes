@@ -34,6 +34,8 @@ class FinderTests(unittest.TestCase):
                 '<p>This test centre provides these types of tests: lorry, bus You can access this test centre '
                 'if you use a wheelchair.</p></li></div>')
         self.assertEqual(centres.parse_finder(page)[0]["testTypes"], ["lorry", "bus"])
+        self.assertEqual(centres._test_types("car, ADI part 2 DVSA will make arrangements for you, "
+                                             "Workington Test Centre is temporarily moving"), ["car", "ADI part 2"])
 
     def test_street_from_real_finder_addresses(self):
         cases = {("Unit 20, Newburn Bridge Industrial Estate, Mainsforth Terrace",): "Mainsforth Terrace",
@@ -44,6 +46,9 @@ class FinderTests(unittest.TestCase):
                  ("Cross Street West", "Halifax"): "Cross Street West",
                  ("The Old Fire Station", "Gipton Approach"): "Gipton Approach",
                  ("Driving Test Centre Bridlington Units 23 & 24 Enterprise Way", "Bridlington"): "Enterprise Way",
+                 ("103 - 105 Carnarvon Road", "Clacton-on-Sea"): "Carnarvon Road",
+                 ("Off Coxmoor Road", "Sutton-in-Ashfield"): "Coxmoor Road",
+                 ("Unit 3, Second Drove", "Peterborough"): "Second Drove",
                  ("Unit 4, Glenaden Complex", "Altnagelvin Ind Estate"): None}
         for lines, road in cases.items():
             self.assertEqual(centres.street_from_address(list(lines)), road, lines)

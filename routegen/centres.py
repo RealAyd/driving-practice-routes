@@ -169,11 +169,22 @@ def parse_finder(page):
             "postcode": postcode if postcode and POSTCODE.match(postcode) else None,
             "position": [round(float(loc.group(1)), 6), round(float(loc.group(2)), 6)] if loc else None,
             # The wheelchair sentence can follow the list without a full stop.
-            "testTypes": [t.strip() for t in re.split(r"\s+You can(?:not)? ", tests.group(1))[0].split(",")
-                          if t.strip()] if tests else [],
+            "testTypes": _test_types(tests.group(1)) if tests else [],
             "wheelchairAccess": "if you use a wheelchair" in text and "cannot access" not in text,
         })
     return results
+
+
+def _test_types(listed):
+    """Test types are lower case apart from "ADI". The finder can run a notice
+    straight on ("... bus You can access ...", "DVSA will make arrangements
+    ...", "Workington Test Centre is temporarily moving"); cut it off."""
+    types = []
+    for item in listed.split(","):
+        item = re.split(r"\s+(?=(?!ADI\b)[A-Z])", item.strip())[0]
+        if item and (item[0].islower() or item.startswith("ADI")):
+            types.append(item)
+    return types
 
 
 def finder_lookup(postcode, pause=1.0):
@@ -198,6 +209,10 @@ def postcode_info(postcode):
     return body.get("result")
 
 
+# postcodes.io place records use older names for some regions.
+REGION_NAMES = {"East of England": {"east of england", "eastern"}}
+
+
 def place_postcode(name, country=None, region=None):
     """A postcode in a place of this name (to start a finder search), or None.
     Prefers a town or city in the centre's own country and region."""
@@ -205,7 +220,8 @@ def place_postcode(name, country=None, region=None):
     places = json.loads(_opener().open(url, timeout=30).read()).get("result") or []
     def rank(p):
         return (p.get("country") != country if country else 0,
-                (p.get("region") or "").lower() != region.lower() if region and country == "England" else 0,
+                (p.get("region") or "").lower() not in REGION_NAMES.get(region, {region.lower()})
+                if region and country == "England" else 0,
                 p.get("local_type") not in ("City", "Town", "Suburban Area", "Village"),
                 p.get("name_1", "").lower() != name.lower())
     for place in sorted(places, key=rank)[:1]:
@@ -218,7 +234,7 @@ def place_postcode(name, country=None, region=None):
 
 
 STREET = re.compile(r"\b(road|rd|street|st|lane|ln|avenue|ave|way|drive|dr|hill|place|crescent|close|terrace|row|"
-                    r"parade|boulevard|walk|wynd|brae|gate|bank|broadway|square|circus|green|mews|rise|vale|view|court|approach|batt)\.?"
+                    r"parade|boulevard|walk|wynd|brae|gate|bank|broadway|square|circus|green|mews|rise|vale|view|court|approach|batt|drove)\.?"
                     r"(\s+(?:north|south|east|west))?$", re.I)
 ABBREVIATIONS = {"rd": "Road", "st": "Street", "ln": "Lane", "ave": "Avenue", "dr": "Drive"}
 
@@ -230,7 +246,8 @@ def street_from_address(lines):
         # "Driving Test Centre Bridlington Units 23 & 24 Enterprise Way" -> "Enterprise Way"
         name = re.sub(r"^.*?\b(unit|units|suite|plot)\s+[0-9][0-9a-z\-/]*(\s*(&|and|-)\s*[0-9][0-9a-z\-/]*)*\s+",
                       "", part, flags=re.I)
-        name = re.sub(r"^[0-9][0-9a-z\-/]*\s+", "", name, flags=re.I).strip()
+        name = re.sub(r"^(off\s+)?[0-9][0-9a-z/]*(\s*[-–&]\s*[0-9][0-9a-z/]*)*\s+", "", name, flags=re.I)
+        name = re.sub(r"^off\s+", "", name, flags=re.I).strip()
         if re.search(r"\b(house|estate|park|centre|center|court|floor|dvsa|business|industrial)\b", name, re.I) \
                 and not re.search(r"\b(road|street|lane|way|drive)\b", name, re.I):
             continue
