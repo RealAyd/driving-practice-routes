@@ -79,3 +79,27 @@ Fixed in 9099269. "You've missed a turn. Finding a way back to your practice rou
 Validated by https://github.com/RealAyd/driving-practice-routes/actions/runs/39689486154: missed-turn message at 216 s and back-on-route at 299 s, both spoken in full. Uploaded as build 9 by https://github.com/RealAyd/driving-practice-routes/actions/runs/39691107093. Simulator speech completion is evidence of the app's speech logic, not of audibility on a phone; that still needs the owner's listening test.
 
 Owner device check, build 9 (22 October 2026): during the synthetic missed-turn rehearsal the phone said "You've missed a turn" followed by "Finding a way back to your practice route", then the connector directions. The back-on-route message on the device is not yet confirmed. Positions were synthetic; real-road GPS recovery is still outstanding.
+
+## Recovery from a moving car, connector quality (4 December 2026, not uploaded)
+
+Audit of build 9's recovery for a real drive found three faults the synthetic rehearsal hid, because the rehearsal held the car still while Mapbox calculated the connector:
+
+1. **Moving car rejected.** A connector was accepted only if its first point was within 30 m of the car. At 30 mph a car covers 30 m in about 2 s, so any normal response time would have rejected a valid connector on the road. Now the car is projected onto the connector's opening 250 m and accepted part-way along it (heading within 60° when moving, at least 30 m left). Commit 7b61c51.
+2. **Unanswered route requests stalled recovery and the approach forever.** Mapbox's routing call waits for a native callback with no timeout, and cancelling the task does not end the wait. CI run https://github.com/RealAyd/driving-practice-routes/actions/runs/47410270669 failed this way: deviation confirmed, then nothing. Requests are now made one at a time, each raced against a 12 s limit; a timed-out or failed request is logged and the next checkpoint tried, then the app holds and says no connection was found. The approach request has the same limit. Commit 2c398b4.
+3. **Connector arrival speech.** "You will arrive at your practice route" was spoken before rejoining. It is now suppressed while connecting, so "You're back on your practice route" is the only rejoin message. Commit 7b61c51.
+
+**Connector quality.** A legal connector with no U-turn can still loop through a residential street and back along the wrong road. Every candidate is now scored: duration, plus 0.25 s per metre driven back along road already used (the car's recent trail or the connector itself), 0.5 s per metre against the practice route, and 0.1 s per metre of practice route skipped. The lowest score wins. Every candidate, with its roads, metres retraced and outcome, is in the test report.
+
+**Evidence from real road drives.** Reports now include the app version and build, route id, every speech message with its outcome, and the connector candidates, on every drive, not only rehearsals. They still exclude GPS positions and the token. The passenger-operated road procedure is [ROAD_ACCEPTANCE_TEST.md](ROAD_ACCEPTANCE_TEST.md).
+
+**CI** (all with upload off, build number blank):
+
+- https://github.com/RealAyd/driving-practice-routes/actions/runs/47410270669 (7b61c51): failed, the stall above.
+- https://github.com/RealAyd/driving-practice-routes/actions/runs/47413970392 (2c398b4): passed. Mapbox offered only the Hampden Crescent loop (about 290 m retraced) to all three checkpoints ahead. Responses arrived within a second, so movement during planning was not exercised.
+- https://github.com/RealAyd/driving-practice-routes/actions/runs/47416748814 (9ad951e): passed. The rehearsal now keeps driving the wrong road during a 3 s simulated network delay, and CI fails unless the car moved at least 25 m. It moved 36 m and was accepted 36 m along the connector. Mapbox offered Woodman Road → Queen Street → Albert Street → Warley Hill (674 m, 0 m retraced, score 160) and ranked it above the two longer candidates. Missed-turn message at 216 s, back-on-route at 297 s, both spoken in full; finish at 501 s, 16 m from the endpoint.
+
+CI now also recomputes, from the retained geometry, the metres the chosen connector retraces, and fails if the app's figure differs by more than 60 m or if the chosen candidate was not the lowest-scored one.
+
+**Not established.** Recovery on real roads with the phone's GPS; that speech is audible in the car; the back-on-route message on the phone. Simulator speech completion is not audibility. Connector choice depends on what Mapbox returns, which differed between two runs an hour apart.
+
+**Next build.** Builds 1–9 have been used by earlier uploads, so 10 is the likely next number. App Store Connect must be checked before upload. No upload has been made; it awaits the owner's approval.

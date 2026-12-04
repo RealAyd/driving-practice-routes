@@ -15,7 +15,7 @@ The deliberate missed turn (step 5) is made only where it is legal and safe: a n
 
 ## Before setting off (parked safely)
 
-1. **Build.** Open Menu. The footer shows the version and build number. Record it. The test needs a build containing commit `7b61c51` or later (build 10 or later once uploaded). Build 9 does not have the fixes described in STATUS.md.
+1. **Build.** Open Menu. The footer shows the version and build number. Record it. The test needs a build containing commit `9ad951e` or later (build 10 or later, once uploaded with approval). Build 9 does not have the fixes described in STATUS.md.
 2. **Permissions.** iPhone Settings → Driving Test Routes Practice → Location: *While Using the App* (or Always) with **Precise Location on**.
 3. **Settings.** Menu → Navigation settings: *Spoken directions* on. Note the units and map style.
 4. **Screen recording.** Control Centre → long-press Screen Recording → Microphone **on**, so the cabin audio (the app's speech) is captured. Start recording.
@@ -33,7 +33,7 @@ Write down the clock time of every observation. The screen recording is the prim
 | 3 | Reach the Warley Hill start heading south. | "You have reached the start. The practice route begins now." Status changes to "Following the original practice route", then "Original route · section 2 of 8" at the first checkpoint. | Time; distance past the start when heard |
 | 4 | Follow the route down Warley Hill. | No "You will arrive at … checkpoint" speech. No missed-turn message while on the route. | Any false "missed a turn" |
 | 5 | **Deliberate missed turn:** where Woodman Road leaves Warley Hill on the left, turn left into Woodman Road (only if safe and legal). Keep driving normally. Do not stop. | Within about 5–10 s of the turn (the simulator confirmed it about 60 m into Woodman Road): "You've missed a turn. Finding a way back to your practice route." Orange "Missed turn" label. | Time of turn; time message started; whether it was heard in full |
-| 6 | Follow the reconnection directions. | Directions start after the missed-turn message, without cutting it off. Legal route, no U-turn. Ideally a forward route (for example Queen Street → Albert Street → Warley Hill) rather than a loop back along Woodman Road. | Roads used; any loop back along Woodman Road; any instruction that was confusing or late |
+| 6 | Follow the reconnection directions. | Directions start after the missed-turn message, without cutting it off. Legal route, no U-turn. Mapbox's choice varies between requests. On 4 December one simulator run was offered only a loop (left into Hampden Crescent, round it, right back along Woodman Road, left onto Warley Hill, about 290 m retraced); the next run was offered the forward route Woodman Road → Queen Street → Albert Street → Warley Hill (0 m retraced). The app now ranks the forward route first whenever Mapbox offers it. | Roads used; any loop back along Woodman Road; any instruction that was confusing or late |
 | 7 | Rejoin Warley Hill heading south. | "You're back on your practice route." heard once, in full, as you rejoin. There should be no "You have arrived at your practice route" beforehand. Status shows "Original route · section … · 1 reconnections". | Time; heard in full? |
 | 8 | Follow the rest of the route to Eagle Way. | Directions continue for the remaining sections. No further missed-turn messages. | Any problem |
 | 9 | Reach the finish on Eagle Way. | "Practice route complete. Stop only where it is safe and legal." Status: route finished with 1 skipped range. | Time |
