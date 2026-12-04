@@ -566,14 +566,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "needs_review",
+   "address": "Kingstown Industrial Estate, Carlisle",
+   "postcode": "CA3 0HA",
+   "approximate": [
+    54.924045,
+    -2.951174
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Parkhill Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -586,22 +599,21 @@
      ]
     },
     {
-     "url": "https://www.gov.uk/find-driving-test-centre",
+     "url": "https://nominatim.openstreetmap.org/reverse",
      "retrieved": "2026-12-04",
      "fields": [
-      "notes"
-     ]
-    },
-    {
-     "url": "https://api.postcodes.io/postcodes/CA3%208ES",
-     "title": "postcodes.io (ONS Postcode Directory, OGL) postcode in Carlisle used to start the finder search",
-     "retrieved": "2026-12-04",
-     "fields": [
-      "notes"
+      "osmNearestRoad",
+      "road"
      ]
     }
    ],
-   "notes": "DVSA name 'Carlisle LGV (Cars)' (DRT122F data to October-2026). Searching the GOV.UK finder from CA3 8ES (Carlisle, postcodes.io; `complete --hint`) lists no centre with that exact name. It lists 'Carlisle LGV' at 'Kingstown Industrial Estate, Carlisle', CA3 0HA, test types car, lorry and bus: a near-identical name without the '(Cars)' suffix. Left needs_review for the owner to confirm that 'Carlisle LGV' is this centre; the finder address also names no street."
+   "notes": "Owner decision (2026-12-04): the GOV.UK finder's 'Carlisle LGV' is the same centre as DVSA's name for this record. Searched from CA3 8ES. The address (Kingstown Industrial Estate) names no street, so `road` is the OpenStreetMap road at the finder pin.",
+   "testTypes": [
+    "car",
+    "lorry and bus"
+   ],
+   "wheelchairAccess": true,
+   "osmNearestRoad": "Parkhill Road"
   },
   {
    "id": "chadderton",
@@ -1853,14 +1865,27 @@
    "country": "England",
    "region": "North West",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "needs_review",
+   "address": "Everite Road, Widnes",
+   "postcode": "WA8 8PT",
+   "approximate": [
+    53.36258,
+    -2.771736
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Everite Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -1873,22 +1898,21 @@
      ]
     },
     {
-     "url": "https://www.gov.uk/find-driving-test-centre",
+     "url": "https://nominatim.openstreetmap.org/reverse",
      "retrieved": "2026-12-04",
      "fields": [
-      "notes"
-     ]
-    },
-    {
-     "url": "https://api.postcodes.io/postcodes/WA8%207EA",
-     "title": "postcodes.io (ONS Postcode Directory, OGL) postcode in Widnes used to start the finder search",
-     "retrieved": "2026-12-04",
-     "fields": [
-      "notes"
+      "osmNearestRoad"
      ]
     }
    ],
-   "notes": "DVSA name 'Widnes' (DRT122F data to October-2026). Searching the GOV.UK finder from WA8 7EA (Widnes, postcodes.io) lists no centre named exactly 'Widnes'; it lists 'Widnes (Liverpool)' at 'Everite Road, Widnes', WA8 8PT, test types car, ADI part 2, ADI part 3. Near-identical name; left needs_review for the owner to confirm they are the same centre."
+   "notes": "Owner decision (2026-12-04): the GOV.UK finder's 'Widnes (Liverpool)' is the same centre as DVSA's name for this record. Searched from WA8 7EA. Road from the address; OpenStreetMap gives the same road at the pin.",
+   "testTypes": [
+    "car",
+    "ADI part 2",
+    "ADI part 3"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Everite Road"
   },
   {
    "id": "workington",

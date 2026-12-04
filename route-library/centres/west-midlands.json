@@ -258,14 +258,27 @@
    "country": "England",
    "region": "West Midlands",
    "operator": "DVSA",
-   "address": null,
-   "postcode": null,
-   "approximate": null,
-   "positionSource": null,
-   "road": null,
-   "status": "needs_review",
+   "address": "Cocks Moors Woods Leisure Centre, Alcester Road South, Birmingham",
+   "postcode": "B14 6ER",
+   "approximate": [
+    52.417006,
+    -1.889038
+   ],
+   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "road": "Alcester Road South",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
+    {
+     "url": "https://www.gov.uk/find-driving-test-centre",
+     "retrieved": "2026-12-04",
+     "fields": [
+      "address",
+      "postcode",
+      "approximate",
+      "testTypes"
+     ]
+    },
     {
      "url": "https://assets.publishing.service.gov.uk/media/6af6edb3ccb3ea58ac874280/drt122f-car-driving-test-availability-by-driving-test-centre.ods",
      "title": "DVSA DRT122F car driving test availability by driving test centre (Open Government Licence v3.0)",
@@ -278,22 +291,19 @@
      ]
     },
     {
-     "url": "https://www.gov.uk/find-driving-test-centre",
+     "url": "https://nominatim.openstreetmap.org/reverse",
      "retrieved": "2026-12-04",
      "fields": [
-      "notes"
-     ]
-    },
-    {
-     "url": "https://api.postcodes.io/postcodes/B14%205AE",
-     "title": "postcodes.io (ONS Postcode Directory, OGL) postcode in Brandwood, Birmingham used to start the finder search",
-     "retrieved": "2026-12-04",
-     "fields": [
-      "notes"
+      "osmNearestRoad"
      ]
     }
    ],
-   "notes": "DVSA name 'Birmingham (Cocks Moors)' (DRT122F data to October-2026). Searching the GOV.UK finder from B14 5AE (Brandwood, Birmingham, postcodes.io) lists no centre with that exact name; it lists 'Birmingham (Cocks Moors Woods Leisure Centre)' at 'Cocks Moors Woods Leisure Centre, Alcester Road South, Birmingham', B14 6ER, test type car. Near-identical name; left needs_review for the owner to confirm. The separate record birmingham-cocks-moors-woods ('Birmingham (Cocks Moors Woods)') is marked closed in DRT122F (last data January-2023)."
+   "notes": "Owner decision (2026-12-04): the GOV.UK finder's 'Birmingham (Cocks Moors Woods Leisure Centre)' is the same centre as DVSA's name for this record. Searched from B14 5AE. Road from the address (Alcester Road South, the A435). OpenStreetMap's road at the pin is a residential road it names 'Alchester Road South'; the A435 itself is about 420 m from the pin. Kept the address street; the generator stops if Mapbox has no such road within 400 m, in which case review the start road.",
+   "testTypes": [
+    "car"
+   ],
+   "wheelchairAccess": false,
+   "osmNearestRoad": "Alchester Road South"
   },
   {
    "id": "birmingham-garretts-green",

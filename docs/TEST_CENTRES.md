@@ -69,7 +69,7 @@ Each centre's generation uses several hundred Mapbox requests (Brentwood: 435). 
 
 ## Registry status (4 December 2026)
 
-385 centres: 317 `active`, 17 `needs_review`, 51 `closed`. Every region has been completed with the procedure above; `check` reports 0 problems. `active` still means desk-checked from public sources, not visited. Nothing has been generated for any centre except Brentwood.
+385 centres: 322 `active`, 11 `needs_review`, 52 `closed`. Every region has been completed with the procedure above; `check` reports 0 problems. `active` still means desk-checked from public sources, not visited. Nothing has been generated for any centre except Brentwood.
 
 ### Owner decisions (4 December 2026)
 
@@ -79,18 +79,7 @@ Each centre's generation uses several hundred Mapbox requests (Brentwood: 435). 
 4. **Numbered roads are accepted** where OpenStreetMap gives no street name and the address names none: Benbecula (B892), Isle of Mull (A849), Isle of Tiree (B8065), Launceston (B3362). Each record's `notes` says why.
 5. **Start road check at generation.** The generator looks for the registry `road` in Mapbox by its name, its Welsh/Gaelic/English name variants or its road number. If Mapbox has no such road within 400 m, generation stops with a message, after one lookup, instead of starting routes on another road. This covers Stornoway (Sràid a' Chidhe) and Pwllheli (Ffordd Caerdydd).
 
-### Waiting for the owner
-
-**Finder name differs from the DVSA name.** DVSA's statistics and the GOV.UK finder sometimes name the same centre differently. These records are otherwise complete but are not made active automatically:
-
-| Record (DVSA name) | Finder name | Finder address |
-| --- | --- | --- |
-| Greenford (Horsenden Lane) | Greenford (London) | 96 Horsenden Lane North, UB6 7QH |
-| Carlisle LGV (Cars) | Carlisle LGV | Kingstown Industrial Estate, CA3 0HA |
-| Widnes | Widnes (Liverpool) | Everite Road, WA8 8PT |
-| Birmingham (Cocks Moors) | Birmingham (Cocks Moors Woods Leisure Centre) | Alcester Road South, B14 6ER |
-| Dunfermline (Vine) | Dunfermline | Vine Conference Centre, 131 Garvock Hill, KY11 4JU |
-| Medway Ambley Road | Medway Ambely Road (Formally Gillingham LGV) | Ambley Road, ME8 0SJ (lorry and bus; notice says car tests will begin) |
+6. **Finder names that differ from DVSA's name** are the same centre and active: Greenford (Horsenden Lane) = "Greenford (London)", Carlisle LGV (Cars) = "Carlisle LGV", Widnes = "Widnes (Liverpool)", Birmingham (Cocks Moors) = "Birmingham (Cocks Moors Woods Leisure Centre)", Dunfermline (Vine) = "Dunfermline". `medway-ambley-road` ("Medway Ambely Road (Formally Gillingham LGV)") is closed under rule 1 until the finder lists car tests there.
 
 ### Other records needing review
 
