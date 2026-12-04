@@ -257,3 +257,18 @@ class SnapTests(unittest.TestCase):
     def test_unknown_start_road_stops_generation(self):
         with self.assertRaises(ValueError):
             g.snap(self.fake({"name": "Other Road"}, "Other Road"), START, "Warley Hill")
+
+    def test_named_road_found_from_a_nearby_point(self):
+        class M:
+            calls = 0
+            def tilequery(self, point, radius=400, limit=50):
+                M.calls += 1
+                props = {"name": "Service road"} if M.calls == 1 else {"name": "St John's Road"}
+                return {"features": [{"geometry": {"type": "Point", "coordinates": [START[1] + 0.003, START[0]]},
+                                      "properties": props}]}
+            def directions(self, waypoints, **_):
+                p = waypoints[0]
+                return {"waypoints": [{"location": [p[1], p[0]], "name": "St John's Road", "distance": 1}]}
+        point, _, _ = g.snap(M(), START, "St. John's Road")
+        self.assertAlmostEqual(point[1], START[1] + 0.003)
+        self.assertEqual(M.calls, 2)

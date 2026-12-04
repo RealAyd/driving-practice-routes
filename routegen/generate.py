@@ -2,6 +2,7 @@
 Mapbox driving directions. Routes start and finish at the centre's road."""
 import hashlib
 import json
+import re
 
 from . import geo, validate as v
 from .mapbox import MapboxError, now
@@ -25,29 +26,47 @@ def centre_for_generation(centre_id):
 VIA_CLASSES = ["secondary", "tertiary", "primary", "trunk", "street"]
 
 
+def _road_key(name):
+    """Road names compared without case, punctuation or "Saint"/"St" spelling."""
+    words = re.sub(r"[^a-z0-9 ]+", " ", (name or "").lower().replace("'", "")).split()
+    return " ".join("st" if w == "saint" else w for w in words)
+
+
 def snap(mapbox, point, road=None):
     """Start position: the nearest point on the centre's own road when known,
     otherwise the nearest drivable road. Returns (point, road name, metres moved)."""
     named = []
     if road:
-        try:
-            body = mapbox.tilequery(point, radius=400, limit=50)
+        want = _road_key(road)
+        # One Tilequery returns at most 50 road features; on a business estate
+        # those can all be service roads and paths nearer than the named road.
+        # Look again from four points around the centre before giving up.
+        for centre in [point] + [geo.destination(point, b, 200) for b in (0, 90, 180, 270)]:
+            try:
+                body = mapbox.tilequery(centre, radius=400, limit=50)
+            except MapboxError:
+                continue
             # Mapbox may hold a Welsh or Gaelic street under name_cy/name_gd,
             # or a numbered road under ref.
-            named = [f for f in body.get("features", []) if f.get("geometry", {}).get("type") == "Point"
-                     and road in {v for k, v in f.get("properties", {}).items()
-                                  if k == "ref" or k == "name" or k.startswith("name_")}]
+            named += [f for f in body.get("features", []) if f.get("geometry", {}).get("type") == "Point"
+                      and want in {_road_key(v) for k, v in f.get("properties", {}).items()
+                                   if isinstance(v, str) and (k == "ref" or k == "name" or k.startswith("name_"))}]
             if named:
-                best = min(named, key=lambda f: f["properties"].get("tilequery", {}).get("distance", 1e9))
-                lon, lat = best["geometry"]["coordinates"]
-                point = (lat, lon)
-        except MapboxError:
-            pass
+                break
+        if named:
+            def at(f):
+                lon, lat = f["geometry"]["coordinates"]
+                return (lat, lon)
+            best = min(named, key=lambda f: geo.distance(point, at(f)))
+            if geo.distance(point, at(best)) <= 600:
+                point = at(best)
+            else:
+                named = []
     body = mapbox.directions([point, geo.destination(point, 90, 500)])
     w = body["waypoints"][0]
-    if road and not named and w.get("name", "") != road:
+    if road and not named and _road_key(w.get("name", "")) != _road_key(road):
         # Starting on a different road would put every route in the wrong place.
-        raise ValueError(f"Mapbox has no road named {road!r} within 400 m of the centre; the nearest is "
+        raise ValueError(f"Mapbox has no road named {road!r} within 600 m of the centre; the nearest is "
                          f"{w.get('name', '')!r}. Check the registry `road` before generating.")
     return (w["location"][1], w["location"][0]), w.get("name", ""), round(w.get("distance", 0), 1)
 
