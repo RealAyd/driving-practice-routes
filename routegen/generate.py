@@ -28,9 +28,14 @@ VIA_CLASSES = ["secondary", "tertiary", "primary", "trunk", "street"]
 
 # Mapbox abbreviates street types ("Merebank Rd", "Kings Weston Ln").
 _ROAD_WORDS = {"road": "rd", "lane": "ln", "street": "st", "saint": "st", "avenue": "ave", "av": "ave",
-               "drive": "dr", "crescent": "cres", "close": "cl", "court": "ct", "place": "pl", "square": "sq",
-               "terrace": "ter", "gardens": "gdns", "grove": "gr", "park": "pk", "parade": "pde",
-               "highway": "hwy", "boulevard": "blvd", "north": "n", "south": "s", "east": "e", "west": "w"}
+               "drive": "dr", "crescent": "cres", "cr": "cres", "close": "cl", "court": "ct", "place": "pl",
+               "square": "sq", "terrace": "ter", "terr": "ter", "gardens": "gdns", "grove": "gr", "gro": "gr",
+               "park": "pk", "parade": "pde", "parkway": "pkwy", "pky": "pkwy", "highway": "hwy",
+               "boulevard": "blvd", "approach": "appr", "circus": "cir", "circle": "cir", "mount": "mt",
+               "point": "pt", "heights": "hts", "green": "grn", "walk": "wlk", "view": "vw", "bridge": "br",
+               "brg": "br", "expressway": "expy", "industrial": "ind", "estate": "est", "centre": "ctr",
+               "north": "n", "south": "s", "east": "e", "west": "w", "upper": "upr", "lower": "lwr",
+               "great": "gt", "little": "lt"}
 
 
 def _road_key(name):
