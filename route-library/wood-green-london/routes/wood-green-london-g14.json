@@ -1,0 +1,640 @@
+{
+ "id": "wood-green-london-g14",
+ "centreId": "wood-green-london",
+ "sector": 312,
+ "title": "High Road and Green Lanes",
+ "distanceMetres": 6268,
+ "durationSeconds": 1540,
+ "geometry": "qx|yHtmSBLP`ADPH`@L\\F\\FZJh@Hd@FZH^Db@f@hCLr@Jr@Hn@Fj@N~AB`@?HFn@@FBH@P?t@?X?N@X@JCVBZ@N@BBT@N?FBPD\\@PDd@PbBFp@LrANnAN~@Jp@@FBFNx@F`@BNBR@ZEf@OvAIp@Ed@]~CKbA_@pDCRCNG\\IZEPEPCFCLOn@Wl@GLEHKHQ[CIASEs@CWEc@Ks@EWG]CKCGQk@Wk@S]MQACACMQGIIESMsBa@mEcAQE_@EM?I@MEIIDUHW@GDEBELc@?CTaAp@uCh@yBBKH_@DOPq@FW^}AFULg@Nm@VcAFW?A?KBY@U_@HC@}@RKAA?UDYJq@PaAVA@OBo@P]HUHYHIDA?a@Pi@T_@L}Ab@G@E?E?M?SEUKmAm@MGa@EcAIMAQAcBE@V?F@`A?LBv@?R?DBxA@hA@\\?r@@d@BjA?ZD~CCb@ALEJQOMGeASQCGASI_Bq@@IL}@J{@@iA@cAByB@wA@k@@y@AsA?WIAcA[aA[e@OA?GCEAMG??QIYKSI?WAuBEaFE}FCiGEuGCaEAyAA]IBM@K?I?OAMAs@YgA]_Ae@YMSOe@c@u@s@GTAhB@lBB~C?\\@~A?dFClRKvAAP|Af@PFTHNFD@FBHBJDtBz@LBh@Pd@Pv@XRHXJPH??LFD@FB@?d@NdCv@H@v@?bC?bBDP@pAJ`@DLFVLt@^TJRDL?D?D?FA|Ac@^Mh@U`@Q@?HEn@S\\In@QNC@A`AWp@QXKTE@?HOp@QDADAf@MPEJEFALD\\Ih@Oj@QTKFCHG`@YBARODCPM@?BCBCVOBIFI@ADEBATY?}@?MB[Go@?ICa@O_BGk@Io@Ks@Ms@g@iCM]I_@G[Ga@CMI_@G[G]Ec@Ia@EQQaACM",
+ "selfOverlap": 0.065,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.598334,
+   "longitude": -0.10475,
+   "heading": 245.2
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.597669,
+   "longitude": -0.118144,
+   "heading": 75.7
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.601054,
+   "longitude": -0.11173,
+   "heading": 345.0
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.603603,
+   "longitude": -0.11183,
+   "heading": 4.9
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.604225,
+   "longitude": -0.112615,
+   "heading": 266.6
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.605591,
+   "longitude": -0.111628,
+   "heading": 14.6
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.608772,
+   "longitude": -0.10487,
+   "heading": 268.5
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.602905,
+   "longitude": -0.112022,
+   "heading": 199.6
+  },
+  {
+   "name": "Wood Green (London) test centre",
+   "latitude": 51.598334,
+   "longitude": -0.10475,
+   "heading": 65.6
+  }
+ ],
+ "contentHash": "ae340c7ee8d35006",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 11,
+  "stopSigns": 0,
+  "giveWaySigns": 1,
+  "railwayCrossings": 0,
+  "leftTurns": 7,
+  "rightTurns": 5,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 3887,
+   "street": 1690,
+   "secondary": 452,
+   "tertiary": 240,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 4451,
+   "30 mph": 1817
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Lordship Lane",
+   "High Road",
+   "Green Lanes",
+   "Berkshire Gardens",
+   "Arcadian Gardens",
+   "Park Avenue"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southwest on Lordship Lane/A109.",
+   "name": "Lordship Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1044,
+   "duration": 295,
+   "location": [
+    51.598334,
+    -0.10475
+   ]
+  },
+  {
+   "instruction": "Turn right onto Park Avenue/B151.",
+   "name": "Park Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 51,
+   "duration": 18,
+   "location": [
+    51.597505,
+    -0.118814
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Park Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.597669,
+    -0.118144
+   ]
+  },
+  {
+   "instruction": "Drive east on Park Avenue/B151.",
+   "name": "Park Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 401,
+   "duration": 124,
+   "location": [
+    51.597669,
+    -0.118144
+   ]
+  },
+  {
+   "instruction": "Turn right onto Bounds Green Road/A109.",
+   "name": "Bounds Green Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 369,
+   "duration": 124,
+   "location": [
+    51.600634,
+    -0.115733
+   ]
+  },
+  {
+   "instruction": "Turn left onto High Road/A105.",
+   "name": "High Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 225,
+   "duration": 57,
+   "location": [
+    51.599082,
+    -0.111055
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.601054,
+    -0.11173
+   ]
+  },
+  {
+   "instruction": "Drive north on High Road/A105.",
+   "name": "High Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 293,
+   "duration": 46,
+   "location": [
+    51.601054,
+    -0.11173
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.603603,
+    -0.11183
+   ]
+  },
+  {
+   "instruction": "Drive north on High Road/A105.",
+   "name": "High Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 73,
+   "duration": 9,
+   "location": [
+    51.603603,
+    -0.11183
+   ]
+  },
+  {
+   "instruction": "Turn left onto Truro Road.",
+   "name": "Truro Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 58,
+   "duration": 15,
+   "location": [
+    51.604255,
+    -0.111784
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Truro Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.604225,
+    -0.112615
+   ]
+  },
+  {
+   "instruction": "Drive west on Truro Road.",
+   "name": "Truro Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 222,
+   "duration": 50,
+   "location": [
+    51.604225,
+    -0.112615
+   ]
+  },
+  {
+   "instruction": "Turn right onto Palmerston Road.",
+   "name": "Palmerston Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 141,
+   "duration": 30,
+   "location": [
+    51.604184,
+    -0.115805
+   ]
+  },
+  {
+   "instruction": "Turn right onto Sidney Road.",
+   "name": "Sidney Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 243,
+   "duration": 49,
+   "location": [
+    51.605398,
+    -0.11525
+   ]
+  },
+  {
+   "instruction": "Turn left onto High Road/A105.",
+   "name": "High Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 45,
+   "duration": 11,
+   "location": [
+    51.605199,
+    -0.11178
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.605591,
+    -0.111628
+   ]
+  },
+  {
+   "instruction": "Drive north on High Road/A105.",
+   "name": "High Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 114,
+   "duration": 23,
+   "location": [
+    51.605591,
+    -0.111628
+   ]
+  },
+  {
+   "instruction": "Turn right onto Arcadian Gardens.",
+   "name": "Arcadian Gardens",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 511,
+   "duration": 95,
+   "location": [
+    51.606578,
+    -0.111175
+   ]
+  },
+  {
+   "instruction": "Turn left onto Wolves Lane.",
+   "name": "Wolves Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 240,
+   "duration": 36,
+   "location": [
+    51.606735,
+    -0.103785
+   ]
+  },
+  {
+   "instruction": "Turn left onto Berkshire Gardens.",
+   "name": "Berkshire Gardens",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 149,
+   "duration": 34,
+   "location": [
+    51.608754,
+    -0.102732
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Berkshire Gardens",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.608772,
+    -0.10487
+   ]
+  },
+  {
+   "instruction": "Drive west on Berkshire Gardens.",
+   "name": "Berkshire Gardens",
+   "type": "depart",
+   "modifier": "",
+   "distance": 366,
+   "duration": 72,
+   "location": [
+    51.608772,
+    -0.10487
+   ]
+  },
+  {
+   "instruction": "Turn left onto Green Lanes/A105. Continue on A105.",
+   "name": "Green Lanes",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 679,
+   "duration": 115,
+   "location": [
+    51.60885,
+    -0.110145
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Green Lanes",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.602905,
+    -0.112022
+   ]
+  },
+  {
+   "instruction": "Drive south on High Road/A105.",
+   "name": "High Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 666,
+   "duration": 256,
+   "location": [
+    51.602905,
+    -0.112022
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lordship Lane/A109.",
+   "name": "Lordship Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 379,
+   "duration": 82,
+   "location": [
+    51.597221,
+    -0.109858
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lordship Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.598334,
+    -0.10475
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "352 geometry points over 8 connected sections; largest checkpoint snap 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T06:36:24Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T06:36:24Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "26 min, 3.9 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T06:36:24Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 11 signal-controlled junctions, 12 turns, 2 speed-limit bands, 4 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T06:36:24Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T06:36:24Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "9 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T06:36:24Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T06:36:24Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 6% of its own roads; shares 23% with wood-green-london-g13",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T06:36:27Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.597505,
+    -0.118814
+   ],
+   "missedInstruction": "Turn right onto Park Avenue/B151.",
+   "wrongExitBearing": 222,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 326,
+   "connectorMetres": 1096,
+   "connector": "cq|yHrgVGBM?GCEGGICIGKOYQ[CIASEs@I{@Ks@EWG]CKCGQk@Wk@S]MQACACMQGIIESMsBa@mEcAQE_@EM?I@MEIIDUHW@GDEBELc@?CTaAp@uCh@yBBKH_@DOPq@FW^}AFULg@Nm@VcAFW?A?KBY@U_@HC@}@RKAA?UDYJq@PaAVA@OBo@P]HUH"
+  },
+  {
+   "at": [
+    51.604255,
+    -0.111784
+   ],
+   "missedInstruction": "Turn left onto Truro Road.",
+   "wrongExitBearing": 0,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 13,
+   "connectorMetres": 90,
+   "connector": "_a~yHryTW?w@?IAcA["
+  },
+  {
+   "at": [
+    51.605199,
+    -0.11178
+   ],
+   "missedInstruction": "Turn left onto High Road/A105.",
+   "wrongExitBearing": 180,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 361,
+   "connectorMetres": 1912,
+   "connector": "c`~yHryTnA?bBDP@pAJ`@DLFlAl@TJRDL?D?D?FA|Ac@^Mh@U`@Q@?HEn@S\\In@QCWKgAGg@Ii@Ie@Oi@EQESI]WaAAEUi@Wi@Yq@Om@AUCUC_@Ck@CYAUCc@C_@AQC{@Cg@?g@@O?OFgB?_@?]?OAM?MAIAGAIEKCKCEEECEEGSSIKIQ_Ay@EEAAKIIIk@e@_@_@ILE@GAGAKAG?k@GECEAOGk@Gu@Kk@I[EYEKAM?O@K@WBSA[Cw@KmAOUA]BO@m@Fu@LQ@IBM@K?I?OAMAs@YgA]_Ae@YMSOe@c@u@s@GTAhB@lBB~C?\\"
+  },
+  {
+   "at": [
+    51.606735,
+    -0.103785
+   ],
+   "missedInstruction": "Turn left onto Wolves Lane.",
+   "wrongExitBearing": 172,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 129,
+   "connectorMetres": 703,
+   "connector": "wi~yHzfSH?NA?`@DpD@zBeCBCaEAyAA]IBM@K?I?OAMAs@YgA]_Ae@YMSOe@c@u@s@GTAhB@lBB~C?\\"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 312,
+  "loopRadiusMetres": 1029,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    51.597439,
+    -0.11876
+   ],
+   [
+    51.604506,
+    -0.11563
+   ],
+   [
+    51.607483,
+    -0.103622
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "wood-green-london-g01": 0.089,
+  "wood-green-london-g02": 0.089,
+  "wood-green-london-g03": 0.089,
+  "wood-green-london-g04": 0.0,
+  "wood-green-london-g05": 0.0,
+  "wood-green-london-g06": 0.0,
+  "wood-green-london-g07": 0.0,
+  "wood-green-london-g08": 0.0,
+  "wood-green-london-g09": 0.0,
+  "wood-green-london-g10": 0.073,
+  "wood-green-london-g11": 0.145,
+  "wood-green-london-g12": 0.153,
+  "wood-green-london-g13": 0.234,
+  "wood-green-london-g15": 0.089
+ },
+ "classification": "ready_for_review",
+ "reasons": [
+  "Advisory \u00b7 Road types and driving situations: 0 roundabouts, 11 signal-controlled junctions, 12 turns, 2 speed-limit bands, 4 road classes; no roundabouts"
+ ],
+ "score": 70.7,
+ "version": 1,
+ "generatedAt": "2026-12-05T06:36:27Z"
+}

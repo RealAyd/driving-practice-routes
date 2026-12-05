@@ -1,0 +1,600 @@
+{
+ "id": "wood-green-london-g15",
+ "centreId": "wood-green-london",
+ "sector": 336,
+ "title": "Bounds Green Road and Bowes Road",
+ "distanceMetres": 6594,
+ "durationSeconds": 1601,
+ "geometry": "qx|yHtmSBLP`ADPH`@L\\F\\FZJh@Hd@FZH^Db@f@hCLr@Jr@Hn@Fj@N~AB`@?HFn@@FBH@P?t@?XKJIHEFC@IFG?GBWNCBCBA?QLEBSNC@a@XIFGBUJk@Pi@N]HCDGHE@ODKj@CLIF?@GVWbAOl@Mf@GT_@|AGVQp@ENI^CJi@xBq@tCU`A?BGPEP?D?H?DADELAHGVENCHENYjAMl@Oj@Kh@CFAFOh@Mb@?Bk@rB]bA]fAa@fAe@rAi@vA[p@GJMRA@MN?@QNa@XA@CB}@b@k@VGBWNMF{@b@gAj@QFWLcAh@C@EBOHMAGDSLSLA@GBEDMLSNKJMLMNIHORCDW`@ORORWd@EHIL]p@??Id@IXEHCHCFGLGNKOKOCECEAAAECKAA][KGWGOESEe@OiCo@oA]wAm@OECAIC{Ae@SGEAUImBm@w@YoIiCa@MGCGCEAKCWIL{@@MZcC\\wCJs@@KDo@LoB@c@?QBqA@s@EwBAK?WI_BEk@KwCEuACmAAs@?o@?M?M?]@WB}B@]@y@@c@FU@OBe@\\yIDgA?M@IFSN_@RCV?FJfAEASCwAGqFK{DAc@GgD?a@AO?[@_E?mABoI?]@?H@|ANL@T@~ALR@vA@X?p@A^AD?N?T@TDRFDBXPd@Zt@r@d@b@RNXL~@d@fA\\r@XL@N@H?J?LAHCPAt@MVCTCNA\\CT@lANv@JZBR@VCJANAL?J@XDZDj@Ht@Jj@FNEHIFKF]DS@IBSa@eB_@_By@sDWiAKa@EUAEW_AGYS_AOq@Kc@EQS}@UmAIk@Im@Ee@Ei@G{@Co@Cm@A_BH?TAf@?dACfACj@ArCEP?NAJ@HBBFFFR\\j@|@^j@Xb@V`@^h@PXn@bAPV\\h@n@`AZf@BDj@|@Zd@d@p@V`@LTX`@FJD@FBNTFH??@@B?@?B?@APG@ABVDV@F@FBRFVVzADTBH\\pBLd@DJBJHV@B?@H\\f@`C@HH\\P`AP~@FT",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.598334,
+   "longitude": -0.10475,
+   "heading": 245.2
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.600455,
+   "longitude": -0.115309,
+   "heading": 299.2
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.606527,
+   "longitude": -0.123702,
+   "heading": 292.7
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.612572,
+   "longitude": -0.119062,
+   "heading": 101.8
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.611778,
+   "longitude": -0.106628,
+   "heading": 85.8
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.606264,
+   "longitude": -0.103678,
+   "heading": 173.2
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.604279,
+   "longitude": -0.096758,
+   "heading": 178.1
+  },
+  {
+   "name": "Wood Green (London) test centre",
+   "latitude": 51.598334,
+   "longitude": -0.10475,
+   "heading": 245.2
+  }
+ ],
+ "contentHash": "b6cf57583ace1a71",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 12,
+  "stopSigns": 0,
+  "giveWaySigns": 2,
+  "railwayCrossings": 0,
+  "leftTurns": 3,
+  "rightTurns": 8,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 2298,
+   "tertiary": 2219,
+   "secondary": 731,
+   "trunk": 638,
+   "street": 504,
+   "trunk_link": 204,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 4814,
+   "30 mph": 1780
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Bounds Green Road",
+   "Bowes Road",
+   "Brownlow Road",
+   "Perth Road",
+   "Lordship Lane",
+   "Melville Gardens"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southwest on Lordship Lane/A109. Continue on Lordship Lane.",
+   "name": "Lordship Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 385,
+   "duration": 166,
+   "location": [
+    51.598334,
+    -0.10475
+   ]
+  },
+  {
+   "instruction": "Turn right onto High Road/A105.",
+   "name": "High Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 219,
+   "duration": 55,
+   "location": [
+    51.597162,
+    -0.109919
+   ]
+  },
+  {
+   "instruction": "Turn left onto Bounds Green Road/A109.",
+   "name": "Bounds Green Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 339,
+   "duration": 92,
+   "location": [
+    51.598982,
+    -0.111032
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bounds Green Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.600455,
+    -0.115309
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Bounds Green Road/A109.",
+   "name": "Bounds Green Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 932,
+   "duration": 193,
+   "location": [
+    51.600455,
+    -0.115309
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bounds Green Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.606527,
+    -0.1237
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Bounds Green Road/A109.",
+   "name": "Bounds Green Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 51,
+   "duration": 19,
+   "location": [
+    51.606527,
+    -0.1237
+   ]
+  },
+  {
+   "instruction": "Turn right onto Brownlow Road/B106.",
+   "name": "Brownlow Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 731,
+   "duration": 256,
+   "location": [
+    51.606777,
+    -0.124314
+   ]
+  },
+  {
+   "instruction": "Turn right onto A406/Bowes Road.",
+   "name": "Bowes Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 170,
+   "duration": 36,
+   "location": [
+    51.613038,
+    -0.121406
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bowes Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.612572,
+    -0.119062
+   ]
+  },
+  {
+   "instruction": "Drive east on A406/Bowes Road.",
+   "name": "Bowes Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 468,
+   "duration": 87,
+   "location": [
+    51.612572,
+    -0.119062
+   ]
+  },
+  {
+   "instruction": "Take the slip road on the right.",
+   "name": "Bowes Road",
+   "type": "off ramp",
+   "modifier": "slight right",
+   "distance": 204,
+   "duration": 49,
+   "location": [
+    51.612644,
+    -0.11234
+   ]
+  },
+  {
+   "instruction": "Turn right onto Green Lanes/A105.",
+   "name": "Green Lanes",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 71,
+   "duration": 20,
+   "location": [
+    51.612264,
+    -0.109491
+   ]
+  },
+  {
+   "instruction": "Turn left onto Princes Avenue.",
+   "name": "Princes Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 199,
+   "duration": 45,
+   "location": [
+    51.611643,
+    -0.109504
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Princes Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.611778,
+    -0.106628
+   ]
+  },
+  {
+   "instruction": "Drive east on Princes Avenue.",
+   "name": "Princes Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 305,
+   "duration": 64,
+   "location": [
+    51.611778,
+    -0.106628
+   ]
+  },
+  {
+   "instruction": "Turn right onto Melville Gardens.",
+   "name": "Melville Gardens",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 637,
+   "duration": 126,
+   "location": [
+    51.611801,
+    -0.102223
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Melville Gardens",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.606264,
+    -0.103677
+   ]
+  },
+  {
+   "instruction": "Drive south on Wolves Lane.",
+   "name": "Wolves Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 358,
+   "duration": 63,
+   "location": [
+    51.606264,
+    -0.103677
+   ]
+  },
+  {
+   "instruction": "Turn left onto White Hart Lane.",
+   "name": "White Hart Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 505,
+   "duration": 82,
+   "location": [
+    51.603261,
+    -0.103449
+   ]
+  },
+  {
+   "instruction": "Turn right onto Perth Road.",
+   "name": "Perth Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 80,
+   "duration": 21,
+   "location": [
+    51.604993,
+    -0.096788
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Perth Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.604279,
+    -0.096758
+   ]
+  },
+  {
+   "instruction": "Drive south on Perth Road.",
+   "name": "Perth Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 640,
+   "duration": 154,
+   "location": [
+    51.604279,
+    -0.096758
+   ]
+  },
+  {
+   "instruction": "Turn right onto Lordship Lane/A109.",
+   "name": "Lordship Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 302,
+   "duration": 74,
+   "location": [
+    51.599491,
+    -0.100801
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lordship Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.598334,
+    -0.10475
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "392 geometry points over 7 connected sections; largest checkpoint snap 0.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T06:36:25Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T06:36:25Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "27 min, 4.1 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T06:36:25Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 12 signal-controlled junctions, 11 turns, 2 speed-limit bands, 6 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T06:36:25Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T06:36:25Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "8 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T06:36:25Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T06:36:25Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 43% with wood-green-london-g01",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T06:36:27Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.597162,
+    -0.109919
+   ],
+   "missedInstruction": "Turn right onto High Road/A105.",
+   "wrongExitBearing": 265,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 296,
+   "connectorMetres": 1216,
+   "connector": "yp|yHjsTBPD\\@PDd@PbBFp@LrANnAN~@Jp@@FBFNx@F`@BNBR@ZEf@OvAIp@Ed@]~CKbA_@pDCRCNG\\IZEPEPCFCLOn@Wl@GLEHKHQ[CIASEs@I{@Ks@EWG]CKCGQk@Wk@S]MQACACMQGIIESMsBa@@OFwAJmABQBONqAi@MmAW]KOG[U_@[IIq@tCU`A?BGP"
+  },
+  {
+   "at": [
+    51.606777,
+    -0.124314
+   ],
+   "missedInstruction": "Turn right onto Brownlow Road/B106.",
+   "wrongExitBearing": 234,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 627,
+   "connectorMetres": 2454,
+   "connector": "gk~yHblWXd@zD`HMRs@rAy@|AjExH@JALcB~CgCxEIAwD{DEGGKMUEIIIKMgA_As@m@XuASsB\\ETMJOv@uAbAaCh@t@p@bAHBFGf@y@FEL@FD^p@x@}Ar@sALS{DaHYe@a@s@G?GCACAACEAAEIGKEKG]FOKOCECEAAAECKAA][KGWGOESEe@OiCo@oA]wAm@OECAIC{Ae@SGEAUImBm@w@YoIiCa@MGCGCEAKCWIL{@@MZcC\\wCJs@@KDo@"
+  },
+  {
+   "at": [
+    51.612264,
+    -0.109491
+   ],
+   "missedInstruction": "Turn right onto Green Lanes/A105.",
+   "wrongExitBearing": 276,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 6,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    51.611801,
+    -0.102223
+   ],
+   "missedInstruction": "Turn right onto Melville Gardens.",
+   "wrongExitBearing": 6,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 679,
+   "connectorMetres": 2816,
+   "connector": "cp_zHj}Ra@Cc@Co@?_@?W@_A?a@?e@?MDKDGFIHEJGRRv@hBtHz@lDfAlEdAjEJf@Jh@Fj@Fj@?^?PDp@?p@?p@Ar@?NANCFAFOZI@G?G?G?CKSDM@WB]@O@yAJYAiBCSA[AC?MAAP?JCnBAfB?F@F?F?F@J@F@D?D@B@D@HBFDJBDBFBDBDp@bA`@f@PTLPBBpAbBz@kOJsA?CAQ\\AVCLAREBK@?D?FATAJARERCV?FJfAEJ?R?h@?\\BJ@`@FvAXj@LvAVTDVFlCb@|Af@PFTHNFD@FBHBJDtBz@LBh@Pd@Pv@X?WAuBEaFE}FCiGEuGCaEAyAA]PAt@MVC"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 336,
+  "loopRadiusMetres": 1483,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    51.605933,
+    -0.122814
+   ],
+   [
+    51.61158,
+    -0.102258
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "wood-green-london-g01": 0.428,
+  "wood-green-london-g02": 0.175,
+  "wood-green-london-g03": 0.175,
+  "wood-green-london-g04": 0.0,
+  "wood-green-london-g05": 0.0,
+  "wood-green-london-g06": 0.042,
+  "wood-green-london-g07": 0.0,
+  "wood-green-london-g08": 0.0,
+  "wood-green-london-g09": 0.0,
+  "wood-green-london-g10": 0.0,
+  "wood-green-london-g11": 0.06,
+  "wood-green-london-g12": 0.0,
+  "wood-green-london-g13": 0.0,
+  "wood-green-london-g14": 0.066
+ },
+ "classification": "ready_for_review",
+ "reasons": [
+  "Advisory \u00b7 Road types and driving situations: 0 roundabouts, 12 signal-controlled junctions, 11 turns, 2 speed-limit bands, 6 road classes; no roundabouts"
+ ],
+ "score": 65.9,
+ "version": 1,
+ "generatedAt": "2026-12-05T06:36:27Z"
+}

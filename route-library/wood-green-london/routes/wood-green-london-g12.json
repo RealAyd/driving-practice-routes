@@ -1,0 +1,692 @@
+{
+ "id": "wood-green-london-g12",
+ "centreId": "wood-green-london",
+ "sector": 264,
+ "title": "High Road and Myddleton Road",
+ "distanceMetres": 7413,
+ "durationSeconds": 1891,
+ "geometry": "qx|yHtmSBLP`ADPH`@L\\F\\FZJh@Hd@FZH^Db@f@hCLr@Jr@Hn@Fj@N~AB`@?HFn@@FBH@P?t@RYJIVU\\Wd@]@CDAPKZKBAPCFALCNCHCN?FBhAKTCF?VCF?RCFAJCJEHEZ]j@m@b@e@|@iAZa@X[BHDL@BDFBBLFl@RXJ~DzAXJx@Gr@ErAIdDSdCOD?PCFALEBV@J|@|FFh@@FFF@D@DDPBLD\\DV@L@RBr@E|@BLLl@J`@FTZbAPp@DPJ^VdABJBHLT@BDNLOFG@ABA^Yh@a@`@YtAu@?NSbGIzBAJMCS@[Ja@PMFO@G?G@K?KECWAQ?CEaACk@?E?OIM?MCSEe@EUCa@CICKWeAK_@EQQq@[cAGUKa@Mm@CMIUCC?ACYGECGCCEEE?UCMAGDQ@EAWA[EE?GAI?QDK@_APw@RYFMBi@NSFMJKNQRUH_@Jg@LM@G@E?a@ISCcB[MEKGIGKIQSyCuCAACCECECC?C?E@CBCDCFEHCDABMV]n@KRKRABGNSb@M`@Ob@M`@EHEJENCHKZGTEJc@rAMb@KVUr@o@hBIPO^UPIDOFIBGBG@I@UBA?E?Q?A[CSCOGa@Oy@CGAGKq@O_AOoAMsAGq@QcBEe@AQE]CQ?GAOCUACAOMOEGGE??ECCAC?UCUECBCBA?QLEBSNC@a@XIFGBUJk@Pi@N]HCDGHE@ODSD_@HC@}@RKAA?UDYJq@PaAVA@OBo@P]Ho@RIDA?a@Pi@T_@L}Ab@G@??E?E?M?SEUKmAm@MGa@EqAKQAcBEcC?w@?IAeCw@e@OA?GCEAMG???NEnBAnACdA?bAA|AAl@?t@CdC?J?JGlGCnCI`I?PC|D?JAHCLOMMMq@k@}AwAb@iBXcIbCVBoCFmG?K?KBeC?u@@m@@}A?cABeA@oADoB?O??LFD@FB@?d@NdCv@H@v@?bC?bBDP@pAJ`@DLF??lAl@TJRDL?D?D?FA|Ac@^Mh@U`@Q@?HEn@S\\In@QNC@A`AWp@QXKTE@?HOp@QDADAf@MPEJEFALD\\Ih@Oj@QTKFCHG`@YBARODCPM@?BCBCVOBIFI@ADEBATY?}@?MB[Go@?ICa@O_BGk@Io@Ks@Ms@g@iCM]I_@G[Ga@CMI_@G[G]Ec@Ia@EQQaACM",
+ "selfOverlap": 0.236,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.598334,
+   "longitude": -0.10475,
+   "heading": 245.2
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.591513,
+   "longitude": -0.108394,
+   "heading": 175.9
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.587966,
+   "longitude": -0.113769,
+   "heading": 84.1
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.595185,
+   "longitude": -0.112898,
+   "heading": 305.3
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.602325,
+   "longitude": -0.112273,
+   "heading": 0.0
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.606919,
+   "longitude": -0.119371,
+   "heading": 30.4
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.603026,
+   "longitude": -0.111953,
+   "heading": 201.2
+  },
+  {
+   "name": "Wood Green (London) test centre",
+   "latitude": 51.598334,
+   "longitude": -0.10475,
+   "heading": 65.6
+  }
+ ],
+ "contentHash": "4ace1f104665c8b0",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 17,
+  "stopSigns": 0,
+  "giveWaySigns": 6,
+  "railwayCrossings": 0,
+  "leftTurns": 8,
+  "rightTurns": 11,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 3585,
+   "street": 1947,
+   "tertiary": 878,
+   "secondary_link": 585,
+   "secondary": 419,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 5773,
+   "30 mph": 1640
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "High Road",
+   "Myddleton Road",
+   "Lordship Lane",
+   "Hornsey Park Road",
+   "Alexandra Road",
+   "Mayes Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southwest on Lordship Lane/A109. Continue on Lordship Lane.",
+   "name": "Lordship Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 375,
+   "duration": 139,
+   "location": [
+    51.598334,
+    -0.10475
+   ]
+  },
+  {
+   "instruction": "Turn left onto High Road/A105.",
+   "name": "High Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 427,
+   "duration": 112,
+   "location": [
+    51.59716,
+    -0.109786
+   ]
+  },
+  {
+   "instruction": "Turn right onto Alexandra Road.",
+   "name": "Alexandra Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 256,
+   "duration": 77,
+   "location": [
+    51.59369,
+    -0.107539
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Alexandra Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.591513,
+    -0.108394
+   ]
+  },
+  {
+   "instruction": "Drive south on Alexandra Road.",
+   "name": "Alexandra Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 241,
+   "duration": 57,
+   "location": [
+    51.591513,
+    -0.108394
+   ]
+  },
+  {
+   "instruction": "Turn right onto Turnpike Lane/A504. Continue on Turnpike Lane.",
+   "name": "Turnpike Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 388,
+   "duration": 84,
+   "location": [
+    51.58936,
+    -0.108104
+   ]
+  },
+  {
+   "instruction": "Turn left onto Tottenham Lane/A103.",
+   "name": "Tottenham Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 137,
+   "duration": 25,
+   "location": [
+    51.58801,
+    -0.113156
+   ]
+  },
+  {
+   "instruction": "Turn right onto Gisburn Road.",
+   "name": "Gisburn Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 143,
+   "duration": 31,
+   "location": [
+    51.586896,
+    -0.11232
+   ]
+  },
+  {
+   "instruction": "Turn right onto Church Lane/A103.",
+   "name": "Church Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 64,
+   "duration": 21,
+   "location": [
+    51.587056,
+    -0.114375
+   ]
+  },
+  {
+   "instruction": "Keep right to take High Street/A504.",
+   "name": "High Street",
+   "type": "fork",
+   "modifier": "slight right",
+   "distance": 32,
+   "duration": 24,
+   "location": [
+    51.587612,
+    -0.11456
+   ]
+  },
+  {
+   "instruction": "Turn right onto High Street/A504. Continue on High Street.",
+   "name": "High Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 54,
+   "duration": 16,
+   "location": [
+    51.587894,
+    -0.114547
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.587966,
+    -0.113769
+   ]
+  },
+  {
+   "instruction": "Drive east on High Street.",
+   "name": "High Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 232,
+   "duration": 47,
+   "location": [
+    51.587966,
+    -0.113769
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hornsey Park Road/B138.",
+   "name": "Hornsey Park Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 585,
+   "duration": 146,
+   "location": [
+    51.588884,
+    -0.110802
+   ]
+  },
+  {
+   "instruction": "Turn left onto Mayes Road/B151.",
+   "name": "Mayes Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 242,
+   "duration": 57,
+   "location": [
+    51.593829,
+    -0.11019
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mayes Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.595185,
+    -0.112898
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Mayes Road/B151.",
+   "name": "Mayes Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 177,
+   "duration": 60,
+   "location": [
+    51.595185,
+    -0.112898
+   ]
+  },
+  {
+   "instruction": "Turn right onto Station Road.",
+   "name": "Station Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 280,
+   "duration": 122,
+   "location": [
+    51.596382,
+    -0.114301
+   ]
+  },
+  {
+   "instruction": "Turn left onto High Road/A105.",
+   "name": "High Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 598,
+   "duration": 139,
+   "location": [
+    51.59714,
+    -0.110446
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.602286,
+    -0.112267
+   ]
+  },
+  {
+   "instruction": "Drive north on High Road/A105.",
+   "name": "High Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 451,
+   "duration": 60,
+   "location": [
+    51.602286,
+    -0.112267
+   ]
+  },
+  {
+   "instruction": "Turn left onto Myddleton Road.",
+   "name": "Myddleton Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 582,
+   "duration": 120,
+   "location": [
+    51.606262,
+    -0.111339
+   ]
+  },
+  {
+   "instruction": "Turn right onto Whittington Road.",
+   "name": "Whittington Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 51,
+   "duration": 18,
+   "location": [
+    51.606523,
+    -0.119734
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Whittington Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.606919,
+    -0.119371
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Whittington Road.",
+   "name": "Whittington Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 61,
+   "duration": 15,
+   "location": [
+    51.606919,
+    -0.119371
+   ]
+  },
+  {
+   "instruction": "Turn right onto Northbrook Road.",
+   "name": "Northbrook Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 155,
+   "duration": 34,
+   "location": [
+    51.60739,
+    -0.118926
+   ]
+  },
+  {
+   "instruction": "Turn right onto Marlborough Road.",
+   "name": "Marlborough Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 74,
+   "duration": 15,
+   "location": [
+    51.607077,
+    -0.116776
+   ]
+  },
+  {
+   "instruction": "Turn left onto Myddleton Road.",
+   "name": "Myddleton Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 385,
+   "duration": 81,
+   "location": [
+    51.606421,
+    -0.116901
+   ]
+  },
+  {
+   "instruction": "Turn right onto High Road/A105.",
+   "name": "High Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 365,
+   "duration": 52,
+   "location": [
+    51.606262,
+    -0.111339
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.603024,
+    -0.111954
+   ]
+  },
+  {
+   "instruction": "Drive south on High Road/A105.",
+   "name": "High Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 680,
+   "duration": 259,
+   "location": [
+    51.603024,
+    -0.111954
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lordship Lane/A109.",
+   "name": "Lordship Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 379,
+   "duration": 82,
+   "location": [
+    51.597221,
+    -0.109858
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lordship Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.598334,
+    -0.10475
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "473 geometry points over 7 connected sections; largest checkpoint snap 4.4 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T06:36:21Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T06:36:21Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "32 min, 4.6 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T06:36:21Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 17 signal-controlled junctions, 19 turns, 2 speed-limit bands, 5 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T06:36:21Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T06:36:21Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "8 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.4 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T06:36:21Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T06:36:21Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 24% of its own roads; shares 39% with wood-green-london-g08",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T06:36:27Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.59716,
+    -0.109786
+   ],
+   "missedInstruction": "Turn left onto High Road/A105.",
+   "wrongExitBearing": 270,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 261,
+   "connectorMetres": 1204,
+   "connector": "}p|yHlrT@D@N?FBPD\\@PDd@PbBFp@LrANnAN~@Jp@@FBFNx@F`@BNBR@ZP?D?@?TCHAFAFCHCNGHETQN_@HQn@iBTs@X{@b@sADKFUJ[BIDODKDILa@Nc@La@Rc@FO@CJSJS\\o@LW@CBEDIBGBEBCDAB?B?DBDBBB@@xCtCPRJHHFJFLDbBZRB`@HD?FALAf@MY_H]qHr@E"
+  },
+  {
+   "at": [
+    51.586896,
+    -0.11232
+   ],
+   "missedInstruction": "Turn right onto Gisburn Road.",
+   "wrongExitBearing": 173,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 101,
+   "connectorMetres": 434,
+   "connector": "ymzyHv|TL?N@TDF@FDLFJFCPId@aAlFe@fCADQGECk@Uk@MMCS@[Ja@PMFO@G?G@K?KECWAQ?CEaACk@"
+  },
+  {
+   "at": [
+    51.596382,
+    -0.114301
+   ],
+   "missedInstruction": "Turn right onto Station Road.",
+   "wrongExitBearing": 284,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 382,
+   "connectorMetres": 1469,
+   "connector": "im|yHrnUAHEd@]~CKbA_@pDCRCNG\\IZEPEPCFCLOn@Wl@GLEHKHQ[CIASEs@I{@Ks@EWG]CKCGQk@Wk@S]MQACACMQGIIESMsBa@mEcAQE_@EM?I@MEIIDUHW@GDEBELc@?CTaAp@uCh@yBBKH_@DOPq@FW^}AFULg@Nm@VcAFW?A?KBY@U_@HC@}@RKAA?UDYJq@PaAVA@OBo@P]Ho@RIDA?a@Pi@T_@L}Ab@G@"
+  },
+  {
+   "at": [
+    51.60739,
+    -0.118926
+   ],
+   "missedInstruction": "Turn right onto Northbrook Road.",
+   "wrongExitBearing": 30,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 204,
+   "connectorMetres": 1039,
+   "connector": "ct~yHrcV[Wd@cBRwF|BZbCVBoCFmG?K?KBeC?u@@m@@}A?cABeA@oADoB?O??LFD@FB@?d@NdCv@H@v@?bC?bBDP@pAJ`@DLF"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 264,
+  "loopRadiusMetres": 1198,
+  "viaCount": 2,
+  "viaSpreadDegrees": 55,
+  "vias": [
+   [
+    51.588258,
+    -0.11256
+   ],
+   [
+    51.606398,
+    -0.116139
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "wood-green-london-g01": 0.0,
+  "wood-green-london-g02": 0.0,
+  "wood-green-london-g03": 0.0,
+  "wood-green-london-g04": 0.0,
+  "wood-green-london-g05": 0.0,
+  "wood-green-london-g06": 0.0,
+  "wood-green-london-g07": 0.0,
+  "wood-green-london-g08": 0.393,
+  "wood-green-london-g09": 0.286,
+  "wood-green-london-g10": 0.036,
+  "wood-green-london-g11": 0.071,
+  "wood-green-london-g13": 0.257,
+  "wood-green-london-g14": 0.157,
+  "wood-green-london-g15": 0.0
+ },
+ "classification": "ready_for_review",
+ "reasons": [
+  "Advisory \u00b7 Road types and driving situations: 0 roundabouts, 17 signal-controlled junctions, 19 turns, 2 speed-limit bands, 5 road classes; no roundabouts",
+  "Advisory \u00b7 Similarity to other routes and self-repetition: repeats 24% of its own roads; shares 39% with wood-green-london-g08"
+ ],
+ "score": 66.2,
+ "version": 1,
+ "generatedAt": "2026-12-05T06:36:27Z"
+}
