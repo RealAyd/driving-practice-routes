@@ -32,3 +32,4 @@ Centres the owner asked to generate, from learners' requests (4 December 2026). 
 | Hull | hull | 2026-12-04, retried after the start-road fix |
 | Manchester (Cheetham Hill) | cheetham-hill-manchester | 2026-12-04, retried after the start-road fix |
 | Reading | reading | 2026-12-04 |
+| Sidcup | sidcup-london | 2026-12-04 |
