@@ -36,3 +36,4 @@ Centres the owner asked to generate, from learners' requests (4 December 2026). 
 | Tolworth | tolworth-london | 2026-12-04 |
 | Bedford (Manton Lane) | bedford | 2026-12-04 |
 | Pontefract | pontefract | 2026-12-04 |
+| Warrington | warrington | 2026-12-04 |
