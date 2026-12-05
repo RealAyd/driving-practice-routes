@@ -35,7 +35,7 @@ def _road_key(name):
 def snap(mapbox, point, road=None):
     """Start position: the nearest point on the centre's own road when known,
     otherwise the nearest drivable road. Returns (point, road name, metres moved)."""
-    named = []
+    named, seen = [], {}
     if road:
         want = _road_key(road)
         # One Tilequery returns at most 50 road features; on a business estate
@@ -46,6 +46,11 @@ def snap(mapbox, point, road=None):
                 body = mapbox.tilequery(centre, radius=400, limit=50)
             except MapboxError:
                 continue
+            for f in body.get("features", []):
+                name = f.get("properties", {}).get("name")
+                if name and f.get("geometry", {}).get("type") == "Point":
+                    lon, lat = f["geometry"]["coordinates"]
+                    seen[name] = min(seen.get(name, 1e9), round(geo.distance(point, (lat, lon))))
             # Mapbox may hold a Welsh or Gaelic street under name_cy/name_gd,
             # or a numbered road under ref.
             named += [f for f in body.get("features", []) if f.get("geometry", {}).get("type") == "Point"
@@ -67,7 +72,8 @@ def snap(mapbox, point, road=None):
     if road and not named and _road_key(w.get("name", "")) != _road_key(road):
         # Starting on a different road would put every route in the wrong place.
         raise ValueError(f"Mapbox has no road named {road!r} within 600 m of the centre; the nearest is "
-                         f"{w.get('name', '')!r}. Check the registry `road` before generating.")
+                         f"{w.get('name', '')!r}. Named roads Mapbox returned nearby (metres): "
+                         f"{dict(sorted(seen.items(), key=lambda kv: kv[1])[:12])}. Check the registry `road` before generating.")
     return (w["location"][1], w["location"][0]), w.get("name", ""), round(w.get("distance", 0), 1)
 
 
