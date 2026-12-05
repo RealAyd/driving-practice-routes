@@ -20,3 +20,4 @@ Centres the owner asked to generate, from learners' requests (4 December 2026). 
 | Hull | hull | 2026-12-04 |
 | Manchester (Cheetham Hill) | cheetham-hill-manchester | 2026-12-04 |
 | Plymouth (Ernesettle) | plymouth | 2026-12-04 |
+| Grimsby (Coldwater) | grimsby-coldwater | 2026-12-04, retried after the start-road fix |
