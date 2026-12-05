@@ -1,0 +1,739 @@
+{
+ "id": "isleworth-fleming-way-g01",
+ "centreId": "isleworth-fleming-way",
+ "sector": 0,
+ "title": "London Road and Twickenham Road",
+ "distanceMetres": 8590,
+ "durationSeconds": 1809,
+ "geometry": "{}byHf{`Aw@L_@DOGC_@Aa@Cq@A_@AWCe@]FkANFjAB~@@d@@j@?V@XBvABnB?XBbC@x@BVBj@D`@B`@Dp@BR?B?FB`@@F?B@J@^BxAAxAI~CIhA_@|BCNAZ[l@]bACFMf@i@bBK^{@~BKTS`@KTOXMPIHQJWJ}@`@WLODc@^EB]Zc@\\C@y@h@m@b@KJIFw@|@yA~Ao@r@m@p@GFKHIH?DH^@LBHZpBF\\TtABN`@rCFJBPDb@BP@H?B@FJ|@LbAD\\Lt@DPDTH`@d@rB@JFV@JCHEFE@C@KBQ@KGOFWHaAXE@G@IBIF??UREBk@b@i@d@y@v@GFgAz@YRGDKH_@VIFMHGFQPOLiAlAST}@fAy@hAABm@v@eBzBKRYd@i@dAMPc@b@e@\\e@X{@d@g@RK@[HIk@Es@WwEKyB?m@@i@Fg@TmA^oB`@gBx@eELmAHo@@_@@_@JY\\{CFoA@]BeB?Y@s@AmAGyHCiDAaA?cB@_@@oB@gA\\{EHwAJeCNaA~@gBDIFKlAsBf@q@POG]EQCSEc@AQAICWCg@AQAk@Ey@GcEAw@CkACm@Ai@?EAU?CCYCqAAY?I?e@IW?IAI?ID[EaBAg@?GCm@Am@A[?K?KA]?OAc@Ag@?MASG}CA[Au@AYC_@Gs@Gm@CUKq@ESCOOu@I[Q}@WmAEWI]EUCIAIEQCKK_@UiAUcA}@{DGYGWWqAKc@ESIc@CMCKAGAEAKAASeAEQAMGWe@cCc@_CKa@M}@Q_A]gBMo@A?AKWuAI]YoAAEEQEEGSAGACAGGWAIEMLAVB\\@FDRA`@?d@AN?D?L?F@J@JQBCn@QFA`AULCj@MlAYZIh@Of@Kx@Sj@Qf@S`@Uf@c@\\i@Ne@b@}@Pa@RYV`@PNT@d@Yh@QAR?D@FDDTHB@BCDEB?H?DABE@M@Gm@MW@i@Pe@XUAQOWa@SXQ`@c@|@Od@]h@g@b@a@Tg@Rk@Py@RqAZ[HmAXk@LMBaATG@g@LGBCBKPTJ??RTNNz@bAfAxAHHn@|@FFb@l@Zb@DD~AtBX\\Z`@h@r@DFFFJNJLVXLN@@^ZHHVTFHHFVNNJF@BB^Np@P@@HBF@JB@?D@D@B@HBl@JD@d@JPFXJNFv@PZHND`@Fr@Fd@FX@J?F@Z?XDF@DBNAL?NAH@^?F?X?V???f@@\\?D@D@\\Jf@RRNLRDHPd@FLHLHFHFJ@@@D@LBPDZD^FN@F?ZBF?\\?@l@@JLxAHx@HrC?dA@n@@p@?zBCtB?ZCvA?N?PAdDBn@BZd@`CNbAFf@jAO\\GBd@@V@^Bp@@`@B^NF^Ev@M",
+ "selfOverlap": 0.074,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.466061,
+   "longitude": -0.337323,
+   "heading": 351.6
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.468237,
+   "longitude": -0.346737,
+   "heading": 312.8
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.471493,
+   "longitude": -0.355398,
+   "heading": 332.7
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.477118,
+   "longitude": -0.357578,
+   "heading": 114.7
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.475462,
+   "longitude": -0.344419,
+   "heading": 134.2
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.476135,
+   "longitude": -0.331611,
+   "heading": 62.5
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.475776,
+   "longitude": -0.322834,
+   "heading": 168.1
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.477378,
+   "longitude": -0.323373,
+   "heading": 348.0
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.469947,
+   "longitude": -0.328472,
+   "heading": 181.0
+  },
+  {
+   "name": "Isleworth (Fleming Way) test centre",
+   "latitude": 51.466061,
+   "longitude": -0.337323,
+   "heading": 171.6
+  }
+ ],
+ "contentHash": "906f0e8fe1de5fd3",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 11,
+  "stopSigns": 0,
+  "giveWaySigns": 1,
+  "railwayCrossings": 0,
+  "leftTurns": 8,
+  "rightTurns": 7,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 3187,
+   "tertiary": 2555,
+   "secondary": 1293,
+   "street": 1111,
+   "service": 444,
+   "unknown": 0
+  },
+  "speedLimitMetres": {
+   "10 mph": 264,
+   "20 mph": 6995,
+   "30 mph": 1270
+  },
+  "unknownSpeedLimitMetres": 60,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "London Road",
+   "Twickenham Road",
+   "Spring Grove Road",
+   "Worton Road",
+   "Park Road",
+   "Kingsley Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive north on Fleming Way.",
+   "name": "Fleming Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 132,
+   "duration": 48,
+   "location": [
+    51.466061,
+    -0.337323
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Fleming Way.",
+   "name": "Fleming Way",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 60,
+   "duration": 22,
+   "location": [
+    51.46667,
+    -0.336334
+   ]
+  },
+  {
+   "instruction": "Turn left onto Worton Road.",
+   "name": "Worton Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 556,
+   "duration": 95,
+   "location": [
+    51.467205,
+    -0.336453
+   ]
+  },
+  {
+   "instruction": "Move right onto Bridge Road.",
+   "name": "Bridge Road",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 206,
+   "duration": 34,
+   "location": [
+    51.467134,
+    -0.344354
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bridge Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.468237,
+    -0.346737
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Bridge Road.",
+   "name": "Bridge Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 454,
+   "duration": 128,
+   "location": [
+    51.468237,
+    -0.346737
+   ]
+  },
+  {
+   "instruction": "Turn left onto London Road/A315. Continue on A315.",
+   "name": "London Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 381,
+   "duration": 107,
+   "location": [
+    51.471762,
+    -0.349921
+   ]
+  },
+  {
+   "instruction": "Turn right onto Kingsley Road.",
+   "name": "Kingsley Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 119,
+   "duration": 30,
+   "location": [
+    51.470476,
+    -0.354994
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kingsley Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.471488,
+    -0.355394
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Kingsley Road.",
+   "name": "Kingsley Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 727,
+   "duration": 139,
+   "location": [
+    51.471488,
+    -0.355394
+   ]
+  },
+  {
+   "instruction": "Turn right onto Spring Grove Road/B363.",
+   "name": "Spring Grove Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 228,
+   "duration": 39,
+   "location": [
+    51.477025,
+    -0.360776
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Spring Grove Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.477118,
+    -0.357578
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Spring Grove Road/B363.",
+   "name": "Spring Grove Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 954,
+   "duration": 142,
+   "location": [
+    51.477118,
+    -0.357578
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Spring Grove Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.475462,
+    -0.344419
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Spring Grove Road/B363.",
+   "name": "Spring Grove Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 110,
+   "duration": 27,
+   "location": [
+    51.475462,
+    -0.344419
+   ]
+  },
+  {
+   "instruction": "Turn left onto London Road/A315.",
+   "name": "London Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 844,
+   "duration": 153,
+   "location": [
+    51.474707,
+    -0.343398
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "London Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.476135,
+    -0.331611
+   ]
+  },
+  {
+   "instruction": "Drive northeast on London Road/A315.",
+   "name": "London Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 596,
+   "duration": 83,
+   "location": [
+    51.476135,
+    -0.331611
+   ]
+  },
+  {
+   "instruction": "Move right to stay on London Road/A315.",
+   "name": "London Road",
+   "type": "continue",
+   "modifier": "slight right",
+   "distance": 35,
+   "duration": 17,
+   "location": [
+    51.478467,
+    -0.323891
+   ]
+  },
+  {
+   "instruction": "Turn right onto Twickenham Road/A310.",
+   "name": "Twickenham Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 125,
+   "duration": 19,
+   "location": [
+    51.478616,
+    -0.323449
+   ]
+  },
+  {
+   "instruction": "Turn left onto Park Road.",
+   "name": "Park Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 199,
+   "duration": 47,
+   "location": [
+    51.477503,
+    -0.323503
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Park Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.475776,
+    -0.322833
+   ]
+  },
+  {
+   "instruction": "Drive south on Park Road.",
+   "name": "Park Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 247,
+   "duration": 47,
+   "location": [
+    51.475776,
+    -0.322833
+   ]
+  },
+  {
+   "instruction": "Turn right onto Snowy Fielder Waye.",
+   "name": "Snowy Fielder Waye",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 90,
+   "duration": 18,
+   "location": [
+    51.473902,
+    -0.321176
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 60,
+   "duration": 16,
+   "location": [
+    51.473175,
+    -0.321222
+   ]
+  },
+  {
+   "instruction": "Turn left onto Snowy Fielder Waye.",
+   "name": "Snowy Fielder Waye",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 129,
+   "duration": 25,
+   "location": [
+    51.472826,
+    -0.321277
+   ]
+  },
+  {
+   "instruction": "Turn left onto Park Road.",
+   "name": "Park Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 429,
+   "duration": 80,
+   "location": [
+    51.473902,
+    -0.321176
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Park Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.477378,
+    -0.323373
+   ]
+  },
+  {
+   "instruction": "Drive north on Park Road.",
+   "name": "Park Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 17,
+   "duration": 5,
+   "location": [
+    51.477378,
+    -0.323373
+   ]
+  },
+  {
+   "instruction": "Turn left onto Twickenham Road/A310.",
+   "name": "Twickenham Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 935,
+   "duration": 268,
+   "location": [
+    51.477503,
+    -0.323503
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Twickenham Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.469964,
+    -0.328472
+   ]
+  },
+  {
+   "instruction": "Drive south on Twickenham Road/A310.",
+   "name": "Twickenham Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 271,
+   "duration": 73,
+   "location": [
+    51.469964,
+    -0.328472
+   ]
+  },
+  {
+   "instruction": "Turn right onto Worton Road.",
+   "name": "Worton Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 493,
+   "duration": 72,
+   "location": [
+    51.467706,
+    -0.329485
+   ]
+  },
+  {
+   "instruction": "Turn left onto Fleming Way.",
+   "name": "Fleming Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 60,
+   "duration": 22,
+   "location": [
+    51.467205,
+    -0.336453
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Fleming Way.",
+   "name": "Fleming Way",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 132,
+   "duration": 57,
+   "location": [
+    51.46667,
+    -0.336334
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Fleming Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.466061,
+    -0.337323
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "508 geometry points over 9 connected sections; largest checkpoint snap 1.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T01:44:37Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "fail",
+   "detail": "unsuitable road classes: service 444 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T01:44:37Z",
+   "blocking": true
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "30 min, 5.3 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T01:44:37Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 11 signal-controlled junctions, 15 turns, 2 speed-limit bands, 5 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T01:44:37Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T01:44:37Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "10 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 1.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T01:44:37Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T01:44:37Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 7% of its own roads; shares 36% with isleworth-fleming-way-g13",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T01:45:05Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.467134,
+    -0.344354
+   ],
+   "missedInstruction": "Move right onto Bridge Road.",
+   "wrongExitBearing": 210,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 221,
+   "connectorMetres": 1235,
+   "connector": "{bcyHxjbAF\\JZHRR\\NRd@f@FL^p@Vn@|@lBXh@NXLL?\\AvBAbCcASY?QJQNUd@u@MGBAP?nA@\\|@uBTe@POPKX?bAR@cC@wB?]MMOYYi@}@mBWo@_@q@GMe@g@OSS]ISK[Ia@WmAIOQQ[l@]bACFMf@i@bBK^{@~BKTS`@"
+  },
+  {
+   "at": [
+    51.477025,
+    -0.360776
+   ],
+   "missedInstruction": "Turn right onto Spring Grove Road/B363.",
+   "wrongExitBearing": 283,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 186,
+   "connectorMetres": 886,
+   "connector": "{beyHfseAARGZGPW\\a@\\c@Pa@PSNQ^?VCXCRK^XH^Ld@NLDC^zAf@Da@g@Ou@UMEe@O_@MYI@e@BQB[HQP_@RO`@Qb@Q`@]V]FQF[B_@DqB@OD]Ik@Es@WwEKyB?m@@i@Fg@TmA"
+  },
+  {
+   "at": [
+    51.477503,
+    -0.323503
+   ],
+   "missedInstruction": "Turn left onto Park Road.",
+   "wrongExitBearing": 203,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 348,
+   "connectorMetres": 1798,
+   "connector": "qbeyHpg~@Z^fAxAHHn@|@FFb@l@Zb@DD~AtBX\\Z`@h@r@DFFFJNJLVXLN@@^ZHHVTFHHFVNNJF@BB^Np@P@@HBF@JB@?D@D@VcDx@TH@v@TdB`@JmB@_CIWg@Ju@Jk@JWhDIAy@UWbDEAEAA?KCGAICAAq@Q_@OCCGAOKWOIGGIWUII_@[AAMOWYKMKOGGEGi@s@[a@Y]_BuBEE[c@c@m@GGo@}@IIgAyA{@cAOOSU??UKJQBCn@QFA`AULCj@MlAYZIh@O"
+  },
+  {
+   "at": [
+    51.472826,
+    -0.321277
+   ],
+   "missedInstruction": "Turn left onto Snowy Fielder Waye.",
+   "wrongExitBearing": 197,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 8,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 0,
+  "loopRadiusMetres": 1917,
+  "viaCount": 2,
+  "viaSpreadDegrees": 55,
+  "vias": [
+   [
+    51.475905,
+    -0.360116
+   ],
+   [
+    51.472962,
+    -0.321241
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "isleworth-fleming-way-g02": 0.221,
+  "isleworth-fleming-way-g03": 0.194,
+  "isleworth-fleming-way-g04": 0.105,
+  "isleworth-fleming-way-g05": 0.167,
+  "isleworth-fleming-way-g06": 0.0,
+  "isleworth-fleming-way-g07": 0.0,
+  "isleworth-fleming-way-g08": 0.0,
+  "isleworth-fleming-way-g09": 0.0,
+  "isleworth-fleming-way-g10": 0.0,
+  "isleworth-fleming-way-g11": 0.112,
+  "isleworth-fleming-way-g12": 0.24,
+  "isleworth-fleming-way-g13": 0.357,
+  "isleworth-fleming-way-g14": 0.163,
+  "isleworth-fleming-way-g15": 0.163
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Turn, access and direction restrictions: unsuitable road classes: service 444 m"
+ ],
+ "score": 72.1,
+ "version": 1,
+ "generatedAt": "2026-12-05T01:45:05Z"
+}
