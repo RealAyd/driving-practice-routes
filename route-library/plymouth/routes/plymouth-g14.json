@@ -4,15 +4,15 @@
  "sector": 312,
  "title": "Lakeside Drive and Northolt Avenue",
  "distanceMetres": 3194,
- "durationSeconds": 425,
+ "durationSeconds": 439,
  "geometry": "gzurHxqpXIJy@~@wB|B_@`@w@f@s@^k@L_APEo@OoCAQGyACU[oDa@aDGAGCCK{An@W@Q?[M[]M]I[COGg@CUCUq@FO@y@AuAAUAu@Ai@CWE]MYMIG]YOUWa@Ws@Oo@Kq@Ek@Ci@Ae@@q@HgAJ}@ZwBLq@|@}ElBqKVuAPq@Na@Pa@DIFKR[\\Y\\Wb@Uh@Od@CZ@XBh@PDBFBHBHFHFJHJJLNPTFHFJFLFJDJDNFLBLDLDNBNDTDTBTBXDj@@^?\\?V?VAd@AjA?PAV?d@?dA@v@?X@XBrA?\\@P?P@N?b@?P?PAP?P?NAPAP?DATABC`@CRARAHALEXCPCNCRCL?BETEPEPELGRIPIRGNKPOTORMLMJIHKHKFQHOHMBEBG@BTBTFf@BNHZL\\Z\\ZLP?VAzAo@AMBKBCFEF?DHBJAPAFGD`@`DZnDBTFxA@PNnCDn@~@Qj@Mr@_@v@g@^a@vB}Bx@_AHK",
  "selfOverlap": 0.0,
  "checkpoints": [
   {
    "name": "Test centre (start)",
    "latitude": 50.415883,
-   "longitude": -4.186052,
-   "heading": 323.5
+   "longitude": -4.186053,
+   "heading": 323.7
   },
   {
    "name": "Checkpoint 1",
@@ -29,11 +29,11 @@
   {
    "name": "Plymouth test centre",
    "latitude": 50.415883,
-   "longitude": -4.186052,
-   "heading": 141.3
+   "longitude": -4.186053,
+   "heading": 141.9
   }
  ],
- "contentHash": "f8ce898dca01bacd",
+ "contentHash": "55f6948921a80256",
  "situations": {
   "roundabouts": 2,
   "trafficSignals": 0,
@@ -47,6 +47,7 @@
    "street": 3194,
    "unknown": 0
   },
+  "centreAccessMetres": {},
   "speedLimitMetres": {
    "30 mph": 239
   },
@@ -69,7 +70,7 @@
    "duration": 38,
    "location": [
     50.415883,
-    -4.186052
+    -4.186053
    ]
   },
   {
@@ -102,7 +103,7 @@
    "type": "end of road",
    "modifier": "left",
    "distance": 361,
-   "duration": 52,
+   "duration": 55,
    "location": [
     50.41982,
     -4.183599
@@ -126,7 +127,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 1065,
-   "duration": 135,
+   "duration": 141,
    "location": [
     50.422546,
     -4.182005
@@ -150,7 +151,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 329,
-   "duration": 42,
+   "duration": 45,
    "location": [
     50.418466,
     -4.179955
@@ -174,7 +175,7 @@
    "type": "roundabout",
    "modifier": "left",
    "distance": 286,
-   "duration": 39,
+   "duration": 40,
    "location": [
     50.418648,
     -4.184358
@@ -186,7 +187,7 @@
    "type": "end of road",
    "modifier": "left",
    "distance": 275,
-   "duration": 36,
+   "duration": 37,
    "location": [
     50.418064,
     -4.187748
@@ -201,7 +202,7 @@
    "duration": 0,
    "location": [
     50.415883,
-    -4.186052
+    -4.186053
    ]
   }
  ],
@@ -212,7 +213,7 @@
    "outcome": "pass",
    "detail": "194 geometry points over 3 connected sections; largest checkpoint snap 0.0 m",
    "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
-   "checkedAt": "2026-12-05T00:12:05Z",
+   "checkedAt": "2026-12-05T06:55:57Z",
    "blocking": false
   },
   {
@@ -221,7 +222,7 @@
    "outcome": "pass",
    "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
    "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
-   "checkedAt": "2026-12-05T00:12:05Z",
+   "checkedAt": "2026-12-05T06:55:57Z",
    "blocking": false
   },
   {
@@ -230,7 +231,7 @@
    "outcome": "fail",
    "detail": "7 min, 2.0 miles (target about 30 min; free-flow estimate, real traffic varies)",
    "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
-   "checkedAt": "2026-12-05T00:12:05Z",
+   "checkedAt": "2026-12-05T06:55:57Z",
    "blocking": true
   },
   {
@@ -239,7 +240,7 @@
    "outcome": "warn",
    "detail": "2 roundabouts, 0 signal-controlled junctions, 4 turns, 0 speed-limit bands, 1 road classes; few turns; little variety in road type or speed limit",
    "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
-   "checkedAt": "2026-12-05T00:12:05Z",
+   "checkedAt": "2026-12-05T06:55:57Z",
    "blocking": false
   },
   {
@@ -248,7 +249,7 @@
    "outcome": "pass",
    "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
    "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
-   "checkedAt": "2026-12-05T00:12:05Z",
+   "checkedAt": "2026-12-05T06:55:57Z",
    "blocking": false,
    "incidents": []
   },
@@ -258,7 +259,7 @@
    "outcome": "pass",
    "detail": "4 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.0 m",
    "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
-   "checkedAt": "2026-12-05T00:12:05Z",
+   "checkedAt": "2026-12-05T06:55:57Z",
    "blocking": false
   },
   {
@@ -267,7 +268,7 @@
    "outcome": "pass",
    "detail": "2/2 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
    "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
-   "checkedAt": "2026-12-05T00:12:05Z",
+   "checkedAt": "2026-12-05T06:55:57Z",
    "blocking": false
   },
   {
@@ -276,7 +277,7 @@
    "outcome": "fail",
    "detail": "repeats 0% of its own roads; shares 100% with plymouth-g01; near-duplicate of higher-scoring plymouth-g01",
    "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
-   "checkedAt": "2026-12-05T00:12:07Z",
+   "checkedAt": "2026-12-05T06:55:58Z",
    "blocking": true
   }
  ],
@@ -297,7 +298,7 @@
    ],
    "targetCheckpoint": 1,
    "reason": "legal forward connector to checkpoint 1",
-   "connectorSeconds": 78,
+   "connectorSeconds": 79,
    "connectorMetres": 559,
    "connector": "{ovrHt`pXLKLMNSNUJQYg@o@iAUa@KPGFEDyAp@sABqDIa@O_@a@s@`Bg@jAWa@Ws@Oo@Kq@Ek@"
   },
@@ -317,7 +318,7 @@
    ],
    "targetCheckpoint": 1,
    "reason": "legal forward connector to checkpoint 1",
-   "connectorSeconds": 38,
+   "connectorSeconds": 39,
    "connectorMetres": 301,
    "connector": "gvvrHvbpXO?uAAUAu@Ai@CWE]MYMIG]YOUWa@Ws@Oo@Kq@Ek@"
   }
@@ -335,7 +336,7 @@
    ],
    [
     50.42236,
-    -4.182761
+    -4.182762
    ]
   ]
  },
@@ -362,6 +363,6 @@
   "Similarity to other routes and self-repetition: repeats 0% of its own roads; shares 100% with plymouth-g01; near-duplicate of higher-scoring plymouth-g01"
  ],
  "score": 23.6,
- "version": 1,
- "generatedAt": "2026-12-05T00:12:07Z"
+ "version": 2,
+ "generatedAt": "2026-12-05T06:55:58Z"
 }

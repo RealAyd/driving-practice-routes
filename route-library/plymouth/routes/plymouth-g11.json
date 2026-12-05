@@ -4,15 +4,15 @@
  "sector": 240,
  "title": "The Parkway",
  "distanceMetres": 7149,
- "durationSeconds": 773,
+ "durationSeconds": 806,
  "geometry": "gzurHxqpXpD}ElAkA`BwAp@mAfAyBr@wAN_@BGHe@Ns@H[P_@X_@NSROPMPKJGf@c@RSRSNWHWFSBW@]AIA_@Io@AG[oB_@qB_@aBS{@Kc@AM@M@KHMR[CE?EAE?G?E@E?GBE@EBEBCBCBABAB?B?B@B?DBBDBD@D@D@F?F?FDLDDLNnAz@d@XTFBABABAB?D@B@B@@@BBBB@D@B@F@H?F?HAFAFCFCDCDEBE@C?E?EAKJKLCLAZ?r@BxAFnBL|AV|B^jCn@bC`A~CbAjClAhClAbCz@lBpAnDp@tCt@lDXhBT~AJ|@Jx@JnAHnAF|AFfBDdC?lAA~BEvCC~AIbHCbAAj@?r@@PBNDPFFHFFLDT@TCVERGNSHQ?[MCoA?S?a@f@_SD{A@yA@sB?EAyAGuBGgBMeBM}AW_CU_B[kBk@iCq@gC_@mAe@sAy@oBq@yA{@gBu@}Aw@mBq@oBg@aB]uAq@{C]eBw@oDGWi@qDk@oDGe@Kk@GYCACACCCCAEAESZILAJAL@L^~A^`B^pBZnB@FHn@@^@HA\\CVGRIVOVSRSRg@b@KFQJQLSNORY^Q^IZOr@Id@CFO^s@vAgAxBq@lAaBvAmAjAiBbCqAdBy@~@wB|B_@`@w@f@s@^k@L_APsCJO@UMs@CQAc@HsBh@g@Na@Ve@Nc@NOHMJGDQTOXIRi@lCUjAADWrAQl@c@v@S\\EHKfBgAQk@IcBYnCb@fAPJgBDIR]b@w@Pm@VsA@ETkAh@mCHSNYPUFELKNIb@Od@O`@Wf@OrBi@b@IP@r@BTLNArCK~@Qj@Mr@_@v@g@^a@vB}Bx@_AHK",
  "selfOverlap": 0.287,
  "checkpoints": [
   {
    "name": "Test centre (start)",
    "latitude": 50.415883,
-   "longitude": -4.186052,
-   "heading": 141.5
+   "longitude": -4.186053,
+   "heading": 141.4
   },
   {
    "name": "Checkpoint 1",
@@ -29,7 +29,7 @@
   {
    "name": "Checkpoint 3",
    "latitude": 50.407456,
-   "longitude": -4.192361,
+   "longitude": -4.192362,
    "heading": 87.4
   },
   {
@@ -40,24 +40,24 @@
   },
   {
    "name": "Checkpoint 5",
-   "latitude": 50.415522,
-   "longitude": -4.185601,
+   "latitude": 50.415521,
+   "longitude": -4.1856,
    "heading": 321.5
   },
   {
    "name": "Checkpoint 6",
-   "latitude": 50.422744,
+   "latitude": 50.422743,
    "longitude": -4.191447,
    "heading": 9.1
   },
   {
    "name": "Plymouth test centre",
    "latitude": 50.415883,
-   "longitude": -4.186052,
-   "heading": 141.3
+   "longitude": -4.186053,
+   "heading": 141.9
   }
  ],
- "contentHash": "2e94c33214b5463e",
+ "contentHash": "462dd805967d60cc",
  "situations": {
   "roundabouts": 4,
   "trafficSignals": 0,
@@ -74,6 +74,7 @@
    "secondary_link": 254,
    "unknown": 0
   },
+  "centreAccessMetres": {},
   "speedLimitMetres": {
    "30 mph": 505,
    "60 mph": 2909,
@@ -94,10 +95,10 @@
    "type": "depart",
    "modifier": "",
    "distance": 821,
-   "duration": 107,
+   "duration": 111,
    "location": [
     50.415883,
-    -4.186052
+    -4.186053
    ]
   },
   {
@@ -118,7 +119,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 51,
-   "duration": 7,
+   "duration": 8,
    "location": [
     50.41236,
     -4.177821
@@ -142,7 +143,7 @@
    "type": "roundabout",
    "modifier": "slight left",
    "distance": 999,
-   "duration": 83,
+   "duration": 87,
    "location": [
     50.411144,
     -4.177771
@@ -178,7 +179,7 @@
    "type": "rotary",
    "modifier": "slight left",
    "distance": 480,
-   "duration": 46,
+   "duration": 49,
    "location": [
     50.407442,
     -4.197097
@@ -193,7 +194,7 @@
    "duration": 0,
    "location": [
     50.407456,
-    -4.192361
+    -4.192362
    ]
   },
   {
@@ -202,10 +203,10 @@
    "type": "depart",
    "modifier": "",
    "distance": 952,
-   "duration": 67,
+   "duration": 70,
    "location": [
     50.407456,
-    -4.192361
+    -4.192362
    ]
   },
   {
@@ -238,7 +239,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 185,
-   "duration": 18,
+   "duration": 19,
    "location": [
     50.411547,
     -4.179781
@@ -250,7 +251,7 @@
    "type": "roundabout",
    "modifier": "slight left",
    "distance": 836,
-   "duration": 108,
+   "duration": 114,
    "location": [
     50.412157,
     -4.17735
@@ -264,8 +265,8 @@
    "distance": 0,
    "duration": 0,
    "location": [
-    50.415522,
-    -4.185601
+    50.415521,
+    -4.1856
    ]
   },
   {
@@ -274,10 +275,10 @@
    "type": "depart",
    "modifier": "",
    "distance": 991,
-   "duration": 126,
+   "duration": 132,
    "location": [
-    50.415522,
-    -4.185601
+    50.415521,
+    -4.1856
    ]
   },
   {
@@ -288,7 +289,7 @@
    "distance": 0,
    "duration": 0,
    "location": [
-    50.422744,
+    50.422743,
     -4.191447
    ]
   },
@@ -300,7 +301,7 @@
    "distance": 56,
    "duration": 8,
    "location": [
-    50.422744,
+    50.422743,
     -4.191447
    ]
   },
@@ -310,7 +311,7 @@
    "type": "continue",
    "modifier": "uturn",
    "distance": 996,
-   "duration": 133,
+   "duration": 138,
    "location": [
     50.423238,
     -4.191323
@@ -325,7 +326,7 @@
    "duration": 0,
    "location": [
     50.415883,
-    -4.186052
+    -4.186053
    ]
   }
  ],
@@ -336,7 +337,7 @@
    "outcome": "pass",
    "detail": "304 geometry points over 7 connected sections; largest checkpoint snap 0.0 m",
    "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
-   "checkedAt": "2026-12-05T00:12:04Z",
+   "checkedAt": "2026-12-05T06:55:56Z",
    "blocking": false
   },
   {
@@ -345,7 +346,7 @@
    "outcome": "fail",
    "detail": "1 U-turn manoeuvre(s)",
    "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
-   "checkedAt": "2026-12-05T00:12:04Z",
+   "checkedAt": "2026-12-05T06:55:56Z",
    "blocking": true
   },
   {
@@ -354,7 +355,7 @@
    "outcome": "fail",
    "detail": "13 min, 4.4 miles (target about 30 min; free-flow estimate, real traffic varies)",
    "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
-   "checkedAt": "2026-12-05T00:12:04Z",
+   "checkedAt": "2026-12-05T06:55:56Z",
    "blocking": true
   },
   {
@@ -363,7 +364,7 @@
    "outcome": "warn",
    "detail": "4 roundabouts, 0 signal-controlled junctions, 1 turns, 2 speed-limit bands, 4 road classes; few turns",
    "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
-   "checkedAt": "2026-12-05T00:12:04Z",
+   "checkedAt": "2026-12-05T06:55:56Z",
    "blocking": false
   },
   {
@@ -372,7 +373,7 @@
    "outcome": "pass",
    "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
    "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
-   "checkedAt": "2026-12-05T00:12:04Z",
+   "checkedAt": "2026-12-05T06:55:56Z",
    "blocking": false,
    "incidents": []
   },
@@ -382,7 +383,7 @@
    "outcome": "pass",
    "detail": "8 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.0 m",
    "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
-   "checkedAt": "2026-12-05T00:12:04Z",
+   "checkedAt": "2026-12-05T06:55:56Z",
    "blocking": false
   },
   {
@@ -391,7 +392,7 @@
    "outcome": "fail",
    "detail": "No junction suitable for a missed-turn test. 0/0 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.2 km",
    "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
-   "checkedAt": "2026-12-05T00:12:04Z",
+   "checkedAt": "2026-12-05T06:55:56Z",
    "blocking": true
   },
   {
@@ -400,7 +401,7 @@
    "outcome": "fail",
    "detail": "repeats 29% of its own roads; shares 81% with plymouth-g12",
    "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
-   "checkedAt": "2026-12-05T00:12:07Z",
+   "checkedAt": "2026-12-05T06:55:58Z",
    "blocking": true
   }
  ],
@@ -414,7 +415,7 @@
   "vias": [
    [
     50.40793,
-    -4.188268
+    -4.18827
    ],
    [
     50.407712,
@@ -451,6 +452,6 @@
   "Similarity to other routes and self-repetition: repeats 29% of its own roads; shares 81% with plymouth-g12"
  ],
  "score": 13.8,
- "version": 1,
- "generatedAt": "2026-12-05T00:12:07Z"
+ "version": 2,
+ "generatedAt": "2026-12-05T06:55:58Z"
 }
