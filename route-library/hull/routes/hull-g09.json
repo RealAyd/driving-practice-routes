@@ -1,0 +1,879 @@
+{
+ "id": "hull-g09",
+ "centreId": "hull",
+ "sector": 192,
+ "title": "Stoneferry Road and Freetown Way",
+ "distanceMetres": 11355,
+ "durationSeconds": 1970,
+ "geometry": "imdgIvp`ADyA@}@JkEAwABqDIkBMMESA[BSGy@K{@MqACSMkC?e@AoB?G?c@A_@?]?{AAk@Ec@CGAGCO?QBODMFGFCF?FBFDTRNFTH^@Z?VA|@It@Wr@Y`@Oz@Wp@Ob@MTKBEDEFAH?FFDHBH@JDZDVHVHTJTPR^\\lAr@jANTDv@HnANRDlARbANJBP@X@J?TAxAUf@GTCV@V?bA@vAD`@@Z@Z?V?x@In@Yf@i@b@s@J[DY@[AK?M@SDQFMHIJE\\c@^g@Xw@j@gBZ_A\\cAh@uAXq@Xk@DKLUP]HYDSDSAK?M@I?CDKDGDEDAD?PIJGNQR[`@w@Xk@bAiBrAgCbB}CfBeDpAcC`@u@fBqDhAyBLUh@kAr@eAXe@HQjAuAX[jAeAHIZO\\QXMh@Up@OhAYr@MDAlBUnD_@^]Zg@B[FYJWPQPGN?NFNLJRHXDd@Ab@Ib@MZE`@Ab@L~@J^J\\Ld@Nf@Rz@\\dBDXTrAf@~CDTFf@J|@`@xD^lEJnA@R@N@ZNjFBjD?`@ALIdBEf@G`A?J?J@J@FHBLNFFQf@_@`ASn@i@pAo@hAk@`AQTsDpFs@~@m@dAUt@E@GRYd@ITFjABZVpBVrBFh@Pp@DVDRDVJt@Hn@Bb@Bz@Aj@Af@C^?HAPCTIn@CNQn@u@|BaAbDENe@|BGf@CV?DGlACZCr@Af@?h@@nADbAPfD?FDpA@^BjA@TBpAEjEGfA?L[|FS`CKhACf@Ab@?`AFxARvC?L?b@?l@EXCRG`@Mp@q@pEKd@QbA{AjKGf@MfA??Ih@EZe@jDk@tEETYzBIl@k@fEQnA[bCWdBKt@Kn@UhB}@`GC\\WlCCf@?bACKCGIMqCeAaA]m@WMGCRAPBx@\\`GXlFL|B@JsAZNhCh@rJX`Fk@Lk@HsAyUsAZ}AoXIaBE_Ak@Yg@WQK[MqAq@OI{FqC[QCAoEuBiAk@{@e@k@[u@]y@a@s@YEE?HABCDCDE?ECCGAI?G@GDG[mAUeAc@_Cs@wDMw@oAmGQy@m@yCM{@E[KcB?gA_Bn@qAx@mBlA_@Re@V_Bz@e@VoAp@ULq@^o@\\SLmCnAqAt@i@VaBt@qAb@m@N_ALs@Cg@A@{@@wADwCDuBD}A??@w@@iA@{BB{BDgDBgAB}AD{B@cA@QHgD@s@PwFHaDRoEXkGBe@HwDFkC@QBu@DoCHoEDcBHgE",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.76741,
+   "longitude": -0.33564,
+   "heading": 95.4
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.763116,
+   "longitude": -0.328113,
+   "heading": 186.8
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.756448,
+   "longitude": -0.324001,
+   "heading": 135.6
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.748946,
+   "longitude": -0.314262,
+   "heading": 173.1
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.74522,
+   "longitude": -0.323973,
+   "heading": 282.4
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.748128,
+   "longitude": -0.335586,
+   "heading": 297.5
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.748345,
+   "longitude": -0.339349,
+   "heading": 260.0
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.749651,
+   "longitude": -0.351816,
+   "heading": 291.1
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.752787,
+   "longitude": -0.363444,
+   "heading": 259.5
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.753053,
+   "longitude": -0.364961,
+   "heading": 259.2
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 53.754957,
+   "longitude": -0.359419,
+   "heading": 20.8
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 53.761527,
+   "longitude": -0.351151,
+   "heading": 68.9
+  },
+  {
+   "name": "Checkpoint 12",
+   "latitude": 53.768311,
+   "longitude": -0.351244,
+   "heading": 95.7
+  },
+  {
+   "name": "Hull test centre",
+   "latitude": 53.76741,
+   "longitude": -0.33564,
+   "heading": 95.3
+  }
+ ],
+ "contentHash": "54986322ebd86a1c",
+ "situations": {
+  "roundabouts": 7,
+  "trafficSignals": 19,
+  "stopSigns": 0,
+  "giveWaySigns": 1,
+  "railwayCrossings": 0,
+  "leftTurns": 6,
+  "rightTurns": 7,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "trunk": 5156,
+   "primary": 2974,
+   "tertiary": 2016,
+   "street": 1209,
+   "unknown": 0
+  },
+  "speedLimitMetres": {
+   "20 mph": 1209,
+   "30 mph": 9511
+  },
+  "unknownSpeedLimitMetres": 635,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Clough Road",
+   "Stoneferry Road",
+   "Freetown Way",
+   "Hedon Road",
+   "Princes Avenue",
+   "Beverley Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive east on Clough Road/A1165.",
+   "name": "Clough Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 241,
+   "duration": 38,
+   "location": [
+    53.76741,
+    -0.33564
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Ferry Lane/A1165.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 296,
+   "duration": 53,
+   "location": [
+    53.767354,
+    -0.331986
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto A1033/Stoneferry Road.",
+   "name": "Stoneferry Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 348,
+   "duration": 38,
+   "location": [
+    53.76776,
+    -0.327636
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto A1033/Stoneferry Road.",
+   "name": "Stoneferry Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 248,
+   "duration": 28,
+   "location": [
+    53.764989,
+    -0.326712
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Stoneferry Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.763116,
+    -0.328113
+   ]
+  },
+  {
+   "instruction": "Drive south on A1033/Stoneferry Road.",
+   "name": "Stoneferry Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 593,
+   "duration": 69,
+   "location": [
+    53.763116,
+    -0.328113
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto A1033.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 289,
+   "duration": 41,
+   "location": [
+    53.75808,
+    -0.327266
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.756448,
+    -0.324001
+   ]
+  },
+  {
+   "instruction": "Drive southeast on A1033/Mount Pleasant. Continue on A1033.",
+   "name": "Mount Pleasant",
+   "type": "depart",
+   "modifier": "",
+   "distance": 49,
+   "duration": 8,
+   "location": [
+    53.756448,
+    -0.324001
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto A1033.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 1033,
+   "duration": 214,
+   "location": [
+    53.756185,
+    -0.323411
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.748946,
+    -0.314262
+   ]
+  },
+  {
+   "instruction": "Drive south on A1033/Mount Pleasant. Continue on A1033.",
+   "name": "Mount Pleasant",
+   "type": "depart",
+   "modifier": "",
+   "distance": 200,
+   "duration": 24,
+   "location": [
+    53.748946,
+    -0.314262
+   ]
+  },
+  {
+   "instruction": "Enter Mount Pleasant North Roundabout and take the 3rd exit onto Hedon Road.",
+   "name": "Hedon Road",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 832,
+   "duration": 110,
+   "location": [
+    53.747222,
+    -0.313639
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hedon Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.74522,
+    -0.323973
+   ]
+  },
+  {
+   "instruction": "Drive west on Hedon Road.",
+   "name": "Hedon Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 57,
+   "duration": 9,
+   "location": [
+    53.74522,
+    -0.323973
+   ]
+  },
+  {
+   "instruction": "Turn right onto Great Union Street/A1165. Continue on A1165.",
+   "name": "Great Union Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 440,
+   "duration": 141,
+   "location": [
+    53.745081,
+    -0.324665
+   ]
+  },
+  {
+   "instruction": "Turn left onto A165/Witham. Continue on A165.",
+   "name": "Witham",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 460,
+   "duration": 74,
+   "location": [
+    53.747938,
+    -0.329211
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Witham",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.748128,
+    -0.335586
+   ]
+  },
+  {
+   "instruction": "Drive northwest on A165/Freetown Way.",
+   "name": "Freetown Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 256,
+   "duration": 43,
+   "location": [
+    53.748128,
+    -0.335586
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Freetown Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.748345,
+    -0.339349
+   ]
+  },
+  {
+   "instruction": "Drive west on A165/Freetown Way.",
+   "name": "Freetown Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 849,
+   "duration": 203,
+   "location": [
+    53.748345,
+    -0.339349
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Freetown Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.74964,
+    -0.351767
+   ]
+  },
+  {
+   "instruction": "Drive west on Spring Bank.",
+   "name": "Spring Bank",
+   "type": "depart",
+   "modifier": "",
+   "distance": 667,
+   "duration": 111,
+   "location": [
+    53.74964,
+    -0.351767
+   ]
+  },
+  {
+   "instruction": "Turn right onto Princes Avenue.",
+   "name": "Princes Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 172,
+   "duration": 27,
+   "location": [
+    53.751612,
+    -0.361311
+   ]
+  },
+  {
+   "instruction": "Turn left onto Welbeck Street.",
+   "name": "Welbeck Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 199,
+   "duration": 40,
+   "location": [
+    53.753057,
+    -0.360485
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Welbeck Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.752787,
+    -0.363444
+   ]
+  },
+  {
+   "instruction": "Drive west on Welbeck Street.",
+   "name": "Welbeck Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 46,
+   "duration": 9,
+   "location": [
+    53.752787,
+    -0.363444
+   ]
+  },
+  {
+   "instruction": "Turn right onto Chatsworth Street.",
+   "name": "Chatsworth Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 48,
+   "duration": 10,
+   "location": [
+    53.752711,
+    -0.364133
+   ]
+  },
+  {
+   "instruction": "Turn left onto Thoresby Street.",
+   "name": "Thoresby Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 46,
+   "duration": 9,
+   "location": [
+    53.753131,
+    -0.364268
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Thoresby Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.753053,
+    -0.364961
+   ]
+  },
+  {
+   "instruction": "Drive west on Thoresby Street.",
+   "name": "Thoresby Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 200,
+   "duration": 39,
+   "location": [
+    53.753053,
+    -0.364961
+   ]
+  },
+  {
+   "instruction": "Turn right onto Hardwick Street.",
+   "name": "Hardwick Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 49,
+   "duration": 10,
+   "location": [
+    53.752712,
+    -0.367952
+   ]
+  },
+  {
+   "instruction": "Turn right onto Clumber Street.",
+   "name": "Clumber Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 245,
+   "duration": 49,
+   "location": [
+    53.753147,
+    -0.368074
+   ]
+  },
+  {
+   "instruction": "Turn left onto Chatsworth Street.",
+   "name": "Chatsworth Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 48,
+   "duration": 10,
+   "location": [
+    53.753566,
+    -0.364415
+   ]
+  },
+  {
+   "instruction": "Turn right onto Belvoir Street.",
+   "name": "Belvoir Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 327,
+   "duration": 65,
+   "location": [
+    53.753988,
+    -0.364558
+   ]
+  },
+  {
+   "instruction": "Turn left onto Princes Avenue.",
+   "name": "Princes Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 50,
+   "duration": 8,
+   "location": [
+    53.754537,
+    -0.359673
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Princes Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.754957,
+    -0.359419
+   ]
+  },
+  {
+   "instruction": "Drive north on Princes Avenue.",
+   "name": "Princes Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 580,
+   "duration": 80,
+   "location": [
+    53.754957,
+    -0.359419
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Queens Road.",
+   "name": "Queens Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 422,
+   "duration": 79,
+   "location": [
+    53.75988,
+    -0.356545
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Queens Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.761527,
+    -0.351151
+   ]
+  },
+  {
+   "instruction": "Drive east on Queens Road.",
+   "name": "Queens Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 67,
+   "duration": 31,
+   "location": [
+    53.761527,
+    -0.351151
+   ]
+  },
+  {
+   "instruction": "Turn left onto Beverley Road/A1079.",
+   "name": "Beverley Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 798,
+   "duration": 150,
+   "location": [
+    53.761625,
+    -0.350151
+   ]
+  },
+  {
+   "instruction": "Turn right onto Clough Road/A1165.",
+   "name": "Clough Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 169,
+   "duration": 24,
+   "location": [
+    53.768425,
+    -0.35377
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Clough Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.768309,
+    -0.351206
+   ]
+  },
+  {
+   "instruction": "Drive east on Clough Road/A1165.",
+   "name": "Clough Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1030,
+   "duration": 127,
+   "location": [
+    53.768309,
+    -0.351206
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Clough Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.76741,
+    -0.33564
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "430 geometry points over 13 connected sections; largest checkpoint snap 3.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T00:33:29Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T00:33:29Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "33 min, 7.1 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T00:33:29Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "7 roundabouts, 19 signal-controlled junctions, 13 turns, 2 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T00:33:29Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T00:33:29Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "14 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 3.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T00:33:29Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T00:33:29Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 35% with hull-g11",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T00:33:41Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.745081,
+    -0.324665
+   ],
+   "missedInstruction": "Turn right onto Great Union Street/A1165. Continue on A1165.",
+   "wrongExitBearing": 132,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 295,
+   "connectorMetres": 1317,
+   "connector": "o_`gI|g~@j@uAb@mANc@?a@BSN_@HOVO^@TXNf@@p@E`@IRKRSLUFIEOK]DIBi@Xs@`B_AxBQf@_@`ASn@i@pAo@hAk@`AQTsDpFs@~@m@dAUt@E@GRYd@ITFjABZVpBVrBFh@Pp@DVDRDVJt@Hn@Bb@Bz@Aj@Af@C^?HAPCTIn@CNQn@u@|BaAbDEN"
+  },
+  {
+   "at": [
+    53.753057,
+    -0.360485
+   ],
+   "missedInstruction": "Turn left onto Welbeck Street.",
+   "wrongExitBearing": 17,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 185,
+   "connectorMetres": 1112,
+   "connector": "svagIljeA_@Oo@YOGm@Wy@e@k@Yy@c@[MqAq@OI{FqCDYEQGEIBGHENB@ZPzFpCNHpAp@ZLx@b@j@Xx@d@l@VNFn@X^NNFf@Tf@RCRAPBx@\\`GXlF"
+  },
+  {
+   "at": [
+    53.753147,
+    -0.368074
+   ],
+   "missedInstruction": "Turn right onto Clumber Street.",
+   "wrongExitBearing": 349,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 10,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 10,
+   "reason": "legal forward connector to checkpoint 10",
+   "connectorSeconds": 148,
+   "connectorMetres": 710,
+   "connector": "owagIp|fAODq@NQ_DMwBs@cMvA[}AoXIaBE_Ak@Yg@W"
+  },
+  {
+   "at": [
+    53.754537,
+    -0.359673
+   ],
+   "missedInstruction": "Turn left onto Princes Avenue.",
+   "wrongExitBearing": 201,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 11,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 11,
+   "reason": "legal forward connector to checkpoint 11",
+   "connectorSeconds": 277,
+   "connectorMetres": 1706,
+   "connector": "syagIzheANFn@X^NNFf@Tf@RLFl@V`A\\pCdAHEBGBS?bACKCGIMqCeAaA]m@WMGg@Sg@UOG_@Oo@YOGm@Wy@e@k@Yy@c@[MqAq@OI{FqC[QCAoEuBiAk@{@e@k@[u@]y@a@s@YEE?HABCDCDE?ECCGAI?G@GDG[mAUeAc@_Cs@wDMw@oAmGQy@m@yCM{@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 192,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    53.746061,
+    -0.316554
+   ],
+   [
+    53.752852,
+    -0.366753
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "hull-g01": 0.043,
+  "hull-g02": 0.0,
+  "hull-g03": 0.0,
+  "hull-g04": 0.0,
+  "hull-g05": 0.0,
+  "hull-g06": 0.184,
+  "hull-g07": 0.187,
+  "hull-g08": 0.312,
+  "hull-g10": 0.279,
+  "hull-g11": 0.347,
+  "hull-g12": 0.238,
+  "hull-g13": 0.154,
+  "hull-g14": 0.043,
+  "hull-g15": 0.043
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 83.5,
+ "version": 1,
+ "generatedAt": "2026-12-05T00:33:41Z"
+}

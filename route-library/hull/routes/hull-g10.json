@@ -1,0 +1,823 @@
+{
+ "id": "hull-g10",
+ "centreId": "hull",
+ "sector": 216,
+ "title": "Chanterlands Avenue and Cottingham Road",
+ "distanceMetres": 11620,
+ "durationSeconds": 1932,
+ "geometry": "imdgIvp`ADyA@}@JkEAwABqDIkBMMESA[BSGy@K{@MqACSMkC?e@AoB?G?c@A_@?]?{AAk@Ec@CGAGCO?QBODMFGFCF?FBFDTRNFTH^@Z?VA|@It@Wr@Y`@Oz@WXIVEb@MTKBEDEFAH?FFDHBH@JDZDVHVHTJTPR^\\lAr@jANTDfCXRDlARbANJBP@X@J?TAxAUf@GTCV@V?bA@vAD`@@Z@Z?V?x@In@Yf@i@b@s@J[DY@[AK?M@SDQFMHIJEJ@JFHLFN@L@JFb@FZJ\\HNJJLFJDJ@N@\\IjBc@TGlCi@x@Mr@GNA~@Mx@KlAKfAGTALA\\HPFVPf@h@Z\\f@j@TTh@x@RNPVj@~@f@v@`@b@PBZGz@OnAQ`@KXGj@Gf@IhC_@|@O`@GxAWTBLXRh@f@TDATu@l@eAr@_Ax@mAxBcDPUj@aANfABNZvBXlB?DBPf@tDBRFb@JtBBNFXFXLj@DRf@xBz@dELj@N~@Hf@@ZFpDB|@DpB@l@DnA@ZBRLfB^dD@\\?h@C^Gl@CJMj@Sf@ITINIJKFKBO@OCIEIAKBMFILIREVCZEJCDMBI@W@a@XEXCDMP{@\\WJiAXk@JG@ODc@HIDDp@HrAJvBPrCkBZMBuB^]HYSOAKFMP?LS|DG~@S`CKhACf@Ab@?`AFxARvC?L?b@?l@EXCRG`@Mp@q@pEKd@QbA{AjKGf@MfAIh@EZe@jDk@tEETYzBIl@k@fEQnA[bCETQnAKt@Kn@UhB}@`GC\\WlCCf@?bAXjHBv@DhBz@lWBz@VfINnK@TFrCBz@PjB@^M?g@D}B@eBHgAJqAFG@uABiBHuBVWBgBRc@DoCZQB}C\\eD^yBV??sAPWBaEd@g@JS@cAJi@VULg@TMPK?MIGQAS@Ia@{AiA}BYu@KU[u@Wk@[{@e@s@a@Ya@AwC^a@F_BP_@FyFp@WFu@JaALeGv@q@d@OJo@LG@c@Hw@Lo@FG@}@N@u@N_IDwBDkCD_BB}ADcBFiD@e@^ySBw@?MFwCFuC?QH_E?YDiC@k@BiADqBFeBLiDB{@@m@F{CBiA?U@[BsAFwDFwCBkBBeA@{@@wADwCDuBD}A@w@@iA?y@@aAB{BDgDBgAB}AD{B@cA@QHgD@s@PwFHaDRoEXkGBe@HwDFkC@QBu@DoCHoEDcBHgE",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.76741,
+   "longitude": -0.33564,
+   "heading": 95.4
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.765397,
+   "longitude": -0.326873,
+   "heading": 169.3
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.756349,
+   "longitude": -0.327565,
+   "heading": 169.9
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.748649,
+   "longitude": -0.328455,
+   "heading": 171.5
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.746798,
+   "longitude": -0.327468,
+   "heading": 141.5
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.744157,
+   "longitude": -0.334843,
+   "heading": 264.2
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.748422,
+   "longitude": -0.343265,
+   "heading": 279.9
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.750816,
+   "longitude": -0.357179,
+   "heading": 291.2
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.750903,
+   "longitude": -0.37158,
+   "heading": 264.6
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.758353,
+   "longitude": -0.374448,
+   "heading": 353.1
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 53.766148,
+   "longitude": -0.372995,
+   "heading": 352.8
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 53.769006,
+   "longitude": -0.364936,
+   "heading": 94.8
+  },
+  {
+   "name": "Checkpoint 12",
+   "latitude": 53.768287,
+   "longitude": -0.350273,
+   "heading": 90.6
+  },
+  {
+   "name": "Hull test centre",
+   "latitude": 53.76741,
+   "longitude": -0.33564,
+   "heading": 95.3
+  }
+ ],
+ "contentHash": "866c26dbcbb8ffee",
+ "situations": {
+  "roundabouts": 5,
+  "trafficSignals": 20,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 4,
+  "rightTurns": 6,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 3279,
+   "primary": 2796,
+   "trunk": 2476,
+   "secondary": 1562,
+   "street": 1507,
+   "unknown": 0
+  },
+  "speedLimitMetres": {
+   "30 mph": 10686
+  },
+  "unknownSpeedLimitMetres": 934,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Chanterlands Avenue",
+   "Cottingham Road",
+   "Clough Road",
+   "Stoneferry Road",
+   "Cleveland Street",
+   "Freetown Way"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive east on Clough Road/A1165.",
+   "name": "Clough Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 241,
+   "duration": 38,
+   "location": [
+    53.76741,
+    -0.33564
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Ferry Lane/A1165.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 296,
+   "duration": 53,
+   "location": [
+    53.767354,
+    -0.331986
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto A1033/Stoneferry Road.",
+   "name": "Stoneferry Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 301,
+   "duration": 38,
+   "location": [
+    53.76776,
+    -0.327636
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Stoneferry Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.765397,
+    -0.326872
+   ]
+  },
+  {
+   "instruction": "Drive south on A1033/Stoneferry Road.",
+   "name": "Stoneferry Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 47,
+   "duration": 5,
+   "location": [
+    53.765397,
+    -0.326872
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto A1033/Stoneferry Road.",
+   "name": "Stoneferry Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 841,
+   "duration": 94,
+   "location": [
+    53.764989,
+    -0.326712
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Cleveland Street/A1165.",
+   "name": "Cleveland Street",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 251,
+   "duration": 36,
+   "location": [
+    53.75808,
+    -0.327266
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cleveland Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.756349,
+    -0.327565
+   ]
+  },
+  {
+   "instruction": "Drive south on Cleveland Street/A1165. Continue on A1165.",
+   "name": "Cleveland Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 907,
+   "duration": 129,
+   "location": [
+    53.756349,
+    -0.327565
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cleveland Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.748649,
+    -0.328455
+   ]
+  },
+  {
+   "instruction": "Drive south on New Cleveland Street/A1165. Continue on A1165.",
+   "name": "New Cleveland Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 252,
+   "duration": 60,
+   "location": [
+    53.748649,
+    -0.328455
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "New Cleveland Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.746798,
+    -0.327467
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Great Union Street/A1165.",
+   "name": "Great Union Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 131,
+   "duration": 28,
+   "location": [
+    53.746798,
+    -0.327467
+   ]
+  },
+  {
+   "instruction": "Turn right onto Clarence Street.",
+   "name": "Clarence Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 243,
+   "duration": 39,
+   "location": [
+    53.74588,
+    -0.326212
+   ]
+  },
+  {
+   "instruction": "Move left onto Alfred Gelder Street.",
+   "name": "Alfred Gelder Street",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 363,
+   "duration": 60,
+   "location": [
+    53.745167,
+    -0.329699
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Alfred Gelder Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.744157,
+    -0.334843
+   ]
+  },
+  {
+   "instruction": "Drive west on Alfred Gelder Street.",
+   "name": "Alfred Gelder Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 344,
+   "duration": 62,
+   "location": [
+    53.744157,
+    -0.334843
+   ]
+  },
+  {
+   "instruction": "Turn right onto Savile Street.",
+   "name": "Savile Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 51,
+   "duration": 9,
+   "location": [
+    53.74495,
+    -0.338868
+   ]
+  },
+  {
+   "instruction": "Move left onto Bond Street.",
+   "name": "Bond Street",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 176,
+   "duration": 32,
+   "location": [
+    53.745383,
+    -0.339074
+   ]
+  },
+  {
+   "instruction": "Turn left onto Albion Street.",
+   "name": "Albion Street",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 135,
+   "duration": 24,
+   "location": [
+    53.746855,
+    -0.339839
+   ]
+  },
+  {
+   "instruction": "Turn right onto Percy Street.",
+   "name": "Percy Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 152,
+   "duration": 27,
+   "location": [
+    53.746633,
+    -0.341853
+   ]
+  },
+  {
+   "instruction": "Move right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 42,
+   "duration": 8,
+   "location": [
+    53.747977,
+    -0.342222
+   ]
+  },
+  {
+   "instruction": "Turn left onto A165/Freetown Way.",
+   "name": "Freetown Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 68,
+   "duration": 19,
+   "location": [
+    53.748317,
+    -0.342243
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Freetown Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.748422,
+    -0.343265
+   ]
+  },
+  {
+   "instruction": "Drive west on A165/Freetown Way.",
+   "name": "Freetown Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 968,
+   "duration": 197,
+   "location": [
+    53.748422,
+    -0.343265
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Freetown Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.750816,
+    -0.357179
+   ]
+  },
+  {
+   "instruction": "Drive west on Spring Bank.",
+   "name": "Spring Bank",
+   "type": "depart",
+   "modifier": "",
+   "distance": 968,
+   "duration": 161,
+   "location": [
+    53.750816,
+    -0.357179
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Spring Bank",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.750903,
+    -0.37158
+   ]
+  },
+  {
+   "instruction": "Drive west on Spring Bank West.",
+   "name": "Spring Bank West",
+   "type": "depart",
+   "modifier": "",
+   "distance": 116,
+   "duration": 35,
+   "location": [
+    53.750903,
+    -0.37158
+   ]
+  },
+  {
+   "instruction": "Turn right onto Chanterlands Avenue.",
+   "name": "Chanterlands Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 853,
+   "duration": 135,
+   "location": [
+    53.750735,
+    -0.373319
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Chanterlands Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.758366,
+    -0.374451
+   ]
+  },
+  {
+   "instruction": "Drive north on Chanterlands Avenue.",
+   "name": "Chanterlands Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 302,
+   "duration": 35,
+   "location": [
+    53.758366,
+    -0.374451
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Chanterlands Avenue.",
+   "name": "Chanterlands Avenue",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 665,
+   "duration": 91,
+   "location": [
+    53.761035,
+    -0.375178
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Chanterlands Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.766148,
+    -0.372995
+   ]
+  },
+  {
+   "instruction": "Drive north on Chanterlands Avenue.",
+   "name": "Chanterlands Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 375,
+   "duration": 53,
+   "location": [
+    53.766148,
+    -0.372995
+   ]
+  },
+  {
+   "instruction": "Turn right onto Cottingham Road/B1233.",
+   "name": "Cottingham Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 594,
+   "duration": 87,
+   "location": [
+    53.769453,
+    -0.373928
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cottingham Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.769006,
+    -0.364936
+   ]
+  },
+  {
+   "instruction": "Drive east on Cottingham Road/B1233.",
+   "name": "Cottingham Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 968,
+   "duration": 257,
+   "location": [
+    53.769006,
+    -0.364936
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cottingham Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.768287,
+    -0.350273
+   ]
+  },
+  {
+   "instruction": "Drive east on Clough Road/A1165.",
+   "name": "Clough Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 968,
+   "duration": 119,
+   "location": [
+    53.768287,
+    -0.350273
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Clough Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.76741,
+    -0.33564
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "431 geometry points over 13 connected sections; largest checkpoint snap 1.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T00:33:30Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T00:33:30Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "32 min, 7.2 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T00:33:30Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "5 roundabouts, 20 signal-controlled junctions, 10 turns, 1 speed-limit bands, 5 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T00:33:30Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T00:33:30Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "14 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 1.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T00:33:30Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T00:33:30Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 57% with hull-g11",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T00:33:41Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.74588,
+    -0.326212
+   ],
+   "missedInstruction": "Turn right onto Clarence Street.",
+   "wrongExitBearing": 69,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 179,
+   "connectorMetres": 1073,
+   "connector": "gh`gIxp~@[iAk@mAq@kAq@y@f@wAc@y@o@tAj@z@p@x@p@jAj@lAn@zBFXRrANfABNZvBXlB?DBPf@tDBRFb@JtBBNFXFXLj@DRf@xBz@dELj@N~@Hf@@ZFpDB|@DpB@l@"
+  },
+  {
+   "at": [
+    53.74495,
+    -0.338868
+   ],
+   "missedInstruction": "Turn right onto Savile Street.",
+   "wrongExitBearing": 206,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 133,
+   "connectorMetres": 705,
+   "connector": "a~_gIdgaAHOHSm@Gc@EOGMMCDMBI@W@a@XEXCDMP{@\\WJiAXk@JG@ODc@HIDDp@HrAJvBPrCkBZMBuB^]HYSOAKFMP?LS|D"
+  },
+  {
+   "at": [
+    53.746855,
+    -0.339839
+   ],
+   "missedInstruction": "Turn left onto Albion Street.",
+   "wrongExitBearing": 80,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 150,
+   "connectorMetres": 696,
+   "connector": "wm`gIpeaAU{BUcCCSMiASsBIKa@Hu@PKB??k@NWHGBOLCZCr@Af@?h@@nADbAPnDDpA@^BjA@TBpAEjEGfA?LS|D"
+  },
+  {
+   "at": [
+    53.750735,
+    -0.373319
+   ],
+   "missedInstruction": "Turn right onto Chanterlands Avenue.",
+   "wrongExitBearing": 266,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 9,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 10,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 11,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 216,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    53.744262,
+    -0.332908
+   ],
+   [
+    53.761746,
+    -0.374017
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "hull-g01": 0.045,
+  "hull-g02": 0.0,
+  "hull-g03": 0.0,
+  "hull-g04": 0.0,
+  "hull-g05": 0.0,
+  "hull-g06": 0.197,
+  "hull-g07": 0.208,
+  "hull-g08": 0.124,
+  "hull-g09": 0.271,
+  "hull-g11": 0.568,
+  "hull-g12": 0.142,
+  "hull-g13": 0.034,
+  "hull-g14": 0.045,
+  "hull-g15": 0.045
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 71.7,
+ "version": 1,
+ "generatedAt": "2026-12-05T00:33:41Z"
+}

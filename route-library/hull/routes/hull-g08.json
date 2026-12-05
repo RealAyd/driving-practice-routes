@@ -1,0 +1,873 @@
+{
+ "id": "hull-g08",
+ "centreId": "hull",
+ "sector": 168,
+ "title": "Beverley Road and Holderness Road",
+ "distanceMetres": 12039,
+ "durationSeconds": 2004,
+ "geometry": "imdgIvp`ADyA@}@JkEAwABqDIkBMMESA[BSGy@K{@MqACSMkC?e@AoB?G?c@A_@?]?{AAk@Ec@CGAGCO?QBODMFGFCF?FBFDTRNFTH^@Z?VA|@It@Wr@Y`@Oz@Wp@Ob@MTKBEDEHQFUP}@BU@U?}@?mAAmAAs@CwCCqCAm@BmA?IBm@Do@DgAToE\\{FPcDFqAFkAB_@B_@Do@Bq@Be@^Q?y@H]BI@Cv@uBHS|G{PbBgEnBwEjBuEjAsCf@eAfB}DvCsGJPJP`BpCbA}Bp@iBZb@tAjBXXt@NlAVtBd@pCl@??TF~@HXHVDHBn@JbA^F@NDpBr@JBHBVkMBoA@c@BoA?U?MDoA@e@BgA@k@@{@Bw@@m@B_ADiB@c@BkADkBAKGEgAG{@G[`Qk@hZpBr@Sr@OZSf@INIRSb@GLOZWj@GPIPk@jAMV_@|@MVa@z@KVa@x@kAfCLRXh@pAzBj@fA^n@`BrCFJ|ArC??NTT`@\\j@vAfCx@~AjAtB`@z@f@fA`@t@`AzAJLrBpD`CrExAhDdAlCX~@Z|JFjCLdFFnC??FlDHvCLtB@XFjABZVpBVrBFh@Pp@DVDRDVJt@Hn@Bb@Bz@Aj@Af@C^?HAPCTIn@A@ALQn@u@|BaAbDk@lCGf@CV?DGlACZCr@Af@?h@@nADbAPnDDpA@^BjA@TBpAAxACpBGfA?L[|FS`CKhACf@Ab@?`AFxARvC?L?b@?l@EXCRG`@Mp@q@pEKd@QbA{AjKGf@MfAf@H|@Pv@N|BVlDZn@BfBHG{DCY_@]a@a@II}AoAeA}@gAeAG[LcAk@]gBaBKd@QbAa@OC?g@DeALI@eBVYDEEAKCaA?E?GEyBEoCa@FmANWD[B[@YByANsAPKBe@F{ANQBYDkALaC`@qAPq@J{APs@JS@WBs@JUBYBgALC?m@Ju@JOB_@DcBPw@H[Am@DY@_@@q@DkBXg@NmAf@k@RYL_Ct@??ID_Bn@qAx@mBlA_@Re@V_Bz@e@VoAp@ULq@^o@\\SLmCnAqAt@i@VaBt@qAb@m@N_ALs@Cg@A@{@@wADwCDuBD}A@w@?Y@o@@{BB{BDgDBgAB}AD{B@cA@QHgD@s@PwFHaDRoEXkGBe@HwDFkC@QBu@DoCHoEDcBHgE",
+ "selfOverlap": 0.015,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.76741,
+   "longitude": -0.33564,
+   "heading": 95.4
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.764791,
+   "longitude": -0.323075,
+   "heading": 87.4
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.761657,
+   "longitude": -0.311522,
+   "heading": 130.7
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.754831,
+   "longitude": -0.307166,
+   "heading": 190.6
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.753174,
+   "longitude": -0.303246,
+   "heading": 274.9
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.752936,
+   "longitude": -0.314846,
+   "heading": 219.0
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.748111,
+   "longitude": -0.326824,
+   "heading": 265.0
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.748264,
+   "longitude": -0.341306,
+   "heading": 272.2
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.747107,
+   "longitude": -0.352271,
+   "heading": 183.5
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.75264,
+   "longitude": -0.347976,
+   "heading": 352.5
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 53.761544,
+   "longitude": -0.350116,
+   "heading": 345.7
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 53.768298,
+   "longitude": -0.350804,
+   "heading": 93.7
+  },
+  {
+   "name": "Hull test centre",
+   "latitude": 53.76741,
+   "longitude": -0.33564,
+   "heading": 95.3
+  }
+ ],
+ "contentHash": "27ac6cec9858c977",
+ "situations": {
+  "roundabouts": 3,
+  "trafficSignals": 17,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 11,
+  "rightTurns": 8,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "street": 4072,
+   "primary": 3773,
+   "trunk": 3712,
+   "tertiary": 482,
+   "unknown": 0
+  },
+  "speedLimitMetres": {
+   "20 mph": 1858,
+   "30 mph": 9207
+  },
+  "unknownSpeedLimitMetres": 975,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Beverley Road",
+   "Clough Road",
+   "Holderness Road",
+   "Witham",
+   "Laburnum Avenue",
+   "Freetown Way"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive east on Clough Road/A1165.",
+   "name": "Clough Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 241,
+   "duration": 38,
+   "location": [
+    53.76741,
+    -0.33564
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Ferry Lane/A1165.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 296,
+   "duration": 53,
+   "location": [
+    53.767354,
+    -0.331986
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto A1033/Stoneferry Road.",
+   "name": "Stoneferry Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 348,
+   "duration": 37,
+   "location": [
+    53.76776,
+    -0.327636
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Chamberlain Road.",
+   "name": "Chamberlain Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 249,
+   "duration": 33,
+   "location": [
+    53.764989,
+    -0.326712
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Chamberlain Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.764791,
+    -0.323075
+   ]
+  },
+  {
+   "instruction": "Drive east on Chamberlain Road.",
+   "name": "Chamberlain Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 428,
+   "duration": 54,
+   "location": [
+    53.764791,
+    -0.323075
+   ]
+  },
+  {
+   "instruction": "Turn right onto James Reckitt Avenue.",
+   "name": "James Reckitt Avenue",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 18,
+   "duration": 2,
+   "location": [
+    53.764157,
+    -0.31667
+   ]
+  },
+  {
+   "instruction": "Turn left onto Laburnum Avenue.",
+   "name": "Laburnum Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 427,
+   "duration": 57,
+   "location": [
+    53.764004,
+    -0.31658
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Laburnum Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.761657,
+    -0.311523
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Laburnum Avenue.",
+   "name": "Laburnum Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 493,
+   "duration": 72,
+   "location": [
+    53.761657,
+    -0.311523
+   ]
+  },
+  {
+   "instruction": "Turn right onto A165/Holderness Road.",
+   "name": "Holderness Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 90,
+   "duration": 23,
+   "location": [
+    53.7587,
+    -0.305952
+   ]
+  },
+  {
+   "instruction": "Turn left onto Southcoates Lane.",
+   "name": "Southcoates Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 101,
+   "duration": 13,
+   "location": [
+    53.758093,
+    -0.306864
+   ]
+  },
+  {
+   "instruction": "Turn right onto New Bridge Road.",
+   "name": "New Bridge Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 320,
+   "duration": 52,
+   "location": [
+    53.757503,
+    -0.3057
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "New Bridge Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.754825,
+    -0.307168
+   ]
+  },
+  {
+   "instruction": "Drive south on New Bridge Road.",
+   "name": "New Bridge Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 241,
+   "duration": 36,
+   "location": [
+    53.754825,
+    -0.307168
+   ]
+  },
+  {
+   "instruction": "Turn left onto Estcourt Street.",
+   "name": "Estcourt Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 570,
+   "duration": 88,
+   "location": [
+    53.752708,
+    -0.307919
+   ]
+  },
+  {
+   "instruction": "Turn left onto Rosmead Street.",
+   "name": "Rosmead Street",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 191,
+   "duration": 33,
+   "location": [
+    53.753028,
+    -0.300355
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Rosmead Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.753174,
+    -0.303246
+   ]
+  },
+  {
+   "instruction": "Drive west on Rosmead Street.",
+   "name": "Rosmead Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 289,
+   "duration": 50,
+   "location": [
+    53.753174,
+    -0.303246
+   ]
+  },
+  {
+   "instruction": "Turn left onto New Bridge Road.",
+   "name": "New Bridge Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 66,
+   "duration": 10,
+   "location": [
+    53.753394,
+    -0.307623
+   ]
+  },
+  {
+   "instruction": "Turn right onto Holland Street.",
+   "name": "Holland Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 348,
+   "duration": 52,
+   "location": [
+    53.752817,
+    -0.307882
+   ]
+  },
+  {
+   "instruction": "Turn left onto A165/Holderness Road.",
+   "name": "Holderness Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 300,
+   "duration": 62,
+   "location": [
+    53.754926,
+    -0.31177
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Holderness Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.752937,
+    -0.314845
+   ]
+  },
+  {
+   "instruction": "Drive southwest on A165/Holderness Road. Continue on A165.",
+   "name": "Holderness Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1005,
+   "duration": 146,
+   "location": [
+    53.752937,
+    -0.314845
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Holderness Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.748109,
+    -0.326856
+   ]
+  },
+  {
+   "instruction": "Drive west on A165/Witham. Continue on A165.",
+   "name": "Witham",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1001,
+   "duration": 177,
+   "location": [
+    53.748109,
+    -0.326856
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Witham",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.748264,
+    -0.341306
+   ]
+  },
+  {
+   "instruction": "Drive west on A165/Freetown Way.",
+   "name": "Freetown Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 719,
+   "duration": 165,
+   "location": [
+    53.748264,
+    -0.341306
+   ]
+  },
+  {
+   "instruction": "Turn left onto Park Street.",
+   "name": "Park Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 284,
+   "duration": 48,
+   "location": [
+    53.74964,
+    -0.351767
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Park Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.747107,
+    -0.352271
+   ]
+  },
+  {
+   "instruction": "Drive south on Park Street.",
+   "name": "Park Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 58,
+   "duration": 8,
+   "location": [
+    53.747107,
+    -0.352271
+   ]
+  },
+  {
+   "instruction": "Turn left onto Colonial Street.",
+   "name": "Colonial Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 279,
+   "duration": 50,
+   "location": [
+    53.746587,
+    -0.352324
+   ]
+  },
+  {
+   "instruction": "Turn right onto Milky Way.",
+   "name": "Milky Way",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 24,
+   "duration": 4,
+   "location": [
+    53.748254,
+    -0.34968
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hall Street.",
+   "name": "Hall Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 93,
+   "duration": 17,
+   "location": [
+    53.748175,
+    -0.349337
+   ]
+  },
+  {
+   "instruction": "Turn left onto Spring Bank.",
+   "name": "Spring Bank",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 39,
+   "duration": 6,
+   "location": [
+    53.748916,
+    -0.348695
+   ]
+  },
+  {
+   "instruction": "Turn right onto Vane Street.",
+   "name": "Vane Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 165,
+   "duration": 22,
+   "location": [
+    53.749067,
+    -0.349232
+   ]
+  },
+  {
+   "instruction": "Turn right onto Trafalgar Street.",
+   "name": "Trafalgar Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 119,
+   "duration": 17,
+   "location": [
+    53.750527,
+    -0.349381
+   ]
+  },
+  {
+   "instruction": "Turn left onto Beverley Road/A1079.",
+   "name": "Beverley Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 226,
+   "duration": 35,
+   "location": [
+    53.750623,
+    -0.347588
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Beverley Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.75264,
+    -0.347976
+   ]
+  },
+  {
+   "instruction": "Drive north on Beverley Road/A1079.",
+   "name": "Beverley Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1006,
+   "duration": 224,
+   "location": [
+    53.75264,
+    -0.347976
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Beverley Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.761566,
+    -0.350125
+   ]
+  },
+  {
+   "instruction": "Drive north on Beverley Road/A1079.",
+   "name": "Beverley Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 805,
+   "duration": 163,
+   "location": [
+    53.761566,
+    -0.350125
+   ]
+  },
+  {
+   "instruction": "Turn right onto Clough Road/A1165.",
+   "name": "Clough Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 196,
+   "duration": 35,
+   "location": [
+    53.768425,
+    -0.35377
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Clough Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.768298,
+    -0.350804
+   ]
+  },
+  {
+   "instruction": "Drive east on Clough Road/A1165.",
+   "name": "Clough Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1003,
+   "duration": 124,
+   "location": [
+    53.768298,
+    -0.350804
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Clough Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.76741,
+    -0.33564
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "396 geometry points over 12 connected sections; largest checkpoint snap 2.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T00:33:27Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T00:33:27Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "33 min, 7.5 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T00:33:27Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "3 roundabouts, 17 signal-controlled junctions, 19 turns, 2 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T00:33:27Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T00:33:27Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "13 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 2.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T00:33:27Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T00:33:27Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 2% of its own roads; shares 29% with hull-g09",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T00:33:41Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.764157,
+    -0.31667
+   ],
+   "missedInstruction": "Turn right onto James Reckitt Avenue.",
+   "wrongExitBearing": 20,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 164,
+   "connectorMetres": 1276,
+   "connector": "c|cgIdx|@e@e@}AsCs@}A{@yBkA_EOo@i@sCSgAC@A?C?CCAEAE?E@E@EBC@?B?@@@?@B@D@DADADADRfAh@rCNn@jA~Dz@xBr@|A|ArCr@t@XLNDj@Z^Q?y@H]BI@Cv@uBHS|G{PbBgE"
+  },
+  {
+   "at": [
+    53.757503,
+    -0.3057
+   ],
+   "missedInstruction": "Turn right onto New Bridge Road.",
+   "wrongExitBearing": 113,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 63,
+   "connectorMetres": 393,
+   "connector": "anbgIbpz@UCCr@Cx@Ej@CLAJZb@tAjBXXt@NlAVtBd@pCl@"
+  },
+  {
+   "at": [
+    53.752817,
+    -0.307882
+   ],
+   "missedInstruction": "Turn right onto Holland Street.",
+   "wrongExitBearing": 191,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 146,
+   "connectorMetres": 854,
+   "connector": "{nagIvd{@ZPf@{VBeABiBF}CH}E?SQCyAGBkADkBAKGEgAG{@G[`Q"
+  },
+  {
+   "at": [
+    53.748175,
+    -0.349337
+   ],
+   "missedInstruction": "Turn left onto Hall Street.",
+   "wrongExitBearing": 120,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 9,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 9,
+   "reason": "legal forward connector to checkpoint 9",
+   "connectorSeconds": 196,
+   "connectorMetres": 966,
+   "connector": "is`gItacA??H@~@p@jAz@b@yCFa@TaBN{@D[F[BQBSBK[yBgBhAc@RcBZK@uANOBU@YFa@HuARE?o@Vu@NkANeATa@FmANWD[B[@YByANsAPKB"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 168,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    53.753234,
+    -0.304445
+   ],
+   [
+    53.746696,
+    -0.352313
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "hull-g01": 0.039,
+  "hull-g02": 0.0,
+  "hull-g03": 0.0,
+  "hull-g04": 0.165,
+  "hull-g05": 0.187,
+  "hull-g06": 0.007,
+  "hull-g07": 0.182,
+  "hull-g09": 0.287,
+  "hull-g10": 0.123,
+  "hull-g11": 0.155,
+  "hull-g12": 0.118,
+  "hull-g13": 0.054,
+  "hull-g14": 0.039,
+  "hull-g15": 0.039
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 82.1,
+ "version": 1,
+ "generatedAt": "2026-12-05T00:33:41Z"
+}

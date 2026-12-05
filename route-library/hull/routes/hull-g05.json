@@ -1,0 +1,973 @@
+{
+ "id": "hull-g05",
+ "centreId": "hull",
+ "sector": 96,
+ "title": "Leads Road and Sutton Road",
+ "distanceMetres": 10783,
+ "durationSeconds": 1607,
+ "geometry": "imdgIvp`ADyA@}@JkEAwABqDIkBMMESA[BSGy@K{@MqACSMkC?e@AoB?G?c@A_@?]?{AAk@Ec@CGAGWKGEQAQBmANu@PsBl@cAHm@?a@Lq@d@CPEVKRKLIFKBMAQG[OMEKQEOEQAQAO@QH_@FQHi@B[Ac@My@{@uBc@gAEKIScBkEk@sAq@aBOc@Qe@MYgAgDs@aCEQQs@a@qAEMi@mAWm@k@qAmAwCeAeCUk@EIc@gAQ_@Wk@MU[s@Q]Hu@Fk@T_CFo@|@iIl@kGXmChAsJDg@n@_GTqBPyAj@eGXuBPcBFs@VgC~@aJJeAZyCe@[L]aCkDaBmC[g@c@m@i@s@UUQ_@YPMRk@pCaBdI]dB?\\J\\d@Td@`@RTPRPTXh@Vx@BN@B@HZbBVzAD^?^tAb@`A^dA^dAb@XLx@\\zBx@l@V~Al@rAf@n@Vr@X`Bl@pCdArHvCf@N|@VTBXnAXnEZnFHhAHx@BXBCBCB?B@BDBD?@HGl@m@BCfFaHxAsBvAkBtFqHvGqJzFaJBGBGBIDT@Pp@~A|AlCV`@rCtEJPJP`BpCbA}Bp@iBZb@tAjBXXt@NlAVtBd@LqHFsC@_ANmGDcEBwBjABn@D?bB?x@AV@\\BVHNLB|BH@?HCHMDQDoBFuC@QFaC@YGW?S?i@WEKCk@EcAKO@QNGNCd@Aj@AzCAn@o@EkACCvBEbEOlGA~@GrCIfFChAuBe@mAWu@OYYuAkB[c@q@hBcA|BaBqCKQKQwCrGgB|Dg@dAkArCkBtEwCfH{@vB}GzPIRw@tBABCHI\\?x@_@PCd@Cp@En@C^C^GjAGpAQbD]zFUnEEfAEn@Cl@?HClAD~DBvC@r@@lA???lA?|@ATCTCjA?h@BH@JALAJEJEFGBE?GCEECGQGOAQ@YDQDcA^SF{@b@a@L[FUDe@FY@Q?i@?W@QBSDEDGjACj@?n@@r@Bp@RdC\\dCLvAPbCFLFZAXAJINAhBIdEIlAKjEA|@ExA",
+ "selfOverlap": 0.108,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.76741,
+   "longitude": -0.33564,
+   "heading": 95.4
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.771358,
+   "longitude": -0.326292,
+   "heading": 49.5
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.775691,
+   "longitude": -0.315897,
+   "heading": 106.7
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.773161,
+   "longitude": -0.302145,
+   "heading": 106.8
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.774285,
+   "longitude": -0.299507,
+   "heading": 40.2
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.773306,
+   "longitude": -0.305122,
+   "heading": 197.0
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.766856,
+   "longitude": -0.310634,
+   "heading": 258.5
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.759557,
+   "longitude": -0.304708,
+   "heading": 221.8
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.754684,
+   "longitude": -0.302257,
+   "heading": 271.4
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.755532,
+   "longitude": -0.306572,
+   "heading": 274.6
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 53.761856,
+   "longitude": -0.311915,
+   "heading": 310.7
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 53.764726,
+   "longitude": -0.325218,
+   "heading": 267.1
+  },
+  {
+   "name": "Hull test centre",
+   "latitude": 53.76741,
+   "longitude": -0.33564,
+   "heading": 275.4
+  }
+ ],
+ "contentHash": "96ebec21befaebf0",
+ "situations": {
+  "roundabouts": 7,
+  "trafficSignals": 4,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 11,
+  "rightTurns": 11,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "street": 6306,
+   "trunk": 1584,
+   "tertiary": 1281,
+   "primary": 819,
+   "secondary": 792,
+   "unknown": 0
+  },
+  "speedLimitMetres": {
+   "20 mph": 1230,
+   "30 mph": 6451,
+   "40 mph": 619
+  },
+  "unknownSpeedLimitMetres": 2483,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Leads Road",
+   "Sutton Road",
+   "Laburnum Avenue",
+   "Summergangs Road",
+   "Gillshill Road",
+   "Rustenburg Street"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive east on Clough Road/A1165.",
+   "name": "Clough Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 241,
+   "duration": 38,
+   "location": [
+    53.76741,
+    -0.33564
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Ferry Lane/A1165.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 296,
+   "duration": 53,
+   "location": [
+    53.767354,
+    -0.331986
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto A1033/Stoneferry Road.",
+   "name": "Stoneferry Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 299,
+   "duration": 40,
+   "location": [
+    53.76776,
+    -0.327636
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Leads Road/B1237.",
+   "name": "Leads Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 254,
+   "duration": 52,
+   "location": [
+    53.770357,
+    -0.328194
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Leads Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.771358,
+    -0.326292
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Leads Road/B1237.",
+   "name": "Leads Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 792,
+   "duration": 128,
+   "location": [
+    53.771358,
+    -0.326292
+   ]
+  },
+  {
+   "instruction": "Turn right onto Sutton Road.",
+   "name": "Sutton Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 78,
+   "duration": 14,
+   "location": [
+    53.77589,
+    -0.317028
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Sutton Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.775691,
+    -0.315897
+   ]
+  },
+  {
+   "instruction": "Drive east on Sutton Road.",
+   "name": "Sutton Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 948,
+   "duration": 107,
+   "location": [
+    53.775691,
+    -0.315897
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Sutton Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.773161,
+    -0.302145
+   ]
+  },
+  {
+   "instruction": "Drive east on Cavendish Road.",
+   "name": "Cavendish Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 53,
+   "duration": 6,
+   "location": [
+    53.773161,
+    -0.302145
+   ]
+  },
+  {
+   "instruction": "Turn left.",
+   "name": "",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 23,
+   "duration": 3,
+   "location": [
+    53.773022,
+    -0.301369
+   ]
+  },
+  {
+   "instruction": "Turn right onto Ings Road.",
+   "name": "Ings Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 12,
+   "duration": 2,
+   "location": [
+    53.773208,
+    -0.301227
+   ]
+  },
+  {
+   "instruction": "Turn left onto Wembley Park Avenue.",
+   "name": "Wembley Park Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 164,
+   "duration": 21,
+   "location": [
+    53.773139,
+    -0.301078
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Wembley Park Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.774285,
+    -0.299506
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Wembley Park Avenue.",
+   "name": "Wembley Park Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 102,
+   "duration": 14,
+   "location": [
+    53.774285,
+    -0.299506
+   ]
+  },
+  {
+   "instruction": "Turn left onto Sutton House Road.",
+   "name": "Sutton House Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 248,
+   "duration": 36,
+   "location": [
+    53.775006,
+    -0.298548
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Sutton House Road.",
+   "name": "Sutton House Road",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 241,
+   "duration": 34,
+   "location": [
+    53.776074,
+    -0.301756
+   ]
+  },
+  {
+   "instruction": "Turn left onto Gillshill Road.",
+   "name": "Gillshill Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 169,
+   "duration": 25,
+   "location": [
+    53.77477,
+    -0.304436
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Gillshill Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.773306,
+    -0.305122
+   ]
+  },
+  {
+   "instruction": "Drive south on Gillshill Road.",
+   "name": "Gillshill Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 699,
+   "duration": 92,
+   "location": [
+    53.773306,
+    -0.305122
+   ]
+  },
+  {
+   "instruction": "Turn right onto James Reckitt Avenue.",
+   "name": "James Reckitt Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 181,
+   "duration": 25,
+   "location": [
+    53.767258,
+    -0.307989
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "James Reckitt Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.766856,
+    -0.310634
+   ]
+  },
+  {
+   "instruction": "Drive west on James Reckitt Avenue.",
+   "name": "James Reckitt Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 54,
+   "duration": 7,
+   "location": [
+    53.766856,
+    -0.310634
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Summergangs Road.",
+   "name": "Summergangs Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 901,
+   "duration": 119,
+   "location": [
+    53.766742,
+    -0.311424
+   ]
+  },
+  {
+   "instruction": "Turn right onto A165/Holderness Road.",
+   "name": "Holderness Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 126,
+   "duration": 18,
+   "location": [
+    53.760315,
+    -0.30332
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Holderness Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.759557,
+    -0.304708
+   ]
+  },
+  {
+   "instruction": "Drive southwest on A165/Holderness Road.",
+   "name": "Holderness Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 216,
+   "duration": 47,
+   "location": [
+    53.759557,
+    -0.304708
+   ]
+  },
+  {
+   "instruction": "Turn left onto Southcoates Lane.",
+   "name": "Southcoates Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 101,
+   "duration": 13,
+   "location": [
+    53.758093,
+    -0.306864
+   ]
+  },
+  {
+   "instruction": "Turn right onto New Bridge Road.",
+   "name": "New Bridge Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 238,
+   "duration": 39,
+   "location": [
+    53.757503,
+    -0.3057
+   ]
+  },
+  {
+   "instruction": "Turn left onto Rustenburg Street.",
+   "name": "Rustenburg Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 364,
+   "duration": 61,
+   "location": [
+    53.755549,
+    -0.306939
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 69,
+   "duration": 12,
+   "location": [
+    53.7553,
+    -0.301421
+   ]
+  },
+  {
+   "instruction": "Turn right onto David Lister Drive.",
+   "name": "David Lister Drive",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 52,
+   "duration": 8,
+   "location": [
+    53.754678,
+    -0.301469
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "David Lister Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.754684,
+    -0.302257
+   ]
+  },
+  {
+   "instruction": "Drive west on David Lister Drive.",
+   "name": "David Lister Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 306,
+   "duration": 52,
+   "location": [
+    53.754684,
+    -0.302257
+   ]
+  },
+  {
+   "instruction": "Turn left.",
+   "name": "",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 205,
+   "duration": 34,
+   "location": [
+    53.753677,
+    -0.300011
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 69,
+   "duration": 12,
+   "location": [
+    53.754678,
+    -0.301469
+   ]
+  },
+  {
+   "instruction": "Turn left onto Rustenburg Street.",
+   "name": "Rustenburg Street",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 340,
+   "duration": 58,
+   "location": [
+    53.7553,
+    -0.301421
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Rustenburg Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.755532,
+    -0.306572
+   ]
+  },
+  {
+   "instruction": "Drive west on Rustenburg Street.",
+   "name": "Rustenburg Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 24,
+   "duration": 4,
+   "location": [
+    53.755532,
+    -0.306572
+   ]
+  },
+  {
+   "instruction": "Turn right onto New Bridge Road.",
+   "name": "New Bridge Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 238,
+   "duration": 40,
+   "location": [
+    53.755549,
+    -0.306939
+   ]
+  },
+  {
+   "instruction": "Turn left onto Southcoates Lane.",
+   "name": "Southcoates Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 101,
+   "duration": 30,
+   "location": [
+    53.757503,
+    -0.3057
+   ]
+  },
+  {
+   "instruction": "Turn right onto A165/Holderness Road.",
+   "name": "Holderness Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 90,
+   "duration": 14,
+   "location": [
+    53.758093,
+    -0.306864
+   ]
+  },
+  {
+   "instruction": "Turn left onto Laburnum Avenue.",
+   "name": "Laburnum Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 527,
+   "duration": 80,
+   "location": [
+    53.7587,
+    -0.305952
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Laburnum Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.761856,
+    -0.311915
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Laburnum Avenue.",
+   "name": "Laburnum Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 393,
+   "duration": 52,
+   "location": [
+    53.761856,
+    -0.311915
+   ]
+  },
+  {
+   "instruction": "Turn right onto James Reckitt Avenue.",
+   "name": "James Reckitt Avenue",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 18,
+   "duration": 2,
+   "location": [
+    53.764004,
+    -0.31658
+   ]
+  },
+  {
+   "instruction": "Turn left onto Chamberlain Road.",
+   "name": "Chamberlain Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 570,
+   "duration": 74,
+   "location": [
+    53.764157,
+    -0.31667
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Chamberlain Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.764726,
+    -0.325224
+   ]
+  },
+  {
+   "instruction": "Drive west on Chamberlain Road.",
+   "name": "Chamberlain Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 100,
+   "duration": 14,
+   "location": [
+    53.764726,
+    -0.325224
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto A1033/Stoneferry Road.",
+   "name": "Stoneferry Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 338,
+   "duration": 56,
+   "location": [
+    53.764777,
+    -0.326734
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Ferry Lane/A1165.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 261,
+   "duration": 29,
+   "location": [
+    53.767564,
+    -0.327646
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Clough Road/A1165.",
+   "name": "Clough Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 281,
+   "duration": 40,
+   "location": [
+    53.767212,
+    -0.331472
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Clough Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.76741,
+    -0.33564
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "349 geometry points over 12 connected sections; largest checkpoint snap 0.4 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T00:33:22Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T00:33:22Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "27 min, 6.7 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T00:33:22Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "7 roundabouts, 4 signal-controlled junctions, 22 turns, 3 speed-limit bands, 5 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T00:33:22Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T00:33:22Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "13 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.4 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T00:33:22Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T00:33:22Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 11% of its own roads; shares 31% with hull-g07",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T00:33:41Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.77589,
+    -0.317028
+   ],
+   "missedInstruction": "Turn right onto Sutton Road.",
+   "wrongExitBearing": 51,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 203,
+   "connectorMetres": 1515,
+   "connector": "odfgI`x|@eB_E_@w@[m@cAsBMQUc@Ya@mEgGH_@Js@r@}Cl@aCHe@F_@LuAFWN{@VcArAcEj@iDN{@n@oDXgBf@kCn@_Dd@uBfAhATTr@h@x@Zj@TtAb@`A^dA^VgC~@aJJeA"
+  },
+  {
+   "at": [
+    53.77477,
+    -0.304436
+   ],
+   "missedInstruction": "Turn left onto Gillshill Road.",
+   "wrongExitBearing": 15,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 54,
+   "connectorMetres": 355,
+   "connector": "q~egIblz@q@g@UUFQDG^Bj@Av@QVzAD^?^tAb@`A^dA^dAb@"
+  },
+  {
+   "at": [
+    53.7553,
+    -0.301421
+   ],
+   "missedInstruction": "Turn right.",
+   "wrongExitBearing": 93,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 158,
+   "connectorMetres": 953,
+   "connector": "oabgIduy@BsDBiACOCOEIIISCPoHHiEBqACGAGCGEGm@IKCWEM?EDCBAFAFKtFIpBEvBAj@?XBX?F@DBDDDF@b@BL@T@Z@RBHHDHBNBNChAGnI?XjABn@D?bB?x@"
+  },
+  {
+   "at": [
+    53.755549,
+    -0.306939
+   ],
+   "missedInstruction": "Turn right onto New Bridge Road.",
+   "wrongExitBearing": 191,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 187,
+   "connectorMetres": 1227,
+   "connector": "{_bgIl~z@f@JTF~@HXHVDHBn@JbA^F@NDpBr@JBHBVkMBoA@c@BoA?U?MDoA@e@BgA@k@@{@Bw@@m@B_ADiB@c@BkADkBAKGEgAG{@G@y@Bu@eAw@GEGl@EVGNONS@WEKCk@EcAKO@QNGNCd@Aj@AzCAn@?bB?x@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 96,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    53.775455,
+    -0.299564
+   ],
+   [
+    53.754328,
+    -0.302766
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "hull-g01": 0.09,
+  "hull-g02": 0.09,
+  "hull-g03": 0.218,
+  "hull-g04": 0.218,
+  "hull-g06": 0.218,
+  "hull-g07": 0.311,
+  "hull-g08": 0.273,
+  "hull-g09": 0.0,
+  "hull-g10": 0.0,
+  "hull-g11": 0.0,
+  "hull-g12": 0.0,
+  "hull-g13": 0.0,
+  "hull-g14": 0.0,
+  "hull-g15": 0.0
+ },
+ "classification": "ready_for_review",
+ "reasons": [
+  "Advisory \u00b7 Similarity to other routes and self-repetition: repeats 11% of its own roads; shares 31% with hull-g07"
+ ],
+ "score": 82.5,
+ "version": 1,
+ "generatedAt": "2026-12-05T00:33:41Z"
+}
