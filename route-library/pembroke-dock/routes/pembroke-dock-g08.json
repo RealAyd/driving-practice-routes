@@ -1,0 +1,720 @@
+{
+ "id": "pembroke-dock-g08",
+ "centreId": "pembroke-dock",
+ "sector": 168,
+ "title": "Pembroke Road and Treowen Road",
+ "distanceMetres": 7788,
+ "durationSeconds": 1148,
+ "geometry": "etozHzef]\\Jv@VbAX`AZFo@?Ct@yH@E@IBKDGFKDELKBALIj@]FEFGFIFIDMBK@IBOLoAR}C@Q?OvA\\VBpF`BD?FCBEBG^sCDSFYHWDKFKDEHKHGHCJATCh@Cn@Ab@@P@NB|@TPBNBN@F}@F{@BY@ObAcO@c@Do@J_KB}E@eA?aB@aA?mJ?gBDwE?YB[RgBHiAH}A@]HeC@SDcAHsAT}Cb@qIBu@@{@AuACs@?]Bq@H}ALuAb@iCNmAPkAR}Ar@eGDWHy@L}AJqARmC@i@D_AAWC_@AKEYJITOCl@C|@Gt@K~@En@M|AKpAM|AIx@EVs@dGS|AQjAOlAc@hCMtAI|ACp@?\\Br@@tAAz@Ct@c@pIU|CIrAGvAIdCA\\I|AIhASfBCZ?XAhAClC?fB?lJA`A?`BAdAC|EK~JEn@Ab@cAbOEh@Gz@G|@LBh@R^LbBl@tAf@LD~@\\j@Rv@Xl@PLBL@\\AVEVCdAAD?DFBLAPg@nI?DQ`D_@bGg@vI??OtCAN?X@XA\\Cb@Gp@Gt@GrAEr@RBd@HlB^@I@IBKDIJWDM@MHiB@Y?M?KAECEECECcASmAWOE@]AY?Y@ONuCf@wI^cGPaD?Ef@oI@QCMEGE?eA@WBWD]@MAMCm@Qw@YkBq@MEuAg@cBm@_@Mi@SMC??OAOCQC}@UOCQAc@Ao@@i@BUBK@IBIFIJEDGJEJIVGXER_@rCCFCDGBE?qFaB]jEgBm@MnACNAHCJELGHGHGFGDk@\\MHC@MJEDGJEFCJAHADu@xH?BGn@aA[cAYw@W]K",
+ "selfOverlap": 0.442,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.694914,
+   "longitude": -4.952138,
+   "heading": 194.2
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.688524,
+   "longitude": -4.947043,
+   "heading": 102.2
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.687714,
+   "longitude": -4.933781,
+   "heading": 97.8
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.686214,
+   "longitude": -4.922984,
+   "heading": 282.6
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.688013,
+   "longitude": -4.936702,
+   "heading": 272.4
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.686862,
+   "longitude": -4.948576,
+   "heading": 196.0
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.685833,
+   "longitude": -4.954643,
+   "heading": 279.7
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.68545,
+   "longitude": -4.955991,
+   "heading": 10.9
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.688616,
+   "longitude": -4.947778,
+   "heading": 14.1
+  },
+  {
+   "name": "Pembroke Dock test centre",
+   "latitude": 51.694914,
+   "longitude": -4.952138,
+   "heading": 14.2
+  }
+ ],
+ "contentHash": "b8791028a5d4d43e",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 1,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 9,
+  "rightTurns": 7,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "secondary": 4617,
+   "tertiary": 1858,
+   "trunk": 612,
+   "street": 425,
+   "primary": 275,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 5842,
+   "30 mph": 97,
+   "40 mph": 1848
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Pembroke Road",
+   "Treowen Road",
+   "High Street",
+   "Meyrick Owen Way",
+   "Pembroke Street",
+   "Victoria Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Admiralty Way.",
+   "name": "Admiralty Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 127,
+   "duration": 22,
+   "location": [
+    51.694914,
+    -4.952138
+   ]
+  },
+  {
+   "instruction": "Turn left onto A4139/Meyrick Owen Way. Continue on A4139.",
+   "name": "Meyrick Owen Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 340,
+   "duration": 48,
+   "location": [
+    51.693806,
+    -4.952594
+   ]
+  },
+  {
+   "instruction": "Turn right onto Pembroke Street/B4322.",
+   "name": "Pembroke Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 211,
+   "duration": 28,
+   "location": [
+    51.692561,
+    -4.948434
+   ]
+  },
+  {
+   "instruction": "Turn left onto Victoria Road/B4322. Continue on B4322.",
+   "name": "Victoria Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 294,
+   "duration": 41,
+   "location": [
+    51.690717,
+    -4.949073
+   ]
+  },
+  {
+   "instruction": "Turn left onto High Street/B4322.",
+   "name": "High Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 52,
+   "duration": 14,
+   "location": [
+    51.688619,
+    -4.947777
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.688524,
+    -4.947043
+   ]
+  },
+  {
+   "instruction": "Drive east on High Street/B4322. Continue on B4322.",
+   "name": "High Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 923,
+   "duration": 133,
+   "location": [
+    51.688524,
+    -4.947043
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.687714,
+    -4.933781
+   ]
+  },
+  {
+   "instruction": "Drive east on Pembroke Road/B4322. Continue on Pembroke Road.",
+   "name": "Pembroke Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 856,
+   "duration": 111,
+   "location": [
+    51.687714,
+    -4.933781
+   ]
+  },
+  {
+   "instruction": "Turn right onto Ferry Lane/A4139. Continue on A4139.",
+   "name": "Ferry Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 21,
+   "duration": 11,
+   "location": [
+    51.686213,
+    -4.921744
+   ]
+  },
+  {
+   "instruction": "Turn right onto Pembroke Road.",
+   "name": "Pembroke Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 97,
+   "duration": 20,
+   "location": [
+    51.686044,
+    -4.921614
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Pembroke Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.686214,
+    -4.922984
+   ]
+  },
+  {
+   "instruction": "Drive west on Pembroke Road/B4322.",
+   "name": "Pembroke Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 974,
+   "duration": 136,
+   "location": [
+    51.686214,
+    -4.922984
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Pembroke Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.688013,
+    -4.936702
+   ]
+  },
+  {
+   "instruction": "Drive west on Pembroke Road/B4322. Continue on B4322.",
+   "name": "Pembroke Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 770,
+   "duration": 105,
+   "location": [
+    51.688013,
+    -4.936702
+   ]
+  },
+  {
+   "instruction": "Turn left onto Treowen Road.",
+   "name": "Treowen Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 203,
+   "duration": 36,
+   "location": [
+    51.688619,
+    -4.947777
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Treowen Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.686862,
+    -4.948576
+   ]
+  },
+  {
+   "instruction": "Drive south on Treowen Road.",
+   "name": "Treowen Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 591,
+   "duration": 80,
+   "location": [
+    51.686862,
+    -4.948576
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Treowen Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.685829,
+    -4.954603
+   ]
+  },
+  {
+   "instruction": "Drive west on Military Road.",
+   "name": "Military Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 183,
+   "duration": 28,
+   "location": [
+    51.685829,
+    -4.954603
+   ]
+  },
+  {
+   "instruction": "Turn left onto Stranraer Avenue.",
+   "name": "Stranraer Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 95,
+   "duration": 17,
+   "location": [
+    51.686093,
+    -4.957217
+   ]
+  },
+  {
+   "instruction": "Turn left onto Stranraer Road.",
+   "name": "Stranraer Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 94,
+   "duration": 17,
+   "location": [
+    51.685252,
+    -4.957451
+   ]
+  },
+  {
+   "instruction": "Turn left onto Stranraer Lane.",
+   "name": "Stranraer Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 51,
+   "duration": 9,
+   "location": [
+    51.685025,
+    -4.956186
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Stranraer Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.68545,
+    -4.955991
+   ]
+  },
+  {
+   "instruction": "Drive north on Stranraer Lane.",
+   "name": "Stranraer Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 53,
+   "duration": 13,
+   "location": [
+    51.68545,
+    -4.955991
+   ]
+  },
+  {
+   "instruction": "Turn right onto Treowen Road.",
+   "name": "Treowen Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 881,
+   "duration": 120,
+   "location": [
+    51.685918,
+    -4.955845
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Treowen Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.688619,
+    -4.947777
+   ]
+  },
+  {
+   "instruction": "Drive north on Bellevue Terrace/B4322. Continue on B4322.",
+   "name": "Bellevue Terrace",
+   "type": "depart",
+   "modifier": "",
+   "distance": 294,
+   "duration": 42,
+   "location": [
+    51.688619,
+    -4.947777
+   ]
+  },
+  {
+   "instruction": "Turn right onto Pembroke Street/B4322.",
+   "name": "Pembroke Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 147,
+   "duration": 20,
+   "location": [
+    51.690717,
+    -4.949073
+   ]
+  },
+  {
+   "instruction": "Turn left onto Melville Street.",
+   "name": "Melville Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 73,
+   "duration": 16,
+   "location": [
+    51.691995,
+    -4.948599
+   ]
+  },
+  {
+   "instruction": "Turn right onto Market Street.",
+   "name": "Market Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 60,
+   "duration": 12,
+   "location": [
+    51.692153,
+    -4.949624
+   ]
+  },
+  {
+   "instruction": "Turn left onto A4139/Meyrick Owen Way.",
+   "name": "Meyrick Owen Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 272,
+   "duration": 40,
+   "location": [
+    51.692674,
+    -4.949394
+   ]
+  },
+  {
+   "instruction": "Turn right onto Admiralty Way.",
+   "name": "Admiralty Way",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 127,
+   "duration": 29,
+   "location": [
+    51.693806,
+    -4.952594
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Admiralty Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.694914,
+    -4.952138
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "301 geometry points over 9 connected sections; largest checkpoint snap 2.8 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T06:03:11Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T06:03:11Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "warn",
+   "detail": "19 min, 4.8 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T06:03:11Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 1 signal-controlled junctions, 16 turns, 2 speed-limit bands, 5 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T06:03:11Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T06:03:11Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "10 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 2.8 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T06:03:11Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T06:03:11Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 44% of its own roads; shares 63% with pembroke-dock-g05",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T06:03:26Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.692561,
+    -4.948434
+   ],
+   "missedInstruction": "Turn right onto Pembroke Street/B4322.",
+   "wrongExitBearing": 61,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    },
+    {
+     "targetCheckpoint": 2,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    },
+    {
+     "targetCheckpoint": 3,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    }
+   ],
+   "reason": "no acceptable connector: directions:driving returned NoSegment: Could not find a matching segment for input coordinates | directions:driving returned NoSegment: Could not find a matching segment for input coordinates | directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+  },
+  {
+   "at": [
+    51.688619,
+    -4.947777
+   ],
+   "missedInstruction": "Turn left onto High Street/B4322.",
+   "wrongExitBearing": 196,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 335,
+   "connectorMetres": 2167,
+   "connector": "sinzH`le]rAd@tAf@LDjBp@v@Xl@PLBL@\\AVEVCdAAD?DFBLAPg@nI^DV?h@?h@E^CJ?PD@Y@EJkBHcAFmAk@Ko@IaB[EA@QCMEGE?eA@WBWD]@MAMCm@Qw@YkBq@MEuAg@cBm@_@Mi@SMCF}@F{@Di@bAcO@c@Do@J_KB}E@eA?aB@aA?mJ?gBDwE?YB[RgBHiAH}A@]HeC@S"
+  },
+  {
+   "at": [
+    51.688619,
+    -4.947777
+   ],
+   "missedInstruction": "Turn left onto Treowen Road.",
+   "wrongExitBearing": 6,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 187,
+   "connectorMetres": 1177,
+   "connector": "epnzHtie]EAOCQAc@Ao@@@mBNmEv@oJViMjAJdDRB}E@eA?aB@aA?mJ?gBDwE?YB[RgBHiAH}A@]HeC@S"
+  },
+  {
+   "at": [
+    51.685918,
+    -4.955845
+   ],
+   "missedInstruction": "Turn right onto Treowen Road.",
+   "wrongExitBearing": 10,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 115,
+   "connectorMetres": 564,
+   "connector": "o_nzHt{f]NyCBGFiAdB\\OtCAN?X@XA\\Cb@Gp@Gt@GrAEr@RBd@HlB^@I@IBKDIJWDM@MHiB@Y?M?KAECEECECcAS"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 168,
+  "loopRadiusMetres": 2031,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    51.687882,
+    -4.935538
+   ],
+   [
+    51.685918,
+    -4.955845
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "pembroke-dock-g01": 0.0,
+  "pembroke-dock-g02": 0.0,
+  "pembroke-dock-g03": 0.0,
+  "pembroke-dock-g04": 0.009,
+  "pembroke-dock-g05": 0.634,
+  "pembroke-dock-g06": 0.009,
+  "pembroke-dock-g07": 0.009,
+  "pembroke-dock-g09": 0.321,
+  "pembroke-dock-g10": 0.321,
+  "pembroke-dock-g11": 0.232,
+  "pembroke-dock-g12": 0.366,
+  "pembroke-dock-g13": 0.0,
+  "pembroke-dock-g14": 0.0,
+  "pembroke-dock-g15": 0.0
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Similarity to other routes and self-repetition: repeats 44% of its own roads; shares 63% with pembroke-dock-g05"
+ ],
+ "score": 28.9,
+ "version": 1,
+ "generatedAt": "2026-12-05T06:03:26Z"
+}

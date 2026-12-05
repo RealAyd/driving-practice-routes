@@ -1,0 +1,926 @@
+{
+ "id": "pembroke-dock-g05",
+ "centreId": "pembroke-dock",
+ "sector": 96,
+ "title": "Waterloo Road and Pembroke Road",
+ "distanceMetres": 11139,
+ "durationSeconds": 1426,
+ "geometry": "etozHzef]\\Jv@VbAX`AZFo@?Ct@yH@E@IBKDGFKDELKBALIj@]FEFGFIFIDMBK@IBOLoAR}C@Q?OAGAECEBWHkADs@Fo@@CDc@J}@Hq@Fq@Dk@B{@JgBBy@Di@d@{IJ{BLqCHqBJoCsJaBYEsAYEAcCe@OCNwFFcCF}@AOCKEEOK}@g@IENiBB]B[f@uGJ{AH{AFw@?KBSBYBg@LkA^sDFg@VeC???a@AOEWG[K_@EYCECEAEAGAGAGMUKSKMGAaAGA?cAEyEDM?_AFo@DcANyBX}@LgARc@JaAX_HtBYBc@C?JAJAHCHEFEDEDG@E?GAECEEEGCIQNID_C~@iDxAcBt@sa@jQmGlCYJaA^L`ABRDVFRHNFHVTPPNTNXLb@FZFO?K@sBGkCKcCKqBMeBGc@GSKMMKEl@Af@AzD@t@@RBXXKlGmCnS}IfPcHhDyA~B_AHEPOCIAK?K?KBIBKBGDGDCFCD?F?DBDDDDBHBF@J@Hb@BXC~GuB`AYb@KfAS|@MxBYr@KNCn@E~@GL?xEEbAD@?`AFF@t@GDEDCDABAB?D?PIJIFIPODULaAb@oEFi@De@RDPDLBTFPBTKdBw@NGj@IHCh@Wd@WbA}@`D_DNOX[`@a@PQ~AeBr@u@p@q@nI_HnCgBnBmAHGJITOCl@C|@Gt@K~@SlCKpAM|AIx@EVs@dGS|AQjAOlAc@hCMtAI|ACp@?\\Br@@lA?FAz@Ct@c@pIU|CIrAGvAIdCA\\I|AIhASfBCZ?XEvE?fB?lJA`A?`BAdAC|Et@FtCUNAv@Sh@Mx@UPGxAg@k@iGqEpAHv@b@rEw@RO@uCTu@GK~JEn@Ab@cAbOCTARGz@G|@OAOCQC}@UOCQAc@Ao@@i@BUBK@IBIFIJEDGJEJIVGXER_@rCCFCDGBE?qFaB]jEgBm@MnACNAHCJELGHGHGFGDk@\\MHC@MJEDGJEFCJAHADu@xH?BGn@aA[cAYw@W]K",
+ "selfOverlap": 0.221,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.694914,
+   "longitude": -4.952138,
+   "heading": 194.2
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.691743,
+   "longitude": -4.941122,
+   "heading": 98.0
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.694281,
+   "longitude": -4.930783,
+   "heading": 87.8
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.703523,
+   "longitude": -4.932027,
+   "heading": 341.8
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.710617,
+   "longitude": -4.936685,
+   "heading": 215.9
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.705781,
+   "longitude": -4.933225,
+   "heading": 161.8
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.697241,
+   "longitude": -4.929556,
+   "heading": 171.5
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.689471,
+   "longitude": -4.924385,
+   "heading": 147.3
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.687314,
+   "longitude": -4.929932,
+   "heading": 267.6
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.686477,
+   "longitude": -4.941785,
+   "heading": 167.0
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 51.688528,
+   "longitude": -4.947074,
+   "heading": 282.2
+  },
+  {
+   "name": "Pembroke Dock test centre",
+   "latitude": 51.694914,
+   "longitude": -4.952138,
+   "heading": 14.2
+  }
+ ],
+ "contentHash": "3c57b0dc7538b57b",
+ "situations": {
+  "roundabouts": 4,
+  "trafficSignals": 3,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 14,
+  "rightTurns": 10,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 4481,
+   "secondary": 3198,
+   "trunk": 2059,
+   "street": 1271,
+   "tertiary": 130,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 4630,
+   "30 mph": 1058,
+   "40 mph": 4855,
+   "60 mph": 68
+  },
+  "unknownSpeedLimitMetres": 528,
+  "highSpeedMetres": 68,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Waterloo Road",
+   "Pembroke Road",
+   "Cleddau Bridge",
+   "Ferry Lane",
+   "London Road",
+   "Meyrick Owen Way"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Admiralty Way.",
+   "name": "Admiralty Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 127,
+   "duration": 22,
+   "location": [
+    51.694914,
+    -4.952138
+   ]
+  },
+  {
+   "instruction": "Turn left onto A4139/Meyrick Owen Way. Continue on A4139.",
+   "name": "Meyrick Owen Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 348,
+   "duration": 52,
+   "location": [
+    51.693806,
+    -4.952594
+   ]
+  },
+  {
+   "instruction": "Move right onto Albion Square/B4322. Continue on B4322.",
+   "name": "Albion Square",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 507,
+   "duration": 74,
+   "location": [
+    51.692599,
+    -4.948329
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Albion Square",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.691743,
+    -4.941122
+   ]
+  },
+  {
+   "instruction": "Drive east on Albion Road/B4322.",
+   "name": "Albion Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 50,
+   "duration": 6,
+   "location": [
+    51.691743,
+    -4.941122
+   ]
+  },
+  {
+   "instruction": "Turn left onto Laws Street/B4322. Continue on B4322.",
+   "name": "Laws Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 360,
+   "duration": 46,
+   "location": [
+    51.69168,
+    -4.940401
+   ]
+  },
+  {
+   "instruction": "Turn right onto King William Street.",
+   "name": "King William Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 221,
+   "duration": 27,
+   "location": [
+    51.694865,
+    -4.939528
+   ]
+  },
+  {
+   "instruction": "Turn right onto A4139/London Road.",
+   "name": "London Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 430,
+   "duration": 60,
+   "location": [
+    51.6952,
+    -4.936864
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "London Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.69428,
+    -4.93081
+   ]
+  },
+  {
+   "instruction": "Drive east on A4139/London Road.",
+   "name": "London Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 59,
+   "duration": 13,
+   "location": [
+    51.69428,
+    -4.93081
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Waterloo Road/A477.",
+   "name": "Waterloo Road",
+   "type": "roundabout",
+   "modifier": "straight",
+   "distance": 759,
+   "duration": 72,
+   "location": [
+    51.694451,
+    -4.93001
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto A477.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 306,
+   "duration": 30,
+   "location": [
+    51.701042,
+    -4.930703
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.703523,
+    -4.932027
+   ]
+  },
+  {
+   "instruction": "Drive north on Cleddau Bridge/A477. Continue on A477.",
+   "name": "Cleddau Bridge",
+   "type": "depart",
+   "modifier": "",
+   "distance": 860,
+   "duration": 53,
+   "location": [
+    51.703523,
+    -4.932027
+   ]
+  },
+  {
+   "instruction": "Turn left onto Barnlake Point.",
+   "name": "Barnlake Point",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 62,
+   "duration": 18,
+   "location": [
+    51.710867,
+    -4.935901
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Barnlake Point",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.710617,
+    -4.936685
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Barnlake Point.",
+   "name": "Barnlake Point",
+   "type": "depart",
+   "modifier": "",
+   "distance": 76,
+   "duration": 13,
+   "location": [
+    51.710617,
+    -4.936685
+   ]
+  },
+  {
+   "instruction": "Turn left.",
+   "name": "",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 259,
+   "duration": 44,
+   "location": [
+    51.710138,
+    -4.93744
+   ]
+  },
+  {
+   "instruction": "Turn left onto Trinity Terrace.",
+   "name": "Trinity Terrace",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 130,
+   "duration": 12,
+   "location": [
+    51.710527,
+    -4.933873
+   ]
+  },
+  {
+   "instruction": "Turn left onto A477.",
+   "name": "",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 557,
+   "duration": 43,
+   "location": [
+    51.710535,
+    -4.93574
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.705781,
+    -4.933225
+   ]
+  },
+  {
+   "instruction": "Drive south on Cleddau Bridge/A477. Continue on A477.",
+   "name": "Cleddau Bridge",
+   "type": "depart",
+   "modifier": "",
+   "distance": 515,
+   "duration": 35,
+   "location": [
+    51.705781,
+    -4.933225
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Waterloo Road/A477.",
+   "name": "Waterloo Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 508,
+   "duration": 54,
+   "location": [
+    51.701393,
+    -4.930884
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Waterloo Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.697241,
+    -4.929556
+   ]
+  },
+  {
+   "instruction": "Drive south on Waterloo Road/A477.",
+   "name": "Waterloo Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 311,
+   "duration": 38,
+   "location": [
+    51.697241,
+    -4.929556
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 54,
+   "duration": 9,
+   "location": [
+    51.69445,
+    -4.929483
+   ]
+  },
+  {
+   "instruction": "Move left onto A477/London Road.",
+   "name": "London Road",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 136,
+   "duration": 37,
+   "location": [
+    51.69401,
+    -4.929176
+   ]
+  },
+  {
+   "instruction": "Turn right onto Ferry Lane/A4139.",
+   "name": "Ferry Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 522,
+   "duration": 56,
+   "location": [
+    51.69366,
+    -4.927297
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ferry Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.689471,
+    -4.924385
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Ferry Lane/A4139. Continue on A4139.",
+   "name": "Ferry Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 427,
+   "duration": 51,
+   "location": [
+    51.689471,
+    -4.924385
+   ]
+  },
+  {
+   "instruction": "Turn right onto Pembroke Road.",
+   "name": "Pembroke Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 595,
+   "duration": 84,
+   "location": [
+    51.686044,
+    -4.921614
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Pembroke Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.687314,
+    -4.929932
+   ]
+  },
+  {
+   "instruction": "Drive west on Pembroke Road/B4322. Continue on B4322.",
+   "name": "Pembroke Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 843,
+   "duration": 110,
+   "location": [
+    51.687314,
+    -4.929932
+   ]
+  },
+  {
+   "instruction": "Turn left onto Britannia Road.",
+   "name": "Britannia Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 179,
+   "duration": 41,
+   "location": [
+    51.688072,
+    -4.942042
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Britannia Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.686477,
+    -4.941785
+   ]
+  },
+  {
+   "instruction": "Drive south on Britannia Road.",
+   "name": "Britannia Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 95,
+   "duration": 17,
+   "location": [
+    51.686477,
+    -4.941785
+   ]
+  },
+  {
+   "instruction": "Turn left onto Britannia Drive.",
+   "name": "Britannia Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 94,
+   "duration": 17,
+   "location": [
+    51.685648,
+    -4.941436
+   ]
+  },
+  {
+   "instruction": "Turn left onto Finch Close.",
+   "name": "Finch Close",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 120,
+   "duration": 22,
+   "location": [
+    51.685869,
+    -4.940115
+   ]
+  },
+  {
+   "instruction": "Turn left onto Arthur Morris Drive.",
+   "name": "Arthur Morris Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 96,
+   "duration": 19,
+   "location": [
+    51.686915,
+    -4.940523
+   ]
+  },
+  {
+   "instruction": "Turn right onto Britannia Road.",
+   "name": "Britannia Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 155,
+   "duration": 28,
+   "location": [
+    51.68669,
+    -4.941864
+   ]
+  },
+  {
+   "instruction": "Turn left onto High Street/B4322.",
+   "name": "High Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 352,
+   "duration": 53,
+   "location": [
+    51.688072,
+    -4.942042
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.688528,
+    -4.947074
+   ]
+  },
+  {
+   "instruction": "Drive west on High Street/B4322.",
+   "name": "High Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 50,
+   "duration": 10,
+   "location": [
+    51.688528,
+    -4.947074
+   ]
+  },
+  {
+   "instruction": "Turn right onto Bellevue Terrace/B4322. Continue on B4322.",
+   "name": "Bellevue Terrace",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 294,
+   "duration": 42,
+   "location": [
+    51.688619,
+    -4.947777
+   ]
+  },
+  {
+   "instruction": "Turn right onto Pembroke Street/B4322.",
+   "name": "Pembroke Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 147,
+   "duration": 20,
+   "location": [
+    51.690717,
+    -4.949073
+   ]
+  },
+  {
+   "instruction": "Turn left onto Melville Street.",
+   "name": "Melville Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 73,
+   "duration": 16,
+   "location": [
+    51.691995,
+    -4.948599
+   ]
+  },
+  {
+   "instruction": "Turn right onto Market Street.",
+   "name": "Market Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 60,
+   "duration": 12,
+   "location": [
+    51.692153,
+    -4.949624
+   ]
+  },
+  {
+   "instruction": "Turn left onto A4139/Meyrick Owen Way.",
+   "name": "Meyrick Owen Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 272,
+   "duration": 40,
+   "location": [
+    51.692674,
+    -4.949394
+   ]
+  },
+  {
+   "instruction": "Turn right onto Admiralty Way.",
+   "name": "Admiralty Way",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 127,
+   "duration": 29,
+   "location": [
+    51.693806,
+    -4.952594
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Admiralty Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.694914,
+    -4.952138
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "374 geometry points over 11 connected sections; largest checkpoint snap 1.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T06:03:07Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T06:03:07Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "warn",
+   "detail": "24 min, 6.9 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T06:03:07Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "4 roundabouts, 3 signal-controlled junctions, 24 turns, 3 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T06:03:07Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T06:03:07Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "12 checkpoints with headings reproduce 98% of the route (1.0% length change); every snap within 1.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T06:03:07Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T06:03:07Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 22% of its own roads; shares 68% with pembroke-dock-g04",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T06:03:26Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.692599,
+    -4.948329
+   ],
+   "missedInstruction": "Move right onto Albion Square/B4322. Continue on B4322.",
+   "wrongExitBearing": 23,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 126,
+   "connectorMetres": 781,
+   "connector": "}hozHbme]wDc@PsFnHdAJ}@Hq@Fq@Dk@B{@JgBBy@Di@d@{IJ{BLqCHqB"
+  },
+  {
+   "at": [
+    51.710138,
+    -4.93744
+   ],
+   "missedInstruction": "Turn left.",
+   "wrongExitBearing": 255,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 6,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 7,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    51.686044,
+    -4.921614
+   ],
+   "missedInstruction": "Turn right onto Pembroke Road.",
+   "wrongExitBearing": 156,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 356,
+   "connectorMetres": 2447,
+   "connector": "symzHzd`]l@_@hAi@^OtCg@VEP?NBLFh@^NJNFPBR?VGp@U^QfDyB~B{A`@Yd@c@r@q@r@}@f@{@f@cAf@i@N^NZ~A~CDFNPH]Fo@X{C@c@?K]IWAa@@m@JMBYLUNg@h@g@bAg@z@s@|@s@p@e@b@a@X_CzAgDxB_@Pq@TWFS?QCOGOKi@_@MGOCQ?WDuCf@_@NiAh@m@^GBEBg@ZWPUNCl@C|@Gt@K~@SlCKpAM|AIx@EVs@dGS|AQjAOlAc@hCMtAI|ACp@?\\Br@@lA"
+  },
+  {
+   "at": [
+    51.68669,
+    -4.941864
+   ],
+   "missedInstruction": "Turn right onto Britannia Road.",
+   "wrongExitBearing": 168,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 10,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 10,
+   "reason": "legal forward connector to checkpoint 10",
+   "connectorSeconds": 152,
+   "connectorMetres": 880,
+   "connector": "u}mzHndd]PGxAg@k@iGqEpAHv@b@rEw@RO@uCTu@GK~JEn@Ab@cAbOCT"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 96,
+  "loopRadiusMetres": 1710,
+  "viaCount": 2,
+  "viaSpreadDegrees": 55,
+  "vias": [
+   [
+    51.706932,
+    -4.933835
+   ],
+   [
+    51.684692,
+    -4.941088
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "pembroke-dock-g01": 0.525,
+  "pembroke-dock-g02": 0.541,
+  "pembroke-dock-g03": 0.538,
+  "pembroke-dock-g04": 0.68,
+  "pembroke-dock-g06": 0.224,
+  "pembroke-dock-g07": 0.224,
+  "pembroke-dock-g08": 0.202,
+  "pembroke-dock-g09": 0.0,
+  "pembroke-dock-g10": 0.0,
+  "pembroke-dock-g11": 0.557,
+  "pembroke-dock-g12": 0.557,
+  "pembroke-dock-g13": 0.525,
+  "pembroke-dock-g14": 0.525,
+  "pembroke-dock-g15": 0.525
+ },
+ "classification": "ready_for_review",
+ "reasons": [
+  "Advisory \u00b7 Estimated duration and distance: 24 min, 6.9 miles (target about 30 min; free-flow estimate, real traffic varies)",
+  "Advisory \u00b7 Similarity to other routes and self-repetition: repeats 22% of its own roads; shares 68% with pembroke-dock-g04"
+ ],
+ "score": 58.8,
+ "version": 1,
+ "generatedAt": "2026-12-05T06:03:26Z"
+}
