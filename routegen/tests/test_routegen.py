@@ -324,7 +324,9 @@ class CentreAccessTests(unittest.TestCase):
         a = v.analyse(self.route(("Fleming Way", "service", 192), ("Great West Road", "trunk", 9000),
                                  ("Fleming Way", "service", 252)))
         self.assertEqual(v.unsuitable_metres(a), {})
-        self.assertNotEqual(v.check_restrictions(a, "now")["outcome"], v.FAIL)
+        result = v.check_restrictions(a, "now")
+        self.assertEqual(result["outcome"], v.PASS)
+        self.assertIn("centre's own access road", result["detail"])
 
     def test_service_road_elsewhere_still_fails(self):
         a = v.analyse(self.route(("Fleming Way", "service", 192), ("Car park", "service", 300),

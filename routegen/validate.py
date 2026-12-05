@@ -155,14 +155,16 @@ def check_geometry(route, waypoints, at):
 
 
 def check_restrictions(analysis, at):
-    problems, warnings = [], []
+    problems, warnings, notes = [], [], []
     if analysis["uTurns"]:
         problems.append(f"{analysis['uTurns']} U-turn manoeuvre(s)")
     if analysis["restrictedFlags"]:
         problems.append("passes road flagged " + ", ".join(analysis["restrictedFlags"]))
     unsuitable = unsuitable_metres(analysis)
     if analysis.get("centreAccessMetres"):
-        warnings.append("starts and finishes on the centre's own access road ("
+        # A note for the reviewer, not a warning: every route has to leave and
+        # rejoin the centre, so this alone must not hold a route back.
+        notes.append("starts and finishes on the centre's own access road ("
                         + ", ".join(f"{k} {v} m" for k, v in analysis["centreAccessMetres"].items()) + ")")
     if sum(unsuitable.values()) > 150:
         problems.append("unsuitable road classes: " + ", ".join(f"{k} {v} m" for k, v in unsuitable.items()))
@@ -172,6 +174,8 @@ def check_restrictions(analysis, at):
         warnings.append(f"{analysis['roadClassMetres']['street_limited']} m of limited-access street")
     outcome = FAIL if problems else WARN if warnings else PASS
     detail = "; ".join(problems + warnings) or "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data"
+    if notes:
+        detail += "; note: " + "; ".join(notes)
     return check("restrictions", "Turn, access and direction restrictions", outcome, detail,
                  DIRECTIONS_SOURCE + "; restrictions as encoded in Mapbox road data (not a site survey)", at)
 
