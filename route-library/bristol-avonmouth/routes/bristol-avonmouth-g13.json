@@ -1,0 +1,466 @@
+{
+ "id": "bristol-avonmouth-g13",
+ "centreId": "bristol-avonmouth",
+ "sector": 288,
+ "title": "Saint Andrews Road and Poplar Way West",
+ "distanceMetres": 6579,
+ "durationSeconds": 821,
+ "geometry": "wqlyHfvjOr@zALVt@vBl@lBTf@V`@F@`@RGXWfAIr@KdAEr@C\\Gz@i@xHUlDQ~BaAtNY|DEp@AF[pEAH?FEd@XHF@p@P~Bj@|A^fDx@F@^Jb@JD@H@RD~EhAdK`CdCl@rEfATFrBf@x@T`Cj@bCh@pAXRDrA\\HBPFJDRJZP^Lb@J\\?@ADGFCFAF?F@FBDBDFDFBDBJ@L@J?LAJALCHEHEHCDGBGBG?G?EAGEGEEGCICKAEWY]i@[m@[QSKKEQGICsA]SEqAYcCi@aCk@iAYcBc@UGsEgAeCm@eKaC_FiASEIAEAc@K_@KGAgDy@}A_@qD}@GAICOE]KEAIAkJ_C_E_AoEcAiBc@KCq@QMC[MQMMIEEAAKMGIKMGOIMM]M_@CMEUCME_@QcAOeAWiBMaAa@sCYyAMi@I]??g@sAYc@QWKM[]k@o@sAsAaBaBSYU[SSEEKIIFI@IAIEIMEO?S?ODQFIFGHCVWPQd@kA~A}EVw@b@wAnAgEd@oA^y@fA{Bb@{@N[dC_F^s@bBmC|B_DR_@z@gBGYAYB[FQJSHGPCH?RNHLFR`AlBPXB^BDZ`@zCjElA|B\\v@\\`Av@`B|CtGt@~Ap@vA",
+ "selfOverlap": 0.282,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.515315,
+   "longitude": -2.681484,
+   "heading": 227.4
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.51508,
+   "longitude": -2.693811,
+   "heading": 192.3
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.507082,
+   "longitude": -2.696514,
+   "heading": 192.2
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.507163,
+   "longitude": -2.696486,
+   "heading": 12.2
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.515424,
+   "longitude": -2.693689,
+   "heading": 13.8
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.522072,
+   "longitude": -2.687582,
+   "heading": 58.9
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.521115,
+   "longitude": -2.678231,
+   "heading": 134.2
+  },
+  {
+   "name": "Bristol (Avonmouth) test centre",
+   "latitude": 51.515315,
+   "longitude": -2.681484,
+   "heading": 227.3
+  }
+ ],
+ "contentHash": "08c372c63e033415",
+ "situations": {
+  "roundabouts": 3,
+  "trafficSignals": 8,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 1,
+  "rightTurns": 1,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "trunk": 4717,
+   "street": 1152,
+   "tertiary": 710,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "30 mph": 1692,
+   "40 mph": 4887
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Saint Andrews Road",
+   "Merebank Road",
+   "Poplar Way West",
+   "Kings Weston Lane",
+   "Smoke Lane"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southwest on Merebank Road.",
+   "name": "Merebank Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 212,
+   "duration": 41,
+   "location": [
+    51.515315,
+    -2.681484
+   ]
+  },
+  {
+   "instruction": "Turn right onto Kings Weston Lane.",
+   "name": "Kings Weston Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 710,
+   "duration": 100,
+   "location": [
+    51.514053,
+    -2.683694
+   ]
+  },
+  {
+   "instruction": "Turn left onto A403/Saint Andrews Road.",
+   "name": "Saint Andrews Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 48,
+   "duration": 14,
+   "location": [
+    51.515499,
+    -2.693659
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Saint Andrews Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.51508,
+    -2.693811
+   ]
+  },
+  {
+   "instruction": "Drive south on A403/Saint Andrews Road.",
+   "name": "Saint Andrews Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 910,
+   "duration": 112,
+   "location": [
+    51.51508,
+    -2.693811
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Saint Andrews Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.507082,
+    -2.696514
+   ]
+  },
+  {
+   "instruction": "Drive south on A403/Saint Andrews Road.",
+   "name": "Saint Andrews Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 395,
+   "duration": 70,
+   "location": [
+    51.507082,
+    -2.696514
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 4th exit onto A403/Saint Andrews Road.",
+   "name": "Saint Andrews Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 545,
+   "duration": 87,
+   "location": [
+    51.503625,
+    -2.697734
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Saint Andrews Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.507163,
+    -2.696486
+   ]
+  },
+  {
+   "instruction": "Drive north on A403/Saint Andrews Road.",
+   "name": "Saint Andrews Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 940,
+   "duration": 121,
+   "location": [
+    51.507163,
+    -2.696486
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Saint Andrews Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.515424,
+    -2.693689
+   ]
+  },
+  {
+   "instruction": "Drive north on A403/Saint Andrews Road. Continue on A403.",
+   "name": "Saint Andrews Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 940,
+   "duration": 84,
+   "location": [
+    51.515424,
+    -2.693689
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Saint Andrews Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.522074,
+    -2.687577
+   ]
+  },
+  {
+   "instruction": "Drive northeast on A403/Smoke Lane.",
+   "name": "Smoke Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 299,
+   "duration": 29,
+   "location": [
+    51.522074,
+    -2.687577
+   ]
+  },
+  {
+   "instruction": "Enter Rockingham Roundabout and take the 3rd exit onto Poplar Way West.",
+   "name": "Poplar Way West",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 640,
+   "duration": 70,
+   "location": [
+    51.524225,
+    -2.68504
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Poplar Way West",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.521115,
+    -2.678231
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Poplar Way West.",
+   "name": "Poplar Way West",
+   "type": "depart",
+   "modifier": "",
+   "distance": 253,
+   "duration": 23,
+   "location": [
+    51.521115,
+    -2.678231
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Merebank Road.",
+   "name": "Merebank Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 687,
+   "duration": 69,
+   "location": [
+    51.519432,
+    -2.67578
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Merebank Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.515315,
+    -2.681484
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "225 geometry points over 7 connected sections; largest checkpoint snap 0.4 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T10:17:38Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T10:17:38Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "14 min, 4.1 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T10:17:38Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "3 roundabouts, 8 signal-controlled junctions, 2 turns, 2 speed-limit bands, 3 road classes; few turns",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T10:17:38Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T10:17:38Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "8 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.4 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T10:17:38Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "fail",
+   "detail": "0/1 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T10:17:38Z",
+   "blocking": true
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 28% of its own roads; shares 100% with bristol-avonmouth-g14; near-duplicate of higher-scoring bristol-avonmouth-g12",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T10:17:43Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.515499,
+    -2.693659
+   ],
+   "missedInstruction": "Turn left onto A403/Saint Andrews Road.",
+   "wrongExitBearing": 13,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 3,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 288,
+  "loopRadiusMetres": 1447,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    51.509761,
+    -2.695594
+   ],
+   [
+    51.523331,
+    -2.685986
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "bristol-avonmouth-g01": 0.099,
+  "bristol-avonmouth-g02": 0.099,
+  "bristol-avonmouth-g03": 0.099,
+  "bristol-avonmouth-g04": 0.099,
+  "bristol-avonmouth-g05": 0.099,
+  "bristol-avonmouth-g06": 0.099,
+  "bristol-avonmouth-g07": 0.724,
+  "bristol-avonmouth-g08": 0.624,
+  "bristol-avonmouth-g09": 0.641,
+  "bristol-avonmouth-g10": 0.624,
+  "bristol-avonmouth-g11": 0.381,
+  "bristol-avonmouth-g12": 0.978,
+  "bristol-avonmouth-g14": 1.0,
+  "bristol-avonmouth-g15": 0.381
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Estimated duration and distance: 14 min, 4.1 miles (target about 30 min; free-flow estimate, real traffic varies)",
+  "Forward reconnection after a missed turn: 0/1 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+  "Similarity to other routes and self-repetition: repeats 28% of its own roads; shares 100% with bristol-avonmouth-g14; near-duplicate of higher-scoring bristol-avonmouth-g12"
+ ],
+ "score": 10.8,
+ "version": 1,
+ "generatedAt": "2026-12-05T10:17:43Z"
+}
