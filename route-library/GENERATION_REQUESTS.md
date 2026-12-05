@@ -60,3 +60,4 @@ Centres the owner asked to generate, from learners' requests (4 December 2026). 
 | Bristol (Avonmouth) | bristol-avonmouth | 2026-12-04, retried after the start-road fix |
 | Camborne | camborne | 2026-12-04, retried after the start-road fix |
 | Durham | durham | 2026-12-04, retried after the start-road fix |
+| Glasgow (Baillieston) | glasgow-baillieston | 2026-12-04, retried after the start-road fix |
