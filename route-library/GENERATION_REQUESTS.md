@@ -42,3 +42,4 @@ Centres the owner asked to generate, from learners' requests (4 December 2026). 
 | Tottenham | tottenham | 2026-12-04 |
 | Birmingham (Garretts Green) | birmingham-garretts-green | 2026-12-04 |
 | Enfield (Innova Business Park) | enfield-innova-business-park | 2026-12-04 |
+| Birmingham (South Yardley) | birmingham-south-yardley | 2026-12-04 |
