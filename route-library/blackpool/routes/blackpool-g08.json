@@ -1,0 +1,795 @@
+{
+ "id": "blackpool-g08",
+ "centreId": "blackpool",
+ "sector": 168,
+ "title": "Clifton Drive North and Queensway",
+ "distanceMetres": 10747,
+ "durationSeconds": 1622,
+ "geometry": "imfgIxtoQSJScBGi@Q_BGg@W{BrBy@f@Ud@ULIHGFGHKFKJWDODSBM?K@I@S?U?UAUCSCU?AU{BCSKgAW{BOy@O_AKk@YeBUsACMGi@Gk@Co@?kA?U@UBe@Ha@J]RYRQTM^I`@KHEDCJKHQHYH]@GDc@@g@Ci@_@uDQcBGu@AY?Y?WBUFe@DYHUJQZ[RQ^i@N_@H_@Hg@B_@?_@?W?_@AYAS?_@Ao@?SAg@A}@AeA?[AsCAQ?KEe@\\SROLKTSFKXSLIHEXMb@MJALAR?FGTS\\e@LSFGXi@j@kA|@kCf@yBPgAfAcH\\kBJi@ZoA^mAZ{@~@oBf@y@n@}@|A}Aj@_@t@c@r@Yj@Or@Q~@GxA?x@JbARr@Vh@XdAn@b@^ZXNNh@j@FHp@lADFPZDHNRRZr@fAxBnDHJ??fAzA`@^j@\\d@VZHb@HP@XAVAl@Kl@Wn@c@ZY`@c@j@}@lBcDl@eAb@}@l@wAjBgEh@oAhAkCdAgBdBuCx@yA\\i@^e@Zz@HT@@Tt@??\\nADRPpAwD|DeBtCsCbEyAsEkBfEm@vAc@|@m@dAmBbDk@|@a@b@[XJd@@H@FAHEVETcBzIWnAi@hCYxAShAYzAg@xBGT^`Cb@pC\\xBh@|CtBbKf@hCrAlGF`@R?P?VdTB`BD~CFpFPdKBzC?b@C`DC`@SfCc@zGGjAGpAB~BH`BJ~@Lr@Ln@Jf@v@vDF^H^H^VjAx@~DFZp@rD`AfF@JJh@C@IHGDIFGDmBxA{CnBc@Z}CpB}CbBa@TmBbAqIrEkBbAe@Vs@`@IDsAr@sAt@_IdEgAl@{@b@ULULsAr@_@PEBqAn@iB~@MFmAj@QHUJmAh@YLmAh@KDKD]NQHs@XEBcDpAo@X]LWJ]NUJg@Xq@ZEBEBA@IBIFGBGDGc@C]Iq@K}@IaAW{BMyAg@{EE]Ee@Iw@o@yGGm@c@eEAI?IIeAEg@Cc@AQQ{BAMAMCWGu@Iw@WiCuAoMMmA_@uDe@yE]aD_@sD[_DSoBUcCGo@MyBGy@U_CAOCS?SAE?G@KBMPCD?B?DAHCPEtAo@PKPMHI@?LO@E?EBC@CBCBAD?DDPCPAF?DAJCFA??DABA`@QFC@?PIzAq@VzBFf@P~AFh@RbBRK",
+ "selfOverlap": 0.045,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.777649,
+   "longitude": -3.034528,
+   "heading": 13.6
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.776759,
+   "longitude": -3.022965,
+   "heading": 73.4
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.77308,
+   "longitude": -3.011339,
+   "heading": 115.4
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.765757,
+   "longitude": -3.011175,
+   "heading": 216.8
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.758854,
+   "longitude": -3.005691,
+   "heading": 233.4
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.763945,
+   "longitude": -3.014103,
+   "heading": 296.1
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.762609,
+   "longitude": -3.027508,
+   "heading": 266.5
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.76161,
+   "longitude": -3.041823,
+   "heading": 244.5
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.767695,
+   "longitude": -3.048696,
+   "heading": 339.7
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.775995,
+   "longitude": -3.053508,
+   "heading": 343.6
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 53.779217,
+   "longitude": -3.041753,
+   "heading": 73.5
+  },
+  {
+   "name": "Blackpool test centre",
+   "latitude": 53.777649,
+   "longitude": -3.034528,
+   "heading": 160.4
+  }
+ ],
+ "contentHash": "0fc4e70fb4e006cf",
+ "situations": {
+  "roundabouts": 1,
+  "trafficSignals": 6,
+  "stopSigns": 0,
+  "giveWaySigns": 1,
+  "railwayCrossings": 0,
+  "leftTurns": 4,
+  "rightTurns": 10,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 3172,
+   "secondary": 2787,
+   "tertiary": 2291,
+   "street": 2236,
+   "tertiary_link": 261,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 509,
+   "30 mph": 6345,
+   "40 mph": 1070
+  },
+  "unknownSpeedLimitMetres": 2824,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Clifton Drive North",
+   "Queensway",
+   "Squires Gate Lane",
+   "Amy Johnson Way",
+   "Highbury Road East",
+   "Common Edge Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive north on Avroe Crescent.",
+   "name": "Avroe Crescent",
+   "type": "depart",
+   "modifier": "",
+   "distance": 12,
+   "duration": 3,
+   "location": [
+    53.777649,
+    -3.034528
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Avroe Crescent.",
+   "name": "Avroe Crescent",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 139,
+   "duration": 29,
+   "location": [
+    53.777752,
+    -3.03459
+   ]
+  },
+  {
+   "instruction": "Turn right onto Amy Johnson Way.",
+   "name": "Amy Johnson Way",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 826,
+   "duration": 145,
+   "location": [
+    53.778143,
+    -3.032581
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Amy Johnson Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.776759,
+    -3.022965
+   ]
+  },
+  {
+   "instruction": "Drive east on Vickers Way.",
+   "name": "Vickers Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 444,
+   "duration": 80,
+   "location": [
+    53.776759,
+    -3.022965
+   ]
+  },
+  {
+   "instruction": "Turn right onto Common Edge Road/B5261. Continue on B5261.",
+   "name": "Common Edge Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 533,
+   "duration": 111,
+   "location": [
+    53.776208,
+    -3.016812
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Common Edge Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.77308,
+    -3.011339
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Queensway/B5261.",
+   "name": "Queensway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 978,
+   "duration": 223,
+   "location": [
+    53.77308,
+    -3.011339
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Queensway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.765752,
+    -3.011181
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Queensway/B5261. Continue on B5261.",
+   "name": "Queensway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 933,
+   "duration": 102,
+   "location": [
+    53.765752,
+    -3.011181
+   ]
+  },
+  {
+   "instruction": "Turn right onto Singleton Avenue.",
+   "name": "Singleton Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 57,
+   "duration": 10,
+   "location": [
+    53.75915,
+    -3.005045
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Singleton Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.758836,
+    -3.005731
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Singleton Avenue.",
+   "name": "Singleton Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 67,
+   "duration": 13,
+   "location": [
+    53.758836,
+    -3.005731
+   ]
+  },
+  {
+   "instruction": "Turn right onto Elmhurst Road.",
+   "name": "Elmhurst Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 300,
+   "duration": 51,
+   "location": [
+    53.758574,
+    -3.006639
+   ]
+  },
+  {
+   "instruction": "Turn right onto Lowton Road.",
+   "name": "Lowton Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 85,
+   "duration": 14,
+   "location": [
+    53.760741,
+    -3.00932
+   ]
+  },
+  {
+   "instruction": "Turn left onto Heyhouses Lane/B5261.",
+   "name": "Heyhouses Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 344,
+   "duration": 35,
+   "location": [
+    53.761189,
+    -3.008265
+   ]
+  },
+  {
+   "instruction": "Turn left onto Blackpool Road North.",
+   "name": "Blackpool Road North",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 168,
+   "duration": 27,
+   "location": [
+    53.763447,
+    -3.011805
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Blackpool Road North",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.763945,
+    -3.014103
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Blackpool Road North.",
+   "name": "Blackpool Road North",
+   "type": "depart",
+   "modifier": "",
+   "distance": 228,
+   "duration": 28,
+   "location": [
+    53.763945,
+    -3.014103
+   ]
+  },
+  {
+   "instruction": "Turn left onto Kilnhouse Lane.",
+   "name": "Kilnhouse Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 506,
+   "duration": 61,
+   "location": [
+    53.764868,
+    -3.017187
+   ]
+  },
+  {
+   "instruction": "Turn left onto Headroomgate Road.",
+   "name": "Headroomgate Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 20,
+   "duration": 3,
+   "location": [
+    53.762915,
+    -3.024117
+   ]
+  },
+  {
+   "instruction": "Turn right onto Highbury Road East.",
+   "name": "Highbury Road East",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 224,
+   "duration": 34,
+   "location": [
+    53.762732,
+    -3.024117
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Highbury Road East",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.762609,
+    -3.027508
+   ]
+  },
+  {
+   "instruction": "Drive west on Highbury Road East.",
+   "name": "Highbury Road East",
+   "type": "depart",
+   "modifier": "",
+   "distance": 977,
+   "duration": 110,
+   "location": [
+    53.762609,
+    -3.027508
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Highbury Road East",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.76161,
+    -3.041823
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Highbury Road West.",
+   "name": "Highbury Road West",
+   "type": "depart",
+   "modifier": "",
+   "distance": 169,
+   "duration": 41,
+   "location": [
+    53.76161,
+    -3.041823
+   ]
+  },
+  {
+   "instruction": "Turn right onto Clifton Drive North/A584.",
+   "name": "Clifton Drive North",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 808,
+   "duration": 77,
+   "location": [
+    53.760959,
+    -3.044147
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Clifton Drive North",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.767695,
+    -3.048696
+   ]
+  },
+  {
+   "instruction": "Drive north on Clifton Drive North/A584.",
+   "name": "Clifton Drive North",
+   "type": "depart",
+   "modifier": "",
+   "distance": 977,
+   "duration": 96,
+   "location": [
+    53.767695,
+    -3.048696
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Clifton Drive North",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.775995,
+    -3.053508
+   ]
+  },
+  {
+   "instruction": "Drive north on Clifton Drive North/A584.",
+   "name": "Clifton Drive North",
+   "type": "depart",
+   "modifier": "",
+   "distance": 128,
+   "duration": 30,
+   "location": [
+    53.775995,
+    -3.053508
+   ]
+  },
+  {
+   "instruction": "Turn right onto Squires Gate Lane/A5230.",
+   "name": "Squires Gate Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 849,
+   "duration": 111,
+   "location": [
+    53.777081,
+    -3.054141
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Squires Gate Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.779217,
+    -3.041753
+   ]
+  },
+  {
+   "instruction": "Drive east on Squires Gate Lane/A5230.",
+   "name": "Squires Gate Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 410,
+   "duration": 42,
+   "location": [
+    53.779217,
+    -3.041753
+   ]
+  },
+  {
+   "instruction": "Turn right onto Amy Johnson Way.",
+   "name": "Amy Johnson Way",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 261,
+   "duration": 67,
+   "location": [
+    53.780269,
+    -3.035782
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Amy Johnson Way.",
+   "name": "Amy Johnson Way",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 155,
+   "duration": 38,
+   "location": [
+    53.779447,
+    -3.033183
+   ]
+  },
+  {
+   "instruction": "Turn right onto Avroe Crescent.",
+   "name": "Avroe Crescent",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 139,
+   "duration": 31,
+   "location": [
+    53.778143,
+    -3.032581
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Avroe Crescent.",
+   "name": "Avroe Crescent",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 12,
+   "duration": 10,
+   "location": [
+    53.777752,
+    -3.03459
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Avroe Crescent",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.777649,
+    -3.034528
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "401 geometry points over 11 connected sections; largest checkpoint snap 3.3 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T10:07:25Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T10:07:25Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "27 min, 6.7 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T10:07:25Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "1 roundabouts, 6 signal-controlled junctions, 14 turns, 3 speed-limit bands, 5 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T10:07:25Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "warn",
+   "detail": "0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T10:07:25Z",
+   "blocking": true,
+   "incidents": [
+    {
+     "type": "construction",
+     "description": "B5261 Queensway: construction at Kilnhouse Lane",
+     "start": "2026-05-18T07:00:00Z",
+     "end": "2026-12-11T16:30:00Z"
+    }
+   ]
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "12 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 3.3 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T10:07:25Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T10:07:25Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 4% of its own roads; shares 61% with blackpool-g09",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T10:07:35Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.75915,
+    -3.005045
+   ],
+   "missedInstruction": "Turn right onto Singleton Avenue.",
+   "wrongExitBearing": 144,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 279,
+   "connectorMetres": 2159,
+   "connector": "}vbgIdyiQ|@oADEX_@^g@`@e@LQtAwBR_@P]^q@HM@C?ABEP[`@d@`@\\|@d@xBqFtDiMmByCa@lAgAtDW~@y@lCgCxGQZCD?@ABIL_@p@Q\\S^uAvBMPa@d@_@f@Y^EDkA`B_AjAIJ_@d@]h@y@xAeBtCeAfBiAjCi@nAkBfEm@vAc@|@m@dAmBbDk@|@a@b@[XJd@@H@FAHEVETcBzI"
+  },
+  {
+   "at": [
+    53.760741,
+    -3.00932
+   ],
+   "missedInstruction": "Turn right onto Lowton Road.",
+   "wrongExitBearing": 237,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 109,
+   "connectorMetres": 710,
+   "connector": "yacgI`|jQ`@tAsDzFmAqEi@wBc@uAc@|@m@dAmBbDk@|@a@b@[XJd@@H@FAHEVETcBzI"
+  },
+  {
+   "at": [
+    53.764868,
+    -3.017187
+   ],
+   "missedInstruction": "Turn left onto Kilnhouse Lane.",
+   "wrongExitBearing": 68,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 195,
+   "connectorMetres": 1413,
+   "connector": "w~cgIfclQScAWsAqCnBOJ{AhAAIOw@GIGEG?E@_Ap@CJAJ?JLz@@H|@m@f@]zAiANKpCoBVrARbAZjBLx@^`Cb@pC\\xBh@|CtBbKf@hCrAlGF`@R?P?VdT"
+  },
+  {
+   "at": [
+    53.762732,
+    -3.024117
+   ],
+   "missedInstruction": "Turn right onto Highbury Road East.",
+   "wrongExitBearing": 173,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 100,
+   "connectorMetres": 696,
+   "connector": "qlcgI|rmQ??ImCk@}CgAmFiAv@qA`Af@hCrAlGF`@R?P?VdT"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 168,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    53.760659,
+    -3.007258
+   ],
+   [
+    53.763527,
+    -3.046066
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "blackpool-g01": 0.065,
+  "blackpool-g02": 0.0,
+  "blackpool-g03": 0.0,
+  "blackpool-g04": 0.315,
+  "blackpool-g05": 0.389,
+  "blackpool-g06": 0.318,
+  "blackpool-g07": 0.442,
+  "blackpool-g09": 0.608,
+  "blackpool-g10": 0.454,
+  "blackpool-g11": 0.312,
+  "blackpool-g12": 0.279,
+  "blackpool-g13": 0.196,
+  "blackpool-g14": 0.065,
+  "blackpool-g15": 0.065
+ },
+ "classification": "needs_investigation",
+ "reasons": [
+  "Closures and roadworks: 0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving"
+ ],
+ "score": 70.0,
+ "version": 1,
+ "generatedAt": "2026-12-05T10:07:35Z"
+}

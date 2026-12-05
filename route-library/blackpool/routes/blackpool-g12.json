@@ -1,0 +1,786 @@
+{
+ "id": "blackpool-g12",
+ "centreId": "blackpool",
+ "sector": 264,
+ "title": "Clifton Drive North and St Annes Road",
+ "distanceMetres": 11176,
+ "durationSeconds": 1620,
+ "geometry": "imfgIxtoQSJScBGi@Q_BGg@W{B{Ap@QHA?GBa@PC@E@??G@KBEBOFCBEBKHAHABABCBA@C@A?ECQJc@Vi@Ze@Z_@ZKJEFCHGVCVFr@P`CFt@@LRnB^jDf@dFl@|FJ~@d@xEt@~GPdBRrBP~Ah@lF@J@JD\\Hz@Ft@Fx@H|AHvADh@@VBP\\hDDb@Df@PbBb@lEBT@JDd@?BJ`AD^@HFl@J|@BT?BFb@Fj@?FHn@?DHt@?@Db@BRBXHz@FJHPBF@BBBBDFBFBHD`@M|@ONE\\Ot@Yn@YbDqAHCn@YPI\\OJEJElAi@XMlAi@TKPIlAk@LGhB_ApAo@DC^QrAs@TMTMz@c@fAm@~HeErAu@|Ay@r@a@d@WjBcAfB_AhFsClBcA`@U|CcBEUs@cFCQbIwFHGH\\|@|EDP{CnBc@Z}CpBuC|AGDa@TmBbAqIrEkBbAe@Vs@`@}Ax@sAt@_IdEgAl@{@b@ULULsAr@_@PEBqAn@iB~@MF[Lq@\\QHUJmAh@YLmAh@KDKD]NQHs@XEBcDpAo@Xu@X]NUJg@Xq@ZEBEBA@IBIFGBGDa@ZGFSVIFIVKZm@nBK^[fAa@tA_AbDKTKNKJIDKDa@DqD\\o@FO@A?wBNyAHgAF{@DgADq@Do@BK@c@BQ@w@DS@_BDcAFc@@C@}EPe@BsA?mB?g@Ao@AcBEE?}AGu@AaDIaBE]Ao@CiAESAQEOCo@Ua@Sc@U]Ym@c@iAo@q@[u@Wm@MYEGAEA{@Kc@C{@IYCGAG?wBSUCgAMUAIAUA?_@?M?i@?eAc@oFOqBOyBy@eKIcAW_Dl@GREJAZGj@ITETE`@G`@ITE\\GZEZG`@IjAU\\GtB[tBYXEfB[h@IIy@AKYoCKaAASUqBWwBYoCQ}AIy@[}C]aDUwBIu@EYKkAMsAYyCAKE[C_@LGDCFCTKb@SpBy@z@_@^MDChAe@tBy@NIHAxF_C\\O\\QzB{@r@YrAi@rBy@vF}Bf@Q\\Mp@W\\Ov@[|@]z@[z@_@zAo@jAg@d@QxBaApBy@JGv@[b@Qd@OJEj@WBAPI@ALAJCPCD?B?DAHCPEtAo@PKPMHI@?LO@E?EBC@CBCBAD?DDPCPAF?DAJCFA??DABA`@QFC@?PIzAq@VzBFf@P~AFh@RbBRK",
+ "selfOverlap": 0.176,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.777649,
+   "longitude": -3.034528,
+   "heading": 13.6
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.77892,
+   "longitude": -3.042744,
+   "heading": 253.0
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.774745,
+   "longitude": -3.052877,
+   "heading": 163.4
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.766144,
+   "longitude": -3.047721,
+   "heading": 159.6
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.764207,
+   "longitude": -3.046505,
+   "heading": 339.1
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.772777,
+   "longitude": -3.051814,
+   "heading": 341.5
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.780752,
+   "longitude": -3.057686,
+   "heading": 355.8
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.789868,
+   "longitude": -3.05798,
+   "heading": 2.6
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.79605,
+   "longitude": -3.050783,
+   "heading": 75.9
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.792816,
+   "longitude": -3.042082,
+   "heading": 73.7
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 53.785541,
+   "longitude": -3.036296,
+   "heading": 164.4
+  },
+  {
+   "name": "Blackpool test centre",
+   "latitude": 53.777649,
+   "longitude": -3.034528,
+   "heading": 160.4
+  }
+ ],
+ "contentHash": "1a80fff6928930df",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 11,
+  "stopSigns": 0,
+  "giveWaySigns": 3,
+  "railwayCrossings": 0,
+  "leftTurns": 6,
+  "rightTurns": 7,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 6907,
+   "tertiary": 2191,
+   "street": 1561,
+   "secondary": 517,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 397,
+   "30 mph": 8577
+  },
+  "unknownSpeedLimitMetres": 2202,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Clifton Drive North",
+   "St Annes Road",
+   "Squires Gate Lane",
+   "New South Promenade",
+   "Promenade",
+   "Watson Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive north on Avroe Crescent.",
+   "name": "Avroe Crescent",
+   "type": "depart",
+   "modifier": "",
+   "distance": 12,
+   "duration": 6,
+   "location": [
+    53.777649,
+    -3.034528
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Avroe Crescent.",
+   "name": "Avroe Crescent",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 139,
+   "duration": 32,
+   "location": [
+    53.777752,
+    -3.03459
+   ]
+  },
+  {
+   "instruction": "Turn left onto Amy Johnson Way.",
+   "name": "Amy Johnson Way",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 133,
+   "duration": 31,
+   "location": [
+    53.778143,
+    -3.032581
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Amy Johnson Way.",
+   "name": "Amy Johnson Way",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 98,
+   "duration": 22,
+   "location": [
+    53.779282,
+    -3.03319
+   ]
+  },
+  {
+   "instruction": "Keep left to take Amy Johnson Way.",
+   "name": "Amy Johnson Way",
+   "type": "fork",
+   "modifier": "slight left",
+   "distance": 53,
+   "duration": 13,
+   "location": [
+    53.780071,
+    -3.033757
+   ]
+  },
+  {
+   "instruction": "Move left onto Squires Gate Lane/A5230.",
+   "name": "Squires Gate Lane",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 580,
+   "duration": 73,
+   "location": [
+    53.780405,
+    -3.034286
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Squires Gate Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.77892,
+    -3.042744
+   ]
+  },
+  {
+   "instruction": "Drive west on Squires Gate Lane/A5230.",
+   "name": "Squires Gate Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 736,
+   "duration": 94,
+   "location": [
+    53.77892,
+    -3.042744
+   ]
+  },
+  {
+   "instruction": "Turn left onto Clifton Drive North/A584.",
+   "name": "Clifton Drive North",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 280,
+   "duration": 43,
+   "location": [
+    53.777116,
+    -3.053495
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Clifton Drive North",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.774745,
+    -3.052877
+   ]
+  },
+  {
+   "instruction": "Drive south on Clifton Drive North/A584.",
+   "name": "Clifton Drive North",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1016,
+   "duration": 111,
+   "location": [
+    53.774745,
+    -3.052877
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Clifton Drive North",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.766144,
+    -3.047721
+   ]
+  },
+  {
+   "instruction": "Drive south on Clifton Drive North/A584.",
+   "name": "Clifton Drive North",
+   "type": "depart",
+   "modifier": "",
+   "distance": 318,
+   "duration": 33,
+   "location": [
+    53.766144,
+    -3.047721
+   ]
+  },
+  {
+   "instruction": "Turn left onto Kilgrimol Gardens.",
+   "name": "Kilgrimol Gardens",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 94,
+   "duration": 21,
+   "location": [
+    53.763465,
+    -3.046026
+   ]
+  },
+  {
+   "instruction": "Turn right onto Salcombe Road.",
+   "name": "Salcombe Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 204,
+   "duration": 45,
+   "location": [
+    53.763768,
+    -3.044694
+   ]
+  },
+  {
+   "instruction": "Turn right onto Kilgrimol Gardens.",
+   "name": "Kilgrimol Gardens",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 99,
+   "duration": 22,
+   "location": [
+    53.762099,
+    -3.043408
+   ]
+  },
+  {
+   "instruction": "Turn right onto Clifton Drive North/A584.",
+   "name": "Clifton Drive North",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 301,
+   "duration": 33,
+   "location": [
+    53.761712,
+    -3.044762
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Clifton Drive North",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.764207,
+    -3.046505
+   ]
+  },
+  {
+   "instruction": "Drive north on Clifton Drive North/A584.",
+   "name": "Clifton Drive North",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1016,
+   "duration": 99,
+   "location": [
+    53.764207,
+    -3.046505
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Clifton Drive North",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.772777,
+    -3.051814
+   ]
+  },
+  {
+   "instruction": "Drive north on Clifton Drive North/A584.",
+   "name": "Clifton Drive North",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1016,
+   "duration": 126,
+   "location": [
+    53.772777,
+    -3.051814
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Clifton Drive North",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.780752,
+    -3.057686
+   ]
+  },
+  {
+   "instruction": "Drive north on New South Promenade/A584. Continue on A584.",
+   "name": "New South Promenade",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1016,
+   "duration": 134,
+   "location": [
+    53.780752,
+    -3.057686
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "New South Promenade",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.789868,
+    -3.05798
+   ]
+  },
+  {
+   "instruction": "Drive north on Promenade/A584.",
+   "name": "Promenade",
+   "type": "depart",
+   "modifier": "",
+   "distance": 628,
+   "duration": 102,
+   "location": [
+    53.789868,
+    -3.05798
+   ]
+  },
+  {
+   "instruction": "Turn right onto Station Road.",
+   "name": "Station Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 368,
+   "duration": 76,
+   "location": [
+    53.79537,
+    -3.056239
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Station Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.79605,
+    -3.050783
+   ]
+  },
+  {
+   "instruction": "Drive east on Station Road.",
+   "name": "Station Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 54,
+   "duration": 13,
+   "location": [
+    53.79605,
+    -3.050783
+   ]
+  },
+  {
+   "instruction": "Turn right onto Lytham Road/B5262.",
+   "name": "Lytham Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 517,
+   "duration": 82,
+   "location": [
+    53.796169,
+    -3.049984
+   ]
+  },
+  {
+   "instruction": "Turn left onto Watson Road.",
+   "name": "Watson Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 465,
+   "duration": 56,
+   "location": [
+    53.791575,
+    -3.048831
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Watson Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.792816,
+    -3.042082
+   ]
+  },
+  {
+   "instruction": "Drive east on Watson Road.",
+   "name": "Watson Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 132,
+   "duration": 14,
+   "location": [
+    53.792816,
+    -3.042082
+   ]
+  },
+  {
+   "instruction": "Turn right onto St Annes Road.",
+   "name": "St Annes Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 884,
+   "duration": 132,
+   "location": [
+    53.793145,
+    -3.040148
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "St Annes Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.785541,
+    -3.036296
+   ]
+  },
+  {
+   "instruction": "Drive south on St Annes Road.",
+   "name": "St Annes Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 710,
+   "duration": 124,
+   "location": [
+    53.785541,
+    -3.036296
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Amy Johnson Way.",
+   "name": "Amy Johnson Way",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 155,
+   "duration": 39,
+   "location": [
+    53.779447,
+    -3.033183
+   ]
+  },
+  {
+   "instruction": "Turn right onto Avroe Crescent.",
+   "name": "Avroe Crescent",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 139,
+   "duration": 33,
+   "location": [
+    53.778143,
+    -3.032581
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Avroe Crescent.",
+   "name": "Avroe Crescent",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 12,
+   "duration": 10,
+   "location": [
+    53.777752,
+    -3.03459
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Avroe Crescent",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.777649,
+    -3.034528
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "417 geometry points over 11 connected sections; largest checkpoint snap 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T10:07:30Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T10:07:30Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "27 min, 6.9 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T10:07:30Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 11 signal-controlled junctions, 13 turns, 2 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T10:07:30Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T10:07:30Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "12 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T10:07:30Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T10:07:30Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 18% of its own roads; shares 63% with blackpool-g11",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T10:07:35Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.763465,
+    -3.046026
+   ],
+   "missedInstruction": "Turn left onto Kilgrimol Gardens.",
+   "wrongExitBearing": 158,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 120,
+   "connectorMetres": 638,
+   "connector": "qqcgIlzqQz@i@b@[zCoBEQ}@}EI]IFcIvFBPr@bFDTuC|A"
+  },
+  {
+   "at": [
+    53.762099,
+    -3.043408
+   ],
+   "missedInstruction": "Turn right onto Kilgrimol Gardens.",
+   "wrongExitBearing": 59,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 112,
+   "connectorMetres": 565,
+   "connector": "{mcgIlgqQI[UPcKtHf@dDLDvA{@BPr@bFDTuC|A"
+  },
+  {
+   "at": [
+    53.79537,
+    -3.056239
+   ],
+   "missedInstruction": "Turn right onto Station Road.",
+   "wrongExitBearing": 4,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 89,
+   "connectorMetres": 467,
+   "connector": "m_jgI`|sQa@CK??y@AYEi@Ek@i@gHdAK@?DAnAMOyBy@eKIcA"
+  },
+  {
+   "at": [
+    53.791575,
+    -3.048831
+   ],
+   "missedInstruction": "Turn left onto Watson Road.",
+   "wrongExitBearing": 173,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 9,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 9,
+   "reason": "legal forward connector to checkpoint 9",
+   "connectorSeconds": 124,
+   "connectorMetres": 777,
+   "connector": "_aigIlmrQ|AWhAQ^GWoCc@mFc@uEm@_Fe@{ECQoHnC]aDUwBIu@EY"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 264,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 55,
+  "vias": [
+   [
+    53.763729,
+    -3.046197
+   ],
+   [
+    53.79501,
+    -3.056291
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "blackpool-g01": 0.346,
+  "blackpool-g02": 0.235,
+  "blackpool-g03": 0.078,
+  "blackpool-g04": 0.078,
+  "blackpool-g05": 0.0,
+  "blackpool-g06": 0.0,
+  "blackpool-g07": 0.441,
+  "blackpool-g08": 0.441,
+  "blackpool-g09": 0.441,
+  "blackpool-g10": 0.489,
+  "blackpool-g11": 0.626,
+  "blackpool-g13": 0.486,
+  "blackpool-g14": 0.427,
+  "blackpool-g15": 0.257
+ },
+ "classification": "ready_for_review",
+ "reasons": [
+  "Advisory \u00b7 Similarity to other routes and self-repetition: repeats 18% of its own roads; shares 63% with blackpool-g11"
+ ],
+ "score": 64.2,
+ "version": 1,
+ "generatedAt": "2026-12-05T10:07:35Z"
+}
