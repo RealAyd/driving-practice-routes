@@ -99,6 +99,12 @@ def via_towards(mapbox, start, bearing, radius):
         via = via_point(mapbox, geo.destination(start, bearing, radius * fraction))
         if via is not None:
             return via
+    # Still water: turn towards land. Duplicate loops this produces are caught
+    # by the similarity check like any other.
+    for turn in (35, -35, 70, -70):
+        via = via_point(mapbox, geo.destination(start, bearing + turn, radius * 0.7))
+        if via is not None:
+            return via
     raise MapboxError(f"NoRoad: no road within 600 m on bearing {round(bearing) % 360}")
 
 

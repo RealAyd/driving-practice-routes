@@ -288,6 +288,16 @@ class ViaTests(unittest.TestCase):
         self.assertLess(geo.distance(START, via), 2000)
         self.assertEqual(len(M.asked), 3)  # 3000 m and 2100 m are water; 1350 m has a road
 
+    def test_via_point_turns_towards_land(self):
+        class M:
+            def tilequery(self, point, radius=600, limit=30):
+                if geo.bearing(START, point) % 360 < 20 or geo.bearing(START, point) % 360 > 340:
+                    return {"features": []}  # water due north
+                return {"features": [{"geometry": {"type": "Point", "coordinates": [point[1], point[0]]},
+                                      "properties": {"class": "secondary", "tilequery": {"distance": 10}}}]}
+        via = g.via_towards(M(), START, 0, 3000)
+        self.assertAlmostEqual(geo.bearing(START, via) % 360, 35, delta=1)
+
     def test_no_road_on_any_fraction_fails_this_option_only(self):
         class M:
             def tilequery(self, point, radius=600, limit=30):
