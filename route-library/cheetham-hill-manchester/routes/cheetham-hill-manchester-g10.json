@@ -1,0 +1,897 @@
+{
+ "id": "cheetham-hill-manchester-g10",
+ "centreId": "cheetham-hill-manchester",
+ "sector": 216,
+ "title": "Cheetham Hill Road and Great Cheetham Street West",
+ "distanceMetres": 8248,
+ "durationSeconds": 1528,
+ "geometry": "elpeIt|tLH_@P}@@CJHbAv@TRFTPZRi@L]r@kB`@kANk@H]DUBU@QH?FAFEFGf@kAXw@Na@Ri@LYJULWt@uA|@yA^s@Ta@HORi@f@ZVLDBFBpAj@l@X|@d@nB~@DBFBLFNHDBFBl@X~CzA??`@RHDFBFBtBbAlB~@`Ad@l@Xt@^\\NDBFDFBJFB?LFFDD@~@d@ZNh@XLFB@|@b@j@VDB`@Jp@PP?B?J?DA@?FANENKRQ@AFEBE`@_@xEkEDC@CLKNOJKQWEESYQSe@e@WWOQOOKMCIEMCKCO??AK?GA]@o@HkA?CBi@Fi@JeAPc@Xu@n@o@JKFI|@eAV_@DG??v@}@j@s@JYFg@BSBIN_@LYFO@EZs@Xs@DIBIn@_BFMt@rADHn@bALRFJYp@ELYr@O\\??Qf@a@`AINIPKXEHKRMVKVABIVU`AU`AKd@a@nB]dBG\\CLGTa@~AADGXGXU~@EPCLCFCJMRGJKJONMJABEByEjEa@^?d@ALAHCPEZ`@nCPpALn@H`@P~@ZjBJt@Dj@P~ABJ@LD`@D`@Dp@LpAF`ADt@@d@@b@@n@DrD@xBBv@Bz@BXBZD\\Jx@Hp@@JBLFZDPBL@B^vAZdATn@f@rADLFNn@|ADJTb@MXKPEHEJITIPKVEFQb@]|@eBxCMTs@jASb@Qb@[x@i@bBFJB@@@D@BJ@BBBFBpA`@B@RJh@`@Zb@`@z@FNRf@IPiA|BMT{AhCGPc@o@QYc@q@GGGCG?G?G@EBEBKJWb@A@EHq@sBEOEICGM[GHGHCBEH[XOLSLUHQDIDA?aATG@KREBEDCFELAFANEn@Cb@CVG`AGp@MtBAJEx@El@KlBE`@Cb@Iv@EXI\\ITOVILm@n@u@x@SXWVk@f@gB~Aq@h@??ONqAdAyA|@k@`@WTu@j@m@f@eA`AGDCDYVEQCICIEIIUoAgDm@{ACFe@R{@Tc@Lg@NSFsA`@k@PmAb@c@NQFiC|@m@RCQACAGCQAICIa@_Ce@oCuAcIw@cE[{ACUCKCIEUEYAGEW?GCMC]YwBGc@AIe@cDGc@SsAAOOcA[{BIIAIIi@G_@Ie@CK@USaACKACo@kDYeBAGAGMu@AEEYGYAEa@uB?EWwAIe@UcAEKAEG[GWK]GSEIMUOWMM][EIEMAIAG?G?M@M@K@KXwA\\mBVwATsABG@Ib@aCFYF[DQNa@jAuDRq@f@_BFMf@yAb@uA|@iC@GHUHYOGMGEC[QJs@Hm@TcAz@uDR}@VkAXyA",
+ "selfOverlap": 0.032,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.500991,
+   "longitude": -2.24219,
+   "heading": 116.5
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.494345,
+   "longitude": -2.23919,
+   "heading": 198.9
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.488654,
+   "longitude": -2.238867,
+   "heading": 70.6
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.487493,
+   "longitude": -2.235844,
+   "heading": 143.5
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.486693,
+   "longitude": -2.234484,
+   "heading": 129.9
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.485784,
+   "longitude": -2.234957,
+   "heading": 308.9
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.487059,
+   "longitude": -2.238176,
+   "heading": 295.8
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.488205,
+   "longitude": -2.24859,
+   "heading": 267.0
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.487821,
+   "longitude": -2.259187,
+   "heading": 315.0
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.493375,
+   "longitude": -2.265599,
+   "heading": 334.0
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 53.499747,
+   "longitude": -2.267227,
+   "heading": 67.2
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 53.503139,
+   "longitude": -2.254074,
+   "heading": 66.1
+  },
+  {
+   "name": "Cheetham Hill (Manchester) test centre",
+   "latitude": 53.500991,
+   "longitude": -2.24219,
+   "heading": 116.2
+  }
+ ],
+ "contentHash": "abf705e9a7bed727",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 25,
+  "stopSigns": 0,
+  "giveWaySigns": 4,
+  "railwayCrossings": 0,
+  "leftTurns": 9,
+  "rightTurns": 14,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "trunk": 4649,
+   "street": 2085,
+   "primary": 531,
+   "trunk_link": 495,
+   "tertiary": 309,
+   "secondary": 178,
+   "unknown": 0
+  },
+  "speedLimitMetres": {
+   "20 mph": 455,
+   "30 mph": 7793
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Cheetham Hill Road",
+   "Great Cheetham Street West",
+   "Trinity Way",
+   "Lower Broughton Road",
+   "St James Road",
+   "Blackfriars Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southeast on Alderglen Road.",
+   "name": "Alderglen Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 37,
+   "duration": 8,
+   "location": [
+    53.500991,
+    -2.24219
+   ]
+  },
+  {
+   "instruction": "Turn right onto Thorngate Road.",
+   "name": "Thorngate Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 86,
+   "duration": 16,
+   "location": [
+    53.500844,
+    -2.241695
+   ]
+  },
+  {
+   "instruction": "Turn left onto A6010/Elizabeth Street. Continue on A6010.",
+   "name": "Elizabeth Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 158,
+   "duration": 27,
+   "location": [
+    53.500196,
+    -2.242381
+   ]
+  },
+  {
+   "instruction": "Turn right onto Elizabeth Street.",
+   "name": "Elizabeth Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 296,
+   "duration": 67,
+   "location": [
+    53.499413,
+    -2.240418
+   ]
+  },
+  {
+   "instruction": "Turn right onto A665/Cheetham Hill Road.",
+   "name": "Cheetham Hill Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 379,
+   "duration": 50,
+   "location": [
+    53.497526,
+    -2.237344
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cheetham Hill Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.494312,
+    -2.239209
+   ]
+  },
+  {
+   "instruction": "Drive south on A665/Cheetham Hill Road. Continue on Cheetham Hill Road.",
+   "name": "Cheetham Hill Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 788,
+   "duration": 124,
+   "location": [
+    53.494312,
+    -2.239209
+   ]
+  },
+  {
+   "instruction": "Turn left onto A665/Corporation Street. Continue on A665.",
+   "name": "Corporation Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 132,
+   "duration": 27,
+   "location": [
+    53.487729,
+    -2.240016
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Corporation Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.488662,
+    -2.23883
+   ]
+  },
+  {
+   "instruction": "Drive east on A665/Aspin Lane. Continue on A665.",
+   "name": "Aspin Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 258,
+   "duration": 48,
+   "location": [
+    53.488662,
+    -2.23883
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Aspin Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.487477,
+    -2.235824
+   ]
+  },
+  {
+   "instruction": "Drive southeast on A665/Angel Street. Continue on A665.",
+   "name": "Angel Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 128,
+   "duration": 38,
+   "location": [
+    53.487477,
+    -2.235824
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Angel Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.486693,
+    -2.234484
+   ]
+  },
+  {
+   "instruction": "Drive southeast on A665/Addington Street.",
+   "name": "Addington Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 112,
+   "duration": 22,
+   "location": [
+    53.486693,
+    -2.234484
+   ]
+  },
+  {
+   "instruction": "Turn right onto Cross Keys Street.",
+   "name": "Cross Keys Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 97,
+   "duration": 23,
+   "location": [
+    53.48604,
+    -2.2332
+   ]
+  },
+  {
+   "instruction": "Turn right onto A665/Swan Street.",
+   "name": "Swan Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 63,
+   "duration": 10,
+   "location": [
+    53.485392,
+    -2.234169
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Swan Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.485758,
+    -2.234903
+   ]
+  },
+  {
+   "instruction": "Drive northwest on A665/Swan Street.",
+   "name": "Swan Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 53,
+   "duration": 10,
+   "location": [
+    53.485758,
+    -2.234903
+   ]
+  },
+  {
+   "instruction": "Keep left to stay on A665.",
+   "name": "Swan Street",
+   "type": "fork",
+   "modifier": "slight left",
+   "distance": 210,
+   "duration": 41,
+   "location": [
+    53.48607,
+    -2.235508
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Swan Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.487059,
+    -2.238176
+   ]
+  },
+  {
+   "instruction": "Drive northwest on A665/Miller Street.",
+   "name": "Miller Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 336,
+   "duration": 60,
+   "location": [
+    53.487059,
+    -2.238176
+   ]
+  },
+  {
+   "instruction": "Turn left to take the A6042 slip road.",
+   "name": "Trinity Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 495,
+   "duration": 83,
+   "location": [
+    53.489236,
+    -2.241444
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Trinity Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.488205,
+    -2.24859
+   ]
+  },
+  {
+   "instruction": "Drive west on A6042/Trinity Way.",
+   "name": "Trinity Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 373,
+   "duration": 74,
+   "location": [
+    53.488205,
+    -2.24859
+   ]
+  },
+  {
+   "instruction": "Turn right onto Blackfriars Road/A6041.",
+   "name": "Blackfriars Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 327,
+   "duration": 40,
+   "location": [
+    53.486779,
+    -2.253498
+   ]
+  },
+  {
+   "instruction": "Turn left onto St Stephen Street.",
+   "name": "St Stephen Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 13,
+   "duration": 3,
+   "location": [
+    53.488781,
+    -2.257093
+   ]
+  },
+  {
+   "instruction": "Move right onto Mount Street.",
+   "name": "Mount Street",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 172,
+   "duration": 37,
+   "location": [
+    53.488679,
+    -2.257181
+   ]
+  },
+  {
+   "instruction": "Turn right onto North Hill Street.",
+   "name": "North Hill Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 67,
+   "duration": 25,
+   "location": [
+    53.487397,
+    -2.258473
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "North Hill Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.487821,
+    -2.259187
+   ]
+  },
+  {
+   "instruction": "Drive northwest on North Hill Street.",
+   "name": "North Hill Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 87,
+   "duration": 22,
+   "location": [
+    53.487821,
+    -2.259187
+   ]
+  },
+  {
+   "instruction": "Turn right onto Cannon Street.",
+   "name": "Cannon Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 127,
+   "duration": 23,
+   "location": [
+    53.488391,
+    -2.26008
+   ]
+  },
+  {
+   "instruction": "Turn right onto Silk Street/A5066.",
+   "name": "Silk Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 74,
+   "duration": 24,
+   "location": [
+    53.489324,
+    -2.259749
+   ]
+  },
+  {
+   "instruction": "Turn left onto Blackfriars Road/A5066. Continue on A5066.",
+   "name": "Blackfriars Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 130,
+   "duration": 15,
+   "location": [
+    53.489723,
+    -2.25886
+   ]
+  },
+  {
+   "instruction": "Move left onto Lower Broughton Road.",
+   "name": "Lower Broughton Road",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 539,
+   "duration": 97,
+   "location": [
+    53.490801,
+    -2.259531
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lower Broughton Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.493409,
+    -2.265627
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Lower Broughton Road.",
+   "name": "Lower Broughton Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 289,
+   "duration": 49,
+   "location": [
+    53.493409,
+    -2.265627
+   ]
+  },
+  {
+   "instruction": "Turn right onto Camp Street/B6186.",
+   "name": "Camp Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 139,
+   "duration": 16,
+   "location": [
+    53.49573,
+    -2.267581
+   ]
+  },
+  {
+   "instruction": "Turn left onto Grecian Street.",
+   "name": "Grecian Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 371,
+   "duration": 63,
+   "location": [
+    53.496506,
+    -2.265933
+   ]
+  },
+  {
+   "instruction": "Turn right onto A576/Great Cheetham Street West.",
+   "name": "Great Cheetham Street West",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 8,
+   "duration": 1,
+   "location": [
+    53.499724,
+    -2.267339
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Great Cheetham Street West",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.499747,
+    -2.267227
+   ]
+  },
+  {
+   "instruction": "Drive northeast on A576/Great Cheetham Street West. Continue on A576.",
+   "name": "Great Cheetham Street West",
+   "type": "depart",
+   "modifier": "",
+   "distance": 952,
+   "duration": 196,
+   "location": [
+    53.499747,
+    -2.267227
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Great Cheetham Street West",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.503139,
+    -2.254074
+   ]
+  },
+  {
+   "instruction": "Drive northeast on A576/Great Cheetham Street East. Continue on Great Cheetham Street East.",
+   "name": "Great Cheetham Street East",
+   "type": "depart",
+   "modifier": "",
+   "distance": 155,
+   "duration": 35,
+   "location": [
+    53.503139,
+    -2.254074
+   ]
+  },
+  {
+   "instruction": "Turn right onto A6010/St James Road. Continue on A6010.",
+   "name": "St James Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 544,
+   "duration": 98,
+   "location": [
+    53.503992,
+    -2.252283
+   ]
+  },
+  {
+   "instruction": "Turn left onto Waterloo Road/B6180.",
+   "name": "Waterloo Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 38,
+   "duration": 7,
+   "location": [
+    53.501535,
+    -2.245265
+   ]
+  },
+  {
+   "instruction": "Turn right onto Alderglen Road.",
+   "name": "Alderglen Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 214,
+   "duration": 48,
+   "location": [
+    53.501861,
+    -2.245071
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Alderglen Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.500991,
+    -2.24219
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "483 geometry points over 12 connected sections; largest checkpoint snap 4.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T00:42:11Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T00:42:11Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "25 min, 5.1 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T00:42:11Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 25 signal-controlled junctions, 23 turns, 2 speed-limit bands, 5 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T00:42:11Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T00:42:11Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "fail",
+   "detail": "checkpoints reproduce only 92% of the route (3.7% length change)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T00:42:11Z",
+   "blocking": true
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T00:42:11Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 3% of its own roads; shares 34% with cheetham-hill-manchester-g09",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T00:42:20Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.497526,
+    -2.237344
+   ],
+   "missedInstruction": "Turn right onto A665/Cheetham Hill Road.",
+   "wrongExitBearing": 21,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 2,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 3,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    53.486779,
+    -2.253498
+   ],
+   "missedInstruction": "Turn right onto Blackfriars Road/A6041.",
+   "wrongExitBearing": 132,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 191,
+   "connectorMetres": 920,
+   "connector": "cqmeIp_wLJWDKHSFUNk@`@_BRw@AUAEG]CKTDB@HFSt@Sv@a@~AOj@GTIREJKVOZEHKRKPGLCFMVMXKPEHEJITIPKVEFQb@]|@eBxCMTs@jASb@Qb@[x@i@bBFJB@@@D@BJ@BBBFBpA`@B@RJh@`@Zb@`@z@FNRf@IPiA|B"
+  },
+  {
+   "at": [
+    53.488391,
+    -2.26008
+   ],
+   "missedInstruction": "Turn right onto Cannon Street.",
+   "wrongExitBearing": 222,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 9,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 9,
+   "reason": "legal forward connector to checkpoint 9",
+   "connectorSeconds": 253,
+   "connectorMetres": 1279,
+   "connector": "{zmeIdpxLHNt@rAR\\NXDJ^p@DLBLNn@Nv@DTDTSDyA\\SDG@WFCBA@EDISGQGSa@iAq@sBe@oAwAeE_@iAOc@AEq@sBEOEICGM[GHGHCBEH[XOLSLUHQDIDA?aATG@KREBEDCFELAFANEn@Cb@CVG`AGp@MtBAJEx@El@KlBE`@Cb@Iv@EXI\\ITOVILm@n@u@x@SXWVk@f@gB~Aq@h@"
+  },
+  {
+   "at": [
+    53.49573,
+    -2.267581
+   ],
+   "missedInstruction": "Turn right onto Camp Street/B6186.",
+   "wrongExitBearing": 239,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 10,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 10,
+   "reason": "legal forward connector to checkpoint 10",
+   "connectorSeconds": 229,
+   "connectorMetres": 1408,
+   "connector": "iioeI|_zLd@rAHVDNdAxCJZp@nBNb@Vx@j@|AzApEJXBJDHHXFNUBO@K?E@O?cAHMBe@Dc@D_@DqAJu@Fe@BiAJI@aAL[DE@mBBuBXoCVG@G?C@C@CBIFISKUGOEKO_@Qa@Qk@K_@EWESKm@EYCWA[C[CYAWAKASKyBC[?KC]Cg@AIW_FUaEKgBAQCQAC"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 216,
+  "loopRadiusMetres": 1801,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    53.485468,
+    -2.23534
+   ],
+   [
+    53.487731,
+    -2.257866
+   ],
+   [
+    53.499508,
+    -2.26924
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "cheetham-hill-manchester-g01": 0.051,
+  "cheetham-hill-manchester-g02": 0.0,
+  "cheetham-hill-manchester-g03": 0.0,
+  "cheetham-hill-manchester-g04": 0.0,
+  "cheetham-hill-manchester-g05": 0.237,
+  "cheetham-hill-manchester-g06": 0.237,
+  "cheetham-hill-manchester-g07": 0.289,
+  "cheetham-hill-manchester-g08": 0.289,
+  "cheetham-hill-manchester-g09": 0.336,
+  "cheetham-hill-manchester-g11": 0.15,
+  "cheetham-hill-manchester-g12": 0.099,
+  "cheetham-hill-manchester-g13": 0.158,
+  "cheetham-hill-manchester-g14": 0.158,
+  "cheetham-hill-manchester-g15": 0.051
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Valid for the iOS navigation engine: checkpoints reproduce only 92% of the route (3.7% length change)"
+ ],
+ "score": 67.0,
+ "version": 1,
+ "generatedAt": "2026-12-05T00:42:20Z"
+}

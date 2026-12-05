@@ -1,0 +1,762 @@
+{
+ "id": "cheetham-hill-manchester-g12",
+ "centreId": "cheetham-hill-manchester",
+ "sector": 264,
+ "title": "Bury New Road and Waterloo Road",
+ "distanceMetres": 10358,
+ "durationSeconds": 1828,
+ "geometry": "elpeIt|tLYxAWjAS|@{@tDUbAIl@Kr@ZPDBLFNFVJJFD@NFhAZ~@R\\FJDd@LXNVJ^VNHj@^PNd@f@~BtCPTPR~AjBd@f@`@b@LL`Az@@@hAz@lAv@jBlAVNr@d@DBNHFFJJFL@F??DTPzB@HD^Bf@@H?H?@?TAVE`@MnAGj@KbA[nCGt@]`EATAVANc@vFKpA?HE`@c@xFMzACZ?L?J?H@F@D?B@BBDBDDDDBDBlAAzBEpABj@@zDH`EJH?D?T@??L@D?F?b@?t@B\\@J@D?F?L@h@@l@@FA`AU@?HEPETIRMNMZYDIBCFIFILZBFDHDNp@rB@DNb@^hAvAdEd@nAp@rB`@hAFRFPHRRn@`@hADLFNJT\\n@PZRXLNNNJHPHPDLBN@dABbAB~@@lABr@@H?^@?QAcC?iAA_ACm@ASAmAAiA?a@@KBKBEFGFARAD?N??Y?ECkBEiDAYAUQ{@Mw@GYCW?c@AQ@g@?i@?u@B]DsA@IsAS_@EsASo@KWEm@IMCMCIAIAQCk@IICGAoAQSEOGYK_A_@GCIBGB_@TuA|@EAAACAGKg@xAg@jAc@~@??]v@MZGHCDOVGHGHCBEH[XOLSLUHQDIDA?aATG@m@Ai@AMAG?E?KA]Au@Cc@?G?E?MAUAE?I?aEK{DIk@AqAC{BDmA@G@E?I?E?I?C?M@E?G?O@oGJeABi@@W@W?}A@G@G?G@E@KBIDEBEDA@EBCDEFCDw@rAk@{BCGs@uC_@uAW{@EUAGAGcA}DeA`ASRg@d@i@h@QZGDEDYXIJUPKHEBMC_@Xc@X{@l@w@`@w@b@u@`@kAj@GBULIBEBEB[RsAr@e@Vy@`@aBx@GDMFMFE@??ID]PcAd@EBE@MFIRIBa@TYNw@^EBGBQ?QLEDYPaAh@SJwCxAMHGBEBmAl@IDMDiAT{@Pg@JQDKBSDMBOB{Bf@KB]RONi@l@QTu@hBMZk@xAaB`EwArDcAfCh@dCRbAXbBf@rABFb@pAb@eDZyBNeA|@eKHaAt@}IDMCKEKCGPUh@m@NO\\SJCzBg@NCLCREJCPEf@Kz@QhAULEHElAm@??DCFCLIvCyARK`Ai@XQDEPMJYFEZQJGjAi@DCHCNDLGDADCbAe@\\QHEDALGLGFE`By@x@a@d@WrAs@ZSDCDCHCTMFCjAk@t@a@v@c@v@a@z@m@b@Y^YHSDGBEXYIe@CK@USaACKACo@kDYeBAGAGMu@AE??EYGYAEa@uB?Ea@}BUcAEKAEG[GWK]GSEIMUOWMM][EIEMAIAG?G?M@M@K@KXwA\\mBVwATsABG@Ib@aCFYF[DQNa@jAuDRq@f@_BFMf@yAb@uA|@iC@GHUHYOGMGEC[QJs@Hm@TcAz@uDR}@VkAXyA",
+ "selfOverlap": 0.234,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.500991,
+   "longitude": -2.24219,
+   "heading": 296.2
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.495157,
+   "longitude": -2.250319,
+   "heading": 241.4
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.492146,
+   "longitude": -2.259454,
+   "heading": 181.0
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.484748,
+   "longitude": -2.264004,
+   "heading": 89.0
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.489369,
+   "longitude": -2.258247,
+   "heading": 310.4
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.498515,
+   "longitude": -2.259471,
+   "heading": 359.2
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.506168,
+   "longitude": -2.260672,
+   "heading": 343.9
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.513893,
+   "longitude": -2.268317,
+   "heading": 242.9
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.509261,
+   "longitude": -2.262557,
+   "heading": 160.0
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.502786,
+   "longitude": -2.25536,
+   "heading": 65.9
+  },
+  {
+   "name": "Cheetham Hill (Manchester) test centre",
+   "latitude": 53.500991,
+   "longitude": -2.24219,
+   "heading": 116.2
+  }
+ ],
+ "contentHash": "cc49d755f1652759",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 25,
+  "stopSigns": 0,
+  "giveWaySigns": 2,
+  "railwayCrossings": 0,
+  "leftTurns": 11,
+  "rightTurns": 5,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "trunk": 3872,
+   "primary": 2314,
+   "street": 1794,
+   "secondary": 1459,
+   "tertiary": 467,
+   "tertiary_link": 453,
+   "unknown": 0
+  },
+  "speedLimitMetres": {
+   "20 mph": 464,
+   "30 mph": 9892
+  },
+  "unknownSpeedLimitMetres": 3,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Bury New Road",
+   "Waterloo Road",
+   "Blackfriars Road",
+   "Great Clowes Street",
+   "Silk Street",
+   "St James Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northwest on Alderglen Road.",
+   "name": "Alderglen Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 214,
+   "duration": 40,
+   "location": [
+    53.500991,
+    -2.24219
+   ]
+  },
+  {
+   "instruction": "Turn left onto Waterloo Road/B6180.",
+   "name": "Waterloo Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 832,
+   "duration": 107,
+   "location": [
+    53.501861,
+    -2.245071
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Waterloo Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.495157,
+    -2.25032
+   ]
+  },
+  {
+   "instruction": "Drive west on Waterloo Road/B6180.",
+   "name": "Waterloo Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 588,
+   "duration": 125,
+   "location": [
+    53.495157,
+    -2.25032
+   ]
+  },
+  {
+   "instruction": "Turn left onto Great Clowes Street/A5066.",
+   "name": "Great Clowes Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 453,
+   "duration": 80,
+   "location": [
+    53.496082,
+    -2.258921
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Great Clowes Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.492182,
+    -2.259453
+   ]
+  },
+  {
+   "instruction": "Drive south on Great Clowes Street/A5066. Continue on A5066.",
+   "name": "Great Clowes Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 284,
+   "duration": 85,
+   "location": [
+    53.492182,
+    -2.259453
+   ]
+  },
+  {
+   "instruction": "Turn right onto Silk Street/A5066. Continue on A5066.",
+   "name": "Silk Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 736,
+   "duration": 114,
+   "location": [
+    53.489723,
+    -2.25886
+   ]
+  },
+  {
+   "instruction": "Turn left onto Cleminson Street.",
+   "name": "Cleminson Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 50,
+   "duration": 19,
+   "location": [
+    53.48474,
+    -2.264752
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cleminson Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.484748,
+    -2.264004
+   ]
+  },
+  {
+   "instruction": "Drive east on Cleminson Street.",
+   "name": "Cleminson Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 175,
+   "duration": 45,
+   "location": [
+    53.484748,
+    -2.264004
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Cleminson Street.",
+   "name": "Cleminson Street",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 283,
+   "duration": 76,
+   "location": [
+    53.484468,
+    -2.261835
+   ]
+  },
+  {
+   "instruction": "Turn left onto St Stephen Street.",
+   "name": "St Stephen Street",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 467,
+   "duration": 113,
+   "location": [
+    53.484704,
+    -2.257653
+   ]
+  },
+  {
+   "instruction": "Turn left onto Blackfriars Road/A6041.",
+   "name": "Blackfriars Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 100,
+   "duration": 30,
+   "location": [
+    53.488781,
+    -2.257093
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Blackfriars Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.489364,
+    -2.258237
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Blackfriars Road/A6041.",
+   "name": "Blackfriars Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1047,
+   "duration": 167,
+   "location": [
+    53.489364,
+    -2.258237
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Blackfriars Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.498515,
+    -2.259471
+   ]
+  },
+  {
+   "instruction": "Drive north on Great Clowes Street/A5066.",
+   "name": "Great Clowes Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 147,
+   "duration": 34,
+   "location": [
+    53.498515,
+    -2.259471
+   ]
+  },
+  {
+   "instruction": "Turn right onto Fenney Street.",
+   "name": "Fenney Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 253,
+   "duration": 46,
+   "location": [
+    53.499704,
+    -2.260162
+   ]
+  },
+  {
+   "instruction": "Turn left onto A56/Bury New Road.",
+   "name": "Bury New Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 648,
+   "duration": 99,
+   "location": [
+    53.500867,
+    -2.256875
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bury New Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.506191,
+    -2.260683
+   ]
+  },
+  {
+   "instruction": "Drive north on A56/Bury New Road.",
+   "name": "Bury New Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1033,
+   "duration": 150,
+   "location": [
+    53.506191,
+    -2.260683
+   ]
+  },
+  {
+   "instruction": "Turn left onto Vine Street.",
+   "name": "Vine Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 50,
+   "duration": 15,
+   "location": [
+    53.514096,
+    -2.267649
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Vine Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.513893,
+    -2.268317
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Vine Street.",
+   "name": "Vine Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 134,
+   "duration": 21,
+   "location": [
+    53.513893,
+    -2.268317
+   ]
+  },
+  {
+   "instruction": "Turn left onto Blackfield Lane.",
+   "name": "Blackfield Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 408,
+   "duration": 64,
+   "location": [
+    53.513259,
+    -2.270029
+   ]
+  },
+  {
+   "instruction": "Turn left onto Radford Street.",
+   "name": "Radford Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 12,
+   "duration": 2,
+   "location": [
+    53.512203,
+    -2.264138
+   ]
+  },
+  {
+   "instruction": "Turn right onto A56/Bury New Road.",
+   "name": "Bury New Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 349,
+   "duration": 53,
+   "location": [
+    53.512266,
+    -2.263985
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bury New Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.509283,
+    -2.262571
+   ]
+  },
+  {
+   "instruction": "Drive south on A56/Bury New Road.",
+   "name": "Bury New Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 861,
+   "duration": 114,
+   "location": [
+    53.509283,
+    -2.262571
+   ]
+  },
+  {
+   "instruction": "Turn left onto A576/Great Cheetham Street East.",
+   "name": "Great Cheetham Street East",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 183,
+   "duration": 24,
+   "location": [
+    53.502112,
+    -2.257938
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Great Cheetham Street East",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.502769,
+    -2.255423
+   ]
+  },
+  {
+   "instruction": "Drive northeast on A576/Great Cheetham Street East. Continue on Great Cheetham Street East.",
+   "name": "Great Cheetham Street East",
+   "type": "depart",
+   "modifier": "",
+   "distance": 254,
+   "duration": 50,
+   "location": [
+    53.502769,
+    -2.255423
+   ]
+  },
+  {
+   "instruction": "Turn right onto A6010/St James Road. Continue on A6010.",
+   "name": "St James Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 544,
+   "duration": 98,
+   "location": [
+    53.503992,
+    -2.252283
+   ]
+  },
+  {
+   "instruction": "Turn left onto Waterloo Road/B6180.",
+   "name": "Waterloo Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 38,
+   "duration": 7,
+   "location": [
+    53.501535,
+    -2.245265
+   ]
+  },
+  {
+   "instruction": "Turn right onto Alderglen Road.",
+   "name": "Alderglen Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 214,
+   "duration": 48,
+   "location": [
+    53.501861,
+    -2.245071
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Alderglen Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.500991,
+    -2.24219
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "540 geometry points over 10 connected sections; largest checkpoint snap 4.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T00:42:14Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T00:42:14Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "30 min, 6.4 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T00:42:14Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 25 signal-controlled junctions, 16 turns, 2 speed-limit bands, 6 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T00:42:14Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T00:42:14Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "11 checkpoints with headings reproduce 100% of the route (1.0% length change); every snap within 4.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T00:42:14Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T00:42:14Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 23% of its own roads; shares 41% with cheetham-hill-manchester-g11",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T00:42:20Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.489723,
+    -2.25886
+   ],
+   "missedInstruction": "Turn right onto Silk Street/A5066. Continue on A5066.",
+   "wrongExitBearing": 44,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    53.488781,
+    -2.257093
+   ],
+   "missedInstruction": "Turn left onto Blackfriars Road/A6041.",
+   "wrongExitBearing": 125,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 222,
+   "connectorMetres": 1091,
+   "connector": "{}meIfuwLDKPc@Rc@r@kALUdByC\\}@Pc@DGJWHQHUDKDIJQLYLWBGFMJQJSDIN[JWDKHSFUNk@`@_BRw@AUAEG]CKTDB@HFSt@Sv@a@~AOj@GTIREJKVOZEHKRKPGLCFMVMXKPEHEJITIPKVEFQb@]|@eBxCMTs@jASb@Qb@[x@i@bBg@xAg@jAc@~@"
+  },
+  {
+   "at": [
+    53.514096,
+    -2.267649
+   ],
+   "missedInstruction": "Turn left onto Vine Street.",
+   "wrongExitBearing": 315,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 187,
+   "connectorMetres": 1280,
+   "connector": "o`seIv_zLa@t@m@x@_@h@DbAPtD@XhA}@^Wb@Sd@Lf@h@Z`ARlADCDIDIj@uCc@qACGg@sAYcB}@iEbAgCvAsD`BaEj@yAL[t@iBPUh@m@NO\\SJCzBg@NCLCREJCPEf@Kz@QhAULEHElAm@"
+  },
+  {
+   "at": [
+    53.512266,
+    -2.263985
+   ],
+   "missedInstruction": "Turn right onto A56/Bury New Road.",
+   "wrongExitBearing": 311,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 37,
+   "connectorMetres": 308,
+   "connector": "ytreI`iyLk@xAaB`EwArDcAfCh@dC"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 264,
+  "loopRadiusMetres": 2191,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    53.486758,
+    -2.264633
+   ],
+   [
+    53.512818,
+    -2.269512
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "cheetham-hill-manchester-g01": 0.371,
+  "cheetham-hill-manchester-g02": 0.0,
+  "cheetham-hill-manchester-g03": 0.0,
+  "cheetham-hill-manchester-g04": 0.0,
+  "cheetham-hill-manchester-g05": 0.0,
+  "cheetham-hill-manchester-g06": 0.0,
+  "cheetham-hill-manchester-g07": 0.006,
+  "cheetham-hill-manchester-g08": 0.006,
+  "cheetham-hill-manchester-g09": 0.217,
+  "cheetham-hill-manchester-g10": 0.104,
+  "cheetham-hill-manchester-g11": 0.407,
+  "cheetham-hill-manchester-g13": 0.371,
+  "cheetham-hill-manchester-g14": 0.042,
+  "cheetham-hill-manchester-g15": 0.371
+ },
+ "classification": "ready_for_review",
+ "reasons": [
+  "Advisory \u00b7 Road types and driving situations: 0 roundabouts, 25 signal-controlled junctions, 16 turns, 2 speed-limit bands, 6 road classes; no roundabouts",
+  "Advisory \u00b7 Similarity to other routes and self-repetition: repeats 23% of its own roads; shares 41% with cheetham-hill-manchester-g11"
+ ],
+ "score": 63.9,
+ "version": 1,
+ "generatedAt": "2026-12-05T00:42:20Z"
+}
