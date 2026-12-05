@@ -1,0 +1,790 @@
+{
+ "id": "hendon-london-g08",
+ "centreId": "hendon-london",
+ "sector": 168,
+ "title": "Aerodrome Road and Colindale Avenue",
+ "distanceMetres": 8672,
+ "durationSeconds": 1684,
+ "geometry": "_i|yHlzm@L@|@B|@DX???xB@ZLFDZoALi@ZgBL}@PeBBWB[Fm@Di@@MDc@TeCDa@L_Ab@cDDc@Fa@N}@@MBOH]LGLKJIH[@GPo@BSJa@FUXyAj@yCHa@v@mEx@{DHY???C@AHc@BQ\\_BB[?O?S@K?K?KAg@?kABe@?SF[Tm@NYFILMTIx@Sz@QVELA?eA?w@A{@E_BCiBCe@?g@?{@Be@Bs@Be@D_ARuCLaB?KBWF[VGNDv@Gz@I^ENMv@Ov@ULD`@QHGLGnB}@NGn@YTMl@Yr@_@dAk@tAq@JGpA_AHG~@{@PQBODEDGBARGLV@J@FCP@d@@JB`AJjANfAPbABD@DLh@Ph@^dAZlAj@fDh@dCRpAH`B@Z@RB\\@d@TnCDl@@J@J@N?J?LBPBbA?J?D?T@L@b@??@X@v@?F?HERPlDB|@NzDRxFNzFFrCBjBDlA?P?VAVAHAJEPb@\\ZVHHZ\\PXp@pARd@Vl@Xv@d@rATb@~AtCLVPZV\\d@h@TXPPz@~@TVLJFDPDTFVD^Dh@FH@VJVb@Vf@Rf@NZSRY\\{AbBCBIJSTSVOPa@h@QRgAtA]`@UZ_@h@s@dAQVS\\EHw@pAEFy@tAEDCDILkAdBIJI\\[h@W\\EF]h@KLKNKNA?a@h@IJKLMLUTk@n@aAnAMJ??EHaBdCU\\y@lAU^Lj@`@dBPbA`@~CHl@BNZvB\\|A`@jALVXl@h@`ARb@Rh@Pp@Lr@DJHx@FfABxA@bB@`BwAFeBD]@aAd@WuA_@N_@FQ@S?q@IwAHOEKYIe@]gBY}AIe@c@sCQgAg@qCSiAOi@c@}AGMWu@EOCGOR}AdBsAjAGF{@t@WVYXyBjCk@p@e@~@aBrCUd@o@fAKPEFSZQVW\\STCD_@d@EDU`@EHMP]f@GJi@x@aA|AiA|AISM_@Qg@GQo@kBGSc@oAOe@y@kCq@qBGS}@mCGe@?m@?_AC[I]Sk@Ug@u@yBa@iAK[Wq@Sk@KUIWMSK[AAIUIWGQCICGEKGMISM]AEGO[}@EMm@_BM[M_@Wk@OW]{@EYG?KGGMESCWBUDQJMJEJALFN?DCLET[J_@Nu@DYD]DY@GdAuIZyBRoAF]\\cBJe@Tw@La@f@mBj@uBXkAGE[MyBA??Y?}@E}@CMA",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.595843,
+   "longitude": -0.239912,
+   "heading": 182.5
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.59147,
+   "longitude": -0.229816,
+   "heading": 118.2
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.587215,
+   "longitude": -0.220759,
+   "heading": 160.8
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.582697,
+   "longitude": -0.227103,
+   "heading": 262.4
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.579359,
+   "longitude": -0.238755,
+   "heading": 212.7
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.583286,
+   "longitude": -0.246783,
+   "heading": 329.8
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.583786,
+   "longitude": -0.250322,
+   "heading": 251.3
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.583243,
+   "longitude": -0.251969,
+   "heading": 226.7
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.582423,
+   "longitude": -0.254141,
+   "heading": 259.4
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.584339,
+   "longitude": -0.255547,
+   "heading": 357.1
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 51.590201,
+   "longitude": -0.254922,
+   "heading": 319.0
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 51.595469,
+   "longitude": -0.249317,
+   "heading": 52.3
+  },
+  {
+   "name": "Hendon (London) test centre",
+   "latitude": 51.595843,
+   "longitude": -0.239912,
+   "heading": 1.9
+  }
+ ],
+ "contentHash": "aeaf010467dbaa56",
+ "situations": {
+  "roundabouts": 1,
+  "trafficSignals": 8,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 7,
+  "rightTurns": 6,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 3894,
+   "tertiary": 3085,
+   "street": 1075,
+   "secondary": 618,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1401,
+   "30 mph": 7271
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Aerodrome Road",
+   "Colindale Avenue",
+   "West Hendon Broadway",
+   "Station Road",
+   "Brent Street",
+   "Queen's Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Aviation Drive.",
+   "name": "Aviation Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 181,
+   "duration": 36,
+   "location": [
+    51.595843,
+    -0.239912
+   ]
+  },
+  {
+   "instruction": "Turn left onto Aerodrome Road.",
+   "name": "Aerodrome Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 784,
+   "duration": 152,
+   "location": [
+    51.594229,
+    -0.240082
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Aerodrome Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.591465,
+    -0.2298
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Greyhound Hill.",
+   "name": "Greyhound Hill",
+   "type": "depart",
+   "modifier": "",
+   "distance": 314,
+   "duration": 81,
+   "location": [
+    51.591465,
+    -0.2298
+   ]
+  },
+  {
+   "instruction": "Turn left onto Church Road/A504.",
+   "name": "Church Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 360,
+   "duration": 93,
+   "location": [
+    51.589958,
+    -0.226746
+   ]
+  },
+  {
+   "instruction": "Turn right onto Brent Street/A502.",
+   "name": "Brent Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 288,
+   "duration": 70,
+   "location": [
+    51.589717,
+    -0.221603
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Brent Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.587215,
+    -0.220759
+   ]
+  },
+  {
+   "instruction": "Drive south on Brent Street/A502.",
+   "name": "Brent Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 346,
+   "duration": 95,
+   "location": [
+    51.587215,
+    -0.220759
+   ]
+  },
+  {
+   "instruction": "Turn right onto Queen's Road/B551.",
+   "name": "Queen's Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 618,
+   "duration": 128,
+   "location": [
+    51.584387,
+    -0.218772
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Queen's Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.582696,
+    -0.227114
+   ]
+  },
+  {
+   "instruction": "Drive west on Vivian Avenue.",
+   "name": "Vivian Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 519,
+   "duration": 94,
+   "location": [
+    51.582696,
+    -0.227114
+   ]
+  },
+  {
+   "instruction": "Turn left onto Station Road/A504.",
+   "name": "Station Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 444,
+   "duration": 69,
+   "location": [
+    51.582313,
+    -0.234543
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Station Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.579359,
+    -0.238755
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Station Road/A504.",
+   "name": "Station Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 194,
+   "duration": 69,
+   "location": [
+    51.579359,
+    -0.238755
+   ]
+  },
+  {
+   "instruction": "Turn right onto West Hendon Broadway/A5. Continue on A5.",
+   "name": "West Hendon Broadway",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 772,
+   "duration": 145,
+   "location": [
+    51.577864,
+    -0.239931
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "West Hendon Broadway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.583307,
+    -0.246803
+   ]
+  },
+  {
+   "instruction": "Drive northwest on The Hyde/A5.",
+   "name": "The Hyde",
+   "type": "depart",
+   "modifier": "",
+   "distance": 151,
+   "duration": 25,
+   "location": [
+    51.583307,
+    -0.246803
+   ]
+  },
+  {
+   "instruction": "Turn left onto Kingsbury Road/A4006.",
+   "name": "Kingsbury Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 159,
+   "duration": 26,
+   "location": [
+    51.584345,
+    -0.248215
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kingsbury Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.583786,
+    -0.250322
+   ]
+  },
+  {
+   "instruction": "Drive west on Kingsbury Road/A4006.",
+   "name": "Kingsbury Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 130,
+   "duration": 16,
+   "location": [
+    51.583786,
+    -0.250322
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kingsbury Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.583243,
+    -0.251969
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Kingsbury Road/A4006.",
+   "name": "Kingsbury Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 180,
+   "duration": 20,
+   "location": [
+    51.583243,
+    -0.251969
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kingsbury Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.582423,
+    -0.254141
+   ]
+  },
+  {
+   "instruction": "Drive west on Kingsbury Road/A4006.",
+   "name": "Kingsbury Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 99,
+   "duration": 9,
+   "location": [
+    51.582423,
+    -0.254141
+   ]
+  },
+  {
+   "instruction": "Turn right onto Mardale Drive.",
+   "name": "Mardale Drive",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 162,
+   "duration": 29,
+   "location": [
+    51.582375,
+    -0.255576
+   ]
+  },
+  {
+   "instruction": "Turn right onto Coniston Gardens.",
+   "name": "Coniston Gardens",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 33,
+   "duration": 6,
+   "location": [
+    51.583806,
+    -0.255851
+   ]
+  },
+  {
+   "instruction": "Turn left onto Springfield Gardens.",
+   "name": "Springfield Gardens",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 46,
+   "duration": 10,
+   "location": [
+    51.583934,
+    -0.255419
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Springfield Gardens",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.584339,
+    -0.255547
+   ]
+  },
+  {
+   "instruction": "Drive north on Springfield Gardens.",
+   "name": "Springfield Gardens",
+   "type": "depart",
+   "modifier": "",
+   "distance": 98,
+   "duration": 18,
+   "location": [
+    51.584339,
+    -0.255547
+   ]
+  },
+  {
+   "instruction": "Turn right onto Springfield Mount.",
+   "name": "Springfield Mount",
+   "type": "new name",
+   "modifier": "right",
+   "distance": 374,
+   "duration": 67,
+   "location": [
+    51.585213,
+    -0.255521
+   ]
+  },
+  {
+   "instruction": "Turn left onto Edgware Road/A5. Continue on A5.",
+   "name": "Edgware Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 491,
+   "duration": 78,
+   "location": [
+    51.586689,
+    -0.25068
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Edgware Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.590201,
+    -0.254922
+   ]
+  },
+  {
+   "instruction": "Drive northwest on The Hyde/A5.",
+   "name": "The Hyde",
+   "type": "depart",
+   "modifier": "",
+   "distance": 279,
+   "duration": 68,
+   "location": [
+    51.590201,
+    -0.254922
+   ]
+  },
+  {
+   "instruction": "Turn right onto Colindale Avenue.",
+   "name": "Colindale Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 685,
+   "duration": 117,
+   "location": [
+    51.592129,
+    -0.257489
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Colindale Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.595469,
+    -0.249317
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Colindale Avenue.",
+   "name": "Colindale Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 178,
+   "duration": 35,
+   "location": [
+    51.595469,
+    -0.249317
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Aerodrome Road.",
+   "name": "Aerodrome Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 605,
+   "duration": 85,
+   "location": [
+    51.596441,
+    -0.24728
+   ]
+  },
+  {
+   "instruction": "Turn left onto Caversham Road.",
+   "name": "Caversham Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 181,
+   "duration": 43,
+   "location": [
+    51.594229,
+    -0.240082
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Caversham Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.595843,
+    -0.239912
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "426 geometry points over 12 connected sections; largest checkpoint snap 2.7 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T05:38:58Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T05:38:58Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "28 min, 5.4 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T05:38:58Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "1 roundabouts, 8 signal-controlled junctions, 13 turns, 2 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T05:38:58Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T05:38:58Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "13 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 2.7 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T05:38:58Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T05:38:58Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 55% with hendon-london-g07",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T05:39:09Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.589958,
+    -0.226746
+   ],
+   "missedInstruction": "Turn left onto Church Road/A504.",
+   "wrongExitBearing": 263,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 168,
+   "connectorMetres": 714,
+   "connector": "yc{yHvmk@BCDIEKIw@G_B?eA?w@A{@E_BCiBCe@?g@?{@Be@Bs@Be@D_ARuCLaB?KBWF[VGNDv@Gz@I^ENMv@Ov@ULD`@QHGLGnB}@"
+  },
+  {
+   "at": [
+    51.584387,
+    -0.218772
+   ],
+   "missedInstruction": "Turn right onto Queen's Road/B551.",
+   "wrongExitBearing": 106,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 228,
+   "connectorMetres": 1065,
+   "connector": "_`zyHzpi@?KACCICMMYKUCBEBA@IFcErBSHk@ZEPj@vD@FLr@?DBJpA_AHG~@{@PQBODEDGBARGLV@J@FCP@d@@JB`AJjANfAPbABD@DLh@Ph@^dAZlAj@fDh@dCRpAH`B@Z@RB\\@d@TnCDl@@J@J@N?J?LBPBbA?J?D?T@L@b@"
+  },
+  {
+   "at": [
+    51.584345,
+    -0.248215
+   ],
+   "missedInstruction": "Turn left onto Kingsbury Road/A4006.",
+   "wrongExitBearing": 63,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 111,
+   "connectorMetres": 587,
+   "connector": "sbzyHdio@AGk@cDOMu@EcAEMPFRTx@Bd@BXBd@Bb@LfCFd@D^\\bA`@c@RS|@_AXWLj@`@dBPbA`@~CHl@"
+  },
+  {
+   "at": [
+    51.583934,
+    -0.255419
+   ],
+   "missedInstruction": "Turn left onto Springfield Gardens.",
+   "wrongExitBearing": 153,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 10,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 10,
+   "reason": "legal forward connector to checkpoint 10",
+   "connectorSeconds": 264,
+   "connectorMetres": 1368,
+   "connector": "y{yyHlxp@BEXs@T}@Ja@JgB?y@Ao@rAi@Si@Sc@i@aAg@eAa@kA]}A[wBM}@a@_DQcAa@eBMk@YV}@~@SRa@b@YXcAfAGHo@n@wA|AyA`BOR}AdBsAjAGF{@t@WVYXyBjCk@p@e@~@aBrCUd@o@fAKPEF"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 168,
+  "loopRadiusMetres": 1847,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    51.585372,
+    -0.219656
+   ],
+   [
+    51.582513,
+    -0.253492
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "hendon-london-g01": 0.0,
+  "hendon-london-g02": 0.0,
+  "hendon-london-g03": 0.113,
+  "hendon-london-g04": 0.177,
+  "hendon-london-g05": 0.253,
+  "hendon-london-g06": 0.174,
+  "hendon-london-g07": 0.551,
+  "hendon-london-g09": 0.536,
+  "hendon-london-g10": 0.453,
+  "hendon-london-g11": 0.419,
+  "hendon-london-g12": 0.287,
+  "hendon-london-g13": 0.132,
+  "hendon-london-g14": 0.0,
+  "hendon-london-g15": 0.0
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 72.4,
+ "version": 1,
+ "generatedAt": "2026-12-05T05:39:09Z"
+}

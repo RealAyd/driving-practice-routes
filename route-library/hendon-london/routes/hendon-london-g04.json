@@ -1,0 +1,761 @@
+{
+ "id": "hendon-london-g04",
+ "centreId": "hendon-london",
+ "sector": 72,
+ "title": "Holders Hill Road and Watford Way",
+ "distanceMetres": 9990,
+ "durationSeconds": 1683,
+ "geometry": "_i|yHlzm@L@|@B|@DX???xB@ZLFDZoALi@ZgBL}@PeBBWB[Fm@Di@@MDc@TeCDa@L_Ab@cDDc@Fa@N}@@MBOH]aCk@y@Se@K}@OkBKyAE{BCEAiAAoDGiGM}@AS?[?[?[BO@M@YB[Fi@Lu@Xa@RC@YP[PED[XGDYLSVQRW\\_@f@U`@Uh@O@O@UCEAQCKCm@IyDu@u@MOESIQI]SSQ_@a@Wa@}@wA??c@o@QWQO[Oc@Ou@YmAWk@Go@@YB_BB_@@[B]HQDULWPILMh@YC[BO@Y@s@Bu@?i@AyAOyBo@{@uQCc@Gc@ESiAwEUmA_@sBu@yJKs@QwAMw@LA\\Aj@C`FsAlCwAh@W^KNAL?L?B?F?@m@?WBSBUBQDOPw@JYXy@@C@EDId@wABEHWTg@@C\\_AXw@f@qAfAcE\\yBNy@Hk@FUHk@BOxAiHdAcFH_@\\_BXsAZwA`@wBVgANk@D_@Fg@B_@Bg@N{DLiDF{E?gB?}@?WIAIGSg@Ga@@CFMn@}@FCFAFHNb@FR?PP@d@BF@T@b@Bl@DR@^Dz@H^JlBh@h@^~BlCXNjAd@j@Tv@^rAp@D@VJdAb@|Br@RLp@f@fAjAJJbA`Bv@vBx@lCf@`B|@rCJZJ^^vA`@|ATl@Vh@Tb@XZ`@`@h@`@TPLJf@\\DD\\RR]`@aA\\_APi@X_AVeAh@iCb@uBJc@L_@Vo@Ve@NUZ_@ZWZSVMNETGpBWl@Q`@Mj@Wb@WFEVSL\\JZ@BBFTx@Tz@JZp@fB^lADL@@BJBFHED@HFXTDHJ@??F?XBN@fAJn@?FAFEDEDGDMXaARk@Rm@Ta@T]HGJCL@NDRHNHJFFBf@X`@TJBPB\\DP@B?B?NfBJdBFxAB`A@j@?FAl@CfAAT?v@?RHx@J`AJtAJzBBXJjALv@TnAN|@NLRZZPBBLHeAj@s@^??m@XULo@X_CdAMFIFa@PKTYL]Hw@DQE_@D{@Hw@FIFED_@NCV?JM`BStCE~@Cd@Cr@Cd@?z@?f@Bd@BhBD~A@z@?v@?dAM@WD{@Py@RUHMLGHOXUl@GZ?RCd@?jA@f@?J?JAJ?R?NCZSbAIZCPIb@A@?BIXy@zDw@lEI`@k@xCYxAGTK`@CRQn@AFIZKHMJMFI\\CNALO|@G`@Eb@c@bDM~@E`@UdCEb@ALEh@Gl@CZCVQdBM|@[fBMh@[nAGE[MyBA??Y?}@E}@CMA",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.595843,
+   "longitude": -0.239912,
+   "heading": 182.5
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.596405,
+   "longitude": -0.233647,
+   "heading": 1.6
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.604822,
+   "longitude": -0.233782,
+   "heading": 39.0
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.611274,
+   "longitude": -0.228288,
+   "heading": 66.2
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.607186,
+   "longitude": -0.21881,
+   "heading": 111.8
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.603618,
+   "longitude": -0.207733,
+   "heading": 186.1
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.596727,
+   "longitude": -0.214705,
+   "heading": 239.8
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.589971,
+   "longitude": -0.214053,
+   "heading": 184.7
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.586596,
+   "longitude": -0.220407,
+   "heading": 339.1
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.591332,
+   "longitude": -0.229355,
+   "heading": 295.3
+  },
+  {
+   "name": "Hendon (London) test centre",
+   "latitude": 51.595843,
+   "longitude": -0.239912,
+   "heading": 1.9
+  }
+ ],
+ "contentHash": "5ac6fcbd5649a32b",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 11,
+  "stopSigns": 0,
+  "giveWaySigns": 4,
+  "railwayCrossings": 0,
+  "leftTurns": 6,
+  "rightTurns": 9,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 4826,
+   "trunk": 1617,
+   "secondary": 1431,
+   "primary": 978,
+   "street": 779,
+   "trunk_link": 359,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 688,
+   "30 mph": 7620,
+   "50 mph": 1682
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 1682,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Holders Hill Road",
+   "Watford Way",
+   "Greyhound Hill",
+   "Devonshire Road",
+   "Page Street",
+   "Wise Lane"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Aviation Drive.",
+   "name": "Aviation Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 181,
+   "duration": 36,
+   "location": [
+    51.595843,
+    -0.239912
+   ]
+  },
+  {
+   "instruction": "Turn left onto Aerodrome Road.",
+   "name": "Aerodrome Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 430,
+   "duration": 84,
+   "location": [
+    51.594229,
+    -0.240082
+   ]
+  },
+  {
+   "instruction": "Turn left onto A41/Watford Way.",
+   "name": "Watford Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 388,
+   "duration": 34,
+   "location": [
+    51.592948,
+    -0.234243
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Watford Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.596405,
+    -0.233647
+   ]
+  },
+  {
+   "instruction": "Drive north on A41/Watford Way.",
+   "name": "Watford Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 517,
+   "duration": 61,
+   "location": [
+    51.596405,
+    -0.233647
+   ]
+  },
+  {
+   "instruction": "Enter Fiveways Corner and take the 4th exit onto A1/Watford Way.",
+   "name": "Watford Way",
+   "type": "rotary",
+   "modifier": "slight right",
+   "distance": 122,
+   "duration": 16,
+   "location": [
+    51.600969,
+    -0.234284
+   ]
+  },
+  {
+   "instruction": "Turn right to take the slip road.",
+   "name": "Watford Way",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 359,
+   "duration": 60,
+   "location": [
+    51.601832,
+    -0.235334
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Watford Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.604819,
+    -0.233786
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Page Street.",
+   "name": "Page Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 395,
+   "duration": 68,
+   "location": [
+    51.604819,
+    -0.233786
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Page Street.",
+   "name": "Page Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 256,
+   "duration": 39,
+   "location": [
+    51.60812,
+    -0.233497
+   ]
+  },
+  {
+   "instruction": "Turn right onto Wise Lane.",
+   "name": "Wise Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 358,
+   "duration": 52,
+   "location": [
+    51.610401,
+    -0.233209
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Wise Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.611274,
+    -0.228288
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Wise Lane.",
+   "name": "Wise Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 250,
+   "duration": 31,
+   "location": [
+    51.611274,
+    -0.228288
+   ]
+  },
+  {
+   "instruction": "Turn right onto Milespit Hill.",
+   "name": "Milespit Hill",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 338,
+   "duration": 43,
+   "location": [
+    51.611922,
+    -0.224839
+   ]
+  },
+  {
+   "instruction": "Turn left onto Pursley Road.",
+   "name": "Pursley Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 401,
+   "duration": 57,
+   "location": [
+    51.608986,
+    -0.22375
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Pursley Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.607186,
+    -0.21881
+   ]
+  },
+  {
+   "instruction": "Drive east on Devonshire Road.",
+   "name": "Devonshire Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 797,
+   "duration": 103,
+   "location": [
+    51.607186,
+    -0.21881
+   ]
+  },
+  {
+   "instruction": "Enter Holders Hill Circus and take the 4th exit onto Holders Hill Road/B552.",
+   "name": "Holders Hill Road",
+   "type": "rotary",
+   "modifier": "left",
+   "distance": 252,
+   "duration": 47,
+   "location": [
+    51.605012,
+    -0.208024
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Holders Hill Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.603618,
+    -0.207733
+   ]
+  },
+  {
+   "instruction": "Drive south on Holders Hill Road/B552.",
+   "name": "Holders Hill Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 949,
+   "duration": 124,
+   "location": [
+    51.603618,
+    -0.207733
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Holders Hill Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.596727,
+    -0.214705
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Holders Hill Road/B552.",
+   "name": "Holders Hill Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 230,
+   "duration": 74,
+   "location": [
+    51.596727,
+    -0.214705
+   ]
+  },
+  {
+   "instruction": "Turn left onto A1/Great North Way.",
+   "name": "Great North Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 589,
+   "duration": 78,
+   "location": [
+    51.595147,
+    -0.216703
+   ]
+  },
+  {
+   "instruction": "Turn right onto Finchley Lane/A504.",
+   "name": "Finchley Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 182,
+   "duration": 29,
+   "location": [
+    51.591287,
+    -0.211693
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hillview Gardens.",
+   "name": "Hillview Gardens",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 44,
+   "duration": 17,
+   "location": [
+    51.590361,
+    -0.213857
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hillview Gardens",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.590007,
+    -0.214049
+   ]
+  },
+  {
+   "instruction": "Drive south on Hillview Gardens.",
+   "name": "Hillview Gardens",
+   "type": "depart",
+   "modifier": "",
+   "distance": 373,
+   "duration": 77,
+   "location": [
+    51.590007,
+    -0.214049
+   ]
+  },
+  {
+   "instruction": "Turn right onto Bell Lane.",
+   "name": "Bell Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 503,
+   "duration": 90,
+   "location": [
+    51.587095,
+    -0.213315
+   ]
+  },
+  {
+   "instruction": "Make a sharp right onto Brent Street/A502.",
+   "name": "Brent Street",
+   "type": "turn",
+   "modifier": "sharp right",
+   "distance": 74,
+   "duration": 27,
+   "location": [
+    51.585946,
+    -0.220007
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Brent Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.586563,
+    -0.220387
+   ]
+  },
+  {
+   "instruction": "Drive north on Brent Street/A502.",
+   "name": "Brent Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 373,
+   "duration": 94,
+   "location": [
+    51.586563,
+    -0.220387
+   ]
+  },
+  {
+   "instruction": "Turn left onto Church Road/A504.",
+   "name": "Church Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 350,
+   "duration": 89,
+   "location": [
+    51.589755,
+    -0.221742
+   ]
+  },
+  {
+   "instruction": "Turn right onto Church End.",
+   "name": "Church End",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 280,
+   "duration": 55,
+   "location": [
+    51.589958,
+    -0.226746
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Church End",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.591332,
+    -0.229355
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Greyhound Hill.",
+   "name": "Greyhound Hill",
+   "type": "depart",
+   "modifier": "",
+   "distance": 818,
+   "duration": 156,
+   "location": [
+    51.591332,
+    -0.229355
+   ]
+  },
+  {
+   "instruction": "Turn right onto Caversham Road.",
+   "name": "Caversham Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 181,
+   "duration": 45,
+   "location": [
+    51.594229,
+    -0.240082
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Caversham Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.595843,
+    -0.239912
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "449 geometry points over 10 connected sections; largest checkpoint snap 4.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T05:38:53Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T05:38:53Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "28 min, 6.2 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T05:38:53Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 11 signal-controlled junctions, 15 turns, 3 speed-limit bands, 6 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T05:38:53Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T05:38:53Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "11 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T05:38:53Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T05:38:53Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 57% with hendon-london-g05",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T05:39:09Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.592948,
+    -0.234243
+   ],
+   "missedInstruction": "Turn left onto A41/Watford Way.",
+   "wrongExitBearing": 155,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 110,
+   "connectorMetres": 662,
+   "connector": "wt{yHxtl@?RDLDJDHxA`@BUPmBiBmAGTK`@CRQn@AFIZKHMJMFaCk@y@Se@K}@OkBKyAE{BCEAiAA"
+  },
+  {
+   "at": [
+    51.610401,
+    -0.233209
+   ],
+   "missedInstruction": "Turn right onto Wise Lane.",
+   "wrongExitBearing": 277,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 265,
+   "connectorMetres": 1642,
+   "connector": "yd_zHtul@G\\Kd@Wn@aAxBq@`B[l@k@z@KTnBrELRl@cA\\o@p@_BbBaFvB`DVZTPh@NtAPVB`DCMgBKmAUyBOmASsBKw@Is@YC[BO@Y@s@Bu@?i@AyAOyBo@{@uQCc@Gc@ESiAwEUmA"
+  },
+  {
+   "at": [
+    51.595147,
+    -0.216703
+   ],
+   "missedInstruction": "Turn left onto A1/Great North Way.",
+   "wrongExitBearing": 203,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 140,
+   "connectorMetres": 806,
+   "connector": "qa|yHnki@HFBB`@VTVJVNb@J^HT\\z@z@nAPVPTHOBCjAy@NK|@m@fA{@n@g@h@c@AC?ECECEo@iAKSAMBM`EcNHMHMHEhBkA@AFE@@BJBFHED@HFXTDHJ@"
+  },
+  {
+   "at": [
+    51.587095,
+    -0.213315
+   ],
+   "missedInstruction": "Turn right onto Bell Lane.",
+   "wrongExitBearing": 89,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 177,
+   "connectorMetres": 817,
+   "connector": "grzyHxnh@@[bDAZnMFvBaAPYHOBI@GN]XA@G@CfAAT?v@?RHx@J`AJtAJzBBXJjALv@TnAN|@NLRZZPBBLHeAj@s@^"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 72,
+  "loopRadiusMetres": 1914,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    51.611094,
+    -0.228888
+   ],
+   [
+    51.600327,
+    -0.209706
+   ],
+   [
+    51.586926,
+    -0.216418
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "hendon-london-g01": 0.241,
+  "hendon-london-g02": 0.276,
+  "hendon-london-g03": 0.422,
+  "hendon-london-g05": 0.568,
+  "hendon-london-g06": 0.493,
+  "hendon-london-g07": 0.211,
+  "hendon-london-g08": 0.16,
+  "hendon-london-g09": 0.051,
+  "hendon-london-g10": 0.051,
+  "hendon-london-g11": 0.051,
+  "hendon-london-g12": 0.0,
+  "hendon-london-g13": 0.0,
+  "hendon-london-g14": 0.0,
+  "hendon-london-g15": 0.122
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 77.5,
+ "version": 1,
+ "generatedAt": "2026-12-05T05:39:09Z"
+}

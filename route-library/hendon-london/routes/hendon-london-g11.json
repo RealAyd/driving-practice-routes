@@ -1,0 +1,640 @@
+{
+ "id": "hendon-london-g11",
+ "centreId": "hendon-london",
+ "sector": 240,
+ "title": "Lanacre Avenue and West Hendon Broadway",
+ "distanceMetres": 9079,
+ "durationSeconds": 1843,
+ "geometry": "_i|yHlzm@L@|@B|@DX???xB@ZLFDZoALi@ZgBL}@PeBBWB[Fm@Di@@MDc@TeCDa@L_Ab@cDDc@Fa@N}@@MBOH]LGLKJIH[@GPo@BSJa@FUXyAj@yCHa@v@mEx@{DHY?C@AHc@BQNu@Li@B[?O?S@K?K?KAg@?kABe@?SF[Tm@NYFILMTIx@Sz@QVELAF~AHv@DJFLFJFHDFXTFBJFNFNFJDRFFB\\LHBHBZPd@VFDb@XFFf@\\DDnCdDNPx@d@BBdAj@HDRLHDb@t@BFNTTb@R\\JRDF@BBFNXb@r@\\p@\\v@\\r@LPJLFFHFJFRJh@R`A^`Af@LFb@VdAv@j@b@\\^bAdADD\\Zb@\\ZVHHZ\\PXp@pARd@Vl@Xv@d@rATb@~AtCLVPZV\\d@h@TXPP~@`APTLJFDPDTFVD^Dh@FH@VJVb@Vf@Rf@NZSRY\\w@z@c@f@CBIJSTSVOPa@h@QRgAtA]`@UZ_@h@s@dAQVS\\EHw@pAEFy@tAEDCDILkAdBIJI\\[h@W\\EF]h@KLKNKNA?a@h@IJKLMLUTk@n@aAnAMJEHaBdCU\\y@lAU^YV}@~@SRa@b@YXcAfA??GHo@n@wA|AyA`BOR}AdBsAjAGF{@t@WVYXyBjCk@p@e@~@aBrCUd@o@fAKPYb@QVW\\STCD_@d@EDU`@EHMP]f@GJi@x@aA|AiA|ACDETABCDCBK?A@e@f@EFUXCBGFMNCBA@GFe@j@eAfAw@`AA@w@z@cBjBA@MPW\\KJc@h@CBUXOR}@lAUXwCpDOTg@l@qAlBA@MTc@n@o@~@SZW\\aBvBi@l@{EjFWXc@f@Y^[\\??m@p@EDMNONGHMPQRQc@CIYu@Se@i@oAYo@MYAA}@mBYw@[s@gAeCAEQa@OYKWa@y@yA}C}@uBu@qBEM_AwDKo@W{A_@kDQyAOcAWaAgAoC_@q@W_@\\ODCp@QdDw@JCbDcAh@It@@F]^{ALc@RYBCFIvCwDx@sCJw@JaA?[?q@@i@@cA@c@@yADsD@{@?S@aBB{D?i@B}C@aC??B_ABWDOBMLUNSNKDCF?F?x@DXAzCHH?DADADGDGVi@DIDGFGDCNE`@?`@Ad@BjA@R@N?v@@t@BR?F@FBLB^HN@@]@eDDQAi@@sAA}@A}@C}@Em@b@STAd@FF@j@F@EBCBCD?HuBDkAFeAB_AF{AHgBMA",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.595843,
+   "longitude": -0.239912,
+   "heading": 182.5
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.591295,
+   "longitude": -0.229226,
+   "heading": 115.3
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.584773,
+   "longitude": -0.232719,
+   "heading": 201.7
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.578369,
+   "longitude": -0.240482,
+   "heading": 325.9
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.585503,
+   "longitude": -0.249412,
+   "heading": 326.7
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.592693,
+   "longitude": -0.258141,
+   "heading": 325.0
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.600021,
+   "longitude": -0.266708,
+   "heading": 325.8
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.604987,
+   "longitude": -0.256513,
+   "heading": 168.0
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.601059,
+   "longitude": -0.246586,
+   "heading": 97.7
+  },
+  {
+   "name": "Hendon (London) test centre",
+   "latitude": 51.595843,
+   "longitude": -0.239912,
+   "heading": 1.9
+  }
+ ],
+ "contentHash": "7940089161c360d5",
+ "situations": {
+  "roundabouts": 1,
+  "trafficSignals": 13,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 4,
+  "rightTurns": 5,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 4861,
+   "tertiary": 3752,
+   "street": 467,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "10 mph": 278,
+   "20 mph": 1072,
+   "30 mph": 7730
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Lanacre Avenue",
+   "West Hendon Broadway",
+   "The Hyde",
+   "Edgware Road",
+   "Station Road",
+   "Watling Avenue"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Aviation Drive.",
+   "name": "Aviation Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 181,
+   "duration": 37,
+   "location": [
+    51.595843,
+    -0.239912
+   ]
+  },
+  {
+   "instruction": "Turn left onto Aerodrome Road.",
+   "name": "Aerodrome Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 828,
+   "duration": 160,
+   "location": [
+    51.594229,
+    -0.240082
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Aerodrome Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.591295,
+    -0.229226
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Greyhound Hill.",
+   "name": "Greyhound Hill",
+   "type": "depart",
+   "modifier": "",
+   "distance": 271,
+   "duration": 74,
+   "location": [
+    51.591295,
+    -0.229226
+   ]
+  },
+  {
+   "instruction": "Turn right onto The Burroughs/A504. Continue on A504.",
+   "name": "The Burroughs",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 738,
+   "duration": 185,
+   "location": [
+    51.589958,
+    -0.226746
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "The Burroughs",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.584773,
+    -0.232719
+   ]
+  },
+  {
+   "instruction": "Drive south on Station Road/A504.",
+   "name": "Station Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 941,
+   "duration": 165,
+   "location": [
+    51.584773,
+    -0.232719
+   ]
+  },
+  {
+   "instruction": "Turn right onto West Hendon Broadway/A5.",
+   "name": "West Hendon Broadway",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 68,
+   "duration": 23,
+   "location": [
+    51.577864,
+    -0.239931
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "West Hendon Broadway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.578369,
+    -0.240482
+   ]
+  },
+  {
+   "instruction": "Drive northwest on West Hendon Broadway/A5. Continue on A5.",
+   "name": "West Hendon Broadway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1011,
+   "duration": 181,
+   "location": [
+    51.578369,
+    -0.240482
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "West Hendon Broadway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.585519,
+    -0.249429
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Edgware Road/A5.",
+   "name": "Edgware Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1007,
+   "duration": 208,
+   "location": [
+    51.585519,
+    -0.249429
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Edgware Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.592693,
+    -0.258141
+   ]
+  },
+  {
+   "instruction": "Drive northwest on The Hyde/A5. Continue on A5.",
+   "name": "The Hyde",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1013,
+   "duration": 206,
+   "location": [
+    51.592693,
+    -0.258141
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "The Hyde",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.600054,
+    -0.266744
+   ]
+  },
+  {
+   "instruction": "Drive northwest on A5.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 82,
+   "duration": 40,
+   "location": [
+    51.600054,
+    -0.266744
+   ]
+  },
+  {
+   "instruction": "Turn right onto Watling Avenue.",
+   "name": "Watling Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 922,
+   "duration": 228,
+   "location": [
+    51.600663,
+    -0.267423
+   ]
+  },
+  {
+   "instruction": "Turn right onto Montrose Avenue.",
+   "name": "Montrose Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 50,
+   "duration": 15,
+   "location": [
+    51.605418,
+    -0.256695
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Montrose Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.604987,
+    -0.256513
+   ]
+  },
+  {
+   "instruction": "Drive south on Montrose Avenue.",
+   "name": "Montrose Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 249,
+   "duration": 36,
+   "location": [
+    51.604987,
+    -0.256513
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lanacre Avenue.",
+   "name": "Lanacre Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 708,
+   "duration": 94,
+   "location": [
+    51.602804,
+    -0.255833
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lanacre Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.601062,
+    -0.24662
+   ]
+  },
+  {
+   "instruction": "Drive east on Lanacre Avenue.",
+   "name": "Lanacre Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 526,
+   "duration": 87,
+   "location": [
+    51.601062,
+    -0.24662
+   ]
+  },
+  {
+   "instruction": "Turn left onto Grahame Park Way.",
+   "name": "Grahame Park Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 199,
+   "duration": 30,
+   "location": [
+    51.596798,
+    -0.245486
+   ]
+  },
+  {
+   "instruction": "Turn right onto Heritage Avenue.",
+   "name": "Heritage Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 84,
+   "duration": 20,
+   "location": [
+    51.596815,
+    -0.242631
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Boulevard Drive.",
+   "name": "Boulevard Drive",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 194,
+   "duration": 45,
+   "location": [
+    51.596079,
+    -0.242614
+   ]
+  },
+  {
+   "instruction": "Turn left onto Aviation Drive.",
+   "name": "Aviation Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 8,
+   "duration": 9,
+   "location": [
+    51.595768,
+    -0.239916
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Aviation Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.595843,
+    -0.239912
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "441 geometry points over 9 connected sections; largest checkpoint snap 4.4 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T05:39:02Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T05:39:02Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "31 min, 5.6 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T05:39:02Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "1 roundabouts, 13 signal-controlled junctions, 9 turns, 2 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T05:39:02Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T05:39:02Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "10 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.4 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T05:39:02Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T05:39:02Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 59% with hendon-london-g10",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T05:39:09Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.589958,
+    -0.226746
+   ],
+   "missedInstruction": "Turn right onto The Burroughs/A504. Continue on A504.",
+   "wrongExitBearing": 89,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 334,
+   "connectorMetres": 1468,
+   "connector": "id{yHjbk@E_BCiBCe@?g@HARAb@EPAtEWFA?KEqCiEYcAYKCE~@Cd@Cr@Cd@?z@?f@Bd@BhBD~A@z@?v@?dAF~AHv@DJFLFJFHDFXTFBJFNFNFJDRFFB\\LHBHBZPd@VFDb@XFFf@\\DDnCdDNPx@d@BBdAj@HDRLHDb@t@BFNTTb@R\\JRDF@BBFNXb@r@\\p@\\v@\\r@LPJLFFHFJF"
+  },
+  {
+   "at": [
+    51.577864,
+    -0.239931
+   ],
+   "missedInstruction": "Turn right onto West Hendon Broadway/A5.",
+   "wrongExitBearing": 148,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 448,
+   "connectorMetres": 2152,
+   "connector": "yuxyHtwm@d@i@FGz@}@Z]\\a@EOW_AQmAGoAc@cGEc@AUA]iGd@RdBDb@KPiAf@i@VyCtAq@^GBk@TGHPZV\\d@h@TXPP~@`APTLJFDPDTFVD^Dh@FH@VJVb@Vf@Rf@NZSRY\\{AbBCBIJSTSVOPa@h@QRgAtA]`@UZ_@h@s@dAQVS\\EHw@pAEFy@tAEDCDILkAdBIJI\\[h@W\\EF]h@KLKNKNA?a@h@IJKLMLUTk@n@aAnAMJEHaBdCU\\y@lAU^YV}@~@SRa@b@YXcAfA"
+  },
+  {
+   "at": [
+    51.600663,
+    -0.267423
+   ],
+   "missedInstruction": "Turn right onto Watling Avenue.",
+   "wrongExitBearing": 322,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 324,
+   "connectorMetres": 1349,
+   "connector": "yi}yHtis@gArAQPQVNVXh@Vb@jC_DXu@dAoAYu@CIGKM[ONGHMPQRQc@CIYu@Se@i@oAYo@MYAA}@mBYw@[s@gAeCAEQa@OYKWa@y@yA}C}@uBu@qBEM_AwDKo@W{A_@kDQyAOcAWaAgAoC_@q@W_@\\ODCp@Q"
+  },
+  {
+   "at": [
+    51.605418,
+    -0.256695
+   ],
+   "missedInstruction": "Turn right onto Montrose Avenue.",
+   "wrongExitBearing": 44,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 214,
+   "connectorMetres": 1440,
+   "connector": "ig~yHr_q@[k@w@eBuAnBaAlAj@tBLjCjCg@^Sv@uAJQNQ\\ODCvEiAJCbDcAh@It@@F]^{ALc@RYBCFIvCwDx@sCJw@JaA?[?q@@i@@cA@c@@yADsD@{@?S@aBB{D?i@B}C@aC"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 240,
+  "loopRadiusMetres": 1973,
+  "viaCount": 2,
+  "viaSpreadDegrees": 55,
+  "vias": [
+   [
+    51.578827,
+    -0.240992
+   ],
+   [
+    51.602278,
+    -0.264341
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "hendon-london-g01": 0.0,
+  "hendon-london-g02": 0.0,
+  "hendon-london-g03": 0.053,
+  "hendon-london-g04": 0.053,
+  "hendon-london-g05": 0.134,
+  "hendon-london-g06": 0.247,
+  "hendon-london-g07": 0.576,
+  "hendon-london-g08": 0.392,
+  "hendon-london-g09": 0.473,
+  "hendon-london-g10": 0.59,
+  "hendon-london-g12": 0.364,
+  "hendon-london-g13": 0.124,
+  "hendon-london-g14": 0.159,
+  "hendon-london-g15": 0.067
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 69.9,
+ "version": 1,
+ "generatedAt": "2026-12-05T05:39:09Z"
+}
