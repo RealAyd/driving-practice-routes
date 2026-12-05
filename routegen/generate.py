@@ -26,10 +26,17 @@ def centre_for_generation(centre_id):
 VIA_CLASSES = ["secondary", "tertiary", "primary", "trunk", "street"]
 
 
+# Mapbox abbreviates street types ("Merebank Rd", "Kings Weston Ln").
+_ROAD_WORDS = {"road": "rd", "lane": "ln", "street": "st", "saint": "st", "avenue": "ave", "av": "ave",
+               "drive": "dr", "crescent": "cres", "close": "cl", "court": "ct", "place": "pl", "square": "sq",
+               "terrace": "ter", "gardens": "gdns", "grove": "gr", "park": "pk", "parade": "pde",
+               "highway": "hwy", "boulevard": "blvd", "north": "n", "south": "s", "east": "e", "west": "w"}
+
+
 def _road_key(name):
-    """Road names compared without case, punctuation or "Saint"/"St" spelling."""
+    """Road names compared without case, punctuation or abbreviation."""
     words = re.sub(r"[^a-z0-9 ]+", " ", (name or "").lower().replace("'", "")).split()
-    return " ".join("st" if w == "saint" else w for w in words)
+    return " ".join(_ROAD_WORDS.get(w, w) for w in words)
 
 
 def snap(mapbox, point, road=None):
