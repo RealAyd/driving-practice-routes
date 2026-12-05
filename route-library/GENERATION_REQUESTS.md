@@ -55,3 +55,4 @@ Centres the owner asked to generate, from learners' requests (4 December 2026). 
 | Wood Green | wood-green-london | 2026-12-04 |
 | Grimsby (Coldwater) | grimsby-coldwater | 2026-12-04, retried after the start-road fix |
 | Plymouth (Ernesettle) | plymouth | 2026-12-04, retried after the start-road fix |
+| Aberdeen North | aberdeen-north | 2026-12-04, retried after the start-road fix |
