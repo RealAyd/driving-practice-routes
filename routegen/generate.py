@@ -72,7 +72,8 @@ def snap(mapbox, point, road=None):
 
 
 def via_point(mapbox, point):
-    """A point on a through road near `point`, via Mapbox Tilequery."""
+    """A point on a through road near `point`, via Mapbox Tilequery, or None
+    when there is no road within 600 m (open water, moorland)."""
     try:
         body = mapbox.tilequery(point, radius=600, limit=30)
     except MapboxError:
@@ -87,7 +88,18 @@ def via_point(mapbox, point):
         if best is None or rank < best[0]:
             lon, lat = feature["geometry"]["coordinates"]
             best = (rank, (lat, lon))
-    return best[1] if best else point
+    return best[1] if best else None
+
+
+def via_towards(mapbox, start, bearing, radius):
+    """A via point on this bearing, pulled back towards the start until it
+    reaches a road. Near a coast or estuary the full radius can be water, and
+    Mapbox rejects the whole loop if one via point has no road (NoSegment)."""
+    for fraction in (1.0, 0.7, 0.45):
+        via = via_point(mapbox, geo.destination(start, bearing, radius * fraction))
+        if via is not None:
+            return via
+    raise MapboxError(f"NoRoad: no road within 600 m on bearing {round(bearing) % 360}")
 
 
 def build_loop(mapbox, start, theta, radius, spread):
@@ -97,7 +109,7 @@ def build_loop(mapbox, start, theta, radius, spread):
         bearings = [theta - spread, theta + spread]
     else:
         bearings = [theta + spread, theta, theta - spread]
-    vias = [via_point(mapbox, geo.destination(start, b, radius)) for b in bearings]
+    vias = [via_towards(mapbox, start, b, radius) for b in bearings]
     body = mapbox.directions([start, *vias, start], radiuses=[25] + [60] * len(vias) + [25])
     return body["routes"][0], vias
 

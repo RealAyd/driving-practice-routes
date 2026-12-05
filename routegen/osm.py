@@ -18,13 +18,13 @@ LINKS = {"motorway_link": "motorway", "trunk_link": "trunk", "primary_link": "pr
 def overpass(query, opener=urllib.request.urlopen):
     data = urllib.parse.urlencode({"data": query}).encode()
     last = None
-    for url in OVERPASS * 2:
+    for attempt, url in enumerate(OVERPASS * 3):
         try:
             with opener(urllib.request.Request(url, data=data, headers={"User-Agent": "driving-practice-routes/1.0"}), timeout=120) as r:
                 return json.loads(r.read().decode())
-        except Exception as error:  # mirror busy or unreachable: try the next one
+        except Exception as error:  # mirror busy or unreachable: back off, try the next one
             last = error
-            time.sleep(5)
+            time.sleep(min(60, 5 + 10 * attempt))
     raise RuntimeError(f"Overpass unavailable: {last}")
 
 
