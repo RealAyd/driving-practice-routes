@@ -35,7 +35,7 @@ _ROAD_WORDS = {"road": "rd", "lane": "ln", "street": "st", "saint": "st", "avenu
 
 def _road_key(name):
     """Road names compared without case, punctuation or abbreviation."""
-    words = re.sub(r"[^a-z0-9 ]+", " ", (name or "").lower().replace("'", "")).split()
+    words = re.sub(r"[^a-z0-9 ]+", " ", re.sub(r"['\u2018\u2019`]", "", (name or "").lower())).split()
     return " ".join(_ROAD_WORDS.get(w, w) for w in words)
 
 

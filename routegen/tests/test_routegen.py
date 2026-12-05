@@ -256,7 +256,7 @@ class SnapTests(unittest.TestCase):
 
     def test_mapbox_abbreviations_match(self):
         for ours, theirs in (("Merebank Road", "Merebank Rd"), ("Kings Weston Lane", "Kings Weston Ln"),
-                             ("St. John's Road", "St Johns Rd"), ("Peverell Avenue West", "Peverell Ave W")):
+                             ("St. John's Road", "St Johns Rd"), ("St. John's Road", "St. John\u2019s Rd"), ("Peverell Avenue West", "Peverell Ave W")):
             self.assertEqual(g._road_key(ours), g._road_key(theirs))
         self.assertNotEqual(g._road_key("Station Road"), g._road_key("Station Lane"))
 
