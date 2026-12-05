@@ -249,7 +249,7 @@ def generate(mapbox, centre_id, count=15, only=None, attempt=0):
                 continue
             repeat = geo.self_overlap(v.geometry_of(route), exclude=(start, CENTRE_ZONE))
             a = v.analyse(route)
-            unsafe = a["uTurns"] or a["restrictedFlags"] or sum(m for k, m in a["roadClassMetres"].items() if k in v.UNSUITABLE) > 0
+            unsafe = a["uTurns"] or a["restrictedFlags"] or sum(v.unsuitable_metres(a).values()) > 0
             options.append((fit + repeat * 2 + (5 if unsafe else 0), (route, vias, radius, spread, repeat), None))
             if repeat <= 0.08 and fit <= 0.15 and not unsafe:
                 break

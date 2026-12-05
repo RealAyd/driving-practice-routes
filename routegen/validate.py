@@ -11,6 +11,15 @@ READY, INVESTIGATE, REJECTED = "ready_for_review", "needs_investigation", "rejec
 PASS, WARN, FAIL = "pass", "warn", "fail"
 # Road classes unsuitable for a learner practice route.
 UNSUITABLE = {"service", "track", "path", "pedestrian", "golf", "construction", "ferry"}
+# Unsuitable road allowed at each end when it is the centre's own road.
+CENTRE_ACCESS_METRES = 400.0
+
+
+def unsuitable_metres(analysis):
+    """Unsuitable road classes, less the centre's own access road at each end."""
+    access = analysis.get("centreAccessMetres", {})
+    out = {k: v - access.get(k, 0) for k, v in analysis["roadClassMetres"].items() if k in UNSUITABLE}
+    return {k: v for k, v in out.items() if v > 0}
 RESTRICTED_FLAGS = {"restricted", "toll", "motorway", "ferry"}
 ROUNDABOUT_TYPES = {"roundabout", "rotary", "roundabout turn"}
 TURN_TYPES = {"turn", "end of road", "fork", "merge", "on ramp", "off ramp"}
@@ -58,6 +67,21 @@ def analyse(route):
             give_ways += 1 if x.get("yield_sign") else 0
             rail += 1 if x.get("railway_crossing") else 0
             restricted |= RESTRICTED_FLAGS.intersection(x.get("classes") or [])
+    # The start and finish on the centre's own road cannot be avoided: a test
+    # centre on an estate access road (Isleworth, Fleming Way) is reached by it.
+    access = {}
+    start_name = steps[0].get("name") if steps else None
+    for run in (steps, list(reversed(steps))):
+        metres = 0.0
+        for step in run:
+            if not start_name or step.get("name") != start_name or metres > CENTRE_ACCESS_METRES:
+                break
+            first = (step.get("intersections") or [{}])[0]
+            road_class = (first.get("mapbox_streets_v8") or {}).get("class", "unknown")
+            take = min(step.get("distance", 0), CENTRE_ACCESS_METRES - metres)
+            metres += step.get("distance", 0)
+            if road_class in UNSUITABLE:
+                access[road_class] = access.get(road_class, 0) + take
     bands, unknown_speed = {}, 0.0
     for leg in route["legs"]:
         annotation = leg.get("annotation") or {}
@@ -72,6 +96,7 @@ def analyse(route):
         "roundabouts": roundabouts, "trafficSignals": signals, "stopSigns": stops, "giveWaySigns": give_ways,
         "railwayCrossings": rail, "leftTurns": lefts, "rightTurns": rights, "uTurns": uturns,
         "roadClassMetres": {k: round(v) for k, v in sorted(classes.items(), key=lambda kv: -kv[1])},
+        "centreAccessMetres": {k: round(v) for k, v in access.items()},
         "speedLimitMetres": {f"{k} mph": round(v) for k, v in sorted(bands.items())},
         "unknownSpeedLimitMetres": round(unknown_speed),
         "highSpeedMetres": round(sum(v for k, v in bands.items() if k >= 50)),
@@ -135,7 +160,10 @@ def check_restrictions(analysis, at):
         problems.append(f"{analysis['uTurns']} U-turn manoeuvre(s)")
     if analysis["restrictedFlags"]:
         problems.append("passes road flagged " + ", ".join(analysis["restrictedFlags"]))
-    unsuitable = {k: v for k, v in analysis["roadClassMetres"].items() if k in UNSUITABLE}
+    unsuitable = unsuitable_metres(analysis)
+    if analysis.get("centreAccessMetres"):
+        warnings.append("starts and finishes on the centre's own access road ("
+                        + ", ".join(f"{k} {v} m" for k, v in analysis["centreAccessMetres"].items()) + ")")
     if sum(unsuitable.values()) > 150:
         problems.append("unsuitable road classes: " + ", ".join(f"{k} {v} m" for k, v in unsuitable.items()))
     elif unsuitable:

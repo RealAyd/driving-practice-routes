@@ -312,3 +312,22 @@ class ViaTests(unittest.TestCase):
                 return {"features": []}
         with self.assertRaises(MapboxError):
             g.via_towards(M(), START, 0, 3000)
+
+
+class CentreAccessTests(unittest.TestCase):
+    def route(self, *steps):
+        return {"legs": [{"steps": [{"name": n, "distance": d, "maneuver": {"type": "turn", "modifier": "left"},
+                                     "intersections": [{"mapbox_streets_v8": {"class": c}}]} for n, c, d in steps],
+                          "annotation": {}}]}
+
+    def test_centre_access_road_at_both_ends_is_allowed(self):
+        a = v.analyse(self.route(("Fleming Way", "service", 192), ("Great West Road", "trunk", 9000),
+                                 ("Fleming Way", "service", 252)))
+        self.assertEqual(v.unsuitable_metres(a), {})
+        self.assertNotEqual(v.check_restrictions(a, "now")["outcome"], v.FAIL)
+
+    def test_service_road_elsewhere_still_fails(self):
+        a = v.analyse(self.route(("Fleming Way", "service", 192), ("Car park", "service", 300),
+                                 ("Great West Road", "trunk", 9000), ("Fleming Way", "service", 192)))
+        self.assertEqual(v.unsuitable_metres(a), {"service": 300})
+        self.assertEqual(v.check_restrictions(a, "now")["outcome"], v.FAIL)
