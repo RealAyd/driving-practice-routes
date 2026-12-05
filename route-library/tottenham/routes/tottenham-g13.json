@@ -1,0 +1,784 @@
+{
+ "id": "tottenham-g13",
+ "centreId": "tottenham",
+ "sector": 288,
+ "title": "White Hart Lane and Great Cambridge Road",
+ "distanceMetres": 9418,
+ "durationSeconds": 1795,
+ "geometry": "go~yH`hNF?j@?xA?lACJMNL~BHHb@D\\F|@Bt@Br@BdAH|A@~AI`CMbAIf@En@Av@@l@Dn@@N?JB\\Fl@FR@T@RC`@?TEXAL]vBMz@CHEVERG\\AFEXADId@?BAHERAFUtAKj@Ox@O~@u@nEGXm@rDMr@O`AUpACZEZA^?Z@d@@ZB|@D`A@NB\\BTBJZnAFVBFVx@Pb@Rb@b@~@h@bArAbCL\\DPHZH\\BT@J@NDr@@z@?H@tAH?TAf@?lCGj@ArCEP?NAJ@HBBFFFR\\j@|@^j@Xb@V`@^h@PXn@bAPV\\h@LP`@n@Zf@BDj@|@Zd@d@p@V`@LTX`@FJD@FBNTFH??@@@@?D?B@@AD?B?BCFQTMJCB{ApBwAnBoAbBEHGF]d@QX]b@uAhBcAvAINKIIIk@e@_@_@ILE@GAGAKAG?k@GECEAOGk@Gu@Kk@I[EYEKAM?O@K@WBSA[Cw@KmAOUA]BO@I?c@Fu@LQ@IBM@K?I?OAMAs@YgA]_Ae@YMSOe@c@u@s@e@[YQECSGUEUAO?E?_@@q@@Y?wAASA_BMUA?U?Y?kCAU?y@?oAAYC[WsBI[Su@]mAMk@CYCYAgA?}@?GGs@E[CSUg@Q]CC]_@CCgAy@YW[SOKOOIMCAQ]g@eBK]Mc@SWSR_@z@a@l@UJ[?CC]Ma@G_@B_@HGBC?eAv@s@f@COEYG_@G]Cc@C]?IGcBQmECq@IiECY@_@Bc@@_@JeBA[AUCUEUEWG[Gg@AWA[AsAA_B@y@@s@BaB@Y@O@KFYDOFMJMNKLGBCBC@G@G?MAECMEYMDIBKDOJGNEJKJIHEDIDIBK?GAIEGEEIEKEQEOUk@OISCI@IHU\\MVK^EPAFGXG@GFILEDc@p@QXi@|@]l@Wj@Uh@w@dBaAxBiBjEQd@MQUKi@K_BSWAc@EoAOsBYKA}@O]WGGUO]SqA[UtBUpBxAp@`B~@z@h@fAHj@F^PfAf@x@ZHDv@d@NHH]\\yAfAgEPe@hBkE`AyBv@eBTi@Vk@\\m@h@}@PYb@q@DEHMFGFAJH@DHNLTLPJJRJL@P?NEFEBC@CJOFQ?]Ca@Ge@??EQEOIi@COAU?SBQDQHODIFEJIHGJCHAJ@JDFJFHHRDJDTHFJLJHLD\\DT?fADB@V@dABv@@`A?x@Cz@GP?J?h@EBCJCJED?HCNCJAp@Mn@Q@?rA]bCm@jBm@x@SdBYf@EJ?d@CH?FA^Ab@A??`DH|@BtABR?F?^BL?B?b@BJ?`@B`@@P?P@`ABT@B?D@H?F?B?F@J@VDDY@GF]DSDWBIL{@\\wB@MDY?UG_@ASAQBYGm@C]?KAOEo@Am@@w@Do@Hg@LcAHaCA_BI}ACeACs@Cu@G}@E]Ic@_CIOMKLmAByA?k@?G?",
+ "selfOverlap": 0.069,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.607075,
+   "longitude": -0.078254,
+   "heading": 179.5
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.606486,
+   "longitude": -0.089754,
+   "heading": 292.5
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.601094,
+   "longitude": -0.09893,
+   "heading": 220.8
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.6062,
+   "longitude": -0.103665,
+   "heading": 353.2
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.612616,
+   "longitude": -0.096396,
+   "heading": 27.4
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.616102,
+   "longitude": -0.087806,
+   "heading": 103.2
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.622582,
+   "longitude": -0.090303,
+   "heading": 12.3
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.616582,
+   "longitude": -0.087197,
+   "heading": 73.2
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.608149,
+   "longitude": -0.085524,
+   "heading": 182.5
+  },
+  {
+   "name": "Tottenham test centre",
+   "latitude": 51.607075,
+   "longitude": -0.078254,
+   "heading": 359.0
+  }
+ ],
+ "contentHash": "223739fc2475b021",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 16,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 10,
+  "rightTurns": 6,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 5967,
+   "trunk": 1484,
+   "primary": 1101,
+   "street": 866,
+   "unknown": 0
+  },
+  "speedLimitMetres": {
+   "20 mph": 5172,
+   "30 mph": 3919,
+   "40 mph": 327
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "White Hart Lane",
+   "Great Cambridge Road",
+   "Hedge Lane",
+   "Wolves Lane",
+   "Perth Road",
+   "Ostliffe Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Selby Road.",
+   "name": "Selby Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 130,
+   "duration": 36,
+   "location": [
+    51.607075,
+    -0.078254
+   ]
+  },
+  {
+   "instruction": "Move right onto White Hart Lane.",
+   "name": "White Hart Lane",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 82,
+   "duration": 24,
+   "location": [
+    51.605925,
+    -0.078165
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on White Hart Lane.",
+   "name": "White Hart Lane",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 834,
+   "duration": 187,
+   "location": [
+    51.605196,
+    -0.078275
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "White Hart Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.606486,
+    -0.089754
+   ]
+  },
+  {
+   "instruction": "Drive west on White Hart Lane.",
+   "name": "White Hart Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 555,
+   "duration": 77,
+   "location": [
+    51.606486,
+    -0.089754
+   ]
+  },
+  {
+   "instruction": "Turn left onto Perth Road.",
+   "name": "Perth Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 491,
+   "duration": 88,
+   "location": [
+    51.604993,
+    -0.096788
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Perth Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.601094,
+    -0.09893
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Perth Road.",
+   "name": "Perth Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 210,
+   "duration": 54,
+   "location": [
+    51.601094,
+    -0.09893
+   ]
+  },
+  {
+   "instruction": "Turn right onto Dunbar Road.",
+   "name": "Dunbar Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 403,
+   "duration": 82,
+   "location": [
+    51.599646,
+    -0.10086
+   ]
+  },
+  {
+   "instruction": "Turn right onto White Hart Lane.",
+   "name": "White Hart Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 63,
+   "duration": 9,
+   "location": [
+    51.602422,
+    -0.104497
+   ]
+  },
+  {
+   "instruction": "Move left onto Wolves Lane.",
+   "name": "Wolves Lane",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 371,
+   "duration": 65,
+   "location": [
+    51.60291,
+    -0.104048
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Wolves Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.6062,
+    -0.103665
+   ]
+  },
+  {
+   "instruction": "Drive north on Wolves Lane.",
+   "name": "Wolves Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 577,
+   "duration": 105,
+   "location": [
+    51.6062,
+    -0.103665
+   ]
+  },
+  {
+   "instruction": "Turn right onto Tottenhall Road.",
+   "name": "Tottenhall Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 469,
+   "duration": 84,
+   "location": [
+    51.611199,
+    -0.10232
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Tottenhall Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.612616,
+    -0.096396
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Tottenhall Road.",
+   "name": "Tottenhall Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 160,
+   "duration": 29,
+   "location": [
+    51.612616,
+    -0.096396
+   ]
+  },
+  {
+   "instruction": "Turn left onto Chequers Way.",
+   "name": "Chequers Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 252,
+   "duration": 40,
+   "location": [
+    51.613637,
+    -0.094852
+   ]
+  },
+  {
+   "instruction": "Turn right onto Ostliffe Road.",
+   "name": "Ostliffe Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 575,
+   "duration": 113,
+   "location": [
+    51.615652,
+    -0.095983
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ostliffe Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.616102,
+    -0.087806
+   ]
+  },
+  {
+   "instruction": "Drive east on Ostliffe Road.",
+   "name": "Ostliffe Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 53,
+   "duration": 13,
+   "location": [
+    51.616102,
+    -0.087806
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Ostliffe Road.",
+   "name": "Ostliffe Road",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 34,
+   "duration": 8,
+   "location": [
+    51.615773,
+    -0.087303
+   ]
+  },
+  {
+   "instruction": "Turn left onto A10/Great Cambridge Road.",
+   "name": "Great Cambridge Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 31,
+   "duration": 7,
+   "location": [
+    51.61577,
+    -0.086879
+   ]
+  },
+  {
+   "instruction": "Enter Edmonton Great Cambridge Roundabout and take the 2nd exit onto A10.",
+   "name": "",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 107,
+   "duration": 22,
+   "location": [
+    51.61603,
+    -0.08702
+   ]
+  },
+  {
+   "instruction": "Move left onto Hedge Lane/A111.",
+   "name": "Hedge Lane",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 460,
+   "duration": 75,
+   "location": [
+    51.616755,
+    -0.086781
+   ]
+  },
+  {
+   "instruction": "Turn right onto Firs Lane.",
+   "name": "Firs Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 341,
+   "duration": 58,
+   "location": [
+    51.619611,
+    -0.091293
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Firs Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.622582,
+    -0.090303
+   ]
+  },
+  {
+   "instruction": "Drive north on Firs Lane.",
+   "name": "Firs Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 46,
+   "duration": 8,
+   "location": [
+    51.622582,
+    -0.090303
+   ]
+  },
+  {
+   "instruction": "Turn left onto Firscroft.",
+   "name": "Firscroft",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 84,
+   "duration": 17,
+   "location": [
+    51.622988,
+    -0.09016
+   ]
+  },
+  {
+   "instruction": "Turn left onto The Larches.",
+   "name": "The Larches",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 358,
+   "duration": 70,
+   "location": [
+    51.623214,
+    -0.091324
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hedge Lane/A111. Continue on A111.",
+   "name": "Hedge Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 640,
+   "duration": 176,
+   "location": [
+    51.62017,
+    -0.09289
+   ]
+  },
+  {
+   "instruction": "Enter Edmonton Great Cambridge Roundabout and take the 1st exit.",
+   "name": "",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.616587,
+    -0.087169
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.616587,
+    -0.087169
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Edmonton Great Cambridge Roundabout.",
+   "name": "Edmonton Great Cambridge Roundabout",
+   "type": "depart",
+   "modifier": "",
+   "distance": 155,
+   "duration": 33,
+   "location": [
+    51.616587,
+    -0.087169
+   ]
+  },
+  {
+   "instruction": "Exit the roundabout onto A10/Great Cambridge Road.",
+   "name": "Great Cambridge Road",
+   "type": "exit roundabout",
+   "modifier": "slight left",
+   "distance": 889,
+   "duration": 115,
+   "location": [
+    51.616026,
+    -0.086465
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Great Cambridge Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.608149,
+    -0.085524
+   ]
+  },
+  {
+   "instruction": "Drive south on A10/Great Cambridge Road.",
+   "name": "Great Cambridge Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 302,
+   "duration": 62,
+   "location": [
+    51.608149,
+    -0.085524
+   ]
+  },
+  {
+   "instruction": "Turn left onto White Hart Lane.",
+   "name": "White Hart Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 532,
+   "duration": 79,
+   "location": [
+    51.605442,
+    -0.085732
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on White Hart Lane.",
+   "name": "White Hart Lane",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 82,
+   "duration": 21,
+   "location": [
+    51.605196,
+    -0.078275
+   ]
+  },
+  {
+   "instruction": "Move left onto Selby Road.",
+   "name": "Selby Road",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 130,
+   "duration": 39,
+   "location": [
+    51.605925,
+    -0.078165
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Selby Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.607075,
+    -0.078254
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "548 geometry points over 9 connected sections; largest checkpoint snap 2.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T01:53:40Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T01:53:40Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "30 min, 5.9 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T01:53:40Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 16 signal-controlled junctions, 16 turns, 3 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T01:53:40Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T01:53:40Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "10 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 2.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T01:53:40Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T01:53:40Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 7% of its own roads; shares 45% with tottenham-g12",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T01:53:45Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.604993,
+    -0.096788
+   ],
+   "missedInstruction": "Turn left onto Perth Road.",
+   "wrongExitBearing": 267,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 355,
+   "connectorMetres": 2010,
+   "connector": "}a~yHhaR@PFz@Dh@Dd@Hl@Hj@TlAR|@DPJb@Np@R~@FXV~@@DDTJ`@VhAx@rD^~A`@dBVv@R`@JNLL^^j@d@HHJH@@DD~@x@NDHD\\ZBDFBD@DC@ADGBGBS@CBkB?SBu@C}@?IAICECKuAhBcAvAINKIIIk@e@_@_@MMKOSa@Ww@a@eB_@_By@sDWiAKa@EUAEW_AGYS_AOq@Kc@EQS}@UmAIk@Im@Ee@Ei@G{@Co@Cm@A_BH?TAf@?lCGj@ArCEP?NAJ@HBBFFFR\\j@|@^j@Xb@V`@^h@PXn@bAPV\\h@LP"
+  },
+  {
+   "at": [
+    51.60291,
+    -0.104048
+   ],
+   "missedInstruction": "Move left onto Wolves Lane.",
+   "wrongExitBearing": 32,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 75,
+   "connectorMetres": 442,
+   "connector": "sw}yHtfS@E@IBSVv@R`@JNLLILE@GAGAKAG?k@GECEAOGk@Gu@Kk@I[EYEKAM?O@K@WBSA[Cw@KmAOUA]BO@I?"
+  },
+  {
+   "at": [
+    51.615652,
+    -0.095983
+   ],
+   "missedInstruction": "Turn right onto Ostliffe Road.",
+   "wrongExitBearing": 339,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 593,
+   "connectorMetres": 2881,
+   "connector": "}g`zHxxQM}AC_@OgEK}DGsCEaACk@GsBKoCGyKCYAKCACCSCQAQAKEIA]M{@u@GIg@aAEKPYb@q@DEHMFGFAJH@DHNLTLPJJRJL@P?NEFEBC@CJOFQ?]Ca@Ge@EQEOIi@COAU?SBQDQHODIFEJIHGJCHAJ@JDFJFHHRDJDTHFJLJHLD\\DT?fADB@V@dABv@@`A?x@Cz@GP?J?h@EF@FBJ?L@NL@L?L?HB^@d@@VRtCF~@RxBBb@NrBL~AB^DjAJvDB|@D~A@ZDrAKB[XKFiBvA_Av@c@^SPMHKNATBTF`@SR_@z@a@l@UJ[?CC]Ma@G_@B_@HGBC?eAv@s@f@COEYG_@G]Cc@C]?IGcBQmECq@IiECY@_@Bc@@_@JeBA[AUCUEUEWG[Gg@AWA[AsAA_B@y@@s@BaB@Y@O"
+  },
+  {
+   "at": [
+    51.622988,
+    -0.09016
+   ],
+   "missedInstruction": "Turn left onto Firscroft.",
+   "wrongExitBearing": 18,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 317,
+   "connectorMetres": 1507,
+   "connector": "uuazHzpPUKq@[kAc@cAm@s@]m@WCZALAH?L?PB`@BP@\\@n@EhBv@DFATJnBl@hDlAxAp@`B~@z@h@fAHj@F^PfAf@x@ZHDv@d@NHH]\\yAfAgEPe@hBkE`AyBv@eBTi@Vk@\\m@h@}@PYb@q@DEHMFGFAJH@DHNLTLPJJRJL@P?NEFEBC@CJOFQ?]Ca@Ge@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 288,
+  "loopRadiusMetres": 1891,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    51.601104,
+    -0.102819
+   ],
+   [
+    51.621327,
+    -0.090833
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "tottenham-g01": 0.251,
+  "tottenham-g02": 0.105,
+  "tottenham-g03": 0.105,
+  "tottenham-g04": 0.105,
+  "tottenham-g05": 0.0,
+  "tottenham-g06": 0.0,
+  "tottenham-g07": 0.0,
+  "tottenham-g08": 0.0,
+  "tottenham-g09": 0.189,
+  "tottenham-g10": 0.175,
+  "tottenham-g11": 0.116,
+  "tottenham-g12": 0.451,
+  "tottenham-g14": 0.324,
+  "tottenham-g15": 0.327
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 80.8,
+ "version": 1,
+ "generatedAt": "2026-12-05T01:53:45Z"
+}

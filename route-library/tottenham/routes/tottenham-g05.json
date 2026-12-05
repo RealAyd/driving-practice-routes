@@ -1,0 +1,934 @@
+{
+ "id": "tottenham-g05",
+ "centreId": "tottenham",
+ "sector": 96,
+ "title": "Willoughby Lane and Meridian Way",
+ "distanceMetres": 8583,
+ "durationSeconds": 1766,
+ "geometry": "go~yH`hNF?j@?xA?lACJMIWIiBG_BCw@Ak@GuBKoCA_@K@u@L}A^Ai@IyBWcIC_@IgCLqCqCk@wAa@kAc@Q?o@?g@I_Bo@_C}@i@UKCOAkDSkAKI??o@AOAGCEAAE???C?aAZiA\\yA`@oA\\w@T{@Jo@LC@SDK_IEY?UAI@c@?U@_@@M@]FU???w@Am@A[?WEMCc@AO?M?G?E@c@@_@?[AWAIKs@E[CU?a@?i@?W?S@I@W?K@Q@k@?GF{@F}@v@iLN{AZeCRmC^}FHmARmEBi@PqBXkDDq@Bk@F}BBmA@y@?MDy@MBOGSGSWEAMGa@O[Mc@[_@]QWOWKYAGCEOg@Ga@CKGg@Eg@Ae@?]@c@FaA@UBQl@oFp@eGBO@MDOHOHKFKJGHELAH?H@J@JDJHJLBFBDNTJNHLNT^j@V`@NR^h@NJNJPJTJf@N\\J^LbAb@ZNNJZRNFRJTPzBf@D@NBXBl@@RCNCNCNARENAXCXAPLXCp@IfAGLMh@GF?PCTBDAF?F?H?HBFBFBJHHLDLDLDLBP@N@TARATERU~@Qv@m@zCc@rBIh@EXAVATAX?XD|ABZBV@PHX@J@ZB@@BNDJDNJLBNBR@Z@nAAZ?x@AjC?D?TC??z@E\\AR?b@Fl@Dx@Fz@Lr@Fb@B^BZBTBTB|@H\\FVFF@FBB?RHPFFBrA^nBh@nAb@j@RdBn@ZJZJ^LbC|@zCfA|Aj@??NFPFTHbBl@fA`@LDHDBB@B?F?LE`AGdCE`A??Az@IzBCbA?@@F@@B?F@l@Hh@HQtFOjFy@?o@?q@CS?i@CBT?\\}B@?zC?vAA|Bi@?MBg@FcALDrADfA?FBj@HnCHfD@HAZ?`@Y?I?G?YAcAEiCMcCKOAC?G?A?UCg@A]Ai@Aa@?qA?g@AI?A?MA[@I?I@i@BmAFE@e@FE?e@BI@I?q@Dc@BiBPQBO@G@O@_@Bi@@G?I@I?G?G@@`@@R@LFn@BTBTBRHl@BNDVD\\Bf@?V?NA`@AVC`@CXEh@?DAPAX?^@N@LBNFTJTPXDHJTFRDRDf@?RARCNAFKX?VOpCEbAAXA\\?D?HApB?lB?N?rA?rF?hB?x@Bj@_CIOMKLmAByA?k@?G?",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.607075,
+   "longitude": -0.078254,
+   "heading": 179.5
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.609259,
+   "longitude": -0.070667,
+   "heading": 17.5
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.614632,
+   "longitude": -0.067606,
+   "heading": 92.3
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.614714,
+   "longitude": -0.06575,
+   "heading": 69.8
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.614741,
+   "longitude": -0.06376,
+   "heading": 103.4
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.613853,
+   "longitude": -0.052782,
+   "heading": 17.2
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.610357,
+   "longitude": -0.049582,
+   "heading": 187.4
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.605535,
+   "longitude": -0.054419,
+   "heading": 176.6
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.597705,
+   "longitude": -0.056935,
+   "heading": 196.2
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.596493,
+   "longitude": -0.058987,
+   "heading": 276.3
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 51.598698,
+   "longitude": -0.065838,
+   "heading": 262.5
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 51.60514,
+   "longitude": -0.068137,
+   "heading": 355.9
+  },
+  {
+   "name": "Tottenham test centre",
+   "latitude": 51.607075,
+   "longitude": -0.078254,
+   "heading": 359.0
+  }
+ ],
+ "contentHash": "3da843a9ad75b02f",
+ "situations": {
+  "roundabouts": 1,
+  "trafficSignals": 16,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 14,
+  "rightTurns": 11,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 4180,
+   "primary": 1668,
+   "street": 1528,
+   "primary_link": 1206,
+   "unknown": 0
+  },
+  "speedLimitMetres": {
+   "20 mph": 5350,
+   "30 mph": 2165,
+   "40 mph": 1067
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Willoughby Lane",
+   "Meridian Way",
+   "High Road",
+   "White Hart Lane",
+   "Montagu Road",
+   "Angel Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Selby Road.",
+   "name": "Selby Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 130,
+   "duration": 31,
+   "location": [
+    51.607075,
+    -0.078254
+   ]
+  },
+  {
+   "instruction": "Turn left onto White Hart Lane.",
+   "name": "White Hart Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 218,
+   "duration": 52,
+   "location": [
+    51.605925,
+    -0.078165
+   ]
+  },
+  {
+   "instruction": "Turn left onto Queen Street.",
+   "name": "Queen Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 90,
+   "duration": 21,
+   "location": [
+    51.606198,
+    -0.075055
+   ]
+  },
+  {
+   "instruction": "Turn right onto Academia Way.",
+   "name": "Academia Way",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 279,
+   "duration": 67,
+   "location": [
+    51.606995,
+    -0.075295
+   ]
+  },
+  {
+   "instruction": "Turn left onto Pretoria Road.",
+   "name": "Pretoria Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 236,
+   "duration": 32,
+   "location": [
+    51.60718,
+    -0.071289
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Pretoria Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.609259,
+    -0.070667
+   ]
+  },
+  {
+   "instruction": "Drive north on Pretoria Road North.",
+   "name": "Pretoria Road North",
+   "type": "depart",
+   "modifier": "",
+   "distance": 315,
+   "duration": 61,
+   "location": [
+    51.609259,
+    -0.070667
+   ]
+  },
+  {
+   "instruction": "Turn right onto Bridport Road.",
+   "name": "Bridport Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 28,
+   "duration": 8,
+   "location": [
+    51.61202,
+    -0.069817
+   ]
+  },
+  {
+   "instruction": "Turn left onto Gloucester Road.",
+   "name": "Gloucester Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 292,
+   "duration": 91,
+   "location": [
+    51.612055,
+    -0.06943
+   ]
+  },
+  {
+   "instruction": "Turn right onto Sterling Way.",
+   "name": "Sterling Way",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 187,
+   "duration": 46,
+   "location": [
+    51.614611,
+    -0.07031
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Sterling Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.614633,
+    -0.067641
+   ]
+  },
+  {
+   "instruction": "Drive east on Sterling Way.",
+   "name": "Sterling Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 133,
+   "duration": 35,
+   "location": [
+    51.614633,
+    -0.067641
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Sterling Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.614714,
+    -0.06575
+   ]
+  },
+  {
+   "instruction": "Drive east on Sterling Way.",
+   "name": "Sterling Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 90,
+   "duration": 35,
+   "location": [
+    51.614714,
+    -0.06575
+   ]
+  },
+  {
+   "instruction": "Stay straight to take the A406 slip road towards North Circular (East)/Walthamstow/Chingford.",
+   "name": "",
+   "type": "on ramp",
+   "modifier": "straight",
+   "distance": 50,
+   "duration": 11,
+   "location": [
+    51.614803,
+    -0.064472
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.614741,
+    -0.06376
+   ]
+  },
+  {
+   "instruction": "Drive east on A406/Angel Road.",
+   "name": "Angel Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 422,
+   "duration": 36,
+   "location": [
+    51.614741,
+    -0.06376
+   ]
+  },
+  {
+   "instruction": "Move left towards A1055/Brimsdown/Tottenham.",
+   "name": "",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 337,
+   "duration": 57,
+   "location": [
+    51.613888,
+    -0.057817
+   ]
+  },
+  {
+   "instruction": "Turn left onto Montagu Road/A1055.",
+   "name": "Montagu Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 54,
+   "duration": 16,
+   "location": [
+    51.613403,
+    -0.053008
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Montagu Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.613853,
+    -0.052782
+   ]
+  },
+  {
+   "instruction": "Drive north on Montagu Road/A1055. Continue on A1055.",
+   "name": "Montagu Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 557,
+   "duration": 67,
+   "location": [
+    51.613853,
+    -0.052782
+   ]
+  },
+  {
+   "instruction": "Move left onto Meridian Way/A1055.",
+   "name": "Meridian Way",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 397,
+   "duration": 65,
+   "location": [
+    51.613575,
+    -0.047346
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Meridian Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.610357,
+    -0.049582
+   ]
+  },
+  {
+   "instruction": "Drive south on Meridian Way/A1055.",
+   "name": "Meridian Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 278,
+   "duration": 69,
+   "location": [
+    51.610357,
+    -0.049582
+   ]
+  },
+  {
+   "instruction": "Keep right to stay on Meridian Way.",
+   "name": "Meridian Way",
+   "type": "fork",
+   "modifier": "slight right",
+   "distance": 412,
+   "duration": 78,
+   "location": [
+    51.607897,
+    -0.049322
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Willoughby Lane.",
+   "name": "Willoughby Lane",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 259,
+   "duration": 38,
+   "location": [
+    51.607877,
+    -0.054246
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Willoughby Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.605574,
+    -0.054423
+   ]
+  },
+  {
+   "instruction": "Drive south on Willoughby Lane.",
+   "name": "Willoughby Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 899,
+   "duration": 149,
+   "location": [
+    51.605574,
+    -0.054423
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Willoughby Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.597692,
+    -0.056941
+   ]
+  },
+  {
+   "instruction": "Drive south on Shelbourne Road.",
+   "name": "Shelbourne Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 151,
+   "duration": 33,
+   "location": [
+    51.597692,
+    -0.056941
+   ]
+  },
+  {
+   "instruction": "Turn right onto Rosebery Avenue.",
+   "name": "Rosebery Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 100,
+   "duration": 24,
+   "location": [
+    51.596402,
+    -0.057573
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Rosebery Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.596495,
+    -0.059012
+   ]
+  },
+  {
+   "instruction": "Drive west on Rosebery Avenue.",
+   "name": "Rosebery Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 91,
+   "duration": 18,
+   "location": [
+    51.596495,
+    -0.059012
+   ]
+  },
+  {
+   "instruction": "Turn left onto Havelock Road.",
+   "name": "Havelock Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 57,
+   "duration": 10,
+   "location": [
+    51.59657,
+    -0.060316
+   ]
+  },
+  {
+   "instruction": "Turn right onto Sherringham Avenue.",
+   "name": "Sherringham Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 168,
+   "duration": 36,
+   "location": [
+    51.596061,
+    -0.060436
+   ]
+  },
+  {
+   "instruction": "Turn right onto Hollington Road.",
+   "name": "Hollington Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 122,
+   "duration": 26,
+   "location": [
+    51.596231,
+    -0.062848
+   ]
+  },
+  {
+   "instruction": "Turn left onto Poynton Road.",
+   "name": "Poynton Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 19,
+   "duration": 4,
+   "location": [
+    51.597322,
+    -0.062806
+   ]
+  },
+  {
+   "instruction": "Turn right onto Siddons Road.",
+   "name": "Siddons Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 71,
+   "duration": 15,
+   "location": [
+    51.597298,
+    -0.06307
+   ]
+  },
+  {
+   "instruction": "Turn left onto Stirling Road.",
+   "name": "Stirling Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 128,
+   "duration": 27,
+   "location": [
+    51.597933,
+    -0.063085
+   ]
+  },
+  {
+   "instruction": "Turn right onto Burlington Road.",
+   "name": "Burlington Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 92,
+   "duration": 20,
+   "location": [
+    51.597936,
+    -0.064933
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lansdowne Road.",
+   "name": "Lansdowne Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 55,
+   "duration": 18,
+   "location": [
+    51.598761,
+    -0.065056
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lansdowne Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.598698,
+    -0.065838
+   ]
+  },
+  {
+   "instruction": "Drive west on Lansdowne Road.",
+   "name": "Lansdowne Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 152,
+   "duration": 53,
+   "location": [
+    51.598698,
+    -0.065838
+   ]
+  },
+  {
+   "instruction": "Turn right onto High Road/A1010.",
+   "name": "High Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 732,
+   "duration": 199,
+   "location": [
+    51.59858,
+    -0.068021
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.60514,
+    -0.068137
+   ]
+  },
+  {
+   "instruction": "Drive north on High Road/A1010.",
+   "name": "High Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 48,
+   "duration": 19,
+   "location": [
+    51.60514,
+    -0.068137
+   ]
+  },
+  {
+   "instruction": "Turn left onto White Hart Lane.",
+   "name": "White Hart Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 348,
+   "duration": 81,
+   "location": [
+    51.605568,
+    -0.068169
+   ]
+  },
+  {
+   "instruction": "Move left onto Creighton Road.",
+   "name": "Creighton Road",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 376,
+   "duration": 59,
+   "location": [
+    51.605081,
+    -0.072853
+   ]
+  },
+  {
+   "instruction": "Turn right onto White Hart Lane.",
+   "name": "White Hart Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 82,
+   "duration": 21,
+   "location": [
+    51.605196,
+    -0.078275
+   ]
+  },
+  {
+   "instruction": "Move left onto Selby Road.",
+   "name": "Selby Road",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 130,
+   "duration": 39,
+   "location": [
+    51.605925,
+    -0.078165
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Selby Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.607075,
+    -0.078254
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "444 geometry points over 12 connected sections; largest checkpoint snap 4.3 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T01:53:28Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T01:53:28Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "29 min, 5.3 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T01:53:28Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "1 roundabouts, 16 signal-controlled junctions, 25 turns, 3 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T01:53:28Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T01:53:28Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "13 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.3 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T01:53:28Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T01:53:28Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 47% with tottenham-g04",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T01:53:45Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.606198,
+    -0.075055
+   ],
+   "missedInstruction": "Turn left onto Queen Street.",
+   "wrongExitBearing": 92,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 176,
+   "connectorMetres": 749,
+   "connector": "qi~yH|nM?qADs@BYBSFOHKFGPKxAe@\\OHAB?F@D?JDJY@GBO@S?SEg@ESGSKUEIQYKUGUCOAMAOK@_A@{ARw@FOBaBWQEqCk@wAa@kAc@Q?o@?g@I"
+  },
+  {
+   "at": [
+    51.612055,
+    -0.06943
+   ],
+   "missedInstruction": "Turn left onto Gloucester Road.",
+   "wrongExitBearing": 96,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 402,
+   "connectorMetres": 1527,
+   "connector": "mm_zHhkL@SIGSSMEFgAAIAGAGAI?GBM?E?CAE?ECOAS?E?u@@o@EQCIGAIAa@?k@?w@@aABA}@?q@AuBA_@?S?s@?e@?QoDe@[EODG@G?OAUCYCQASGMSMC]Ge@M_@IUEMCoAYkAW[KUI_@OA?CAGE}@]EAICICAT?BAN??K|AK|A?N?HO`CEb@CZARGrAGbAAP?HAHAHP@h@FlBTP@f@Ff@F`@Lt@d@x@`@ZRZL`@FNDLFDDJNDHFLP\\BCBAFAJQB?D?R?@M@]FU"
+  },
+  {
+   "at": [
+    51.596061,
+    -0.060436
+   ],
+   "missedInstruction": "Turn right onto Sherringham Avenue.",
+   "wrongExitBearing": 96,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 10,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 10,
+   "reason": "legal forward connector to checkpoint 10",
+   "connectorSeconds": 220,
+   "connectorMetres": 1017,
+   "connector": "_j|yHhsJ?ODkAcAKe@GDaAFeCDaA?M?GACCCIEMEgAa@OpCUhFOtCGrACn@Ad@Ad@KlEsAJQ@{BPOByAJBx@DfA@f@Bt@FbBDr@LvDDrADfA"
+  },
+  {
+   "at": [
+    51.597936,
+    -0.064933
+   ],
+   "missedInstruction": "Turn right onto Burlington Road.",
+   "wrongExitBearing": 186,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 10,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 10,
+   "reason": "legal forward connector to checkpoint 10",
+   "connectorSeconds": 38,
+   "connectorMetres": 181,
+   "connector": "mt|yHjuK?IE?IA]AGCi@?MBg@FcALDrADfA"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 96,
+  "loopRadiusMetres": 1547,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    51.614165,
+    -0.059927
+   ],
+   [
+    51.596548,
+    -0.060331
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "tottenham-g01": 0.121,
+  "tottenham-g02": 0.045,
+  "tottenham-g03": 0.045,
+  "tottenham-g04": 0.466,
+  "tottenham-g06": 0.049,
+  "tottenham-g07": 0.113,
+  "tottenham-g08": 0.097,
+  "tottenham-g09": 0.13,
+  "tottenham-g10": 0.008,
+  "tottenham-g11": 0.0,
+  "tottenham-g12": 0.0,
+  "tottenham-g13": 0.0,
+  "tottenham-g14": 0.0,
+  "tottenham-g15": 0.0
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 79.9,
+ "version": 1,
+ "generatedAt": "2026-12-05T01:53:45Z"
+}

@@ -1,0 +1,817 @@
+{
+ "id": "tottenham-g15",
+ "centreId": "tottenham",
+ "sector": 336,
+ "title": "Great Cambridge Road and White Hart Lane",
+ "distanceMetres": 9470,
+ "durationSeconds": 1685,
+ "geometry": "go~yH`hNF?j@?xA?lACJMNL~BHHb@D\\F|@Bt@Br@BdAH|A@~AI`CMbAIf@En@Av@@l@Dn@@N?JB\\Fl@FR@T@RC`@?TEXAL]vBMz@CHEVERG\\AFEXADId@[Ge@KUCwAEO?gBEC?M?m@CI?YAkAC_@CG?G?gAC[AWAo@?m@?I?a@BM?g@BU@eBT_ARcBf@m@N{A`@SF[Hg@Lg@NGBUHWJE@C@KB@L?L?HB^@d@@VRtCF~@RxBBb@NrBL~AB^DjAJvDB|@D~A@ZDrA@`A?~A?b@?HD|A?X@~@BlFBvA?DANBBP\\Tf@BRDZFr@?F?|@@fABXBXLj@\\lARt@HZVrBBZ@X?nA?x@@T?jC?X?TMA}AOIAA??U@cD?GIYcB{DK_@S}@Q_Ao@mDk@wCa@qB??Mu@WkA?SBWTeAHWBGg@eBK]Mc@SWSR_@z@a@l@UJ[?CC]Ma@G_@B_@HGBC?eAv@s@f@COEYG_@G]Cc@C]?IGcBQmECq@IiECY@_@Bc@@_@JeBA[AUCUEUEWG[Gg@AWA[AsAA_B@y@@s@BaB@Y@S@GFYDOFMJMNKLGBCBC@G@G?MAECMEYMDIBKDOJGNEJKJIHEDIDIBK?GAIEGEEIEKEQEOIi@COAU?SBQDQHODILWFOBODYDk@@S@i@@i@?sA?}@?IBo@Bo@Bi@Dk@Fc@?YAQCKEMIOCCMOKQIQEOGSCWCs@EiACeA?S@_@@Q?I@U?GPuDDu@NkCLaB?APuC@OJ{AF{@Fq@KCWEaCa@i@KaAQe@KkCe@k@MsAOk@ImAK_@EaAM[GyBg@y@QmAWqCi@QEUEiAWMCQEk@My@Qk@KC\\CTANEf@BJADARGFQrBOlBQzBc@`FM`BAb@EzAIjC?RCbBAXA|A?JAV~@ZdAXv@VdA^|@\\d@TxAp@r@`@pAv@fAp@t@h@z@p@x@t@|@v@r@n@b@`@nAfAp@j@dAx@bAn@fBfATVHHPHPHRHFB~@X^@ZCPIDIFEJIHGJCHAJ@JDFJFHHRDJDTHFJLJHLD\\DT?fADB@V@dABv@@`A?x@Cz@GP?J?h@EBCJCJED?HCNCJAp@Mn@Q@?rA]bCm@jBm@x@SdBYf@EJ?d@CH?FA^Ab@A??vCHfABtABR?F?^BL?B?b@BJ?`@B`@@P?P@`ABT@B?D@H?F?B?F@J@VDDY@GF]DSDWBIL{@\\wB@MDY?UG_@ASAQBYGm@C]?KAOEo@Am@@w@Do@Hg@LcAHaCA_BI}ACeACs@Cu@G}@E]Ic@_CIOMKLmAByA?k@?G?",
+ "selfOverlap": 0.016,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.607075,
+   "longitude": -0.078254,
+   "heading": 179.5
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.608103,
+   "longitude": -0.085699,
+   "heading": 1.9
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.611914,
+   "longitude": -0.086408,
+   "heading": 347.4
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.612156,
+   "longitude": -0.09416,
+   "heading": 268.8
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.613227,
+   "longitude": -0.097152,
+   "heading": 66.0
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.6161,
+   "longitude": -0.087793,
+   "heading": 103.2
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.617223,
+   "longitude": -0.076127,
+   "heading": 9.8
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.624445,
+   "longitude": -0.078642,
+   "heading": 275.9
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.617375,
+   "longitude": -0.086152,
+   "heading": 196.4
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.6082,
+   "longitude": -0.08552,
+   "heading": 182.5
+  },
+  {
+   "name": "Tottenham test centre",
+   "latitude": 51.607075,
+   "longitude": -0.078254,
+   "heading": 359.0
+  }
+ ],
+ "contentHash": "16836213e026dcdb",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 17,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 11,
+  "rightTurns": 6,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 3899,
+   "trunk": 3459,
+   "street": 2112,
+   "unknown": 0
+  },
+  "speedLimitMetres": {
+   "20 mph": 4291,
+   "30 mph": 3757,
+   "40 mph": 1422
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Great Cambridge Road",
+   "White Hart Lane",
+   "Haselbury Road",
+   "Pasteur Gardens",
+   "Ostliffe Road",
+   "Princes Avenue"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Selby Road.",
+   "name": "Selby Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 130,
+   "duration": 35,
+   "location": [
+    51.607075,
+    -0.078254
+   ]
+  },
+  {
+   "instruction": "Move right onto White Hart Lane.",
+   "name": "White Hart Lane",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 82,
+   "duration": 23,
+   "location": [
+    51.605925,
+    -0.078165
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on White Hart Lane.",
+   "name": "White Hart Lane",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 549,
+   "duration": 131,
+   "location": [
+    51.605196,
+    -0.078275
+   ]
+  },
+  {
+   "instruction": "Turn right onto A10/Great Cambridge Road.",
+   "name": "Great Cambridge Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 291,
+   "duration": 46,
+   "location": [
+    51.6055,
+    -0.085951
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Great Cambridge Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.608103,
+    -0.085699
+   ]
+  },
+  {
+   "instruction": "Drive north on A10/Great Cambridge Road.",
+   "name": "Great Cambridge Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 429,
+   "duration": 97,
+   "location": [
+    51.608103,
+    -0.085699
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Great Cambridge Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.611914,
+    -0.086408
+   ]
+  },
+  {
+   "instruction": "Drive north on A10/Great Cambridge Road.",
+   "name": "Great Cambridge Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 105,
+   "duration": 29,
+   "location": [
+    51.611914,
+    -0.086408
+   ]
+  },
+  {
+   "instruction": "Turn left onto Pasteur Gardens.",
+   "name": "Pasteur Gardens",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 517,
+   "duration": 95,
+   "location": [
+    51.612833,
+    -0.086775
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Pasteur Gardens",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.612156,
+    -0.09416
+   ]
+  },
+  {
+   "instruction": "Drive west on Pasteur Gardens.",
+   "name": "Pasteur Gardens",
+   "type": "depart",
+   "modifier": "",
+   "distance": 188,
+   "duration": 33,
+   "location": [
+    51.612156,
+    -0.09416
+   ]
+  },
+  {
+   "instruction": "Turn left onto Tottenhall Road.",
+   "name": "Tottenhall Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 402,
+   "duration": 70,
+   "location": [
+    51.612091,
+    -0.096866
+   ]
+  },
+  {
+   "instruction": "Turn right onto Melville Gardens.",
+   "name": "Melville Gardens",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 67,
+   "duration": 11,
+   "location": [
+    51.611199,
+    -0.10232
+   ]
+  },
+  {
+   "instruction": "Turn right onto Princes Avenue.",
+   "name": "Princes Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 392,
+   "duration": 70,
+   "location": [
+    51.611801,
+    -0.102223
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Princes Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.613218,
+    -0.097186
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Princes Avenue.",
+   "name": "Princes Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 105,
+   "duration": 20,
+   "location": [
+    51.613218,
+    -0.097186
+   ]
+  },
+  {
+   "instruction": "Turn left onto Tottenhall Road.",
+   "name": "Tottenhall Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 82,
+   "duration": 14,
+   "location": [
+    51.613211,
+    -0.095812
+   ]
+  },
+  {
+   "instruction": "Turn left onto Chequers Way.",
+   "name": "Chequers Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 252,
+   "duration": 40,
+   "location": [
+    51.613637,
+    -0.094852
+   ]
+  },
+  {
+   "instruction": "Turn right onto Ostliffe Road.",
+   "name": "Ostliffe Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 575,
+   "duration": 112,
+   "location": [
+    51.615652,
+    -0.095983
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ostliffe Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.6161,
+    -0.087793
+   ]
+  },
+  {
+   "instruction": "Drive east on Ostliffe Road.",
+   "name": "Ostliffe Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 52,
+   "duration": 13,
+   "location": [
+    51.6161,
+    -0.087793
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Ostliffe Road.",
+   "name": "Ostliffe Road",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 34,
+   "duration": 8,
+   "location": [
+    51.615773,
+    -0.087303
+   ]
+  },
+  {
+   "instruction": "Turn left onto A10/Great Cambridge Road.",
+   "name": "Great Cambridge Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 31,
+   "duration": 7,
+   "location": [
+    51.61577,
+    -0.086879
+   ]
+  },
+  {
+   "instruction": "Enter Edmonton Great Cambridge Roundabout and take the 3rd exit onto Sterling Way.",
+   "name": "Sterling Way",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 367,
+   "duration": 53,
+   "location": [
+    51.61603,
+    -0.08702
+   ]
+  },
+  {
+   "instruction": "Move left onto West Way.",
+   "name": "West Way",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 87,
+   "duration": 15,
+   "location": [
+    51.61625,
+    -0.083172
+   ]
+  },
+  {
+   "instruction": "Move right onto Silver Street.",
+   "name": "Silver Street",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 404,
+   "duration": 64,
+   "location": [
+    51.616653,
+    -0.082163
+   ]
+  },
+  {
+   "instruction": "Turn left onto Haselbury Road.",
+   "name": "Haselbury Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 118,
+   "duration": 28,
+   "location": [
+    51.616177,
+    -0.076407
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Haselbury Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.617223,
+    -0.076127
+   ]
+  },
+  {
+   "instruction": "Drive north on Haselbury Road.",
+   "name": "Haselbury Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 743,
+   "duration": 122,
+   "location": [
+    51.617223,
+    -0.076127
+   ]
+  },
+  {
+   "instruction": "Turn left onto Deansway.",
+   "name": "Deansway",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 309,
+   "duration": 67,
+   "location": [
+    51.623801,
+    -0.074323
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Deansway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.624445,
+    -0.078642
+   ]
+  },
+  {
+   "instruction": "Drive west on Deansway.",
+   "name": "Deansway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 176,
+   "duration": 33,
+   "location": [
+    51.624445,
+    -0.078642
+   ]
+  },
+  {
+   "instruction": "Turn left onto A10/Great Cambridge Road.",
+   "name": "Great Cambridge Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 876,
+   "duration": 93,
+   "location": [
+    51.624574,
+    -0.081184
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Great Cambridge Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.617375,
+    -0.086152
+   ]
+  },
+  {
+   "instruction": "Drive south on A10/Great Cambridge Road.",
+   "name": "Great Cambridge Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 85,
+   "duration": 19,
+   "location": [
+    51.617375,
+    -0.086152
+   ]
+  },
+  {
+   "instruction": "Enter Edmonton Great Cambridge Roundabout and take the 2nd exit onto A10/Great Cambridge Road.",
+   "name": "Great Cambridge Road",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 968,
+   "duration": 133,
+   "location": [
+    51.616634,
+    -0.086238
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Great Cambridge Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.6082,
+    -0.08552
+   ]
+  },
+  {
+   "instruction": "Drive south on A10/Great Cambridge Road.",
+   "name": "Great Cambridge Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 308,
+   "duration": 63,
+   "location": [
+    51.6082,
+    -0.08552
+   ]
+  },
+  {
+   "instruction": "Turn left onto White Hart Lane.",
+   "name": "White Hart Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 532,
+   "duration": 79,
+   "location": [
+    51.605442,
+    -0.085732
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on White Hart Lane.",
+   "name": "White Hart Lane",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 82,
+   "duration": 21,
+   "location": [
+    51.605196,
+    -0.078275
+   ]
+  },
+  {
+   "instruction": "Move left onto Selby Road.",
+   "name": "Selby Road",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 130,
+   "duration": 39,
+   "location": [
+    51.605925,
+    -0.078165
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Selby Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.607075,
+    -0.078254
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "497 geometry points over 10 connected sections; largest checkpoint snap 2.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T01:53:43Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T01:53:43Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "28 min, 5.9 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T01:53:43Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 17 signal-controlled junctions, 17 turns, 3 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T01:53:43Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T01:53:43Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "11 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 2.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T01:53:43Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T01:53:43Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 2% of its own roads; shares 58% with tottenham-g14",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T01:53:45Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.6055,
+    -0.085951
+   ],
+   "missedInstruction": "Turn right onto A10/Great Cambridge Road.",
+   "wrongExitBearing": 289,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 100,
+   "connectorMetres": 529,
+   "connector": "uf~yHd}OAJOx@O~@u@nEIEu@e@{A_AaAk@WOGEJq@Jm@RmBJaAB[Fk@@Sm@CI?YAkAC_@CG?G?"
+  },
+  {
+   "at": [
+    51.611199,
+    -0.10232
+   ],
+   "missedInstruction": "Turn right onto Melville Gardens.",
+   "wrongExitBearing": 184,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 202,
+   "connectorMetres": 1168,
+   "connector": "se_zH|~RH@R@AdAArFEbG@LBL@BBNDA@AdDMCaGCmECkCq@@Y?wAASA_BMUAMA}AOIAA??U@cD?GIYcB{DK_@S}@Q_Ao@mDk@wCa@qB"
+  },
+  {
+   "at": [
+    51.613637,
+    -0.094852
+   ],
+   "missedInstruction": "Turn left onto Chequers Way.",
+   "wrongExitBearing": 70,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 6,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 7,
+     "reason": "U-turn; approach 75\u00b0 off"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn; approach 75\u00b0 off"
+  },
+  {
+   "at": [
+    51.616177,
+    -0.076407
+   ],
+   "missedInstruction": "Turn left onto Haselbury Road.",
+   "wrongExitBearing": 104,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 169,
+   "connectorMetres": 810,
+   "connector": "sg`zHfwM@]B{@DiCCAC?C?QEaCk@{Cs@iAYY?M~Dl@N~Cr@nCn@h@LPBH@EnBCZC`@CXKCWEaCa@i@K"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 336,
+  "loopRadiusMetres": 1594,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    51.61177,
+    -0.098449
+   ],
+   [
+    51.621228,
+    -0.075095
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "tottenham-g01": 0.236,
+  "tottenham-g02": 0.236,
+  "tottenham-g03": 0.236,
+  "tottenham-g04": 0.163,
+  "tottenham-g05": 0.0,
+  "tottenham-g06": 0.0,
+  "tottenham-g07": 0.0,
+  "tottenham-g08": 0.0,
+  "tottenham-g09": 0.0,
+  "tottenham-g10": 0.0,
+  "tottenham-g11": 0.198,
+  "tottenham-g12": 0.12,
+  "tottenham-g13": 0.357,
+  "tottenham-g14": 0.578
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 71.5,
+ "version": 1,
+ "generatedAt": "2026-12-05T01:53:45Z"
+}

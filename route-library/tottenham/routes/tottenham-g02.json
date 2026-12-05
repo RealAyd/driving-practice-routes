@@ -1,0 +1,590 @@
+{
+ "id": "tottenham-g02",
+ "centreId": "tottenham",
+ "sector": 24,
+ "title": "Great Cambridge Road and Fore Street",
+ "distanceMetres": 5721,
+ "durationSeconds": 1461,
+ "geometry": "go~yH`hNF?j@?xA?lACJMNL~BHHb@D\\F|@Bt@Br@BdAH|A@~AI`CMbAIf@En@Av@@l@Dn@@N?JB\\Fl@FR@T@RC`@?TEXAL]vBMz@CHEVERG\\AFEXADId@[Ge@KUCwAEO?gBEC?M?]AOAI?YAkAC_@CG?C?kAC[AWAo@?m@?I?a@BM?g@BU@eBT_ARcBf@m@N{A`@o@Pg@Lg@NGBUHWJE@C@KB}BR_ADS?i@B}@?u@Aq@CU?UAs@ES???UAK?SDMDIBKDOJGNEJKJIHEDIDIBK?GAIEGEEIEKEQEOIi@COAU?SBQDQHODILWFOBODYDk@@S@i@@i@?sA?}@?IBo@Bo@Bi@Dk@Fc@?YAQCKEMIOCCMOKQIQEOGSCWCs@EiACeA?S@_@@Q?I@U?GPuDDu@NkCLaB?APuC@OJ{AF{@Fq@BYBa@B[BmA@a@B{@DiCBg@?M@IDy@Bc@B_@BYFq@B[DUFUDMBELU|AqBJM@GDGNMDG@CDKBC@A@A?G@UCeBCiCCw@?_@KcFCm@?M@M@MBI@G@ABCBAFAJQB?D?R?@M@]FU?w@Am@A[?WEMCc@AO?M?G?E@c@@_@?[AWM}@E[CU?a@Jg@BU@Q@IHYXWNDFBRJZDfANfBTb@FFBF@F@b@FtBH|@P^HB?FBNB`@Lr@VlAj@l@b@NJ\\RXRRLPJhAv@`@V\\Vv@j@TXRRZd@Vh@RXPRLHBBb@RRDF@FBNDLBHBPBF@H@bBPzAHV@D?F?V?L@F???D?R?L@??R?J@L@H?H@N?@`@@R@LFn@BTBTBRHl@BNDVD\\Bf@?V?NA`@AVC`@CXEh@?DAPAX?^@N@LBNFTJTPXDHJTFRDRDf@?RARCNAFKX?VOpCEbAAXA\\?D?HApB?lB?N?rA?rF?hB?x@Bj@_CIOMKLmAByA?k@?G?",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.607075,
+   "longitude": -0.078254,
+   "heading": 179.5
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.607218,
+   "longitude": -0.085758,
+   "heading": 2.0
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.615612,
+   "longitude": -0.086854,
+   "heading": 0.2
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.616099,
+   "longitude": -0.075583,
+   "heading": 95.3
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.613824,
+   "longitude": -0.064586,
+   "heading": 187.5
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.605995,
+   "longitude": -0.068134,
+   "heading": 182.2
+  },
+  {
+   "name": "Tottenham test centre",
+   "latitude": 51.607075,
+   "longitude": -0.078254,
+   "heading": 359.0
+  }
+ ],
+ "contentHash": "5eeb7820a32968f8",
+ "situations": {
+  "roundabouts": 1,
+  "trafficSignals": 20,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 4,
+  "rightTurns": 7,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 2633,
+   "trunk": 1551,
+   "primary": 971,
+   "street": 424,
+   "tertiary_link": 142,
+   "unknown": 0
+  },
+  "speedLimitMetres": {
+   "20 mph": 2663,
+   "30 mph": 2681,
+   "40 mph": 377
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Great Cambridge Road",
+   "Fore Street",
+   "White Hart Lane",
+   "Silver Street",
+   "Sterling Way",
+   "Creighton Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Selby Road.",
+   "name": "Selby Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 130,
+   "duration": 35,
+   "location": [
+    51.607075,
+    -0.078254
+   ]
+  },
+  {
+   "instruction": "Move right onto White Hart Lane.",
+   "name": "White Hart Lane",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 82,
+   "duration": 23,
+   "location": [
+    51.605925,
+    -0.078165
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on White Hart Lane.",
+   "name": "White Hart Lane",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 549,
+   "duration": 130,
+   "location": [
+    51.605196,
+    -0.078275
+   ]
+  },
+  {
+   "instruction": "Turn right onto A10/Great Cambridge Road.",
+   "name": "Great Cambridge Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 192,
+   "duration": 32,
+   "location": [
+    51.6055,
+    -0.085951
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Great Cambridge Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.607218,
+    -0.085758
+   ]
+  },
+  {
+   "instruction": "Drive north on A10/Great Cambridge Road.",
+   "name": "Great Cambridge Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 943,
+   "duration": 288,
+   "location": [
+    51.607218,
+    -0.085758
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Great Cambridge Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.615612,
+    -0.086854
+   ]
+  },
+  {
+   "instruction": "Drive north on A10/Great Cambridge Road.",
+   "name": "Great Cambridge Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 48,
+   "duration": 15,
+   "location": [
+    51.615612,
+    -0.086854
+   ]
+  },
+  {
+   "instruction": "Enter Edmonton Great Cambridge Roundabout and take the 3rd exit onto Sterling Way.",
+   "name": "Sterling Way",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 367,
+   "duration": 55,
+   "location": [
+    51.61603,
+    -0.08702
+   ]
+  },
+  {
+   "instruction": "Move left onto West Way.",
+   "name": "West Way",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 87,
+   "duration": 16,
+   "location": [
+    51.61625,
+    -0.083172
+   ]
+  },
+  {
+   "instruction": "Move right onto Silver Street.",
+   "name": "Silver Street",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 462,
+   "duration": 83,
+   "location": [
+    51.616653,
+    -0.082163
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Silver Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.616099,
+    -0.075583
+   ]
+  },
+  {
+   "instruction": "Drive east on Silver Street.",
+   "name": "Silver Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 330,
+   "duration": 75,
+   "location": [
+    51.616099,
+    -0.075583
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Silver Street.",
+   "name": "Silver Street",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 242,
+   "duration": 73,
+   "location": [
+    51.614908,
+    -0.071566
+   ]
+  },
+  {
+   "instruction": "Turn right onto Victoria Road.",
+   "name": "Victoria Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 35,
+   "duration": 17,
+   "location": [
+    51.614977,
+    -0.068097
+   ]
+  },
+  {
+   "instruction": "Turn left onto Sterling Way.",
+   "name": "Sterling Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 205,
+   "duration": 61,
+   "location": [
+    51.614686,
+    -0.067968
+   ]
+  },
+  {
+   "instruction": "Turn right onto Fore Street/A1010.",
+   "name": "Fore Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 142,
+   "duration": 67,
+   "location": [
+    51.61482,
+    -0.065073
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Fore Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.613824,
+    -0.064586
+   ]
+  },
+  {
+   "instruction": "Drive south on Fore Street/A1010. Continue on A1010.",
+   "name": "Fore Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 925,
+   "duration": 277,
+   "location": [
+    51.613824,
+    -0.064586
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Fore Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.605981,
+    -0.068135
+   ]
+  },
+  {
+   "instruction": "Drive south on High Road/A1010.",
+   "name": "High Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 46,
+   "duration": 20,
+   "location": [
+    51.605981,
+    -0.068135
+   ]
+  },
+  {
+   "instruction": "Turn right onto White Hart Lane.",
+   "name": "White Hart Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 348,
+   "duration": 79,
+   "location": [
+    51.605568,
+    -0.068169
+   ]
+  },
+  {
+   "instruction": "Move left onto Creighton Road.",
+   "name": "Creighton Road",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 376,
+   "duration": 57,
+   "location": [
+    51.605081,
+    -0.072853
+   ]
+  },
+  {
+   "instruction": "Turn right onto White Hart Lane.",
+   "name": "White Hart Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 82,
+   "duration": 20,
+   "location": [
+    51.605196,
+    -0.078275
+   ]
+  },
+  {
+   "instruction": "Move left onto Selby Road.",
+   "name": "Selby Road",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 130,
+   "duration": 39,
+   "location": [
+    51.605925,
+    -0.078165
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Selby Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.607075,
+    -0.078254
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "381 geometry points over 6 connected sections; largest checkpoint snap 1.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T01:53:24Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T01:53:24Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "24 min, 3.6 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T01:53:24Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "1 roundabouts, 20 signal-controlled junctions, 11 turns, 3 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T01:53:24Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T01:53:24Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "7 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 1.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T01:53:24Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "warn",
+   "detail": "2/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T01:53:24Z",
+   "blocking": true
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 0% of its own roads; shares 100% with tottenham-g03; near-duplicate of higher-scoring tottenham-g03",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T01:53:45Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.6055,
+    -0.085951
+   ],
+   "missedInstruction": "Turn right onto A10/Great Cambridge Road.",
+   "wrongExitBearing": 289,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 84,
+   "connectorMetres": 430,
+   "connector": "uf~yHd}OAJOx@O~@u@nEIEu@e@{A_AaAk@WOGEJq@Jm@RmBJaAB[Fk@@S]A"
+  },
+  {
+   "at": [
+    51.61625,
+    -0.083172
+   ],
+   "missedInstruction": "Move left onto West Way.",
+   "wrongExitBearing": 113,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 295,
+   "connectorMetres": 1922,
+   "connector": "{f`zHhbOZu@Po@Lk@l@{BzAsFn@oC`@wBRoALoAJkAH{ABkA@q@@o@AmACsAM}Ba@sCYyBUqBKgAI{@IKCEEEQIGDEAKL}ApBMTCDELGTETCZGp@CXC^Cb@Ex@AH?LCf@EhCCz@IAQCi@MoCo@_Ds@m@OqAE}BIMzDj@HrANj@LjCd@d@JjB\\`C`@VDJBBYBa@B[BmA"
+  },
+  {
+   "at": [
+    51.614686,
+    -0.067968
+   ],
+   "missedInstruction": "Turn left onto Sterling Way.",
+   "wrongExitBearing": 184,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    }
+   ],
+   "reason": "no acceptable connector: directions:driving returned NoSegment: Could not find a matching segment for input coordinates | directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+  },
+  {
+   "at": [
+    51.605568,
+    -0.068169
+   ],
+   "missedInstruction": "Turn right onto White Hart Lane.",
+   "ok": false,
+   "reason": "no forward checkpoint left"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 24,
+  "loopRadiusMetres": 1155,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    51.616585,
+    -0.08239
+   ],
+   [
+    51.611806,
+    -0.064995
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "tottenham-g01": 0.765,
+  "tottenham-g03": 1.0,
+  "tottenham-g04": 0.443,
+  "tottenham-g05": 0.096,
+  "tottenham-g06": 0.122,
+  "tottenham-g07": 0.0,
+  "tottenham-g08": 0.0,
+  "tottenham-g09": 0.0,
+  "tottenham-g10": 0.0,
+  "tottenham-g11": 0.217,
+  "tottenham-g12": 0.191,
+  "tottenham-g13": 0.217,
+  "tottenham-g14": 0.426,
+  "tottenham-g15": 0.452
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Similarity to other routes and self-repetition: repeats 0% of its own roads; shares 100% with tottenham-g03; near-duplicate of higher-scoring tottenham-g03"
+ ],
+ "score": 48.5,
+ "version": 1,
+ "generatedAt": "2026-12-05T01:53:45Z"
+}
