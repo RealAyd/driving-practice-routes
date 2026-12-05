@@ -1,0 +1,456 @@
+{
+ "id": "plymouth-g11",
+ "centreId": "plymouth",
+ "sector": 240,
+ "title": "The Parkway",
+ "distanceMetres": 7149,
+ "durationSeconds": 773,
+ "geometry": "gzurHxqpXpD}ElAkA`BwAp@mAfAyBr@wAN_@BGHe@Ns@H[P_@X_@NSROPMPKJGf@c@RSRSNWHWFSBW@]AIA_@Io@AG[oB_@qB_@aBS{@Kc@AM@M@KHMR[CE?EAE?G?E@E?GBE@EBEBCBCBABAB?B?B@B?DBBDBD@D@D@F?F?FDLDDLNnAz@d@XTFBABABAB?D@B@B@@@BBBB@D@B@F@H?F?HAFAFCFCDCDEBE@C?E?EAKJKLCLAZ?r@BxAFnBL|AV|B^jCn@bC`A~CbAjClAhClAbCz@lBpAnDp@tCt@lDXhBT~AJ|@Jx@JnAHnAF|AFfBDdC?lAA~BEvCC~AIbHCbAAj@?r@@PBNDPFFHFFLDT@TCVERGNSHQ?[MCoA?S?a@f@_SD{A@yA@sB?EAyAGuBGgBMeBM}AW_CU_B[kBk@iCq@gC_@mAe@sAy@oBq@yA{@gBu@}Aw@mBq@oBg@aB]uAq@{C]eBw@oDGWi@qDk@oDGe@Kk@GYCACACCCCAEAESZILAJAL@L^~A^`B^pBZnB@FHn@@^@HA\\CVGRIVOVSRSRg@b@KFQJQLSNORY^Q^IZOr@Id@CFO^s@vAgAxBq@lAaBvAmAjAiBbCqAdBy@~@wB|B_@`@w@f@s@^k@L_APsCJO@UMs@CQAc@HsBh@g@Na@Ve@Nc@NOHMJGDQTOXIRi@lCUjAADWrAQl@c@v@S\\EHKfBgAQk@IcBYnCb@fAPJgBDIR]b@w@Pm@VsA@ETkAh@mCHSNYPUFELKNIb@Od@O`@Wf@OrBi@b@IP@r@BTLNArCK~@Qj@Mr@_@v@g@^a@vB}Bx@_AHK",
+ "selfOverlap": 0.287,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 50.415883,
+   "longitude": -4.186052,
+   "heading": 141.5
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 50.41236,
+   "longitude": -4.177821,
+   "heading": 61.1
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 50.407642,
+   "longitude": -4.189539,
+   "heading": 252.9
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 50.407456,
+   "longitude": -4.192361,
+   "heading": 87.4
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 50.411547,
+   "longitude": -4.179781,
+   "heading": 63.8
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 50.415522,
+   "longitude": -4.185601,
+   "heading": 321.5
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 50.422744,
+   "longitude": -4.191447,
+   "heading": 9.1
+  },
+  {
+   "name": "Plymouth test centre",
+   "latitude": 50.415883,
+   "longitude": -4.186052,
+   "heading": 141.3
+  }
+ ],
+ "contentHash": "2e94c33214b5463e",
+ "situations": {
+  "roundabouts": 4,
+  "trafficSignals": 0,
+  "stopSigns": 0,
+  "giveWaySigns": 2,
+  "railwayCrossings": 0,
+  "leftTurns": 1,
+  "rightTurns": 0,
+  "uTurns": 1,
+  "roadClassMetres": {
+   "street": 2915,
+   "secondary": 2006,
+   "trunk": 1974,
+   "secondary_link": 254,
+   "unknown": 0
+  },
+  "speedLimitMetres": {
+   "30 mph": 505,
+   "60 mph": 2909,
+   "70 mph": 43
+  },
+  "unknownSpeedLimitMetres": 3692,
+  "highSpeedMetres": 2952,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Ernesettle Lane",
+   "The Parkway"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southeast on Ernesettle Lane.",
+   "name": "Ernesettle Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 821,
+   "duration": 107,
+   "location": [
+    50.415883,
+    -4.186052
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ernesettle Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.41236,
+    -4.177821
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Ernesettle Lane.",
+   "name": "Ernesettle Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 51,
+   "duration": 7,
+   "location": [
+    50.41236,
+    -4.177821
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto B3413.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 171,
+   "duration": 23,
+   "location": [
+    50.412265,
+    -4.177232
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto A38.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 999,
+   "duration": 83,
+   "location": [
+    50.411144,
+    -4.177771
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.407642,
+    -4.189539
+   ]
+  },
+  {
+   "instruction": "Drive west on A38/The Parkway.",
+   "name": "The Parkway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 541,
+   "duration": 33,
+   "location": [
+    50.407642,
+    -4.189539
+   ]
+  },
+  {
+   "instruction": "Enter Tamar Bridge Roundabout and take the 3rd exit onto A38/The Parkway.",
+   "name": "The Parkway",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 480,
+   "duration": 46,
+   "location": [
+    50.407442,
+    -4.197097
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "The Parkway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.407456,
+    -4.192361
+   ]
+  },
+  {
+   "instruction": "Drive east on A38/The Parkway.",
+   "name": "The Parkway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 952,
+   "duration": 67,
+   "location": [
+    50.407456,
+    -4.192361
+   ]
+  },
+  {
+   "instruction": "Take the slip road towards St. Budeaux/Ernesettle.",
+   "name": "",
+   "type": "on ramp",
+   "modifier": "slight left",
+   "distance": 69,
+   "duration": 15,
+   "location": [
+    50.411273,
+    -4.180655
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.411547,
+    -4.179781
+   ]
+  },
+  {
+   "instruction": "Drive east on A38.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 185,
+   "duration": 18,
+   "location": [
+    50.411547,
+    -4.179781
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Ernesettle Lane.",
+   "name": "Ernesettle Lane",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 836,
+   "duration": 108,
+   "location": [
+    50.412157,
+    -4.17735
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ernesettle Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.415522,
+    -4.185601
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Ernesettle Lane.",
+   "name": "Ernesettle Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 991,
+   "duration": 126,
+   "location": [
+    50.415522,
+    -4.185601
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ernesettle Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.422744,
+    -4.191447
+   ]
+  },
+  {
+   "instruction": "Drive north on Ernesettle Lane.",
+   "name": "Ernesettle Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 56,
+   "duration": 8,
+   "location": [
+    50.422744,
+    -4.191447
+   ]
+  },
+  {
+   "instruction": "Make a right U-turn to stay on Ernesettle Lane.",
+   "name": "Ernesettle Lane",
+   "type": "continue",
+   "modifier": "uturn",
+   "distance": 996,
+   "duration": 133,
+   "location": [
+    50.423238,
+    -4.191323
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ernesettle Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.415883,
+    -4.186052
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "304 geometry points over 7 connected sections; largest checkpoint snap 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T00:12:04Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "fail",
+   "detail": "1 U-turn manoeuvre(s)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T00:12:04Z",
+   "blocking": true
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "13 min, 4.4 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T00:12:04Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "4 roundabouts, 0 signal-controlled junctions, 1 turns, 2 speed-limit bands, 4 road classes; few turns",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T00:12:04Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T00:12:04Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "8 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T00:12:04Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "fail",
+   "detail": "No junction suitable for a missed-turn test. 0/0 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.2 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T00:12:04Z",
+   "blocking": true
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 29% of its own roads; shares 81% with plymouth-g12",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T00:12:07Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 240,
+  "loopRadiusMetres": 900,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    50.40793,
+    -4.188268
+   ],
+   [
+    50.407712,
+    -4.197103
+   ],
+   [
+    50.422164,
+    -4.191591
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "plymouth-g01": 0.114,
+  "plymouth-g02": 0.0,
+  "plymouth-g03": 0.0,
+  "plymouth-g04": 0.0,
+  "plymouth-g05": 0.0,
+  "plymouth-g06": 0.0,
+  "plymouth-g07": 0.0,
+  "plymouth-g08": 0.0,
+  "plymouth-g09": 0.0,
+  "plymouth-g10": 0.0,
+  "plymouth-g12": 0.81,
+  "plymouth-g13": 0.114,
+  "plymouth-g14": 0.0,
+  "plymouth-g15": 0.0
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Turn, access and direction restrictions: 1 U-turn manoeuvre(s)",
+  "Estimated duration and distance: 13 min, 4.4 miles (target about 30 min; free-flow estimate, real traffic varies)",
+  "Forward reconnection after a missed turn: No junction suitable for a missed-turn test. 0/0 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.2 km",
+  "Similarity to other routes and self-repetition: repeats 29% of its own roads; shares 81% with plymouth-g12"
+ ],
+ "score": 13.8,
+ "version": 1,
+ "generatedAt": "2026-12-05T00:12:07Z"
+}

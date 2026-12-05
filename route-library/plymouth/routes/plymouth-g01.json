@@ -1,0 +1,440 @@
+{
+ "id": "plymouth-g01",
+ "centreId": "plymouth",
+ "sector": 0,
+ "title": "Lakeside Drive and Northolt Avenue",
+ "distanceMetres": 4636,
+ "durationSeconds": 605,
+ "geometry": "gzurHxqpXIJy@~@wB|B_@`@w@f@s@^k@L_APsCJO@UMs@CQAc@HsBh@g@Na@Ve@Nc@NOHMJGDQTOXIRi@lCUjAADWrAQl@c@v@S\\EHKfBgAQC?kCc@nCb@fAPJgBDIR]b@w@Pm@VsA@ETkAh@mCHSNYPUFELKNIb@Od@O`@Wf@OrBi@b@IP@r@BTLNArCKEo@OoCAQGyACUI{@QsBa@aDGAGCCK{An@W@Q?[M[]M]I[COGg@CUCUq@FO@y@AuAAUAu@Ai@CWE]MYMIG]YOUWa@Ws@Oo@Kq@IuAAe@@q@HgAJ}@ZwBLq@|@}ERiAxAgIVuAPq@Na@Pa@DIFKR[\\Y\\Wb@Uh@Od@CZ@XBh@PDBFBHBHFHFJHJJLNPTFHFJFLFJDJDNFLBLDLDNBNDTDTBTBXDj@@^?\\?V?VAd@AjA?PAV?d@?dA@v@?X@XBrA@n@?P@N?b@?P?PAP?P?NAPAP?DATABC`@CRARAHALEXCLCRCRCL?BETEPEPELGRIPIRGNKPOTORMLMJIHKHKFQHOHMBEBG@BTBTFf@BNHZL\\Z\\ZLP?VAzAo@AMBKBCFEF?DHBJAPAFGD`@`DZnDBTFxA@PNnCDn@~@Qj@Mr@_@v@g@^a@vB}Bx@_AHK",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 50.415883,
+   "longitude": -4.186052,
+   "heading": 323.5
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 50.422542,
+   "longitude": -4.191497,
+   "heading": 9.1
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 50.418287,
+   "longitude": -4.185836,
+   "heading": 76.5
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 50.421842,
+   "longitude": -4.178346,
+   "heading": 113.2
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 50.418615,
+   "longitude": -4.181865,
+   "heading": 287.4
+  },
+  {
+   "name": "Plymouth test centre",
+   "latitude": 50.415883,
+   "longitude": -4.186052,
+   "heading": 141.3
+  }
+ ],
+ "contentHash": "ff7c937f28e04385",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 0,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 4,
+  "rightTurns": 0,
+  "uTurns": 1,
+  "roadClassMetres": {
+   "street": 4636,
+   "unknown": 0
+  },
+  "speedLimitMetres": {
+   "30 mph": 239
+  },
+  "unknownSpeedLimitMetres": 4397,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Ernesettle Lane",
+   "Lakeside Drive",
+   "Northolt Avenue",
+   "Uxbridge Drive"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northwest on Ernesettle Lane.",
+   "name": "Ernesettle Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 917,
+   "duration": 116,
+   "location": [
+    50.415883,
+    -4.186052
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ernesettle Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.422542,
+    -4.191497
+   ]
+  },
+  {
+   "instruction": "Drive north on Ernesettle Lane.",
+   "name": "Ernesettle Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 78,
+   "duration": 11,
+   "location": [
+    50.422542,
+    -4.191497
+   ]
+  },
+  {
+   "instruction": "Make a right U-turn to stay on Ernesettle Lane.",
+   "name": "Ernesettle Lane",
+   "type": "continue",
+   "modifier": "uturn",
+   "distance": 721,
+   "duration": 96,
+   "location": [
+    50.423238,
+    -4.191323
+   ]
+  },
+  {
+   "instruction": "Turn left onto Northolt Avenue.",
+   "name": "Northolt Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 138,
+   "duration": 19,
+   "location": [
+    50.418064,
+    -4.187748
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Northolt Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.418287,
+    -4.185836
+   ]
+  },
+  {
+   "instruction": "Drive east on Northolt Avenue.",
+   "name": "Northolt Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 103,
+   "duration": 14,
+   "location": [
+    50.418287,
+    -4.185836
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Northolt Avenue.",
+   "name": "Northolt Avenue",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 189,
+   "duration": 26,
+   "location": [
+    50.418547,
+    -4.184449
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lakeside Drive.",
+   "name": "Lakeside Drive",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 636,
+   "duration": 83,
+   "location": [
+    50.41982,
+    -4.183599
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lakeside Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.421842,
+    -4.178346
+   ]
+  },
+  {
+   "instruction": "Drive east on Lakeside Drive.",
+   "name": "Lakeside Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 927,
+   "duration": 117,
+   "location": [
+    50.421842,
+    -4.178346
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lakeside Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.418615,
+    -4.181865
+   ]
+  },
+  {
+   "instruction": "Drive west on Uxbridge Drive.",
+   "name": "Uxbridge Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 191,
+   "duration": 25,
+   "location": [
+    50.418615,
+    -4.181865
+   ]
+  },
+  {
+   "instruction": "Turn left onto Northolt Avenue.",
+   "name": "Northolt Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 175,
+   "duration": 24,
+   "location": [
+    50.41982,
+    -4.183599
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Northolt Avenue.",
+   "name": "Northolt Avenue",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 286,
+   "duration": 39,
+   "location": [
+    50.418648,
+    -4.184358
+   ]
+  },
+  {
+   "instruction": "Turn left onto Ernesettle Lane.",
+   "name": "Ernesettle Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 275,
+   "duration": 35,
+   "location": [
+    50.418064,
+    -4.187748
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ernesettle Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.415883,
+    -4.186052
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "251 geometry points over 5 connected sections; largest checkpoint snap 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T00:11:53Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "fail",
+   "detail": "1 U-turn manoeuvre(s)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T00:11:53Z",
+   "blocking": true
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "10 min, 2.9 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T00:11:53Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "2 roundabouts, 0 signal-controlled junctions, 4 turns, 0 speed-limit bands, 1 road classes; few turns; little variety in road type or speed limit",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T00:11:53Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T00:11:53Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "6 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T00:11:53Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "2/2 simulated missed turns found a legal forward connector; largest gap between reconnection points 0.9 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T00:11:53Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 0% of its own roads; shares 75% with plymouth-g14",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T00:12:07Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    50.41982,
+    -4.183599
+   ],
+   "missedInstruction": "Turn left onto Lakeside Drive.",
+   "wrongExitBearing": 168,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 117,
+   "connectorMetres": 834,
+   "connector": "{ovrHt`pXLKLMNSNUJQYg@o@iAUa@KPGFEDyAp@sABqDIa@O_@a@s@`Bg@jAWa@Ws@Oo@Kq@IuAAe@@q@HgAJ}@ZwBLq@|@}ERiA"
+  },
+  {
+   "at": [
+    50.41982,
+    -4.183599
+   ],
+   "missedInstruction": "Turn left onto Northolt Avenue.",
+   "wrongExitBearing": 353,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 73,
+   "connectorMetres": 576,
+   "connector": "gvvrHvbpXO?uAAUAu@Ai@CWE]MYMIG]YOUWa@Ws@Oo@Kq@IuAAe@@q@HgAJ}@ZwBLq@|@}ERiA"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 0,
+  "loopRadiusMetres": 900,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    50.422966,
+    -4.191391
+   ],
+   [
+    50.422409,
+    -4.180458
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "plymouth-g02": 0.0,
+  "plymouth-g03": 0.0,
+  "plymouth-g04": 0.0,
+  "plymouth-g05": 0.0,
+  "plymouth-g06": 0.0,
+  "plymouth-g07": 0.0,
+  "plymouth-g08": 0.0,
+  "plymouth-g09": 0.0,
+  "plymouth-g10": 0.0,
+  "plymouth-g11": 0.25,
+  "plymouth-g12": 0.0,
+  "plymouth-g13": 0.25,
+  "plymouth-g14": 0.75,
+  "plymouth-g15": 0.75
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Turn, access and direction restrictions: 1 U-turn manoeuvre(s)",
+  "Estimated duration and distance: 10 min, 2.9 miles (target about 30 min; free-flow estimate, real traffic varies)"
+ ],
+ "score": 29.9,
+ "version": 1,
+ "generatedAt": "2026-12-05T00:12:07Z"
+}
