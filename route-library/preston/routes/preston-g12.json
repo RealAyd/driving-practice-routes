@@ -1,0 +1,663 @@
+{
+ "id": "preston-g12",
+ "centreId": "preston",
+ "sector": 264,
+ "title": "Blackpool Road and Riversway",
+ "distanceMetres": 8360,
+ "durationSeconds": 1018,
+ "geometry": "oacgIdhxOu@yCo@gCKWe@OSlBOhBEZGr@?h@@j@BDHv@XxAVt@f@zAHX\\hA@Dd@~Af@`BXbAb@xABHRr@LfABh@BXBhAAlA?NGpAC\\?T?J@LBPDNBD\\XLLf@Nj@NpA\\^RRPFHLDR@J?NDHFNTFXJdAD`A?b@@Vx@~Sj@Gk@Fy@_TA{@EaAKeAGYOUIGOEK?SAMEGISQ_@SqA]k@Og@OI?I?IBGDGDA@EDEBG?GCEGACMQ]a@_@Iy@Ko@AI?_@Ai@A[?CxCA`@C`CAf@mAlg@UdJOfDQvC_@bDi@~DwCvNQdAc@jCMnAIv@I|@G~@CRATYlEGhDKh@AtA@hB@nBDlBDr@?j@Db@Dd@Hb@FTHZHVBJF\\Ft@?`@GXGNKFKHMBI@Ua@GOAMAGCMCOAO?M?GA[@KBo@JmA?MAw@Au@EeDAqB@mD@oI?k@?gA?qACuAEsAI_Be@cFE_@a@qCQqAc@cCOy@Sw@W_A]aAYi@IOE[c@o@yAaCu@yAk@aBSkAMiAKqA?MAeA?Q@yA?cBEcBYiEQsBCa@Ge@OwB_@uEAMKaBOo@ImAKeAIy@Q{AAKM{@Ik@SyAGe@Iu@Iw@@m@YeEIcAG_BEyBGgCEaBW_KIyBIiACYi@cGYqEMs@Ew@GaB?SCsA?I?_@FW?wDBeAHiBT}CP}B?_@@Q?IDs@Hq@D{@?EXkI?SAo@ZKJ@NHVPRZ~DnA|Af@rBr@THd@H^Fr@@|AKXCLC^Cd@GnAE`AD??tBVVDD@P@F@H@FBNJDDb@Zj@b@TH`AALGDEHEDGBGDGFCF?FDBFBH@H?JAHCHCRATCV@VDjAB`@B^MFYLQH[LOH{@\\KHER?XFv@RvB^nD`@`DdAhHNjAb@~CDt@?^ApAd@NJVn@fCt@xC",
+ "selfOverlap": 0.034,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.760398,
+   "longitude": -2.75091,
+   "heading": 59.2
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.757788,
+   "longitude": -2.759759,
+   "heading": 267.1
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.761408,
+   "longitude": -2.758598,
+   "heading": 273.3
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.763333,
+   "longitude": -2.773959,
+   "heading": 293.7
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.764062,
+   "longitude": -2.776398,
+   "heading": 90.2
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.767225,
+   "longitude": -2.762047,
+   "heading": 76.1
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.769182,
+   "longitude": -2.746587,
+   "heading": 86.0
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.763658,
+   "longitude": -2.740566,
+   "heading": 186.8
+  },
+  {
+   "name": "Preston test centre",
+   "latitude": 53.760398,
+   "longitude": -2.75091,
+   "heading": 239.2
+  }
+ ],
+ "contentHash": "9300f8bb46a4974d",
+ "situations": {
+  "roundabouts": 4,
+  "trafficSignals": 9,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 5,
+  "rightTurns": 4,
+  "uTurns": 1,
+  "roadClassMetres": {
+   "trunk": 4717,
+   "street": 2663,
+   "tertiary": 933,
+   "service": 48,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "30 mph": 5851,
+   "50 mph": 2175
+  },
+  "unknownSpeedLimitMetres": 334,
+  "highSpeedMetres": 2175,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Blackpool Road",
+   "Riversway",
+   "Chain Caul Way",
+   "Pedders Lane",
+   "Wallend Road",
+   "Chain Caul Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northeast on Chain Caul Road.",
+   "name": "Chain Caul Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 143,
+   "duration": 21,
+   "location": [
+    53.760398,
+    -2.75091
+   ]
+  },
+  {
+   "instruction": "Turn left onto Chain Caul Way.",
+   "name": "Chain Caul Way",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 620,
+   "duration": 91,
+   "location": [
+    53.761162,
+    -2.749262
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Nelson Road.",
+   "name": "Nelson Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 282,
+   "duration": 43,
+   "location": [
+    53.759729,
+    -2.757771
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Nelson Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.757788,
+    -2.759759
+   ]
+  },
+  {
+   "instruction": "Drive west on Wallend Road.",
+   "name": "Wallend Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 232,
+   "duration": 35,
+   "location": [
+    53.757788,
+    -2.759759
+   ]
+  },
+  {
+   "instruction": "Turn left.",
+   "name": "",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 24,
+   "duration": 12,
+   "location": [
+    53.757486,
+    -2.763242
+   ]
+  },
+  {
+   "instruction": "Make a right U-turn.",
+   "name": "",
+   "type": "continue",
+   "modifier": "uturn",
+   "distance": 24,
+   "duration": 12,
+   "location": [
+    53.757271,
+    -2.763201
+   ]
+  },
+  {
+   "instruction": "Turn right onto Wallend Road.",
+   "name": "Wallend Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 510,
+   "duration": 76,
+   "location": [
+    53.757486,
+    -2.763242
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Nelson Way.",
+   "name": "Nelson Way",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 137,
+   "duration": 22,
+   "location": [
+    53.75972,
+    -2.758076
+   ]
+  },
+  {
+   "instruction": "Keep right to take Nelson Way.",
+   "name": "Nelson Way",
+   "type": "fork",
+   "modifier": "slight right",
+   "distance": 57,
+   "duration": 8,
+   "location": [
+    53.760871,
+    -2.75768
+   ]
+  },
+  {
+   "instruction": "Turn left onto A583/Riversway.",
+   "name": "Riversway",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 62,
+   "duration": 4,
+   "location": [
+    53.761381,
+    -2.757664
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Riversway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.761408,
+    -2.758598
+   ]
+  },
+  {
+   "instruction": "Drive west on A583/Riversway.",
+   "name": "Riversway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1045,
+   "duration": 61,
+   "location": [
+    53.761408,
+    -2.758598
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Riversway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.763333,
+    -2.773959
+   ]
+  },
+  {
+   "instruction": "Drive northwest on A583/Riversway. Continue on A583.",
+   "name": "Riversway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 520,
+   "duration": 36,
+   "location": [
+    53.763333,
+    -2.773959
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto A5085/Blackpool Road.",
+   "name": "Blackpool Road",
+   "type": "roundabout",
+   "modifier": "straight",
+   "distance": 525,
+   "duration": 39,
+   "location": [
+    53.763707,
+    -2.781618
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Blackpool Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.764062,
+    -2.776398
+   ]
+  },
+  {
+   "instruction": "Drive east on A5085/Blackpool Road.",
+   "name": "Blackpool Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1045,
+   "duration": 96,
+   "location": [
+    53.764062,
+    -2.776398
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Blackpool Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.767225,
+    -2.762047
+   ]
+  },
+  {
+   "instruction": "Drive east on A5085/Blackpool Road.",
+   "name": "Blackpool Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1045,
+   "duration": 118,
+   "location": [
+    53.767225,
+    -2.762047
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Blackpool Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.769182,
+    -2.746587
+   ]
+  },
+  {
+   "instruction": "Drive east on A5085/Blackpool Road.",
+   "name": "Blackpool Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 475,
+   "duration": 70,
+   "location": [
+    53.769182,
+    -2.746587
+   ]
+  },
+  {
+   "instruction": "Turn right onto Pedders Lane.",
+   "name": "Pedders Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 569,
+   "duration": 84,
+   "location": [
+    53.768653,
+    -2.739481
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Pedders Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.763669,
+    -2.740564
+   ]
+  },
+  {
+   "instruction": "Drive south on Pedders Lane.",
+   "name": "Pedders Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 243,
+   "duration": 52,
+   "location": [
+    53.763669,
+    -2.740564
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Navigation Way.",
+   "name": "Navigation Way",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 121,
+   "duration": 19,
+   "location": [
+    53.761575,
+    -2.74108
+   ]
+  },
+  {
+   "instruction": "Turn right onto Chain Caul Way.",
+   "name": "Chain Caul Way",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 102,
+   "duration": 18,
+   "location": [
+    53.761358,
+    -2.742474
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Chain Caul Way.",
+   "name": "Chain Caul Way",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 437,
+   "duration": 72,
+   "location": [
+    53.762232,
+    -2.742954
+   ]
+  },
+  {
+   "instruction": "Turn left onto Chain Caul Road.",
+   "name": "Chain Caul Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 143,
+   "duration": 27,
+   "location": [
+    53.761162,
+    -2.749262
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Chain Caul Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.760398,
+    -2.75091
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "328 geometry points over 8 connected sections; largest checkpoint snap 1.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T06:12:33Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "fail",
+   "detail": "1 U-turn manoeuvre(s); short unsuitable section: service 48 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T06:12:33Z",
+   "blocking": true
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "17 min, 5.2 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T06:12:33Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "4 roundabouts, 9 signal-controlled junctions, 9 turns, 2 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T06:12:33Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T06:12:33Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "9 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 1.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T06:12:33Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "fail",
+   "detail": "0/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T06:12:33Z",
+   "blocking": true
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 3% of its own roads; shares 44% with preston-g01",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T06:12:42Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.757486,
+    -2.763242
+   ],
+   "missedInstruction": "Turn left.",
+   "wrongExitBearing": 262,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 3,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    53.757486,
+    -2.763242
+   ],
+   "missedInstruction": "Turn right onto Wallend Road.",
+   "wrongExitBearing": 262,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 3,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    53.763707,
+    -2.781618
+   ],
+   "missedInstruction": "Enter the roundabout and take the 3rd exit onto A5085/Blackpool Road.",
+   "wrongExitBearing": 204,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    },
+    {
+     "targetCheckpoint": 6,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    }
+   ],
+   "reason": "no acceptable connector: directions:driving returned NoSegment: Could not find a matching segment for input coordinates | directions:driving returned NoSegment: Could not find a matching segment for input coordinates | directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+  },
+  {
+   "at": [
+    53.761358,
+    -2.742474
+   ],
+   "missedInstruction": "Turn right onto Chain Caul Way.",
+   "ok": false,
+   "reason": "no forward checkpoint left"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 264,
+  "loopRadiusMetres": 1045,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    53.757514,
+    -2.762926
+   ],
+   [
+    53.766866,
+    -2.764552
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "preston-g01": 0.438,
+  "preston-g02": 0.33,
+  "preston-g03": 0.108,
+  "preston-g04": 0.108,
+  "preston-g05": 0.108,
+  "preston-g06": 0.0,
+  "preston-g07": 0.0,
+  "preston-g08": 0.0,
+  "preston-g09": 0.034,
+  "preston-g10": 0.345,
+  "preston-g11": 0.345,
+  "preston-g13": 0.325,
+  "preston-g14": 0.325,
+  "preston-g15": 0.34
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Turn, access and direction restrictions: 1 U-turn manoeuvre(s); short unsuitable section: service 48 m",
+  "Estimated duration and distance: 17 min, 5.2 miles (target about 30 min; free-flow estimate, real traffic varies)",
+  "Forward reconnection after a missed turn: 0/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km"
+ ],
+ "score": 44.3,
+ "version": 1,
+ "generatedAt": "2026-12-05T06:12:42Z"
+}

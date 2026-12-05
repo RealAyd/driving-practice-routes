@@ -1,0 +1,881 @@
+{
+ "id": "preston-g05",
+ "centreId": "preston",
+ "sector": 96,
+ "title": "Liverpool Road and Chain Caul Way",
+ "distanceMetres": 11232,
+ "durationSeconds": 1826,
+ "geometry": "oacgIdhxOu@yCo@gCKWe@O@qA?_@Eu@c@_DOkAeAiHa@aD_@oDSwBGw@?YDSJIz@]NIZMPIXMLGC_@Ca@EkAAWCUESEOEEIGMEQEaA@UIk@c@c@[EEOKGCIAGAQAEAWEuBW??aAEoADe@F_@BMBYB}AJs@A_@Ge@IUIsBs@}Ag@_EoAg@QGAIEKC]OM{@?CAIu@kGIi@Ea@Gi@a@_DUcBMcAIs@xDsHjA_Cl@oAn@sABFdAtBh@`Ax@bBLWnAkCfBaDDI?AlCaF`@iAHWD[D_@BYA{@@oC?o@?qB?uD?_BBuAL}BLeAHk@ZuBT{ADYPmARoAD]FS@IDQFYR\\JPNDF?H?TCDKHGJIF@TOFEPMtBuA`FkDb@YtCuBh@_@JIb@[ZSrCiBNKHENYBC@?\\U~@e@HGHERKjAk@rBiALYDC\\ULI?ARKN?VQlAw@d@[bBaAf@[j@[ZSVQZOBCp@c@HEFC@A@AFCDCRIH^@F@F@FDVR~@HZ@FjAlFPr@pDzPj@fBH\\FNFXJ`AFXRz@f@~AJXb@lBPx@f@rBl@rB??Tl@Ph@FPHVBJ^x@DJPb@Nl@Jd@JPTbA@D@FFXLx@Hj@@JFhA?|@?P?j@@f@@n@AN@\\?`@Bj@RfDp@pEF\\l@vDDZj@|DX|BFd@BT@P@LNjABLJd@ZbADLFLNZ~CvD~@bADO^wALKhF_EmCgGk@oD?E_AsGJkCBc@MaJA}E{CL{@BS?_@Ds@Bs@@eAAu@Be@@I@C?C?G@M?K@?m@A_@?e@CYEs@AKC_@AICOIi@_@kBAYKe@Om@Qc@EK_@y@CKIWGQQi@Um@m@sBg@sBQy@c@mBKYg@_BS{@GYIWGUCIKa@WmAWiAqD{PQs@kAmFAGI[S_AEWAGAGAGI_@??Kw@AMACGg@MaAHA@?@?B@@?@B@FHXJ`@DJFR@BBHBFHP@B?D?^I?CAE?WCSHEBGBA@A@GBIDq@b@CB[NWP[Rk@Zg@ZcB`AsBrAWfACNMd@K`@C^]pCCRc@nD{AjJ[~Ag@~B_@jDCPe@fEk@`DSp@Wh@k@v@s@n@QHa@Te@He@DmBHw@F[PQR]h@GNG^G\\CZGZCJIVYZWZcAjA]f@[v@Qr@Iv@Ex@QnCMjCGtA?jABtALt@NJ`@F`@?X?JA^?NFTT@HFRFdFDtCB|CBvC@Z?`ACt@Cz@?J?z@FpD?r@@h@@h@Bp@BNDPFNBFBH@H?JAHCHCRATCV@VDjAB`@B^MFYLQH[LOH{@\\KHER?XFv@RvB^nD`@`DdAhHNjAb@~CDt@?^ApAd@NJVn@fCt@xC",
+ "selfOverlap": 0.149,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.760398,
+   "longitude": -2.75091,
+   "heading": 59.2
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.763651,
+   "longitude": -2.740568,
+   "heading": 6.8
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.768591,
+   "longitude": -2.733735,
+   "heading": 135.7
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.764377,
+   "longitude": -2.724097,
+   "heading": 111.7
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.756293,
+   "longitude": -2.717587,
+   "heading": 156.5
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.751072,
+   "longitude": -2.725702,
+   "heading": 233.0
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.747009,
+   "longitude": -2.737663,
+   "heading": 154.0
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.750049,
+   "longitude": -2.728817,
+   "heading": 78.7
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.754225,
+   "longitude": -2.716217,
+   "heading": 66.2
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.759504,
+   "longitude": -2.727274,
+   "heading": 340.2
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 53.761545,
+   "longitude": -2.737682,
+   "heading": 267.9
+  },
+  {
+   "name": "Preston test centre",
+   "latitude": 53.760398,
+   "longitude": -2.75091,
+   "heading": 239.2
+  }
+ ],
+ "contentHash": "499e1a94783f03bb",
+ "situations": {
+  "roundabouts": 3,
+  "trafficSignals": 21,
+  "stopSigns": 0,
+  "giveWaySigns": 1,
+  "railwayCrossings": 2,
+  "leftTurns": 10,
+  "rightTurns": 10,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 4581,
+   "street": 2905,
+   "secondary": 963,
+   "primary_link": 918,
+   "primary": 862,
+   "tertiary_link": 710,
+   "trunk": 293,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1859,
+   "30 mph": 8841
+  },
+  "unknownSpeedLimitMetres": 533,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Liverpool Road",
+   "Chain Caul Way",
+   "Mariners Way",
+   "West Strand",
+   "Port Way",
+   "Tulketh Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northeast on Chain Caul Road.",
+   "name": "Chain Caul Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 143,
+   "duration": 25,
+   "location": [
+    53.760398,
+    -2.75091
+   ]
+  },
+  {
+   "instruction": "Turn right onto Chain Caul Way.",
+   "name": "Chain Caul Way",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 437,
+   "duration": 73,
+   "location": [
+    53.761162,
+    -2.749262
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Chain Caul Way.",
+   "name": "Chain Caul Way",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 102,
+   "duration": 18,
+   "location": [
+    53.762232,
+    -2.742954
+   ]
+  },
+  {
+   "instruction": "Turn left onto Navigation Way.",
+   "name": "Navigation Way",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 77,
+   "duration": 16,
+   "location": [
+    53.761358,
+    -2.742474
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Pedders Way.",
+   "name": "Pedders Way",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 248,
+   "duration": 61,
+   "location": [
+    53.761522,
+    -2.74135
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Pedders Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.763669,
+    -2.740564
+   ]
+  },
+  {
+   "instruction": "Drive north on Pedders Lane.",
+   "name": "Pedders Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 565,
+   "duration": 95,
+   "location": [
+    53.763669,
+    -2.740564
+   ]
+  },
+  {
+   "instruction": "Turn right onto A5085/Blackpool Road.",
+   "name": "Blackpool Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 293,
+   "duration": 43,
+   "location": [
+    53.768653,
+    -2.739481
+   ]
+  },
+  {
+   "instruction": "Turn right onto Newton Road.",
+   "name": "Newton Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 145,
+   "duration": 32,
+   "location": [
+    53.769522,
+    -2.735275
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Newton Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.768591,
+    -2.733735
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Newton Road.",
+   "name": "Newton Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 135,
+   "duration": 27,
+   "location": [
+    53.768591,
+    -2.733735
+   ]
+  },
+  {
+   "instruction": "Turn right onto Beech Grove.",
+   "name": "Beech Grove",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 136,
+   "duration": 25,
+   "location": [
+    53.76774,
+    -2.732277
+   ]
+  },
+  {
+   "instruction": "Turn left onto Tulketh Road/A5072.",
+   "name": "Tulketh Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 734,
+   "duration": 99,
+   "location": [
+    53.766869,
+    -2.733736
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Tulketh Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.764377,
+    -2.724097
+   ]
+  },
+  {
+   "instruction": "Drive east on Tulketh Road/A5072.",
+   "name": "Tulketh Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 103,
+   "duration": 28,
+   "location": [
+    53.764377,
+    -2.724097
+   ]
+  },
+  {
+   "instruction": "Turn right onto Watery Lane/A583.",
+   "name": "Watery Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 24,
+   "duration": 6,
+   "location": [
+    53.76401,
+    -2.722657
+   ]
+  },
+  {
+   "instruction": "Turn left onto A5072/West Strand.",
+   "name": "West Strand",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 918,
+   "duration": 174,
+   "location": [
+    53.763849,
+    -2.722904
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "West Strand",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.756293,
+    -2.717587
+   ]
+  },
+  {
+   "instruction": "Drive south on Strand Road/B5254.",
+   "name": "Strand Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 247,
+   "duration": 45,
+   "location": [
+    53.756293,
+    -2.717587
+   ]
+  },
+  {
+   "instruction": "Turn right onto Liverpool Road/B5254.",
+   "name": "Liverpool Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 715,
+   "duration": 91,
+   "location": [
+    53.754226,
+    -2.716211
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Liverpool Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.751087,
+    -2.725669
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Liverpool Road.",
+   "name": "Liverpool Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 969,
+   "duration": 152,
+   "location": [
+    53.751087,
+    -2.725669
+   ]
+  },
+  {
+   "instruction": "Turn left onto Clovelly Drive.",
+   "name": "Clovelly Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 49,
+   "duration": 17,
+   "location": [
+    53.747273,
+    -2.738241
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Clovelly Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.747009,
+    -2.737663
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Clovelly Drive.",
+   "name": "Clovelly Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 144,
+   "duration": 26,
+   "location": [
+    53.747009,
+    -2.737663
+   ]
+  },
+  {
+   "instruction": "Turn left onto Newlands Avenue.",
+   "name": "Newlands Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 528,
+   "duration": 95,
+   "location": [
+    53.745843,
+    -2.736702
+   ]
+  },
+  {
+   "instruction": "Turn left onto Cop Lane.",
+   "name": "Cop Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 326,
+   "duration": 37,
+   "location": [
+    53.747094,
+    -2.729327
+   ]
+  },
+  {
+   "instruction": "Turn right onto Liverpool Road.",
+   "name": "Liverpool Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 47,
+   "duration": 15,
+   "location": [
+    53.750016,
+    -2.72953
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Liverpool Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.750049,
+    -2.728817
+   ]
+  },
+  {
+   "instruction": "Drive east on Liverpool Road.",
+   "name": "Liverpool Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 956,
+   "duration": 142,
+   "location": [
+    53.750049,
+    -2.728817
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Liverpool Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.754226,
+    -2.716211
+   ]
+  },
+  {
+   "instruction": "Drive east on Fishergate Hill.",
+   "name": "Fishergate Hill",
+   "type": "depart",
+   "modifier": "",
+   "distance": 63,
+   "duration": 10,
+   "location": [
+    53.754226,
+    -2.716211
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Fishergate Hill.",
+   "name": "Fishergate Hill",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 83,
+   "duration": 22,
+   "location": [
+    53.754419,
+    -2.715309
+   ]
+  },
+  {
+   "instruction": "Turn right onto Broadgate.",
+   "name": "Broadgate",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 319,
+   "duration": 45,
+   "location": [
+    53.754011,
+    -2.716244
+   ]
+  },
+  {
+   "instruction": "Turn left onto Port Way.",
+   "name": "Port Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 710,
+   "duration": 106,
+   "location": [
+    53.756684,
+    -2.717874
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Port Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.759504,
+    -2.727274
+   ]
+  },
+  {
+   "instruction": "Drive north on Port Way.",
+   "name": "Port Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 205,
+   "duration": 34,
+   "location": [
+    53.759504,
+    -2.727274
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Mariners Way.",
+   "name": "Mariners Way",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 442,
+   "duration": 55,
+   "location": [
+    53.761263,
+    -2.727947
+   ]
+  },
+  {
+   "instruction": "Turn left onto Mariners Way.",
+   "name": "Mariners Way",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 358,
+   "duration": 54,
+   "location": [
+    53.762669,
+    -2.7337
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mariners Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.761545,
+    -2.737682
+   ]
+  },
+  {
+   "instruction": "Drive west on Mariners Way.",
+   "name": "Mariners Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 223,
+   "duration": 34,
+   "location": [
+    53.761545,
+    -2.737682
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Navigation Way.",
+   "name": "Navigation Way",
+   "type": "roundabout",
+   "modifier": "slight right",
+   "distance": 101,
+   "duration": 16,
+   "location": [
+    53.761413,
+    -2.74101
+   ]
+  },
+  {
+   "instruction": "Turn right onto Chain Caul Way.",
+   "name": "Chain Caul Way",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 102,
+   "duration": 18,
+   "location": [
+    53.761358,
+    -2.742474
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Chain Caul Way.",
+   "name": "Chain Caul Way",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 437,
+   "duration": 72,
+   "location": [
+    53.762232,
+    -2.742954
+   ]
+  },
+  {
+   "instruction": "Turn left onto Chain Caul Road.",
+   "name": "Chain Caul Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 143,
+   "duration": 21,
+   "location": [
+    53.761162,
+    -2.749262
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Chain Caul Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.760398,
+    -2.75091
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "481 geometry points over 11 connected sections; largest checkpoint snap 2.7 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T06:12:21Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T06:12:21Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "30 min, 7.0 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T06:12:21Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "3 roundabouts, 21 signal-controlled junctions, 20 turns, 2 speed-limit bands, 7 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T06:12:21Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T06:12:21Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "12 checkpoints with headings reproduce 99% of the route (1.5% length change); every snap within 2.7 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T06:12:21Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.2 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T06:12:21Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 15% of its own roads; shares 60% with preston-g06",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T06:12:42Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.762232,
+    -2.742954
+   ],
+   "missedInstruction": "Turn right to stay on Chain Caul Way.",
+   "wrongExitBearing": 46,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 2,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 379,
+   "connectorMetres": 3565,
+   "connector": "{ocgIjrvO?dCArHAvH?dFDjDRrHTrEr@jI\\rCd@xDlAnLLhCDlA?V@x@G@S?CeDSuDcB_P[sCm@_HU_DWqHE}BC_CCqDCgZAoF?q@A_AOaKIeHGaHEuCCiC@qA@mADcBF_Bd@eID}@Du@DaB@iA?eAAcACaAAMAI?QC_@CW?KGk@Is@Gi@OqAMaAEBe@P{CxAYNiAh@w@Z?_BBuAL}BLeAHk@ZuBT{A"
+  },
+  {
+   "at": [
+    53.76774,
+    -2.732277
+   ],
+   "missedInstruction": "Turn right onto Beech Grove.",
+   "wrongExitBearing": 45,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 187,
+   "connectorMetres": 1212,
+   "connector": "wqdgItotOeDcHlAaExEzJtEjJfBaDDI?AlCaF`@iAHWD[D_@BYA{@@oC?o@?qB?uD?_BBuAL}BLeAHk@ZuBT{A"
+  },
+  {
+   "at": [
+    53.747273,
+    -2.738241
+   ],
+   "missedInstruction": "Turn left onto Clovelly Drive.",
+   "wrongExitBearing": 213,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 204,
+   "connectorMetres": 1104,
+   "connector": "ul`gIf|uOd@l@Zh@GNmAjDoE{FgCcD[`AqAgBbAuCr@gABCFG[cAKe@CMOkAAMAQCUGe@Y}Bk@}DE[m@wDG]q@qESgDCk@?a@A]IQ?]AOAe@?m@A_@?e@CY"
+  },
+  {
+   "at": [
+    53.754011,
+    -2.716244
+   ],
+   "missedInstruction": "Turn right onto Broadgate.",
+   "wrongExitBearing": 184,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 9,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 9,
+   "reason": "legal forward connector to checkpoint 9",
+   "connectorSeconds": 260,
+   "connectorMetres": 1482,
+   "connector": "evagI~oqOL@vBBJ?h@CEeCtAE@fCM@cA@i@BK?wBC}@Ga@EI?OCI?CAE?WCSHEBGBA@A@GBIDq@b@CB[NWP[Rk@Zg@ZcB`AsBrAWfACNMd@K`@C^]pCCRc@nD{AjJ[~Ag@~B_@jDCPe@fEk@`DSp@Wh@k@v@s@n@QH"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 96,
+  "loopRadiusMetres": 1412,
+  "viaCount": 2,
+  "viaSpreadDegrees": 55,
+  "vias": [
+   [
+    53.769286,
+    -2.736404
+   ],
+   [
+    53.748031,
+    -2.737394
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "preston-g01": 0.089,
+  "preston-g02": 0.027,
+  "preston-g03": 0.117,
+  "preston-g04": 0.466,
+  "preston-g06": 0.604,
+  "preston-g07": 0.566,
+  "preston-g08": 0.602,
+  "preston-g09": 0.528,
+  "preston-g10": 0.566,
+  "preston-g11": 0.566,
+  "preston-g12": 0.057,
+  "preston-g13": 0.0,
+  "preston-g14": 0.0,
+  "preston-g15": 0.0
+ },
+ "classification": "ready_for_review",
+ "reasons": [
+  "Advisory \u00b7 Similarity to other routes and self-repetition: repeats 15% of its own roads; shares 60% with preston-g06"
+ ],
+ "score": 73.7,
+ "version": 1,
+ "generatedAt": "2026-12-05T06:12:42Z"
+}
