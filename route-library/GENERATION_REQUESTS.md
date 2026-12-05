@@ -47,3 +47,4 @@ Centres the owner asked to generate, from learners' requests (4 December 2026). 
 | Chertsey | chertsey-london | 2026-12-04 |
 | Hendon | hendon-london | 2026-12-04 |
 | Kettering | kettering | 2026-12-04 |
+| Northampton | northampton | 2026-12-04 |
