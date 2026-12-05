@@ -29,3 +29,4 @@ Centres the owner asked to generate, from learners' requests (4 December 2026). 
 | Durham | durham | 2026-12-04, retried after the start-road fix |
 | Glasgow (Baillieston) | glasgow-baillieston | 2026-12-04, retried after the start-road fix |
 | Herne Bay | herne-bay | 2026-12-04, retried after the start-road fix |
+| Hull | hull | 2026-12-04, retried after the start-road fix |
