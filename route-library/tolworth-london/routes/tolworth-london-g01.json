@@ -1,0 +1,827 @@
+{
+ "id": "tolworth-london-g01",
+ "centreId": "tolworth-london",
+ "sector": 0,
+ "title": "Surbiton Hill Park and Elgar Avenue",
+ "distanceMetres": 8584,
+ "durationSeconds": 1531,
+ "geometry": "uvrxHdhx@aE{AiAa@GACAGECHI`@AHER?@Op@_@lBc@rBGXAJAH@RCPAFEXAHAHGTc@x@IJBH@L?DARCPILAFY~AGZGXqBvK]hBALENw@~DGZKn@D@B@BD@D?HADAFC@CBC?ECCEKNMTSVCFEFEHmCvFoA|B??_BxCO^a@fAQn@Oh@Kd@ELCLI`@Mb@Q`@i@fA}ApC]n@OZQ`@g@|A{@~Bc@nAENCFKV{@vBq@fBOh@CFELITKZAFCHK^GXADCHGRI\\IXGTMXIXSd@KTGL_@x@q@vAMTMTY`@KFOJQJc@Va@XCBC@KFOPKQEGCGi@aAKQc@w@KSIKaAqAm@o@a@a@uAuAaAcAgAcA@Gf@iC??l@eDZ_Bp@qD`AiFBMjCrC??t@v@XXBI~@{DRm@XaAh@mBP_CB_@Rw@XgA@W@K?E?CAAAGAI@G@GBCASAI?GAC?GIUY{@y@aCYw@yAaEEQ]_Ac@uA[y@W}@EMIYCKEMAMEUCOGg@CWIQAIAE?EESEYLE^KDCHFNCFAj@IHAXCRAr@AF?LAj@CB?J?XCH?r@C?O?K?k@AqA?_A@[Hw@D]@O@k@@e@@aA@{B?WE}@E_@_@R[NqAn@SNYJsAt@EDE@CFIDE?AECOAECKCKCMa@_BWiAW}@UgAk@yCa@yBg@mCMy@_@kBI_@K_@U{@[_BG]a@eCa@gCq@aFc@oD]cDYwCWyCGaAC[IuAEcAEcB@aB?g@@wABsA@Q?W@ICEES?G?IDIDAB@@E@K@WFi@LgALeAf@}Cj@}DJWCO@]DOBGDAL@FFBPDAn@SbA[NGHCfBk@XIJCFCR@ZHTDRCRIfDqAfAa@bCuC\\a@v@y@j@k@j@g@p@u@bBkBt@q@pAmAdA}@f@c@|@k@f@`BPb@Pd@nGnMVh@bB|Ex@|Bp@zA~@fB`@~@h@pB^bAxAdDPh@JVPd@fFjO??`ChG`@j@hAdAZRj@ZD?D@@@FBLFNHCLEVADADAJCL?DA@ABGFOhAI^QdAGXEXCHCHAJ?H?BABABCTE@Mp@YvACPADMp@EPSx@AJELIf@i@lCa@zBAHgAhFG^Qv@CNFDB@F@hA`@`EzA",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.38299,
+   "longitude": -0.293312,
+   "heading": 16.4
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.388208,
+   "longitude": -0.303249,
+   "heading": 315.2
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.392658,
+   "longitude": -0.312475,
+   "heading": 311.4
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.394463,
+   "longitude": -0.313736,
+   "heading": 44.5
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.39537,
+   "longitude": -0.312563,
+   "heading": 32.5
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.396472,
+   "longitude": -0.310615,
+   "heading": 114.5
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.394762,
+   "longitude": -0.307874,
+   "heading": 212.1
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.393793,
+   "longitude": -0.298724,
+   "heading": 176.6
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.396516,
+   "longitude": -0.290063,
+   "heading": 66.3
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.395474,
+   "longitude": -0.276567,
+   "heading": 167.2
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 51.389572,
+   "longitude": -0.272869,
+   "heading": 232.4
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 51.384227,
+   "longitude": -0.28356,
+   "heading": 232.0
+  },
+  {
+   "name": "Tolworth (London) test centre",
+   "latitude": 51.38299,
+   "longitude": -0.293312,
+   "heading": 196.4
+  }
+ ],
+ "contentHash": "0c9850e680018740",
+ "situations": {
+  "roundabouts": 4,
+  "trafficSignals": 12,
+  "stopSigns": 0,
+  "giveWaySigns": 2,
+  "railwayCrossings": 0,
+  "leftTurns": 6,
+  "rightTurns": 7,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 3017,
+   "tertiary": 2634,
+   "street": 2475,
+   "secondary": 458,
+   "unknown": 0
+  },
+  "speedLimitMetres": {
+   "20 mph": 8584
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Surbiton Hill Park",
+   "Elgar Avenue",
+   "Upper Brighton Road",
+   "Ewell Road",
+   "Elmbridge Avenue",
+   "St. Mark's Hill"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive north on Douglas Road.",
+   "name": "Douglas Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 167,
+   "duration": 32,
+   "location": [
+    51.38299,
+    -0.293312
+   ]
+  },
+  {
+   "instruction": "Turn left onto Ewell Road/A240.",
+   "name": "Ewell Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 232,
+   "duration": 62,
+   "location": [
+    51.38443,
+    -0.292628
+   ]
+  },
+  {
+   "instruction": "Turn left onto Kingsdowne Road/A3210.",
+   "name": "Kingsdowne Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 401,
+   "duration": 67,
+   "location": [
+    51.38536,
+    -0.295552
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Upper Brighton Road/A243.",
+   "name": "Upper Brighton Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 258,
+   "duration": 33,
+   "location": [
+    51.386766,
+    -0.300812
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Upper Brighton Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.388238,
+    -0.303296
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Upper Brighton Road/A243. Continue on A243.",
+   "name": "Upper Brighton Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 809,
+   "duration": 167,
+   "location": [
+    51.388238,
+    -0.303296
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Upper Brighton Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.392658,
+    -0.312475
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Brighton Road/A243.",
+   "name": "Brighton Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 209,
+   "duration": 39,
+   "location": [
+    51.392658,
+    -0.312475
+   ]
+  },
+  {
+   "instruction": "Turn right onto Portsmouth Road/A307.",
+   "name": "Portsmouth Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 51,
+   "duration": 11,
+   "location": [
+    51.394139,
+    -0.314245
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Portsmouth Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.394463,
+    -0.313736
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Portsmouth Road/A307.",
+   "name": "Portsmouth Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 130,
+   "duration": 19,
+   "location": [
+    51.394463,
+    -0.313736
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Portsmouth Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.39537,
+    -0.312563
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Portsmouth Road/A307.",
+   "name": "Portsmouth Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 169,
+   "duration": 21,
+   "location": [
+    51.39537,
+    -0.312563
+   ]
+  },
+  {
+   "instruction": "Turn right onto St Leonard's Road.",
+   "name": "St Leonard's Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 56,
+   "duration": 10,
+   "location": [
+    51.396663,
+    -0.311284
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "St Leonard's Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.396454,
+    -0.31055
+   ]
+  },
+  {
+   "instruction": "Drive southeast on St Leonard's Road.",
+   "name": "St Leonard's Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 262,
+   "duration": 47,
+   "location": [
+    51.396454,
+    -0.31055
+   ]
+  },
+  {
+   "instruction": "Turn right onto Maple Road.",
+   "name": "Maple Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 94,
+   "duration": 14,
+   "location": [
+    51.395483,
+    -0.307109
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Maple Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.394783,
+    -0.307853
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Maple Road.",
+   "name": "Maple Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 53,
+   "duration": 9,
+   "location": [
+    51.394783,
+    -0.307853
+   ]
+  },
+  {
+   "instruction": "Turn left onto St. James' Road.",
+   "name": "St. James' Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 294,
+   "duration": 57,
+   "location": [
+    51.394382,
+    -0.308265
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto St. Mark's Hill/B3370.",
+   "name": "St. Mark's Hill",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 458,
+   "duration": 116,
+   "location": [
+    51.393237,
+    -0.30449
+   ]
+  },
+  {
+   "instruction": "Turn right onto Ewell Road/A240.",
+   "name": "Ewell Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 171,
+   "duration": 38,
+   "location": [
+    51.395313,
+    -0.298952
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ewell Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.393793,
+    -0.298724
+   ]
+  },
+  {
+   "instruction": "Drive south on Ewell Road/A240.",
+   "name": "Ewell Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 58,
+   "duration": 11,
+   "location": [
+    51.393793,
+    -0.298724
+   ]
+  },
+  {
+   "instruction": "Turn left onto Berrylands Road.",
+   "name": "Berrylands Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 259,
+   "duration": 48,
+   "location": [
+    51.393269,
+    -0.298675
+   ]
+  },
+  {
+   "instruction": "Turn left onto King Charles' Road.",
+   "name": "King Charles' Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 182,
+   "duration": 29,
+   "location": [
+    51.393195,
+    -0.294988
+   ]
+  },
+  {
+   "instruction": "Turn right onto Surbiton Hill Park.",
+   "name": "Surbiton Hill Park",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 454,
+   "duration": 80,
+   "location": [
+    51.394719,
+    -0.295928
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Surbiton Hill Park",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.396516,
+    -0.290063
+   ]
+  },
+  {
+   "instruction": "Drive east on Surbiton Hill Park.",
+   "name": "Surbiton Hill Park",
+   "type": "depart",
+   "modifier": "",
+   "distance": 678,
+   "duration": 105,
+   "location": [
+    51.396516,
+    -0.290063
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Surbiton Hill Park.",
+   "name": "Surbiton Hill Park",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 249,
+   "duration": 35,
+   "location": [
+    51.397838,
+    -0.28065
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Elmbridge Avenue.",
+   "name": "Elmbridge Avenue",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 216,
+   "duration": 38,
+   "location": [
+    51.397125,
+    -0.277394
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Elmbridge Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.395474,
+    -0.276567
+   ]
+  },
+  {
+   "instruction": "Drive south on Elmbridge Avenue.",
+   "name": "Elmbridge Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 707,
+   "duration": 100,
+   "location": [
+    51.395474,
+    -0.276567
+   ]
+  },
+  {
+   "instruction": "Turn right onto Elgar Avenue.",
+   "name": "Elgar Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 56,
+   "duration": 16,
+   "location": [
+    51.389864,
+    -0.272205
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Elgar Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.389572,
+    -0.272869
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Elgar Avenue.",
+   "name": "Elgar Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 950,
+   "duration": 140,
+   "location": [
+    51.389572,
+    -0.272869
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Elgar Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.38425,
+    -0.283512
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Elgar Avenue.",
+   "name": "Elgar Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 263,
+   "duration": 47,
+   "location": [
+    51.38425,
+    -0.283512
+   ]
+  },
+  {
+   "instruction": "Turn right onto Ewell Road/A240.",
+   "name": "Ewell Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 528,
+   "duration": 99,
+   "location": [
+    51.382445,
+    -0.285776
+   ]
+  },
+  {
+   "instruction": "Turn left onto Douglas Road.",
+   "name": "Douglas Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 167,
+   "duration": 39,
+   "location": [
+    51.38443,
+    -0.292628
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Douglas Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.38299,
+    -0.293312
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "409 geometry points over 12 connected sections; largest checkpoint snap 4.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T01:04:41Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T01:04:41Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "26 min, 5.3 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T01:04:41Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "4 roundabouts, 12 signal-controlled junctions, 13 turns, 1 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T01:04:41Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "warn",
+   "detail": "0 closed segment(s) and 2 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T01:04:41Z",
+   "blocking": true,
+   "incidents": [
+    {
+     "type": "construction",
+     "description": "A240 Ewell Road: construction between Hollyfield Road and Worthington Road",
+     "start": "2026-07-27T08:30:00Z",
+     "end": "2027-01-25T17:00:00Z"
+    },
+    {
+     "type": "construction",
+     "description": "Road construction added",
+     "start": "2026-07-27T08:30:00Z",
+     "end": "2027-01-25T17:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "13 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T01:04:41Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T01:04:41Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 37% with tolworth-london-g15",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T01:05:02Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.38536,
+    -0.295552
+   ],
+   "missedInstruction": "Turn left onto Kingsdowne Road/A3210.",
+   "wrongExitBearing": 320,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 99,
+   "connectorMetres": 611,
+   "connector": "ehsxHtzx@Rp@HHHHGXqBvK]hBALENw@~DGZKn@D@B@BD@D?HADAFC@CBC?ECCEKNMTSVCFEFEHmCvFoA|B"
+  },
+  {
+   "at": [
+    51.396663,
+    -0.311284
+   ],
+   "missedInstruction": "Turn right onto St Leonard's Road.",
+   "wrongExitBearing": 27,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 109,
+   "connectorMetres": 600,
+   "connector": "couxH`v{@_@Y{@o@?GBKNq@RcA@IVsAJk@r@uDv@gEv@cE@KnAnA`@`@h@j@VXjCrC"
+  },
+  {
+   "at": [
+    51.395313,
+    -0.298952
+   ],
+   "missedInstruction": "Turn right onto Ewell Road/A240.",
+   "wrongExitBearing": 70,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 229,
+   "connectorMetres": 1246,
+   "connector": "kduxHffy@Gy@Eu@AQKe@Kc@CQEOGWCGIGGESKCP?BCJGHEBm@Pa@LYH[LYJmAh@c@V[RSJ[Zs@p@kArAgAxAW\\ORWj@Wj@Qh@v@vAtApAPLVo@NYJMt@u@BCVQTMBARA^AtAA~C}@pBaA\\QFODCDCFEHELE^KDCHFNCFAj@IHAXCRAr@AF?LAj@C"
+  },
+  {
+   "at": [
+    51.394719,
+    -0.295928
+   ],
+   "missedInstruction": "Turn right onto Surbiton Hill Park.",
+   "wrongExitBearing": 334,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 262,
+   "connectorMetres": 1342,
+   "connector": "{buxHh{x@CB[V{@l@GFA@CBFVDNBPJb@Jd@@PDt@LdBBVFNDX@JBP@FBJ^KDCHFNCFAj@IHAXCRAr@AF?LAn@CJ?XCH?r@C?O?K?k@AqA?_A@[Hw@D]@O@k@@e@@aA@{B?WE}@E_@_@R[NqAn@SNYJsAt@EDE@CFIDE?AECOAECKCKCMa@_BWiAW}@UgAk@yCa@yBg@mCMy@_@kBI_@K_@U{@[_B"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 0,
+  "loopRadiusMetres": 1900,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    51.396324,
+    -0.311599
+   ],
+   [
+    51.395885,
+    -0.276737
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "tolworth-london-g02": 0.29,
+  "tolworth-london-g03": 0.347,
+  "tolworth-london-g04": 0.271,
+  "tolworth-london-g05": 0.149,
+  "tolworth-london-g06": 0.0,
+  "tolworth-london-g07": 0.0,
+  "tolworth-london-g08": 0.0,
+  "tolworth-london-g09": 0.0,
+  "tolworth-london-g10": 0.0,
+  "tolworth-london-g11": 0.05,
+  "tolworth-london-g12": 0.172,
+  "tolworth-london-g13": 0.099,
+  "tolworth-london-g14": 0.099,
+  "tolworth-london-g15": 0.374
+ },
+ "classification": "needs_investigation",
+ "reasons": [
+  "Closures and roadworks: 0 closed segment(s) and 2 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving"
+ ],
+ "score": 78.1,
+ "version": 1,
+ "generatedAt": "2026-12-05T01:05:02Z"
+}

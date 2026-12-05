@@ -1,0 +1,569 @@
+{
+ "id": "tolworth-london-g09",
+ "centreId": "tolworth-london",
+ "sector": 192,
+ "title": "Hook Road and Jubilee Way",
+ "distanceMetres": 6681,
+ "durationSeconds": 1166,
+ "geometry": "uvrxHdhx@aE{AiAa@GACAGEBOPw@F_@fAiF@I`@{Bh@mCHg@DM@KRy@DQLq@@EBQXwALq@AGBQBI@GDA@KBIBIDYFYPeAH_@NiACU?CBK@I@E@KBO@IBMDW@IBKDYDWHm@Hs@He@DQ@GDIBI@CHQL[FIBGPUb@w@p@iANWTc@RWz@kARW`BeBHI~@_Ah@k@FIDKBOBUBSCM?KBSJ_@Ng@JUDIHEHCv@G@?TC^GTEPERKFGDERWnA}ADE`@c@j@m@d@i@bCmCpAqAJGHGXQHIDCDAD?L?DPPp@@DLd@DRFZPj@j@jB@B??HXBBDHFN?@DP?DBF^dABB`@`Ad@`A~AjCxCzDxCxDb@j@dAvAz@dAd@`@VThChBpBdAp@VfBl@JLFHHLHT@J@HBT@TA`@C\\ANEj@Gn@Ev@C~@ClA?bAAvAAhA?tB?zA?V?pA?R@rD?jADjF?BBjC@lADdF?fAAH?FCFCDBLBP@J@L@`@?T?JKBCBCJCLCJAJMbA]dCo@fFIj@MvALFdAdCHTv@fBHR|@xBFLpA~C@TBXD|BP~DFv@PdAV`BTnA@T?TIvAAZMA}@Qa@Os@K}@QcBWuAQeAOIAk@KoASu@OkA[g@Q{@YKC_@Oa@O??q@UiAa@aA_@c@Qc@Qg@QYIu@WKC_A[YIIAG?IBEBIJEDEDO?GAKCIEGEEGCMAQ?SBOUQg@QUIYKQGQGw@WEAo@Q[Ki@OOGgBk@oC{@a@MOEGCeBk@GCOE{Ae@]KGAF}@NkBDc@PkBFy@TiCFu@N_BNgBb@_BPm@n@wBTy@H[ZoEcAWmAYmAYcA[oAc@cA_@u@W}B{@eAc@UGOGSIuAg@cA_@GC",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.38299,
+   "longitude": -0.293312,
+   "heading": 16.4
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.381158,
+   "longitude": -0.282816,
+   "heading": 141.7
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.374714,
+   "longitude": -0.279524,
+   "heading": 229.9
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.369093,
+   "longitude": -0.288087,
+   "heading": 271.5
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.368918,
+   "longitude": -0.301009,
+   "heading": 229.5
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.372318,
+   "longitude": -0.305229,
+   "heading": 15.8
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.379715,
+   "longitude": -0.301034,
+   "heading": 103.8
+  },
+  {
+   "name": "Tolworth (London) test centre",
+   "latitude": 51.38299,
+   "longitude": -0.293312,
+   "heading": 16.6
+  }
+ ],
+ "contentHash": "8ffcdb84e92806d9",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 13,
+  "stopSigns": 0,
+  "giveWaySigns": 2,
+  "railwayCrossings": 0,
+  "leftTurns": 2,
+  "rightTurns": 5,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 2219,
+   "trunk": 1890,
+   "street": 1257,
+   "primary": 1017,
+   "tertiary_link": 298,
+   "unknown": 0
+  },
+  "speedLimitMetres": {
+   "20 mph": 5083,
+   "30 mph": 1376,
+   "40 mph": 222
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Hook Road",
+   "Jubilee Way",
+   "Cox Lane",
+   "Ewell Road",
+   "Douglas Road",
+   "Gosbury Hill"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive north on Douglas Road.",
+   "name": "Douglas Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 167,
+   "duration": 37,
+   "location": [
+    51.38299,
+    -0.293312
+   ]
+  },
+  {
+   "instruction": "Turn right onto Ewell Road/A240. Continue on A240.",
+   "name": "Ewell Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 787,
+   "duration": 160,
+   "location": [
+    51.38443,
+    -0.292628
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ewell Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.381158,
+    -0.282816
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Tolworth Broadway/A240.",
+   "name": "Tolworth Broadway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 230,
+   "duration": 52,
+   "location": [
+    51.381158,
+    -0.282816
+   ]
+  },
+  {
+   "instruction": "Enter Tolworth Junction and take the 3rd exit onto A240/Kingston Road.",
+   "name": "Kingston Road",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 472,
+   "duration": 60,
+   "location": [
+    51.379563,
+    -0.280823
+   ]
+  },
+  {
+   "instruction": "Turn right onto Jubilee Way.",
+   "name": "Jubilee Way",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 253,
+   "duration": 56,
+   "location": [
+    51.376123,
+    -0.277367
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Jubilee Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.374714,
+    -0.279524
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Jubilee Way.",
+   "name": "Jubilee Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 954,
+   "duration": 122,
+   "location": [
+    51.374714,
+    -0.279524
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Jubilee Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.369093,
+    -0.288087
+   ]
+  },
+  {
+   "instruction": "Drive west on Cox Lane.",
+   "name": "Cox Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 539,
+   "duration": 69,
+   "location": [
+    51.369093,
+    -0.288087
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Cox Lane.",
+   "name": "Cox Lane",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 45,
+   "duration": 15,
+   "location": [
+    51.369059,
+    -0.295819
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Cox Lane.",
+   "name": "Cox Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 236,
+   "duration": 30,
+   "location": [
+    51.368992,
+    -0.29645
+   ]
+  },
+  {
+   "instruction": "Turn left onto Gosbury Hill.",
+   "name": "Gosbury Hill",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 135,
+   "duration": 25,
+   "location": [
+    51.369715,
+    -0.299574
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Gosbury Hill",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.368918,
+    -0.301009
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Gosbury Hill.",
+   "name": "Gosbury Hill",
+   "type": "depart",
+   "modifier": "",
+   "distance": 430,
+   "duration": 74,
+   "location": [
+    51.368918,
+    -0.301009
+   ]
+  },
+  {
+   "instruction": "Turn right onto A243/Hook Road.",
+   "name": "Hook Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 523,
+   "duration": 76,
+   "location": [
+    51.367702,
+    -0.306636
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hook Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.372312,
+    -0.305232
+   ]
+  },
+  {
+   "instruction": "Drive north on A243/Hook Road. Continue on A243.",
+   "name": "Hook Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 305,
+   "duration": 97,
+   "location": [
+    51.372312,
+    -0.305232
+   ]
+  },
+  {
+   "instruction": "Enter Hook Junction and take the 2nd exit onto Hook Road/A243.",
+   "name": "Hook Road",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 590,
+   "duration": 96,
+   "location": [
+    51.374947,
+    -0.304225
+   ]
+  },
+  {
+   "instruction": "Turn right onto Thornhill Road.",
+   "name": "Thornhill Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 60,
+   "duration": 18,
+   "location": [
+    51.379844,
+    -0.301875
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Thornhill Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.379715,
+    -0.301034
+   ]
+  },
+  {
+   "instruction": "Drive east on Thornhill Road.",
+   "name": "Thornhill Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 429,
+   "duration": 74,
+   "location": [
+    51.379715,
+    -0.301034
+   ]
+  },
+  {
+   "instruction": "Turn left onto Douglas Road.",
+   "name": "Douglas Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 525,
+   "duration": 103,
+   "location": [
+    51.378439,
+    -0.295275
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Douglas Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.38299,
+    -0.293312
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "321 geometry points over 7 connected sections; largest checkpoint snap 0.7 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T01:04:52Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-05T01:04:52Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "warn",
+   "detail": "19 min, 4.2 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-05T01:04:52Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 13 signal-controlled junctions, 7 turns, 2 speed-limit bands, 5 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-05T01:04:52Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "warn",
+   "detail": "0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-05T01:04:52Z",
+   "blocking": true,
+   "incidents": [
+    {
+     "type": "construction",
+     "description": "A243 Hook Road: electricity work between Vale Road North and Vale Road South",
+     "start": "2026-11-12T08:00:00Z",
+     "end": "2026-12-10T18:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "8 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.7 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-05T01:04:52Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "warn",
+   "detail": "2/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-05T01:04:52Z",
+   "blocking": true
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 51% with tolworth-london-g07",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-05T01:05:02Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.368992,
+    -0.29645
+   ],
+   "missedInstruction": "Turn right to stay on Cox Lane.",
+   "wrongExitBearing": 191,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 60,
+   "connectorMetres": 370,
+   "connector": "c|oxHp}x@|@r@EJa@fAGTCJ?BE\\Ej@Gl@SfAWr@EJY`AQz@O~@Ij@GRUXHTv@fBHR"
+  },
+  {
+   "at": [
+    51.369715,
+    -0.299574
+   ],
+   "missedInstruction": "Turn left onto Gosbury Hill.",
+   "wrongExitBearing": 293,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 154,
+   "connectorMetres": 951,
+   "connector": "kepxHrsy@{AbCJXAVmAbOGRILKDMCmEyAMMGOlAqBrCqELURSnAsBbBmCTk@Je@Hm@LFdAdCHTv@fBHR"
+  },
+  {
+   "at": [
+    51.379844,
+    -0.301875
+   ],
+   "missedInstruction": "Turn right onto Thornhill Road.",
+   "ok": false,
+   "reason": "no forward checkpoint left"
+  },
+  {
+   "at": [
+    51.378439,
+    -0.295275
+   ],
+   "missedInstruction": "Turn left onto Douglas Road.",
+   "ok": false,
+   "reason": "no forward checkpoint left"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.2",
+  "sectorBearing": 192,
+  "loopRadiusMetres": 1785,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    51.368919,
+    -0.286004
+   ],
+   [
+    51.370269,
+    -0.305976
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "tolworth-london-g01": 0.0,
+  "tolworth-london-g02": 0.0,
+  "tolworth-london-g03": 0.072,
+  "tolworth-london-g04": 0.144,
+  "tolworth-london-g05": 0.428,
+  "tolworth-london-g06": 0.444,
+  "tolworth-london-g07": 0.506,
+  "tolworth-london-g08": 0.439,
+  "tolworth-london-g10": 0.344,
+  "tolworth-london-g11": 0.106,
+  "tolworth-london-g12": 0.1,
+  "tolworth-london-g13": 0.1,
+  "tolworth-london-g14": 0.0,
+  "tolworth-london-g15": 0.0
+ },
+ "classification": "needs_investigation",
+ "reasons": [
+  "Closures and roadworks: 0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+  "Forward reconnection after a missed turn: 2/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km"
+ ],
+ "score": 51.0,
+ "version": 1,
+ "generatedAt": "2026-12-05T01:05:02Z"
+}
