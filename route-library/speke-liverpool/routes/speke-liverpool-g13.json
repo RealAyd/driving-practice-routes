@@ -1,0 +1,741 @@
+{
+ "id": "speke-liverpool-g13",
+ "centreId": "speke-liverpool",
+ "vehicle": "car",
+ "sector": 288,
+ "title": "Mather Avenue and Speke Road",
+ "distanceMetres": 10866,
+ "durationSeconds": 1299,
+ "geometry": "{wrdIzorPiAkCqBoEO]QICCECECI?MBEJQZi@~Bc@|CKp@{@~FeArHQnAe@zCUdAOn@k@hBaA~BGPIVUfBCrA@`AFlAJlARnCFz@Bn@BrB?dBGzDErCGtAIdAK|@Kv@Ov@[rA_@nA_A~BkEfKw@tBYl@CFSf@q@|A[r@}@dBsAvBYb@c@j@GJKN}@fAe@f@UXm@r@g@j@i@lAiBzDWn@]x@IRCDu@fB_@v@Wl@gAfCCHWj@_@~@wAzBy@lAs@dA_@l@EFU\\uCpEaAzBgAnCo@zAEHWr@q@jBq@|B_BtFEJ[fA[[uAcBOSU][}@eCkCy@sAy@cBqA}DcA}DuCaJWu@a@s@Se@{@sC_AuDGQMk@EWIe@M{@Qq@GSs@qCEK{@kDK]UaAI_@O}@o@oHQyBIm@YcBa@eCMq@AGe@sBaAuE{@gC}@yBqAeCsEnEoBfBu@v@GHyAdBoBzB_EvEs@v@q@t@]^MN_CdCwA~AsA|AyCxCaC|BuApAURMLKHm@j@iAh@aA\\IBSBc@Ha@H}@FI?Q?I?m@GOC??QCOE@i@E[@I@I?SVb@@FFRFLTBR@J?R?P?l@Cl@Kt@OrAc@fAi@ROd@g@VUPQx@{@fCcCjCmChAqALM|BcC`BgBLOtA}A`AgA`BkBlAoAbAkA|BkCn@q@xBeCrEcEfCcCtAuAz@q@pAeAp@q@\\]dC{BtAwAhDwCbD{CjBkB|@cAHKd@_@ROfAaAnCeEh@e@bAs@r@c@PI`Ao@`As@~B{AJEjBy@ZO|Aa@NCp@IZA\\AnB?nANl@FNBhAZTHx@j@b@^h@l@\\\\LNPP\\^DH^p@DHBFVb@Xj@BFh@hA|@fBBDBDBDJRB@FHZN\\HF???D?B?n@AvFIF?dCEdBKRCp@M^GDAJ?T?\\yAXcAN]HKPUVgAZw@x@oB\\yA\\_BXkBHe@BOHo@x@yFVeBZ{BRwAVkBT{AV{Ap@{BBCBGLSLWVXFNBFDHL\\N\\pBnEhAjC",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.349256,
+   "longitude": -2.885258,
+   "heading": 48.1
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.352784,
+   "longitude": -2.894201,
+   "heading": 260.5
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.357414,
+   "longitude": -2.906412,
+   "heading": 326.2
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.363752,
+   "longitude": -2.917291,
+   "heading": 303.3
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.369412,
+   "longitude": -2.908906,
+   "heading": 58.7
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.374526,
+   "longitude": -2.900625,
+   "heading": 327.2
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.381944,
+   "longitude": -2.907945,
+   "heading": 351.0
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.383105,
+   "longitude": -2.90802,
+   "heading": 8.7
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.378483,
+   "longitude": -2.904658,
+   "heading": 148.0
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.370702,
+   "longitude": -2.896711,
+   "heading": 149.1
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 53.362709,
+   "longitude": -2.889499,
+   "heading": 162.2
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 53.354297,
+   "longitude": -2.892531,
+   "heading": 173.6
+  },
+  {
+   "name": "Speke (Liverpool) test centre",
+   "latitude": 53.349256,
+   "longitude": -2.885258,
+   "heading": 228.1
+  }
+ ],
+ "contentHash": "8812b731bfb11c06",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 24,
+  "stopSigns": 0,
+  "giveWaySigns": 1,
+  "railwayCrossings": 0,
+  "leftTurns": 6,
+  "rightTurns": 4,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "secondary": 5042,
+   "trunk": 2583,
+   "street": 2518,
+   "secondary_link": 723,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 708,
+   "30 mph": 3909,
+   "40 mph": 5835
+  },
+  "unknownSpeedLimitMetres": 414,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Mather Avenue",
+   "Speke Road",
+   "Garston Way",
+   "Saint Mary's Road",
+   "Aigburth Hall Avenue",
+   "Booker Avenue"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northeast on Banks Road.",
+   "name": "Banks Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 170,
+   "duration": 24,
+   "location": [
+    53.349256,
+    -2.885258
+   ]
+  },
+  {
+   "instruction": "Turn left onto A561/Speke Road.",
+   "name": "Speke Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 621,
+   "duration": 59,
+   "location": [
+    53.350285,
+    -2.883374
+   ]
+  },
+  {
+   "instruction": "Move left onto A561/Garston Way.",
+   "name": "Garston Way",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 209,
+   "duration": 30,
+   "location": [
+    53.352901,
+    -2.891128
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Garston Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.352784,
+    -2.894201
+   ]
+  },
+  {
+   "instruction": "Drive west on A561/Garston Way. Continue on A561.",
+   "name": "Garston Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1015,
+   "duration": 90,
+   "location": [
+    53.352784,
+    -2.894201
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Garston Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.357414,
+    -2.906412
+   ]
+  },
+  {
+   "instruction": "Drive northwest on A561/Saint Mary's Road. Continue on A561.",
+   "name": "Saint Mary's Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1015,
+   "duration": 108,
+   "location": [
+    53.357414,
+    -2.906412
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Saint Mary's Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.363752,
+    -2.917291
+   ]
+  },
+  {
+   "instruction": "Drive northwest on A561/Aigburth Road.",
+   "name": "Aigburth Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 131,
+   "duration": 27,
+   "location": [
+    53.363752,
+    -2.917291
+   ]
+  },
+  {
+   "instruction": "Turn right onto Aigburth Hall Avenue.",
+   "name": "Aigburth Hall Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 884,
+   "duration": 116,
+   "location": [
+    53.364398,
+    -2.91894
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Aigburth Hall Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.369412,
+    -2.908906
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Booker Avenue.",
+   "name": "Booker Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 772,
+   "duration": 127,
+   "location": [
+    53.369412,
+    -2.908906
+   ]
+  },
+  {
+   "instruction": "Turn left onto Mather Avenue/B5180.",
+   "name": "Mather Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 243,
+   "duration": 25,
+   "location": [
+    53.372637,
+    -2.898784
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mather Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.374526,
+    -2.900625
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Mather Avenue/B5180.",
+   "name": "Mather Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 962,
+   "duration": 127,
+   "location": [
+    53.374526,
+    -2.900625
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mather Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.381944,
+    -2.907945
+   ]
+  },
+  {
+   "instruction": "Drive north on Mather Avenue/B5180.",
+   "name": "Mather Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 130,
+   "duration": 27,
+   "location": [
+    53.381944,
+    -2.907945
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mather Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.383105,
+    -2.90802
+   ]
+  },
+  {
+   "instruction": "Drive north on Mather Avenue/B5180.",
+   "name": "Mather Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 19,
+   "duration": 3,
+   "location": [
+    53.383105,
+    -2.90802
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 37,
+   "duration": 5,
+   "location": [
+    53.383274,
+    -2.907972
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 35,
+   "duration": 12,
+   "location": [
+    53.383268,
+    -2.907425
+   ]
+  },
+  {
+   "instruction": "Turn left onto Mather Avenue/B5180.",
+   "name": "Mather Avenue",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 563,
+   "duration": 64,
+   "location": [
+    53.383062,
+    -2.907813
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mather Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.378483,
+    -2.904658
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Mather Avenue/B5180.",
+   "name": "Mather Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1015,
+   "duration": 101,
+   "location": [
+    53.378483,
+    -2.904658
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mather Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.370702,
+    -2.896711
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Mather Avenue/B5180.",
+   "name": "Mather Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1015,
+   "duration": 98,
+   "location": [
+    53.370702,
+    -2.896711
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mather Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.362709,
+    -2.889499
+   ]
+  },
+  {
+   "instruction": "Drive south on Mather Avenue/B5180.",
+   "name": "Mather Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 670,
+   "duration": 116,
+   "location": [
+    53.362709,
+    -2.889499
+   ]
+  },
+  {
+   "instruction": "Keep left to take Horrocks Avenue/B5171.",
+   "name": "Horrocks Avenue",
+   "type": "fork",
+   "modifier": "slight left",
+   "distance": 345,
+   "duration": 29,
+   "location": [
+    53.357379,
+    -2.892547
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Horrocks Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.354297,
+    -2.892531
+   ]
+  },
+  {
+   "instruction": "Drive south on Horrocks Avenue/B5171.",
+   "name": "Horrocks Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 79,
+   "duration": 13,
+   "location": [
+    53.354297,
+    -2.892531
+   ]
+  },
+  {
+   "instruction": "Turn left onto A561/Speke Road.",
+   "name": "Speke Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 723,
+   "duration": 68,
+   "location": [
+    53.353594,
+    -2.892394
+   ]
+  },
+  {
+   "instruction": "Turn right onto Banks Road.",
+   "name": "Banks Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 213,
+   "duration": 30,
+   "location": [
+    53.350557,
+    -2.88292
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Banks Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.349256,
+    -2.885258
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "322 geometry points over 12 connected sections; largest checkpoint snap 0.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T22:52:06Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T22:52:06Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "warn",
+   "detail": "22 min, 6.8 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T22:52:06Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 24 signal-controlled junctions, 10 turns, 3 speed-limit bands, 4 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T22:52:06Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T22:52:06Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "13 checkpoints with headings reproduce 97% of the route (2.7% length change); every snap within 0.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T22:52:06Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T22:52:06Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 31% with speke-liverpool-g15",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T22:52:13Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.364398,
+    -2.91894
+   ],
+   "missedInstruction": "Turn right onto Aigburth Hall Avenue.",
+   "wrongExitBearing": 224,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 274,
+   "connectorMetres": 1836,
+   "connector": "atudIffyP^n@NXpBbDLTl@dAVb@LTJPt@tACJKTU\\ICGGYr@Wl@j@dAz@bBLVFN\\Fd@FF?V_Ah@cAgAmB[i@}@{Au@uAKQMUWc@m@eAMUqBcDOYmAsBCKQ[IO[[uAcBOSU][}@eCkCy@sAy@cBqA}DcA}DuCaJWu@a@s@Se@{@sC_AuDGQMk@EWIe@M{@Qq@"
+  },
+  {
+   "at": [
+    53.372637,
+    -2.898784
+   ],
+   "missedInstruction": "Turn left onto Mather Avenue/B5180.",
+   "wrongExitBearing": 31,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 152,
+   "connectorMetres": 1073,
+   "connector": "wlwdIbauPY_@_AoAEGoCyDsDkFk@fAEp@XjFZlDnBo@XMTC^^v@fAXi@l@iBDF~@nAvAlBXXsEnEoBfBu@v@"
+  },
+  {
+   "at": [
+    53.383274,
+    -2.907972
+   ],
+   "missedInstruction": "Turn right.",
+   "wrongExitBearing": 13,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 9,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 10,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    53.383268,
+    -2.907425
+   ],
+   "missedInstruction": "Turn right.",
+   "wrongExitBearing": 56,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 130,
+   "connectorMetres": 804,
+   "connector": "enydIruvPEOCMOBg@T]RIFQTSZPP\\`@XT\\R|@d@B@JBRFf@HTBR@J?R?P?l@Cl@Kt@OrAc@fAi@ROd@g@VUPQx@{@fCcCjCmChAqALM"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 288,
+  "loopRadiusMetres": 4005,
+  "viaCount": 2,
+  "viaSpreadDegrees": 55,
+  "vias": [
+   [
+    53.364398,
+    -2.91894
+   ],
+   [
+    53.384182,
+    -2.907123
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "speke-liverpool-g01": 0.139,
+  "speke-liverpool-g02": 0.22,
+  "speke-liverpool-g03": 0.058,
+  "speke-liverpool-g04": 0.058,
+  "speke-liverpool-g05": 0.0,
+  "speke-liverpool-g06": 0.0,
+  "speke-liverpool-g07": 0.0,
+  "speke-liverpool-g08": 0.0,
+  "speke-liverpool-g09": 0.0,
+  "speke-liverpool-g10": 0.0,
+  "speke-liverpool-g11": 0.24,
+  "speke-liverpool-g12": 0.24,
+  "speke-liverpool-g14": 0.283,
+  "speke-liverpool-g15": 0.312
+ },
+ "classification": "ready_for_review",
+ "reasons": [
+  "Advisory \u00b7 Estimated duration and distance: 22 min, 6.8 miles (target about 30 min; free-flow estimate, real traffic varies)",
+  "Advisory \u00b7 Road types and driving situations: 0 roundabouts, 24 signal-controlled junctions, 10 turns, 3 speed-limit bands, 4 road classes; no roundabouts"
+ ],
+ "score": 61.9,
+ "version": 1,
+ "generatedAt": "2026-12-22T22:52:13Z"
+}

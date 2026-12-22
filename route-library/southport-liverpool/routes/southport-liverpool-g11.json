@@ -1,0 +1,756 @@
+{
+ "id": "southport-liverpool-g11",
+ "centreId": "southport-liverpool",
+ "vehicle": "car",
+ "sector": 240,
+ "title": "Liverpool Road and Waterloo Road",
+ "distanceMetres": 12106,
+ "durationSeconds": 1466,
+ "geometry": "_klfIzriQeEfFA@UZEDCDOPg@n@q@z@mA~AQREFGHSXOVORQVi@|@E\\S^[j@Td@DHdA~BdBtDP`@NZ\\b@BFLVHPJTNZTx@b@`AFJZr@BBBF`@|@Xl@BFh@bA@@JHFFHJDFBBFFDDB@BBFBD@F?B?B@DBBD@D@D@HBHBHFJDDDD\\^LHd@b@\\f@Zh@^fAPh@^pAf@pATd@PVh@j@PRl@j@|@p@D@t@^|@^pBz@LD^Pz@l@b@XLHRL`@^f@n@r@t@zAnBlA~ANRlF~Gl@t@`BtBnA~AdBtB`@d@r@j@lBdB`Av@xAjAVNjAj@v@f@TLlB~@LDfFlBnAl@~ApAvHzEPJlA^bBh@fB`@b@D`AD~@AdAE~@Mf@QJE`Ai@xAaA`CaCxEcHLQT]X_@@CzBwCROvB{AzBiAv@g@ZMd@UJEFE`@QfB{@dEoB|BmA~BcAzCiAzA_@PAbCc@dBUr@GLIHI@AFIHSBQBKFGDEF?F@NNFJTXl@z@FHBDLPJ^@@PkA@Gb@{CTuAJq@^iCRqAD[\\}BVeBRqAFwAEs@Ei@S}@Yo@i@mAiBgCUSiB{AeA]yB]qBu@u@q@i@m@mAmBoDxFa@v@Yh@uAtCOj@E\\I~@y@vIeCk@cBg@WI{@Uk@O[Ie@O[OQMQOyAmBq@w@EKGIOYUa@m@wACEk@_AYg@]_@IGk@Wm@Qw@Cc@D_B`@MB}@RUFE@qAJi@GGAq@OUGqBo@cA[w@Uq@MMAkBOcBOsBKc@EwBMcBK{@Iq@G}CUyBOYFiDdBmBbAg@XaA^]Nm@RMFa@LKJKJGTGb@OzAEd@AZAHAV?HA^ATAHAJ]bAyAdFgApDQd@aBfFwArEQh@CFQl@{@lC{@rCi@`Bk@pBiArDo@pBWx@}A`Fe@vAcBnFKVArAFp@JVDRBX?JCZGTEHA@EHKHIBO?SIIMGOEUOSOQ]MuAYuBc@eCm@eCw@oBw@mAm@wCaBiAw@eDiCgAaAEEoAoAeAkAcBsBq@}@w@kAq@gAm@s@UQ[KMEMKISEYAY?KDUFQHMJGJCHMTWHOZc@|AwBr@w@FMJW@IBGEoAYuCAe@AWCuA?yA?wAFkADs@Fu@LkAH}@R{AVkBFq@Fe@BW@q@D_@@M?O?K?QCK?M@KDIDEDCF?DBD?DAFCFEFG\\m@t@qAT_@FMdAmCPc@c@aA_@g@Q_@GMISCCGQCECISq@O[Qa@eBuDeA_CEIUe@IQEI?CLS^o@VEh@}@PWNSNWRYFIDGPSlA_Bp@{@f@o@NQBEDET[@AdEgF",
+ "selfOverlap": 0.003,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.644165,
+   "longitude": -3.003495,
+   "heading": 324.8
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.644524,
+   "longitude": -3.012241,
+   "heading": 205.4
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.636015,
+   "longitude": -3.021551,
+   "heading": 215.4
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.627758,
+   "longitude": -3.027632,
+   "heading": 194.0
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.619587,
+   "longitude": -3.022718,
+   "heading": 161.3
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.612101,
+   "longitude": -3.01798,
+   "heading": 111.8
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.61735,
+   "longitude": -3.014053,
+   "heading": 286.1
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.62484,
+   "longitude": -3.012666,
+   "heading": 13.9
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.633713,
+   "longitude": -3.012836,
+   "heading": 344.7
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.638673,
+   "longitude": -3.025383,
+   "heading": 305.2
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 53.645792,
+   "longitude": -3.02493,
+   "heading": 30.7
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 53.646754,
+   "longitude": -3.013837,
+   "heading": 108.1
+  },
+  {
+   "name": "Southport (Liverpool) test centre",
+   "latitude": 53.644165,
+   "longitude": -3.003495,
+   "heading": 144.8
+  }
+ ],
+ "contentHash": "4a4348545824bac0",
+ "situations": {
+  "roundabouts": 6,
+  "trafficSignals": 16,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 2,
+  "leftTurns": 4,
+  "rightTurns": 2,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "trunk": 5618,
+   "tertiary": 4610,
+   "primary": 1878,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1647,
+   "30 mph": 10186
+  },
+  "unknownSpeedLimitMetres": 272,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Liverpool Road",
+   "Waterloo Road",
+   "Marine Drive",
+   "Carr Lane",
+   "Eastbank Street",
+   "Lord Street"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northwest on A570/Eastbank Street.",
+   "name": "Eastbank Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 433,
+   "duration": 79,
+   "location": [
+    53.644165,
+    -3.003495
+   ]
+  },
+  {
+   "instruction": "Turn left onto A565/Lord Street.",
+   "name": "Lord Street",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 436,
+   "duration": 60,
+   "location": [
+    53.647228,
+    -3.007483
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lord Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.644524,
+    -3.012241
+   ]
+  },
+  {
+   "instruction": "Drive southwest on A565/Lord Street.",
+   "name": "Lord Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 46,
+   "duration": 11,
+   "location": [
+    53.644524,
+    -3.012241
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto A565/Lord Street West.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 1103,
+   "duration": 116,
+   "location": [
+    53.644159,
+    -3.012531
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.636015,
+    -3.021551
+   ]
+  },
+  {
+   "instruction": "Drive southwest on A565/Waterloo Road.",
+   "name": "Waterloo Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1009,
+   "duration": 102,
+   "location": [
+    53.636015,
+    -3.021551
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Waterloo Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.627758,
+    -3.027632
+   ]
+  },
+  {
+   "instruction": "Drive south on A565/Waterloo Road.",
+   "name": "Waterloo Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1009,
+   "duration": 92,
+   "location": [
+    53.627758,
+    -3.027632
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Waterloo Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.619587,
+    -3.022718
+   ]
+  },
+  {
+   "instruction": "Drive south on A565/Waterloo Road.",
+   "name": "Waterloo Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 701,
+   "duration": 61,
+   "location": [
+    53.619587,
+    -3.022718
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto A565/Liverpool Road.",
+   "name": "Liverpool Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 125,
+   "duration": 27,
+   "location": [
+    53.613565,
+    -3.019854
+   ]
+  },
+  {
+   "instruction": "Turn left onto Carr Lane.",
+   "name": "Carr Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 182,
+   "duration": 25,
+   "location": [
+    53.612707,
+    -3.020547
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Carr Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.612101,
+    -3.01798
+   ]
+  },
+  {
+   "instruction": "Drive east on Carr Lane.",
+   "name": "Carr Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 737,
+   "duration": 79,
+   "location": [
+    53.612101,
+    -3.01798
+   ]
+  },
+  {
+   "instruction": "Turn left onto Halsall Road.",
+   "name": "Halsall Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 271,
+   "duration": 34,
+   "location": [
+    53.615626,
+    -3.011193
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Halsall Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.61735,
+    -3.014053
+   ]
+  },
+  {
+   "instruction": "Drive west on Halsall Road.",
+   "name": "Halsall Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 140,
+   "duration": 31,
+   "location": [
+    53.61735,
+    -3.014053
+   ]
+  },
+  {
+   "instruction": "Turn right onto Liverpool Road/A5267.",
+   "name": "Liverpool Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 869,
+   "duration": 97,
+   "location": [
+    53.617688,
+    -3.016094
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Liverpool Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.62484,
+    -3.012666
+   ]
+  },
+  {
+   "instruction": "Drive north on Liverpool Road/A5267. Continue on Liverpool Road.",
+   "name": "Liverpool Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1009,
+   "duration": 130,
+   "location": [
+    53.62484,
+    -3.012666
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Liverpool Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.633713,
+    -3.012836
+   ]
+  },
+  {
+   "instruction": "Drive north on Liverpool Road.",
+   "name": "Liverpool Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1009,
+   "duration": 183,
+   "location": [
+    53.633713,
+    -3.012836
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Liverpool Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.638673,
+    -3.025383
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Weld Road.",
+   "name": "Weld Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 187,
+   "duration": 18,
+   "location": [
+    53.638673,
+    -3.025383
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Marine Drive.",
+   "name": "Marine Drive",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 822,
+   "duration": 67,
+   "location": [
+    53.639392,
+    -3.027809
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Marine Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.645792,
+    -3.02493
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Marine Drive.",
+   "name": "Marine Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 337,
+   "duration": 26,
+   "location": [
+    53.645792,
+    -3.02493
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Marine Drive.",
+   "name": "Marine Drive",
+   "type": "roundabout",
+   "modifier": "straight",
+   "distance": 250,
+   "duration": 24,
+   "location": [
+    53.648297,
+    -3.022107
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Esplanade.",
+   "name": "Esplanade",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 402,
+   "duration": 43,
+   "location": [
+    53.64711,
+    -3.019749
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Esplanade",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.646754,
+    -3.013837
+   ]
+  },
+  {
+   "instruction": "Drive east on Esplanade.",
+   "name": "Esplanade",
+   "type": "depart",
+   "modifier": "",
+   "distance": 56,
+   "duration": 7,
+   "location": [
+    53.646754,
+    -3.013837
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Kingsway.",
+   "name": "Kingsway",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 217,
+   "duration": 24,
+   "location": [
+    53.646682,
+    -3.013012
+   ]
+  },
+  {
+   "instruction": "Turn left onto A565/Lord Street.",
+   "name": "Lord Street",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 322,
+   "duration": 60,
+   "location": [
+    53.645336,
+    -3.01088
+   ]
+  },
+  {
+   "instruction": "Turn right onto A570/Eastbank Street.",
+   "name": "Eastbank Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 434,
+   "duration": 69,
+   "location": [
+    53.647314,
+    -3.007323
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Eastbank Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.644165,
+    -3.003495
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "449 geometry points over 12 connected sections; largest checkpoint snap 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T22:53:33Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T22:53:33Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "24 min, 7.5 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T22:53:33Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "6 roundabouts, 16 signal-controlled junctions, 6 turns, 2 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T22:53:33Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T22:53:33Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "13 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T22:53:33Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T22:53:33Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 50% with southport-liverpool-g14",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T22:53:59Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.647228,
+    -3.007483
+   ],
+   "missedInstruction": "Turn left onto A565/Lord Street.",
+   "wrongExitBearing": 48,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 345,
+   "connectorMetres": 1626,
+   "connector": "i`mfIvgjQSc@cAyBYm@KSSe@O]kAeCMWKQa@{@c@_Ag@gASa@k@mAo@wAc@aACGaBxCqA`CzAlDfDjHBFJTbA{BJQ`B}CLVjAdCN\\Rd@JRXl@bAxBRb@Xp@BDFPLT?BDHHPTd@DHdA~BdBtDP`@NZ\\b@BFLVHPJTNZTx@b@`AFJZr@BBBF`@|@Xl@BFh@bA@@JH"
+  },
+  {
+   "at": [
+    53.612707,
+    -3.020547
+   ],
+   "missedInstruction": "Turn left onto Carr Lane.",
+   "wrongExitBearing": 213,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 154,
+   "connectorMetres": 924,
+   "connector": "qcffIn`mQ\\^\\\\rBpBbBnA|BlAdFiKaAiAo@sAmBvDUASQKOiEaG{BwB]Y^iC"
+  },
+  {
+   "at": [
+    53.615626,
+    -3.011193
+   ],
+   "missedInstruction": "Turn left onto Halsall Road.",
+   "wrongExitBearing": 44,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 186,
+   "connectorMetres": 1448,
+   "connector": "_{ffIz~jQ_@{@mCcGiAkBo@u@s@o@q@c@k@a@eBy@u@Y{B{@]AEXu@`DhDlAlBv@bB~@f@b@f@f@~@zAf@pAjBbEjBqCjAlC\\n@oDxFa@v@Yh@uAtCOj@E\\"
+  },
+  {
+   "at": [
+    53.617688,
+    -3.016094
+   ],
+   "missedInstruction": "Turn right onto Liverpool Road/A5267.",
+   "wrongExitBearing": 191,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 263,
+   "connectorMetres": 1993,
+   "connector": "gbgfItblQz@PRFvBl@xBxAhC`CzDnF|@pARTHLDFJNNNFJHTBJ?JAHCJEFQEMAMCECCGCGCK?QBQ?S?KAKAKCMEM}@qA{DoFiCaCyByAwBm@SGgAU}A_@eCk@cBg@WI{@Uk@O[Ie@O[OQMQOyAmBq@w@EKGIOYUa@m@wACEk@_AYg@]_@IGk@Wm@Qw@Cc@D_B`@MB}@RUFE@qAJi@GGAq@OUG"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 240,
+  "loopRadiusMetres": 3741,
+  "viaCount": 2,
+  "viaSpreadDegrees": 55,
+  "vias": [
+   [
+    53.612511,
+    -3.013453
+   ],
+   [
+    53.648492,
+    -3.021919
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "southport-liverpool-g01": 0.015,
+  "southport-liverpool-g02": 0.0,
+  "southport-liverpool-g03": 0.0,
+  "southport-liverpool-g04": 0.0,
+  "southport-liverpool-g05": 0.0,
+  "southport-liverpool-g06": 0.0,
+  "southport-liverpool-g07": 0.191,
+  "southport-liverpool-g08": 0.328,
+  "southport-liverpool-g09": 0.226,
+  "southport-liverpool-g10": 0.338,
+  "southport-liverpool-g12": 0.142,
+  "southport-liverpool-g13": 0.481,
+  "southport-liverpool-g14": 0.496,
+  "southport-liverpool-g15": 0.142
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 69.9,
+ "version": 1,
+ "generatedAt": "2026-12-22T22:53:59Z"
+}

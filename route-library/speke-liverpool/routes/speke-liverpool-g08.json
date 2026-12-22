@@ -1,0 +1,844 @@
+{
+ "id": "speke-liverpool-g08",
+ "centreId": "speke-liverpool",
+ "vehicle": "car",
+ "sector": 168,
+ "title": "Hale Road and Speke Hall Avenue",
+ "distanceMetres": 11624,
+ "durationSeconds": 1170,
+ "geometry": "{wrdIzorPiAkCqBoEO]M]EICGGOWYHK`E}Fr@gAXo@Ti@RaAH_@Fa@BUDe@@]Bo@?eAE{A_@uEc@mFAGEw@IsBEe@Ea@G]GSMQGCOSK[E_@@_@BQBOFo@@g@?_@AWu@oKMgBE{@C_@GcBCkAAuA?eA@mBBsA@}@RkAL{C@K@e@Te@N@|@FlARpCd@tB`@r@PxD~@NBh@@PEPMBKLQNKPAJBJF\\EPGNINUP_@Pe@Ps@Lu@t@aHl@uFd@aEPyAJy@x@sG@KTeBLe@Vi@n@u@RKXK~@G|INv@B|AF@W@yGDoAFeAHw@lAgHJw@Di@FaAZsFD_@JsB\\mFZsFh@uHT_CNiBFy@@oAFsG@sAp@mQDmB?qBA_DAq@EoECuBA}B@}@@yA@o@B_ATkHR}E?IFmB@QHiDA_BCqCG?o@A?Q?M@sAJuIcCKC|CExDAz@A`@?NN@R?~ALn@@F?DpFIhDAPGlB?HS|EUjHC~@An@AxAA|@?d@@vABtBDnE@p@@~C?pBElBq@lQIfJAnAGx@OhBU~Bi@tH[rFS|CInAKrBE^[rFG`AEh@Kv@mAfHIv@GdAEnAAxGAV?j@uCGmIUM?y@Fg@PUPWZMZQd@Kl@Iv@QxAc@lDQnAMfAiCtUM~@Kj@Mf@Qh@Sb@SVSTKPM\\AVGXKVIJMZGTGZC`@An@CfCCv@C~BI|CAv@EjAGnCCt@YdH??GnAEn@WpD?V?VBj@BPBPZHJJbIfDj@LHMJENBHHBFBFBRz@x@PHh@TlAd@jBx@hA`@fAd@dBr@lAb@z@Z|@b@u@rCS`BCVCd@@v@JbB`@rAj@lAZf@`AdBXdATpB@x@AfAMjAYjAw@vCaBxFw@pDe@tAgBxFgCnHcAbCg@t@a@`@k@Tk@@g@Ua@S_@?]HUTAHId@BL?PAJCDCDGBE?IGEICMYq@q@qAuAqC}BoEu@uAe@q@k@k@_Ao@k@c@e@c@{@kAgAqB}CcGsBqEi@gA",
+ "selfOverlap": 0.267,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.349256,
+   "longitude": -2.885258,
+   "heading": 48.1
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.34983,
+   "longitude": -2.871294,
+   "heading": 77.1
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.346391,
+   "longitude": -2.866686,
+   "heading": 191.6
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.340539,
+   "longitude": -2.858279,
+   "heading": 182.7
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.338399,
+   "longitude": -2.844301,
+   "heading": 93.0
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.337845,
+   "longitude": -2.830551,
+   "heading": 87.6
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.338187,
+   "longitude": -2.836692,
+   "heading": 268.5
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.339128,
+   "longitude": -2.851101,
+   "heading": 281.4
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.34364,
+   "longitude": -2.860036,
+   "heading": 289.4
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.346071,
+   "longitude": -2.873672,
+   "heading": 279.7
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 53.340479,
+   "longitude": -2.880384,
+   "heading": 282.9
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 53.342685,
+   "longitude": -2.892402,
+   "heading": 330.4
+  },
+  {
+   "name": "Speke (Liverpool) test centre",
+   "latitude": 53.349256,
+   "longitude": -2.885258,
+   "heading": 46.5
+  }
+ ],
+ "contentHash": "84fa2ee0d04fb1cb",
+ "situations": {
+  "roundabouts": 6,
+  "trafficSignals": 6,
+  "stopSigns": 0,
+  "giveWaySigns": 2,
+  "railwayCrossings": 0,
+  "leftTurns": 5,
+  "rightTurns": 7,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 6493,
+   "street": 3497,
+   "trunk": 1149,
+   "tertiary_link": 486,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 376,
+   "30 mph": 585,
+   "40 mph": 7566
+  },
+  "unknownSpeedLimitMetres": 3098,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Hale Road",
+   "Speke Hall Avenue",
+   "Garston Shore Road",
+   "Speke Road",
+   "Dunlop Road",
+   "Blackburne Street"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northeast on Banks Road.",
+   "name": "Banks Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 213,
+   "duration": 45,
+   "location": [
+    53.349256,
+    -2.885258
+   ]
+  },
+  {
+   "instruction": "Turn right onto A561/Speke Road.",
+   "name": "Speke Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 640,
+   "duration": 85,
+   "location": [
+    53.350557,
+    -2.88292
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto A561/Speke Road.",
+   "name": "Speke Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 246,
+   "duration": 27,
+   "location": [
+    53.349438,
+    -2.874762
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Speke Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.34983,
+    -2.871294
+   ]
+  },
+  {
+   "instruction": "Drive east on A561/Speke Road.",
+   "name": "Speke Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 263,
+   "duration": 20,
+   "location": [
+    53.34983,
+    -2.871294
+   ]
+  },
+  {
+   "instruction": "Take the slip road on the right.",
+   "name": "Speke Hall Road",
+   "type": "off ramp",
+   "modifier": "slight right",
+   "distance": 97,
+   "duration": 35,
+   "location": [
+    53.349977,
+    -2.867368
+   ]
+  },
+  {
+   "instruction": "Turn right onto Speke Hall Avenue.",
+   "name": "Speke Hall Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 389,
+   "duration": 39,
+   "location": [
+    53.349788,
+    -2.865957
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Speke Hall Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.346391,
+    -2.866686
+   ]
+  },
+  {
+   "instruction": "Drive south on Speke Hall Avenue.",
+   "name": "Speke Hall Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 53,
+   "duration": 5,
+   "location": [
+    53.346391,
+    -2.866686
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Speke Hall Avenue.",
+   "name": "Speke Hall Avenue",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 965,
+   "duration": 90,
+   "location": [
+    53.345925,
+    -2.866619
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Speke Hall Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.340539,
+    -2.858279
+   ]
+  },
+  {
+   "instruction": "Drive south on Speke Hall Avenue.",
+   "name": "Speke Hall Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 53,
+   "duration": 4,
+   "location": [
+    53.340539,
+    -2.858279
+   ]
+  },
+  {
+   "instruction": "Turn left onto Dunlop Road.",
+   "name": "Dunlop Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 956,
+   "duration": 86,
+   "location": [
+    53.340066,
+    -2.858317
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Dunlop Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.338399,
+    -2.844301
+   ]
+  },
+  {
+   "instruction": "Drive east on Hale Road.",
+   "name": "Hale Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 919,
+   "duration": 66,
+   "location": [
+    53.338399,
+    -2.844301
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hale Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.337845,
+    -2.830551
+   ]
+  },
+  {
+   "instruction": "Drive east on Hale Road.",
+   "name": "Hale Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 48,
+   "duration": 4,
+   "location": [
+    53.337845,
+    -2.830551
+   ]
+  },
+  {
+   "instruction": "Turn left onto Eastern Avenue.",
+   "name": "Eastern Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 31,
+   "duration": 5,
+   "location": [
+    53.337863,
+    -2.829823
+   ]
+  },
+  {
+   "instruction": "Turn right onto Alderfield Drive.",
+   "name": "Alderfield Drive",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 152,
+   "duration": 21,
+   "location": [
+    53.338145,
+    -2.829808
+   ]
+  },
+  {
+   "instruction": "Turn left onto Critchley Road.",
+   "name": "Critchley Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 73,
+   "duration": 12,
+   "location": [
+    53.338072,
+    -2.827522
+   ]
+  },
+  {
+   "instruction": "Turn left onto East Damwood Road.",
+   "name": "East Damwood Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 151,
+   "duration": 22,
+   "location": [
+    53.338726,
+    -2.827463
+   ]
+  },
+  {
+   "instruction": "Turn left onto Eastern Avenue.",
+   "name": "Eastern Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 104,
+   "duration": 17,
+   "location": [
+    53.338797,
+    -2.829726
+   ]
+  },
+  {
+   "instruction": "Turn right onto Hale Road.",
+   "name": "Hale Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 459,
+   "duration": 39,
+   "location": [
+    53.337863,
+    -2.829823
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hale Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.338187,
+    -2.836692
+   ]
+  },
+  {
+   "instruction": "Drive west on Hale Road.",
+   "name": "Hale Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 969,
+   "duration": 72,
+   "location": [
+    53.338187,
+    -2.836692
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hale Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.339128,
+    -2.851101
+   ]
+  },
+  {
+   "instruction": "Drive west on Hale Road.",
+   "name": "Hale Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 510,
+   "duration": 60,
+   "location": [
+    53.339128,
+    -2.851101
+   ]
+  },
+  {
+   "instruction": "Turn right onto Speke Hall Avenue.",
+   "name": "Speke Hall Avenue",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 459,
+   "duration": 47,
+   "location": [
+    53.340069,
+    -2.85854
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Speke Hall Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.34364,
+    -2.860036
+   ]
+  },
+  {
+   "instruction": "Drive west on Speke Hall Avenue.",
+   "name": "Speke Hall Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 505,
+   "duration": 51,
+   "location": [
+    53.34364,
+    -2.860036
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Estuary Banks.",
+   "name": "Estuary Banks",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 462,
+   "duration": 40,
+   "location": [
+    53.345389,
+    -2.866902
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Estuary Banks",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.346067,
+    -2.873635
+   ]
+  },
+  {
+   "instruction": "Drive west on Estuary Banks.",
+   "name": "Estuary Banks",
+   "type": "depart",
+   "modifier": "",
+   "distance": 135,
+   "duration": 15,
+   "location": [
+    53.346067,
+    -2.873635
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Estuary Boulevard.",
+   "name": "Estuary Boulevard",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 250,
+   "duration": 25,
+   "location": [
+    53.346244,
+    -2.875633
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Estuary Boulevard.",
+   "name": "Estuary Boulevard",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 485,
+   "duration": 45,
+   "location": [
+    53.34416,
+    -2.876829
+   ]
+  },
+  {
+   "instruction": "Turn right onto Garston Shore Road.",
+   "name": "Garston Shore Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 100,
+   "duration": 17,
+   "location": [
+    53.340093,
+    -2.87903
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Garston Shore Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.340479,
+    -2.880384
+   ]
+  },
+  {
+   "instruction": "Drive west on Garston Shore Road.",
+   "name": "Garston Shore Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 969,
+   "duration": 88,
+   "location": [
+    53.340479,
+    -2.880384
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Garston Shore Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.342685,
+    -2.892402
+   ]
+  },
+  {
+   "instruction": "Drive north on Garston Shore Road.",
+   "name": "Garston Shore Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 159,
+   "duration": 14,
+   "location": [
+    53.342685,
+    -2.892402
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Blackburne Street.",
+   "name": "Blackburne Street",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 810,
+   "duration": 75,
+   "location": [
+    53.343969,
+    -2.892706
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Blackburne Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.349256,
+    -2.885258
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "335 geometry points over 12 connected sections; largest checkpoint snap 2.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T22:51:59Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T22:51:59Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "warn",
+   "detail": "20 min, 7.2 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T22:51:59Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "6 roundabouts, 6 signal-controlled junctions, 12 turns, 3 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T22:51:59Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T22:51:59Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "13 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 2.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T22:51:59Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T22:51:59Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 27% of its own roads; shares 94% with speke-liverpool-g06; near-duplicate of higher-scoring speke-liverpool-g06",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T22:52:13Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.349788,
+    -2.865957
+   ],
+   "missedInstruction": "Turn right onto Speke Hall Avenue.",
+   "wrongExitBearing": 7,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 127,
+   "connectorMetres": 740,
+   "connector": "i~rdIvunPWOICiA_@G}@MS_AcBGP?D@DNPFHHRBN?HCt@x@VhA^HBd@?h@LD@XBPBN@N@|@FlARpCd@tB`@r@PxD~@"
+  },
+  {
+   "at": [
+    53.337863,
+    -2.829823
+   ],
+   "missedInstruction": "Turn left onto Eastern Avenue.",
+   "wrongExitBearing": 89,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 423,
+   "connectorMetres": 4824,
+   "connector": "wppdIvogPCoHB{Bv@kLNiAR{ABy@?Y@e@A}@?qBFoBh@uML_DFgAVqCT_BXuAPwADuBJ}D@_Ap@gKJcELuE?SBiABqA?M?w@?}@?cA?_@Ag@Cq@ASIkBMwAC]Iy@AMEg@K_AK}@I_@CQEK[e@OMSUCGEGCMAO?M@MHQz@aBb@q@`A}A`@cCZ{ALq@H_@f@}Bv@eEJy@J}@Oi@g@y@b@ML?HBFDDJ?LMz@CPK|@Kx@w@dEg@|BI^Mp@[zAa@bCaA|Ac@p@{@`BIPAL?L@NBLDFBFRTNLZd@DJBPH^J|@J~@Df@@LHx@B\\LvAHjB@RBp@@f@?^?bA?|@?v@?LCpAChA?RMtEKbEq@fKA~@K|DEtBQvAYtAU~AWpCGfAM~Ci@tMGnB?pB@|@Ad@?XCx@SzAOhAw@jLCzBFbNDpFIhDAPGlB?HS|EUjHC~@An@AxAA|@?d@"
+  },
+  {
+   "at": [
+    53.338072,
+    -2.827522
+   ],
+   "missedInstruction": "Turn left onto Critchley Road.",
+   "wrongExitBearing": 92,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 126,
+   "connectorMetres": 1040,
+   "connector": "yqpdIjagPBwBA}@Ck@KcBGBEBoBz@Fz@BnA?b@EjDAlAC|CExDAz@A`@?NN@R?~ALn@@F?DpFIhDAPGlB?HS|EUjHC~@An@AxAA|@?d@"
+  },
+  {
+   "at": [
+    53.338797,
+    -2.829726
+   ],
+   "missedInstruction": "Turn left onto Eastern Avenue.",
+   "wrongExitBearing": 3,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 7,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 357,
+   "connectorMetres": 2875,
+   "connector": "{ypdIntgPkAG{DQCt@KhEQlIAv@KnDIfEItECt@GxGRJNVDHJVH^B^@d@MvCC~@GzBGlBGzAEtAEpA?\\EnACdAEb@IXO^WXULSDWnGO|DGlAO|DOtDIfC[nGEdAGbCFHDL@NfL|Bb@JbBZJBE^[rFG`AEh@Kv@mAfHIv@GdAEnAAxGAV?j@uCGmIUM?y@Fg@PUPWZMZQd@Kl@Iv@QxA"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 168,
+  "loopRadiusMetres": 2987,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    53.338426,
+    -2.845155
+   ],
+   [
+    53.339452,
+    -2.883181
+   ],
+   [
+    53.342269,
+    -2.891881
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "speke-liverpool-g01": 0.056,
+  "speke-liverpool-g02": 0.056,
+  "speke-liverpool-g03": 0.056,
+  "speke-liverpool-g04": 0.394,
+  "speke-liverpool-g05": 0.675,
+  "speke-liverpool-g06": 0.944,
+  "speke-liverpool-g07": 0.675,
+  "speke-liverpool-g09": 0.169,
+  "speke-liverpool-g10": 0.169,
+  "speke-liverpool-g11": 0.169,
+  "speke-liverpool-g12": 0.0,
+  "speke-liverpool-g13": 0.0,
+  "speke-liverpool-g14": 0.056,
+  "speke-liverpool-g15": 0.0
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Similarity to other routes and self-repetition: repeats 27% of its own roads; shares 94% with speke-liverpool-g06; near-duplicate of higher-scoring speke-liverpool-g06"
+ ],
+ "score": 46.6,
+ "version": 1,
+ "generatedAt": "2026-12-22T22:52:13Z"
+}

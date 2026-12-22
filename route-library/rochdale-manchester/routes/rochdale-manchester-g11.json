@@ -1,0 +1,909 @@
+{
+ "id": "rochdale-manchester-g11",
+ "centreId": "rochdale-manchester",
+ "vehicle": "car",
+ "sector": 240,
+ "title": "Oldham Road and Edinburgh Way",
+ "distanceMetres": 11130,
+ "durationSeconds": 1912,
+ "geometry": "emefIbr`L`@Iv@]RMn@c@@?JIPm@Z_A^}ALi@BGLi@DOHYNTJJDDP`@n@|A`@~@`@rAPXR^N\\j@dA\\x@b@rAV`ATzAPtAFv@Dv@@r@BdA@vBD~@Df@F|@Lz@Jj@`BxH^dBH^Fh@??Df@BLDP?FBJBHLd@LDNCFA|@SPEVIFA`@IJCjASfASLC^G\\E`AMTEXAn@AhFEr@@nA@`C}@~DkAx@G`AKl@Kf@G\\KhBk@vBq@ZK|Ae@fAa@h@UZnCHj@RbB?JD|ACZSlDpAl@dB~AlAhBhAnDb@lCh@`Eb@jD`Ag@FDFLZl@PV\\`@Po@f@Y^OJGDCTS^URKJ@HFJNDXHZLdA@JVtAB\\?TCRGLe@Zu@d@MH_@Ru@\\I@GEKIc@o@CHOPYTc@N@DX|Bb@jDs@\\u@\\s@HkAKUQi@nEc@tDWjA_@hAe@t@g@f@o@^w@JwBH}BDwBFEkDAe@oGTw@Ei@K_@hHA^Gn@KxAQdAUbAQh@i@|@[VKH[Lg@RUBw@Lk@HpApERjAHXPANDJNHVBX?XGXGLADOJIBOCa@N[^SZCFINYh@k@vA]hAGPSf@QZa@p@WXYVe@Z_@b@g@x@[h@w@pAEFMXg@hAg@`BOr@UnASbBOjB_@dFIx@SdACHCFM`@KXKTKRaAhAOJEBCBOHIBSDMDk@DICE?[Cw@KWBUBUDSBYHSDs@XEBWRGDED??ILSd@a@hAM\\Wj@e@pAM^Yt@Qh@Ml@Mt@Kh@[jBMv@Ov@Kd@I`@K^K`@Qj@M^GPKRINWf@}ArC]j@q@dAm@dAYb@SZg@r@a@f@STMLWR[TULOHSF[Ha@HWBWBE?U?O?s@EMAwBMu@Ec@Ci@Ce@CiAGIAG?SACw@?G?I?SEw@?AEm@Gk@s@}Hg@_GGi@Gs@UiCCYa@oEI{@g@qFUaCQiBk@{DQuAGk@UoBCQ_@wCMc@w@iAn@yB??HUfByG\\iAb@eBTiADo@Ag@Eq@C[CWCSACC{@IeBGu@KiAMmACWEe@TBPBF@vCh@lB^zBb@~Bb@VFb@KDCJKHYFWAaAKq@Ia@AG?CAIw@uFM{@AKIq@KwASiCOkBSuCGuAEiAAQAw@EeBEq@Cc@CUEQEOIQSY[a@EEACIMa@g@Ym@EKEGQ[ACs@aAGIOQQOKEMG]UEEECMI@S?A?OF[@I@G?E@IReBDYDSDKFKVU|@w@LINKXQLGDEDCDEPOTMBCf@e@HK\\URQ^YHGHGxCaC??j@c@JGxCcC\\WRQrAcAa@mBVmBd@{DBSb@sDPyAFc@Rg@x@[WsC_@uEC]AoBAaB?iCAeCAyBEgF?e@?UEUTEhAKD?",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.608669,
+   "longitude": -2.138098,
+   "heading": 170.3
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.604118,
+   "longitude": -2.145787,
+   "heading": 256.9
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.595249,
+   "longitude": -2.144382,
+   "heading": 166.3
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.589715,
+   "longitude": -2.151388,
+   "heading": 242.7
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.59498,
+   "longitude": -2.158645,
+   "heading": 358.0
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.599812,
+   "longitude": -2.165533,
+   "heading": 304.6
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.605523,
+   "longitude": -2.173813,
+   "heading": 332.9
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.612245,
+   "longitude": -2.18219,
+   "heading": 3.8
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.615351,
+   "longitude": -2.16882,
+   "heading": 124.5
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.611915,
+   "longitude": -2.160876,
+   "heading": 70.1
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 53.611315,
+   "longitude": -2.15015,
+   "heading": 153.4
+  },
+  {
+   "name": "Rochdale (Manchester) test centre",
+   "latitude": 53.608669,
+   "longitude": -2.138098,
+   "heading": 175.3
+  }
+ ],
+ "contentHash": "c90e6c0ee382ed9e",
+ "situations": {
+  "roundabouts": 1,
+  "trafficSignals": 15,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 14,
+  "rightTurns": 9,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "street": 3657,
+   "primary": 2818,
+   "trunk": 2432,
+   "secondary": 2003,
+   "primary_link": 219,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 3057,
+   "30 mph": 6016,
+   "40 mph": 2056
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Oldham Road",
+   "Edinburgh Way",
+   "Roch Valley Way",
+   "Bury Road",
+   "Kingsway",
+   "Drake Street"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Moss Bridge Road.",
+   "name": "Moss Bridge Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 234,
+   "duration": 60,
+   "location": [
+    53.608669,
+    -2.138098
+   ]
+  },
+  {
+   "instruction": "Turn right onto A664/Kingsway.",
+   "name": "Kingsway",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 757,
+   "duration": 112,
+   "location": [
+    53.607182,
+    -2.135905
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kingsway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.60412,
+    -2.145776
+   ]
+  },
+  {
+   "instruction": "Drive west on A664/Kingsway.",
+   "name": "Kingsway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 52,
+   "duration": 16,
+   "location": [
+    53.60412,
+    -2.145776
+   ]
+  },
+  {
+   "instruction": "Turn left onto Oldham Road/A671.",
+   "name": "Oldham Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 981,
+   "duration": 140,
+   "location": [
+    53.603929,
+    -2.14648
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Oldham Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.595249,
+    -2.144382
+   ]
+  },
+  {
+   "instruction": "Drive south on Oldham Road/A671.",
+   "name": "Oldham Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 136,
+   "duration": 13,
+   "location": [
+    53.595249,
+    -2.144382
+   ]
+  },
+  {
+   "instruction": "Turn right onto Melbourne Road.",
+   "name": "Melbourne Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 204,
+   "duration": 35,
+   "location": [
+    53.594069,
+    -2.143848
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hill Top Drive.",
+   "name": "Hill Top Drive",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 420,
+   "duration": 68,
+   "location": [
+    53.59387,
+    -2.146827
+   ]
+  },
+  {
+   "instruction": "Turn left onto Friars Crescent.",
+   "name": "Friars Crescent",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 39,
+   "duration": 7,
+   "location": [
+    53.59162,
+    -2.151492
+   ]
+  },
+  {
+   "instruction": "Turn right onto Stubbs Road.",
+   "name": "Stubbs Road",
+   "type": "new name",
+   "modifier": "right",
+   "distance": 66,
+   "duration": 12,
+   "location": [
+    53.59129,
+    -2.151288
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lowry Way.",
+   "name": "Lowry Way",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 147,
+   "duration": 34,
+   "location": [
+    53.590834,
+    -2.151911
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lowry Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.589715,
+    -2.151388
+   ]
+  },
+  {
+   "instruction": "Drive southwest.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 260,
+   "duration": 49,
+   "location": [
+    53.589715,
+    -2.151388
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lowry Way.",
+   "name": "Lowry Way",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 52,
+   "duration": 10,
+   "location": [
+    53.590799,
+    -2.153115
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hill Top Drive.",
+   "name": "Hill Top Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 107,
+   "duration": 20,
+   "location": [
+    53.591211,
+    -2.153447
+   ]
+  },
+  {
+   "instruction": "Turn right onto Kildare Crescent.",
+   "name": "Kildare Crescent",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 148,
+   "duration": 30,
+   "location": [
+    53.590893,
+    -2.154968
+   ]
+  },
+  {
+   "instruction": "Turn left onto Curzon Road.",
+   "name": "Curzon Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 445,
+   "duration": 107,
+   "location": [
+    53.592174,
+    -2.155167
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Curzon Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.59498,
+    -2.158645
+   ]
+  },
+  {
+   "instruction": "Drive north on Curzon Road.",
+   "name": "Curzon Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 67,
+   "duration": 15,
+   "location": [
+    53.59498,
+    -2.158645
+   ]
+  },
+  {
+   "instruction": "Turn right onto Hogarth Road.",
+   "name": "Hogarth Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 69,
+   "duration": 15,
+   "location": [
+    53.595577,
+    -2.158681
+   ]
+  },
+  {
+   "instruction": "Turn left onto Daventry Road.",
+   "name": "Daventry Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 207,
+   "duration": 31,
+   "location": [
+    53.595615,
+    -2.157631
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hartley Lane.",
+   "name": "Hartley Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 389,
+   "duration": 68,
+   "location": [
+    53.597468,
+    -2.157653
+   ]
+  },
+  {
+   "instruction": "Turn left onto A664/Queensway.",
+   "name": "Queensway",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 121,
+   "duration": 16,
+   "location": [
+    53.599391,
+    -2.161679
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto A664/Edinburgh Way.",
+   "name": "Edinburgh Way",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 249,
+   "duration": 45,
+   "location": [
+    53.598827,
+    -2.163237
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Edinburgh Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.599812,
+    -2.165533
+   ]
+  },
+  {
+   "instruction": "Drive northwest on A664/Edinburgh Way.",
+   "name": "Edinburgh Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 614,
+   "duration": 190,
+   "location": [
+    53.599812,
+    -2.165533
+   ]
+  },
+  {
+   "instruction": "Move right towards B6452.",
+   "name": "Edinburgh Way",
+   "type": "continue",
+   "modifier": "slight right",
+   "distance": 308,
+   "duration": 67,
+   "location": [
+    53.602898,
+    -2.172809
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Edinburgh Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.605531,
+    -2.17382
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Roch Valley Way/B6452.",
+   "name": "Roch Valley Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1011,
+   "duration": 99,
+   "location": [
+    53.605531,
+    -2.17382
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Roch Valley Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.612245,
+    -2.18219
+   ]
+  },
+  {
+   "instruction": "Drive north on Roch Valley Way/B6452.",
+   "name": "Roch Valley Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 106,
+   "duration": 30,
+   "location": [
+    53.612245,
+    -2.18219
+   ]
+  },
+  {
+   "instruction": "Turn right onto Bury Road/B6222.",
+   "name": "Bury Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 886,
+   "duration": 105,
+   "location": [
+    53.613198,
+    -2.182088
+   ]
+  },
+  {
+   "instruction": "Turn right onto Mellor Street/A6060.",
+   "name": "Mellor Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 48,
+   "duration": 5,
+   "location": [
+    53.615601,
+    -2.169438
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mellor Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.615357,
+    -2.168834
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Mellor Street/A6060.",
+   "name": "Mellor Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 215,
+   "duration": 25,
+   "location": [
+    53.615357,
+    -2.168834
+   ]
+  },
+  {
+   "instruction": "Keep left to take Dane Street/A6060.",
+   "name": "Dane Street",
+   "type": "fork",
+   "modifier": "slight left",
+   "distance": 219,
+   "duration": 59,
+   "location": [
+    53.614349,
+    -2.166063
+   ]
+  },
+  {
+   "instruction": "Turn right onto A58/Manchester Road.",
+   "name": "Manchester Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 331,
+   "duration": 40,
+   "location": [
+    53.614719,
+    -2.16284
+   ]
+  },
+  {
+   "instruction": "Turn left onto Drake Street/A640.",
+   "name": "Drake Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 219,
+   "duration": 43,
+   "location": [
+    53.611787,
+    -2.163657
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Drake Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.611915,
+    -2.160876
+   ]
+  },
+  {
+   "instruction": "Drive east on Drake Street/A640.",
+   "name": "Drake Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 583,
+   "duration": 99,
+   "location": [
+    53.611915,
+    -2.160876
+   ]
+  },
+  {
+   "instruction": "Turn right onto Milnrow Road/A640.",
+   "name": "Milnrow Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 424,
+   "duration": 74,
+   "location": [
+    53.614289,
+    -2.153729
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Milnrow Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.611355,
+    -2.150184
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Oldham Road/A671.",
+   "name": "Oldham Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 213,
+   "duration": 28,
+   "location": [
+    53.611355,
+    -2.150184
+   ]
+  },
+  {
+   "instruction": "Turn left onto Dodgson Street.",
+   "name": "Dodgson Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 40,
+   "duration": 11,
+   "location": [
+    53.609644,
+    -2.148751
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Dodgson Street.",
+   "name": "Dodgson Street",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 269,
+   "duration": 34,
+   "location": [
+    53.609806,
+    -2.148203
+   ]
+  },
+  {
+   "instruction": "Turn left onto Crawford Street.",
+   "name": "Crawford Street",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 438,
+   "duration": 83,
+   "location": [
+    53.608781,
+    -2.144739
+   ]
+  },
+  {
+   "instruction": "Turn right onto Vavasour Street.",
+   "name": "Vavasour Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 57,
+   "duration": 16,
+   "location": [
+    53.609179,
+    -2.138186
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Vavasour Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.608669,
+    -2.138098
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "484 geometry points over 11 connected sections; largest checkpoint snap 5.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T22:51:10Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T22:51:10Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "32 min, 6.9 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T22:51:10Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "1 roundabouts, 15 signal-controlled junctions, 23 turns, 3 speed-limit bands, 5 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T22:51:10Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T22:51:10Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "12 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 5.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T22:51:10Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T22:51:10Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 37% with rochdale-manchester-g14",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T22:51:29Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.603929,
+    -2.14648
+   ],
+   "missedInstruction": "Turn left onto Oldham Road/A671.",
+   "wrongExitBearing": 244,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 281,
+   "connectorMetres": 2024,
+   "connector": "cndfI|kbLBNDd@N|AFj@\\tCJz@D\\DTLx@VvAZ|Ap@bD`@bBFVLh@T`ANh@Pr@Lf@L`@A@EFA?E@E?GCEEEGAMAK@M@KBE_@sAK_@Mg@I_@o@kCWoAWqAYwAYwAQwAIc@Iu@Gk@YyBMu@Ow@IYEKEQ_@[MYGMGW?CCu@F_@NGJAP?LDNCFA|@SPEVIFA`@IJCjASfASLC^G\\E`AMTEXAn@AhFEr@@nA@`C}@~DkAx@G`AKl@Kf@G\\KhBk@vBq@"
+  },
+  {
+   "at": [
+    53.590834,
+    -2.151911
+   ],
+   "missedInstruction": "Turn left onto Lowry Way.",
+   "wrongExitBearing": 298,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 67,
+   "connectorMetres": 326,
+   "connector": "{`bfIlncLXrBb@OXUNQBIDS@k@CYG]?COw@@[Ja@Po@f@Y^OJGDCTS^URKJ@HFJNDX"
+  },
+  {
+   "at": [
+    53.592174,
+    -2.155167
+   ],
+   "missedInstruction": "Turn left onto Curzon Road.",
+   "wrongExitBearing": 25,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 141,
+   "connectorMetres": 675,
+   "connector": "{hbfIzycLS[i@}AM{@MHa@VODO@Q@Q@C?DrE@zABfB?d@Ex@JV?F?b@In@KVPXbBxCg@f@o@^w@JwBH}BD"
+  },
+  {
+   "at": [
+    53.613198,
+    -2.182088
+   ],
+   "missedInstruction": "Turn right onto Bury Road/B6222.",
+   "wrongExitBearing": 27,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 281,
+   "connectorMetres": 1956,
+   "connector": "olffInbiLqCwBsCoFi@[mAOy@HmCZQBeBRU?oCAa@?Y@mAd@uAqNc@cEG@e@?wAWOCICcB}@cCoCFiADoAFIFIf@m@t@cArGaBjBe@jBe@p@GRUNWl@uAL[fAgCR[r@cAlAcBh@w@JMFIBEd@y@LS`AwAn@yB"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 240,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    53.589446,
+    -2.152517
+   ],
+   [
+    53.613925,
+    -2.17713
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "rochdale-manchester-g01": 0.0,
+  "rochdale-manchester-g02": 0.0,
+  "rochdale-manchester-g03": 0.0,
+  "rochdale-manchester-g04": 0.0,
+  "rochdale-manchester-g05": 0.0,
+  "rochdale-manchester-g06": 0.118,
+  "rochdale-manchester-g07": 0.118,
+  "rochdale-manchester-g08": 0.019,
+  "rochdale-manchester-g09": 0.146,
+  "rochdale-manchester-g10": 0.325,
+  "rochdale-manchester-g12": 0.264,
+  "rochdale-manchester-g13": 0.27,
+  "rochdale-manchester-g14": 0.366,
+  "rochdale-manchester-g15": 0.234
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 80.2,
+ "version": 1,
+ "generatedAt": "2026-12-22T22:51:29Z"
+}

@@ -1,0 +1,546 @@
+{
+ "id": "wallasey-g15",
+ "centreId": "wallasey",
+ "vehicle": "car",
+ "sector": 336,
+ "title": "Seabank Road and Manor Road",
+ "distanceMetres": 4462,
+ "durationSeconds": 578,
+ "geometry": "ek`eIpfnQOLuAnA_@\\g@`@_Az@}@x@QNcAbAe@h@kAdACBaA`Ai@j@e@Ne@Ea@C_@BWJy@bAa@n@e@z@oCtGt@rERlA^xBf@xCF`@bAvF@J`@pB??r@hDFVj@`DF^f@rCTpADVPv@Jx@mAh@OFw@ZSJc@RAOOkBIkAg@kESkBFEHIRUX_@FIfAoAGWs@iDa@qBAKcAwFGa@g@yC_@yBSmAu@sEeA`Ca@r@??uAtAiDzC{ArAyArAyApAsAnAqAlAwAlAqAlAONeBbBThDDRDBrA]x@CXCsAoGpAmAvAmApAmArAoAHGnAiAxAsAzAsAhD{CtAuA`@s@dAaCnCuGd@{@`@o@x@cAVK^C`@Bd@Dd@Oh@k@`AaABCjAeAd@i@bAcAPO|@y@~@{@f@a@^]tAoANM",
+ "selfOverlap": 0.291,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.418912,
+   "longitude": -3.027127,
+   "heading": 330.5
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.422873,
+   "longitude": -3.037323,
+   "heading": 243.0
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.422363,
+   "longitude": -3.039088,
+   "heading": 245.7
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.422304,
+   "longitude": -3.041341,
+   "heading": 342.6
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.424666,
+   "longitude": -3.033316,
+   "heading": 318.4
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.427284,
+   "longitude": -3.035767,
+   "heading": 151.0
+  },
+  {
+   "name": "Wallasey test centre",
+   "latitude": 53.418912,
+   "longitude": -3.027127,
+   "heading": 149.9
+  }
+ ],
+ "contentHash": "73796e5c81ee7c2d",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 0,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 5,
+  "rightTurns": 4,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 2748,
+   "secondary": 1056,
+   "street": 659,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "30 mph": 3804
+  },
+  "unknownSpeedLimitMetres": 659,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Seabank Road",
+   "Manor Road",
+   "King Street",
+   "Urmson Road",
+   "Sheen Road",
+   "Wimbledon Street"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northwest on King Street/A554. Continue on A554.",
+   "name": "King Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 701,
+   "duration": 78,
+   "location": [
+    53.418912,
+    -3.027127
+   ]
+  },
+  {
+   "instruction": "Turn left onto Manor Road/B5142.",
+   "name": "Manor Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 354,
+   "duration": 47,
+   "location": [
+    53.42417,
+    -3.032439
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Manor Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.422877,
+    -3.037309
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Manor Road/B5142.",
+   "name": "Manor Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 131,
+   "duration": 19,
+   "location": [
+    53.422877,
+    -3.037309
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Manor Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.422363,
+    -3.039088
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Manor Road/B5142.",
+   "name": "Manor Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 145,
+   "duration": 16,
+   "location": [
+    53.422363,
+    -3.039088
+   ]
+  },
+  {
+   "instruction": "Turn right onto Wimbledon Street.",
+   "name": "Wimbledon Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 55,
+   "duration": 14,
+   "location": [
+    53.421834,
+    -3.041088
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Wimbledon Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.422304,
+    -3.041341
+   ]
+  },
+  {
+   "instruction": "Drive north on Wimbledon Street.",
+   "name": "Wimbledon Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 65,
+   "duration": 11,
+   "location": [
+    53.422304,
+    -3.041341
+   ]
+  },
+  {
+   "instruction": "Turn right onto Urmson Road.",
+   "name": "Urmson Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 177,
+   "duration": 30,
+   "location": [
+    53.422865,
+    -3.041638
+   ]
+  },
+  {
+   "instruction": "Turn right onto Withens Lane.",
+   "name": "Withens Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 96,
+   "duration": 32,
+   "location": [
+    53.4233,
+    -3.039079
+   ]
+  },
+  {
+   "instruction": "Turn left onto Manor Road/B5142.",
+   "name": "Manor Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 426,
+   "duration": 56,
+   "location": [
+    53.422581,
+    -3.03828
+   ]
+  },
+  {
+   "instruction": "Turn left onto Seabank Road/A554.",
+   "name": "Seabank Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 84,
+   "duration": 8,
+   "location": [
+    53.42417,
+    -3.032439
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Seabank Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.424691,
+    -3.033354
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Seabank Road/A554.",
+   "name": "Seabank Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 626,
+   "duration": 61,
+   "location": [
+    53.424691,
+    -3.033354
+   ]
+  },
+  {
+   "instruction": "Turn left onto Sheen Road.",
+   "name": "Sheen Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 164,
+   "duration": 29,
+   "location": [
+    53.429601,
+    -3.037962
+   ]
+  },
+  {
+   "instruction": "Turn left onto Steel Avenue.",
+   "name": "Steel Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 101,
+   "duration": 25,
+   "location": [
+    53.428587,
+    -3.038736
+   ]
+  },
+  {
+   "instruction": "Turn right onto Seabank Road/A554.",
+   "name": "Seabank Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 220,
+   "duration": 28,
+   "location": [
+    53.429012,
+    -3.037383
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Seabank Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.427284,
+    -3.035767
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Seabank Road/A554. Continue on A554.",
+   "name": "Seabank Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1116,
+   "duration": 124,
+   "location": [
+    53.427284,
+    -3.035767
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Seabank Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.418912,
+    -3.027127
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "122 geometry points over 6 connected sections; largest checkpoint snap 3.8 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T22:58:16Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T22:58:16Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "10 min, 2.8 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T22:58:16Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 0 signal-controlled junctions, 9 turns, 1 speed-limit bands, 3 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T22:58:16Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T22:58:16Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "7 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 3.8 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T22:58:16Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T22:58:16Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 29% of its own roads; shares 64% with wallasey-g01",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T22:58:21Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.42417,
+    -3.032439
+   ],
+   "missedInstruction": "Turn left onto Manor Road/B5142.",
+   "wrongExitBearing": 313,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 65,
+   "connectorMetres": 413,
+   "connector": "inaeI~koQ_@l@Rf@l@|Bn@vCLQpAeAf@xCF`@bAvF@J`@pB"
+  },
+  {
+   "at": [
+    53.422865,
+    -3.041638
+   ],
+   "missedInstruction": "Turn right onto Urmson Road.",
+   "wrongExitBearing": 262,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 151,
+   "connectorMetres": 948,
+   "connector": "{baeIhfqQVx@Xd@b@h@@UBQFKN]HQXi@v@yACM]cDKy@Qw@EWUqAg@sCs@aEGWs@iDa@qBAKcAwFGa@g@yC_@yBSmAu@sEeA`Ca@r@"
+  },
+  {
+   "at": [
+    53.422581,
+    -3.03828
+   ],
+   "missedInstruction": "Turn left onto Manor Road/B5142.",
+   "wrongExitBearing": 153,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 62,
+   "connectorMetres": 333,
+   "connector": "c_aeIvipQNKr@zEZpBN`AL~@eBjAPv@Jx@mAh@OF"
+  },
+  {
+   "at": [
+    53.429601,
+    -3.037962
+   ],
+   "missedInstruction": "Turn left onto Sheen Road.",
+   "wrongExitBearing": 59,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 86,
+   "connectorMetres": 653,
+   "connector": "wobeIlepQwAuFgAzAGHFTbClJrAyAdBcBNOpAmAvAmApAmArAoAHG"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 336,
+  "loopRadiusMetres": 900,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    53.421936,
+    -3.040659
+   ],
+   [
+    53.425783,
+    -3.034385
+   ],
+   [
+    53.422677,
+    -3.030106
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "wallasey-g01": 0.64,
+  "wallasey-g02": 0.64,
+  "wallasey-g03": 0.0,
+  "wallasey-g04": 0.0,
+  "wallasey-g05": 0.0,
+  "wallasey-g06": 0.0,
+  "wallasey-g07": 0.0,
+  "wallasey-g08": 0.0,
+  "wallasey-g09": 0.198,
+  "wallasey-g10": 0.186,
+  "wallasey-g11": 0.198,
+  "wallasey-g12": 0.535,
+  "wallasey-g13": 0.535,
+  "wallasey-g14": 0.5
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Estimated duration and distance: 10 min, 2.8 miles (target about 30 min; free-flow estimate, real traffic varies)",
+  "Similarity to other routes and self-repetition: repeats 29% of its own roads; shares 64% with wallasey-g01"
+ ],
+ "score": 23.7,
+ "version": 1,
+ "generatedAt": "2026-12-22T22:58:21Z"
+}

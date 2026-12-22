@@ -1,0 +1,863 @@
+{
+ "id": "southport-liverpool-motorcycle-g09",
+ "centreId": "southport-liverpool",
+ "vehicle": "motorcycle",
+ "sector": 192,
+ "title": "Waterloo Road and Kew Road",
+ "distanceMetres": 12691,
+ "durationSeconds": 1540,
+ "geometry": "_klfIzriQLQLOV]n@w@j@o@DCTa@LORUBIlAyAX[hAqANSHYF[BQAK?I@KBKDGFEBAXeAlAyGDSbAoFd@kClB_KH]f@{CZaBBKP{@^l@BFdBpCx@rAt@jAvBzDPZt@vA\\l@|@fBnAfCpBfE@BhBlDd@~@t@zAJPnB`E`BdD|EpKHRnCnGn@bBdArC`@`AfAfD`@lA|AeAt@g@bDyBbRaMh@e@b@g@LOT_@lCgG~BiFOq@aBwCMUJWPg@Jg@p@yBJw@L_APwCHWZy@^iAVu@@CH_@J]Fe@Ck@WuEW{Ea@wHSoDe@kI_AiQ?YDUQUM[c@oAM]AGAI?I@G@IP]JQNYFM@OBS?[Ac@A]A]KeCwALUDOHMROTYb@CDORqFbLu@bBKRcApB??GJWf@]f@SNSBWAYG}@y@GEkBaBm@[YISI_@HONCJCFIb@Ef@?D@b@Fv@D`@Lz@R|AlInZDLRp@J\\fDbLV|@Nh@d@zApBtEb@z@dAnBb@x@pBtDLZLT`BvCNp@_ChFmCfGc@n@c@f@i@d@{HfFgHxEcDxBu@f@}AdA|BzIhAxELj@Lj@`AhFz@fHZfICpAIxAE`A[bCS|@GVEPEJI^St@u@pCOl@c@~AADy@zCyB~HQj@Oh@c@`BqAzEQp@fFlBnAl@~ApAxDbC|BvAPJpDhAfB`@b@D`AD~@AdAE~@Mo@mHO?SGUQK[Gk@gCWaAQu@Wg@]_DlKQKcBeAsEuC_BqAoAm@gFmBMEmB_AUMw@g@kAk@WOyAkAaAw@mBeBs@k@a@e@eBuBqDuEW[UYmF_HOSmA_B{AoBs@u@g@o@a@_@SMMIc@Y{@m@_@QMEqB{@}@_@u@_@EA}@q@m@k@QSi@k@QWUe@g@qA_@qAQi@_@gA[i@]g@e@c@MI??a@MSIKEOEA?ECAAEICI?G?AKIQYGKOUIc@AAi@cACGYm@a@}@CGCC[s@GKc@aA_@g@Q_@GMISCCGQCECISq@O[Qa@eBuDeA_CEIUe@IQEI?CLS^o@VEh@}@PWNSNWRYFIDGPSlA_Bp@{@f@o@NQBEDET[@AdEgF",
+ "selfOverlap": 0.138,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.644165,
+   "longitude": -3.003495,
+   "heading": 144.9
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.639101,
+   "longitude": -2.994,
+   "heading": 220.5
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.632882,
+   "longitude": -3.004415,
+   "heading": 228.1
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.625794,
+   "longitude": -3.004697,
+   "heading": 140.5
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.624191,
+   "longitude": -2.992041,
+   "heading": 79.4
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.627756,
+   "longitude": -2.988194,
+   "heading": 315.6
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.627285,
+   "longitude": -2.996679,
+   "heading": 236.3
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.627827,
+   "longitude": -3.006332,
+   "heading": 336.5
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.629029,
+   "longitude": -3.017004,
+   "heading": 279.5
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.628866,
+   "longitude": -3.026969,
+   "heading": 202.7
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 53.628739,
+   "longitude": -3.027059,
+   "heading": 22.7
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 53.636626,
+   "longitude": -3.020825,
+   "heading": 34.3
+  },
+  {
+   "name": "Checkpoint 12",
+   "latitude": 53.643723,
+   "longitude": -3.0131,
+   "heading": 23.0
+  },
+  {
+   "name": "Southport (Liverpool) test centre",
+   "latitude": 53.644165,
+   "longitude": -3.003495,
+   "heading": 144.8
+  }
+ ],
+ "contentHash": "fa5a9da1be9f9a11",
+ "situations": {
+  "roundabouts": 3,
+  "trafficSignals": 9,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 2,
+  "leftTurns": 9,
+  "rightTurns": 5,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "trunk": 4642,
+   "secondary": 2783,
+   "tertiary": 2084,
+   "primary": 2038,
+   "street": 1144,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 3208,
+   "30 mph": 7551,
+   "40 mph": 898
+  },
+  "unknownSpeedLimitMetres": 1034,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Waterloo Road",
+   "Kew Road",
+   "Bentham's Way",
+   "Cemetery Road",
+   "Eastbourne Road",
+   "Moss Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southeast on A570/Eastbank Street.",
+   "name": "Eastbank Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 302,
+   "duration": 51,
+   "location": [
+    53.644165,
+    -3.003495
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto A570/Scarisbrick New Road.",
+   "name": "Scarisbrick New Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 573,
+   "duration": 77,
+   "location": [
+    53.642028,
+    -3.000766
+   ]
+  },
+  {
+   "instruction": "Turn right onto Cemetery Road/A5267.",
+   "name": "Cemetery Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 101,
+   "duration": 18,
+   "location": [
+    53.639793,
+    -2.993004
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cemetery Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.639101,
+    -2.994
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Cemetery Road/A5267. Continue on A5267.",
+   "name": "Cemetery Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 976,
+   "duration": 125,
+   "location": [
+    53.639101,
+    -2.994
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cemetery Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.632882,
+    -3.004415
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Eastbourne Road/A5267.",
+   "name": "Eastbourne Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 355,
+   "duration": 33,
+   "location": [
+    53.632882,
+    -3.004415
+   ]
+  },
+  {
+   "instruction": "Turn left onto Kew Road/B5243.",
+   "name": "Kew Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 621,
+   "duration": 76,
+   "location": [
+    53.630872,
+    -3.008581
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kew Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.625794,
+    -3.004697
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Kew Road/B5243.",
+   "name": "Kew Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 239,
+   "duration": 36,
+   "location": [
+    53.625794,
+    -3.004697
+   ]
+  },
+  {
+   "instruction": "Turn left onto Guildford Road/B5243.",
+   "name": "Guildford Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 103,
+   "duration": 17,
+   "location": [
+    53.62433,
+    -3.002047
+   ]
+  },
+  {
+   "instruction": "Turn right onto Moss Road/B5243.",
+   "name": "Moss Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 634,
+   "duration": 75,
+   "location": [
+    53.624966,
+    -3.000926
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Moss Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.624191,
+    -2.992041
+   ]
+  },
+  {
+   "instruction": "Drive east on Moss Road/B5243.",
+   "name": "Moss Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 325,
+   "duration": 32,
+   "location": [
+    53.624191,
+    -2.992041
+   ]
+  },
+  {
+   "instruction": "Turn left onto Blowick Moss Lane.",
+   "name": "Blowick Moss Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 226,
+   "duration": 33,
+   "location": [
+    53.624669,
+    -2.98721
+   ]
+  },
+  {
+   "instruction": "Turn left onto Blue Bird Close.",
+   "name": "Blue Bird Close",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 427,
+   "duration": 44,
+   "location": [
+    53.624868,
+    -2.984266
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Blue Bird Close",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.627764,
+    -2.988207
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Wight Moss Way.",
+   "name": "Wight Moss Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 293,
+   "duration": 28,
+   "location": [
+    53.627764,
+    -2.988207
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Bentham's Way.",
+   "name": "Bentham's Way",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 682,
+   "duration": 55,
+   "location": [
+    53.630114,
+    -2.987805
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bentham's Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.627285,
+    -2.996679
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Bentham's Way.",
+   "name": "Bentham's Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 486,
+   "duration": 51,
+   "location": [
+    53.627285,
+    -2.996679
+   ]
+  },
+  {
+   "instruction": "Turn right onto Kew Road/B5243.",
+   "name": "Kew Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 491,
+   "duration": 67,
+   "location": [
+    53.62433,
+    -3.002047
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kew Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.627827,
+    -3.006332
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Kew Road/B5243.",
+   "name": "Kew Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 370,
+   "duration": 49,
+   "location": [
+    53.627827,
+    -3.006332
+   ]
+  },
+  {
+   "instruction": "Turn left onto Eastbourne Road/A5267.",
+   "name": "Eastbourne Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 606,
+   "duration": 94,
+   "location": [
+    53.630872,
+    -3.008581
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Eastbourne Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.629029,
+    -3.017004
+   ]
+  },
+  {
+   "instruction": "Drive west on Crescent Road.",
+   "name": "Crescent Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 623,
+   "duration": 75,
+   "location": [
+    53.629029,
+    -3.017004
+   ]
+  },
+  {
+   "instruction": "Turn left onto A565/Waterloo Road.",
+   "name": "Waterloo Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 353,
+   "duration": 36,
+   "location": [
+    53.631836,
+    -3.025124
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Waterloo Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.628866,
+    -3.026969
+   ]
+  },
+  {
+   "instruction": "Drive south on A565/Waterloo Road.",
+   "name": "Waterloo Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 414,
+   "duration": 32,
+   "location": [
+    53.628866,
+    -3.026969
+   ]
+  },
+  {
+   "instruction": "Turn left onto Greenbank Drive.",
+   "name": "Greenbank Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 103,
+   "duration": 14,
+   "location": [
+    53.625244,
+    -3.027963
+   ]
+  },
+  {
+   "instruction": "Turn left onto Trafalgar Road.",
+   "name": "Trafalgar Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 60,
+   "duration": 8,
+   "location": [
+    53.625478,
+    -3.026452
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Trafalgar Road.",
+   "name": "Trafalgar Road",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 169,
+   "duration": 17,
+   "location": [
+    53.625869,
+    -3.025964
+   ]
+  },
+  {
+   "instruction": "Turn left onto Selworthy Road.",
+   "name": "Selworthy Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 159,
+   "duration": 25,
+   "location": [
+    53.62735,
+    -3.025477
+   ]
+  },
+  {
+   "instruction": "Turn right onto A565/Waterloo Road.",
+   "name": "Waterloo Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 71,
+   "duration": 13,
+   "location": [
+    53.628153,
+    -3.027466
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Waterloo Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.628739,
+    -3.027059
+   ]
+  },
+  {
+   "instruction": "Drive north on A565/Waterloo Road.",
+   "name": "Waterloo Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 976,
+   "duration": 110,
+   "location": [
+    53.628739,
+    -3.027059
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Waterloo Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.636626,
+    -3.020825
+   ]
+  },
+  {
+   "instruction": "Drive northeast on A565/Waterloo Road. Continue on A565.",
+   "name": "Waterloo Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 960,
+   "duration": 86,
+   "location": [
+    53.636626,
+    -3.020825
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Waterloo Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.643751,
+    -3.01308
+   ]
+  },
+  {
+   "instruction": "Drive north on A565/Lord Street West.",
+   "name": "Lord Street West",
+   "type": "depart",
+   "modifier": "",
+   "distance": 47,
+   "duration": 11,
+   "location": [
+    53.643751,
+    -3.01308
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto A565/Lord Street.",
+   "name": "Lord Street",
+   "type": "roundabout",
+   "modifier": "straight",
+   "distance": 512,
+   "duration": 84,
+   "location": [
+    53.644162,
+    -3.012898
+   ]
+  },
+  {
+   "instruction": "Turn right onto A570/Eastbank Street.",
+   "name": "Eastbank Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 434,
+   "duration": 67,
+   "location": [
+    53.647314,
+    -3.007323
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Eastbank Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.644165,
+    -3.003495
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "354 geometry points over 13 connected sections; largest checkpoint snap 3.4 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T22:56:27Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T22:56:27Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "26 min, 7.9 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T22:56:27Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "3 roundabouts, 9 signal-controlled junctions, 14 turns, 3 speed-limit bands, 5 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T22:56:27Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T22:56:27Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "14 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 3.4 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T22:56:27Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T22:56:27Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 14% of its own roads; shares 42% with southport-liverpool-motorcycle-g10",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T22:57:06Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.639793,
+    -2.993004
+   ],
+   "missedInstruction": "Turn right onto Cemetery Road/A5267.",
+   "wrongExitBearing": 32,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 184,
+   "connectorMetres": 1011,
+   "connector": "srkfIjngQKM}F_G_@]WWiCiCm@tDIb@WvAGx@tEtEnBnBvDzDXVDFH]f@{CZaBBKP{@^l@BFdBpC"
+  },
+  {
+   "at": [
+    53.624966,
+    -3.000926
+   ],
+   "missedInstruction": "Turn right onto Moss Road/B5243.",
+   "wrongExitBearing": 48,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 149,
+   "connectorMetres": 1321,
+   "connector": "muhfIx~hQs@qAc@y@eAoBc@{@qBuEe@{AHIJOAUGUQPIHNh@d@zApBtEb@z@dAnBb@x@pBtDLZJWPg@Jg@p@yBJw@L_APwCHWZy@^iAVu@@CH_@J]Fe@Ck@WuEW{Ea@wHSoD"
+  },
+  {
+   "at": [
+    53.62433,
+    -3.002047
+   ],
+   "missedInstruction": "Turn right onto Kew Road/B5243.",
+   "wrongExitBearing": 211,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 274,
+   "connectorMetres": 1981,
+   "connector": "olhfIfmiQpAhC|@fBVb@LTLLL?bB|@x@j@]rGU~D?VHVrAvA`C~B~@wDrA}EkDeEcBwAo@g@y@k@cB}@M?MMMUWc@}@gBsAmC}@_BQIOq@aBwCMUJWPg@Jg@p@yBJw@L_APwCHWZy@^iAVu@@CH_@J]Fe@Ck@WuEW{Ea@wHSoD"
+  },
+  {
+   "at": [
+    53.625244,
+    -3.027963
+   ],
+   "missedInstruction": "Turn left onto Greenbank Drive.",
+   "wrongExitBearing": 165,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 10,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 10,
+   "reason": "legal forward connector to checkpoint 10",
+   "connectorSeconds": 188,
+   "connectorMetres": 1232,
+   "connector": "qqhfI`jnQNKxAaA`CaCTqAdD_GB[Ke@iEgDK\\i@fAeAfBa@p@q@p@kBzACr@E\\ITKPOJn@lH_ALeAD_A@aAEc@EgBa@qDiAQKcBeA"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 192,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    53.624028,
+    -2.993512
+   ],
+   [
+    53.626042,
+    -3.028064
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "southport-liverpool-motorcycle-g01": 0.0,
+  "southport-liverpool-motorcycle-g02": 0.005,
+  "southport-liverpool-motorcycle-g03": 0.005,
+  "southport-liverpool-motorcycle-g04": 0.005,
+  "southport-liverpool-motorcycle-g05": 0.394,
+  "southport-liverpool-motorcycle-g06": 0.399,
+  "southport-liverpool-motorcycle-g07": 0.153,
+  "southport-liverpool-motorcycle-g08": 0.369,
+  "southport-liverpool-motorcycle-g10": 0.418,
+  "southport-liverpool-motorcycle-g11": 0.251,
+  "southport-liverpool-motorcycle-g12": 0.0,
+  "southport-liverpool-motorcycle-g13": 0.178,
+  "southport-liverpool-motorcycle-g14": 0.246,
+  "southport-liverpool-motorcycle-g15": 0.0
+ },
+ "classification": "ready_for_review",
+ "reasons": [
+  "Advisory \u00b7 Similarity to other routes and self-repetition: repeats 14% of its own roads; shares 42% with southport-liverpool-motorcycle-g10"
+ ],
+ "score": 73.8,
+ "version": 1,
+ "generatedAt": "2026-12-22T22:57:06Z"
+}

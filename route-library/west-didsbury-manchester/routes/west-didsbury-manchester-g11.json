@@ -1,0 +1,692 @@
+{
+ "id": "west-didsbury-manchester-g11",
+ "centreId": "west-didsbury-manchester",
+ "vehicle": "car",
+ "sector": 240,
+ "title": "Palatine Road and Princess Parkway",
+ "distanceMetres": 8803,
+ "durationSeconds": 1504,
+ "geometry": "}oaeIfcxLe@g@GCMEO?MD]TSLa@ZGDSLUCOGCESUAAGQMMMSDM~@sCh@eBL_@n@{BJc@BKDKJa@XoABILq@F_@Ty@Ng@Lk@FUDWDQd@mBd@wBFSPw@f@aCNu@FYFWd@{BJa@t@oDnA{FLm@DQLs@R_ANk@TmABKBK^iB@Gv@sDDUViA\\aBv@aEJi@Nq@P{@@KBGJe@PXHHDDpAlAl@j@jAdAxBrBjCfCDBVVbBxA^\\tAhANNf@h@PPFFb@b@FF`A~@bA~@v@z@j@n@HHXZpBfDf@z@LVt@~AJVVj@P\\BHp@`BDHhArCbAxC`@dA`@hA`@hAV`ABNr@tCHRdAvBj@x@t@z@HDf@ZHDjBx@\\NfAf@h@TZNDB\\P\\NdAp@l@h@VTn@r@LN`@d@\\p@PZL^HTDLFPj@fBd@rAJd@DJ^tBZvAXzAFp@GhJAn@A^CzA?^ExAAREpAMpBCZAb@?nACz@ANAh@GtBAj@KAIA_@GUC_@K]MkA_@[KeA[kDoAcBQyFcAeAa@{EaBqAi@kAi@}Aw@oCwAgAk@UMc@W_@Uy@m@w@o@aDiCwFuE_@[EGSQi@a@_@[i@c@mC{BkBcBq@m@CCOMsAkACCmCqB}A{@qAi@aAe@cAo@a@Wi@_@k@a@kAc@]Ma@Mc@MECo@MUUoAGi@LIH_@ZGPk@dBe@|AOd@OVOT_A`Cs@xBWx@u@xBk@jBY|@Sn@`DhDx@x@nEvEq@rBsApEi@`B}AhF_ApCQb@oAdDc@|@cAxBgArBj@nARj@h@`BFHD@BCdA_BW{@Wu@Ws@q@sAbAyBb@}@To@jAyC~@qC|AiFh@aBdCeIjAyDlA}DRs@Ru@Ns@TgARmAwBiCi@o@[_@u@aAQUGk@COCORMFE`@[RM\\ULEN?LDFBd@f@",
+ "selfOverlap": 0.016,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.42479,
+   "longitude": -2.258596,
+   "heading": 31.7
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.422754,
+   "longitude": -2.247922,
+   "heading": 117.0
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.41667,
+   "longitude": -2.246293,
+   "heading": 211.5
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.410249,
+   "longitude": -2.256057,
+   "heading": 197.3
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.406771,
+   "longitude": -2.267244,
+   "heading": 276.3
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.415066,
+   "longitude": -2.264439,
+   "heading": 21.8
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.423019,
+   "longitude": -2.257988,
+   "heading": 23.2
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.425916,
+   "longitude": -2.264713,
+   "heading": 304.6
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.427429,
+   "longitude": -2.268329,
+   "heading": 309.0
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.427717,
+   "longitude": -2.268925,
+   "heading": 129.0
+  },
+  {
+   "name": "West Didsbury (Manchester) test centre",
+   "latitude": 53.42479,
+   "longitude": -2.258596,
+   "heading": 211.7
+  }
+ ],
+ "contentHash": "1bdcb7605459c228",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 9,
+  "stopSigns": 0,
+  "giveWaySigns": 1,
+  "railwayCrossings": 0,
+  "leftTurns": 4,
+  "rightTurns": 6,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "secondary": 2559,
+   "street": 2373,
+   "primary": 1226,
+   "trunk": 1058,
+   "secondary_link": 951,
+   "primary_link": 635,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 2483,
+   "30 mph": 5029,
+   "40 mph": 824,
+   "50 mph": 467
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 467,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Palatine Road",
+   "Princess Parkway",
+   "Barlow Moor Road",
+   "Darley Avenue",
+   "Christie Way",
+   "Maitland Avenue"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northeast on Christie Way.",
+   "name": "Christie Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 188,
+   "duration": 56,
+   "location": [
+    53.42479,
+    -2.258596
+   ]
+  },
+  {
+   "instruction": "Turn right onto Barlow Moor Road/A5145.",
+   "name": "Barlow Moor Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 797,
+   "duration": 155,
+   "location": [
+    53.4263,
+    -2.258331
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Barlow Moor Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.422754,
+    -2.247922
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Barlow Moor Road/A5145.",
+   "name": "Barlow Moor Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 430,
+   "duration": 123,
+   "location": [
+    53.422754,
+    -2.247922
+   ]
+  },
+  {
+   "instruction": "Turn right onto Palatine Road/B5167.",
+   "name": "Palatine Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 555,
+   "duration": 77,
+   "location": [
+    53.421003,
+    -2.242152
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Palatine Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.41667,
+    -2.246294
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Palatine Road/B5167.",
+   "name": "Palatine Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 985,
+   "duration": 123,
+   "location": [
+    53.41667,
+    -2.246294
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Palatine Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.410249,
+    -2.256057
+   ]
+  },
+  {
+   "instruction": "Drive south on Palatine Road/B5167. Continue on B5167.",
+   "name": "Palatine Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 965,
+   "duration": 219,
+   "location": [
+    53.410249,
+    -2.256057
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Palatine Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.406771,
+    -2.267244
+   ]
+  },
+  {
+   "instruction": "Drive west on Wythenshawe Road/B5167.",
+   "name": "Wythenshawe Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 54,
+   "duration": 24,
+   "location": [
+    53.406771,
+    -2.267244
+   ]
+  },
+  {
+   "instruction": "Turn right to take the A5103 slip road towards Princess Parkway.",
+   "name": "Princess Parkway",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 951,
+   "duration": 87,
+   "location": [
+    53.406825,
+    -2.268054
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Princess Parkway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.415066,
+    -2.264439
+   ]
+  },
+  {
+   "instruction": "Drive north on A5103/Princess Parkway. Continue on A5103.",
+   "name": "Princess Parkway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 985,
+   "duration": 138,
+   "location": [
+    53.415066,
+    -2.264439
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Princess Parkway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.423019,
+    -2.257988
+   ]
+  },
+  {
+   "instruction": "Drive north on A5103/Princess Road.",
+   "name": "Princess Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 73,
+   "duration": 11,
+   "location": [
+    53.423019,
+    -2.257988
+   ]
+  },
+  {
+   "instruction": "Take the Barlow Moor Road slip road.",
+   "name": "Barlow Moor Road",
+   "type": "off ramp",
+   "modifier": "slight left",
+   "distance": 635,
+   "duration": 79,
+   "location": [
+    53.423616,
+    -2.257536
+   ]
+  },
+  {
+   "instruction": "Turn left onto Maitland Avenue.",
+   "name": "Maitland Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 280,
+   "duration": 46,
+   "location": [
+    53.427813,
+    -2.261911
+   ]
+  },
+  {
+   "instruction": "Turn right onto Darley Avenue.",
+   "name": "Darley Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 47,
+   "duration": 16,
+   "location": [
+    53.425674,
+    -2.264126
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Darley Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.425916,
+    -2.264713
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Darley Avenue.",
+   "name": "Darley Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 293,
+   "duration": 58,
+   "location": [
+    53.425916,
+    -2.264713
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Darley Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.427429,
+    -2.268329
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Darley Avenue.",
+   "name": "Darley Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 211,
+   "duration": 38,
+   "location": [
+    53.427429,
+    -2.268329
+   ]
+  },
+  {
+   "instruction": "Turn left onto Woodpecker Road.",
+   "name": "Woodpecker Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 157,
+   "duration": 28,
+   "location": [
+    53.428712,
+    -2.27066
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Woodpecker Road.",
+   "name": "Woodpecker Road",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 108,
+   "duration": 20,
+   "location": [
+    53.427735,
+    -2.271333
+   ]
+  },
+  {
+   "instruction": "Turn right onto Darley Avenue.",
+   "name": "Darley Avenue",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 104,
+   "duration": 26,
+   "location": [
+    53.428351,
+    -2.270083
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Darley Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.427717,
+    -2.268925
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Darley Avenue.",
+   "name": "Darley Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 658,
+   "duration": 117,
+   "location": [
+    53.427717,
+    -2.268925
+   ]
+  },
+  {
+   "instruction": "Turn left onto Derwent Avenue.",
+   "name": "Derwent Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 204,
+   "duration": 35,
+   "location": [
+    53.424414,
+    -2.260713
+   ]
+  },
+  {
+   "instruction": "Turn right onto Christie Way.",
+   "name": "Christie Way",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 123,
+   "duration": 29,
+   "location": [
+    53.425797,
+    -2.258799
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Christie Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.42479,
+    -2.258596
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "294 geometry points over 10 connected sections; largest checkpoint snap 0.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T22:56:25Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T22:56:25Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "25 min, 5.5 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T22:56:25Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 9 signal-controlled junctions, 10 turns, 4 speed-limit bands, 6 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T22:56:25Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T22:56:25Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "11 checkpoints with headings reproduce 98% of the route (0.7% length change); every snap within 0.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T22:56:25Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T22:56:25Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 2% of its own roads; shares 91% with west-didsbury-manchester-g13",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T22:57:00Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.421003,
+    -2.242152
+   ],
+   "missedInstruction": "Turn right onto Palatine Road/B5167.",
+   "wrongExitBearing": 38,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 236,
+   "connectorMetres": 1149,
+   "connector": "}z`eI~xtLq@_AqAiBo@_A}@sAj@}AVo@Zu@Xo@BE|GzJIf@[~A[dBCHAFKh@PXHHDDpAlAl@j@jAdAxBrBjCfCDBVVbBxA^\\tAhANNf@h@PPFFb@b@"
+  },
+  {
+   "at": [
+    53.406825,
+    -2.268054
+   ],
+   "missedInstruction": "Turn right to take the A5103 slip road towards Princess Parkway.",
+   "wrongExitBearing": 275,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 333,
+   "connectorMetres": 2195,
+   "connector": "a`~dI~czLCt@KpAeG~Ko@tAs@`BmD|HWj@VJ|@L^H\\HdC^|Cp@lAXDyBHiIXwS@oABw@B_A@_@Ce@EYAAAGCECCMMUC_@K]MkA_@[KeA[kDoAcBQyFcAeAa@{EaBqAi@kAi@}Aw@oCwAgAk@UMc@W"
+  },
+  {
+   "at": [
+    53.425674,
+    -2.264126
+   ],
+   "missedInstruction": "Turn right onto Darley Avenue.",
+   "wrongExitBearing": 125,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 143,
+   "connectorMetres": 780,
+   "connector": "qsaeIbayLNc@EEwFwGwAdEx@x@nEvEeCdIi@`B}AhF_ApCQb@"
+  },
+  {
+   "at": [
+    53.428712,
+    -2.27066
+   ],
+   "missedInstruction": "Turn left onto Woodpecker Road.",
+   "wrongExitBearing": 318,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 9,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 9,
+   "reason": "legal forward connector to checkpoint 9",
+   "connectorSeconds": 123,
+   "connectorMetres": 637,
+   "connector": "yjbeIdrzLeAtAyA{D_BuEvB_EbD{GfBpDvBfETo@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 240,
+  "loopRadiusMetres": 1382,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    53.413154,
+    -2.265615
+   ],
+   [
+    53.427186,
+    -2.270898
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "west-didsbury-manchester-g01": 0.0,
+  "west-didsbury-manchester-g02": 0.0,
+  "west-didsbury-manchester-g03": 0.086,
+  "west-didsbury-manchester-g04": 0.086,
+  "west-didsbury-manchester-g05": 0.086,
+  "west-didsbury-manchester-g06": 0.505,
+  "west-didsbury-manchester-g07": 0.457,
+  "west-didsbury-manchester-g08": 0.355,
+  "west-didsbury-manchester-g09": 0.634,
+  "west-didsbury-manchester-g10": 0.634,
+  "west-didsbury-manchester-g12": 0.634,
+  "west-didsbury-manchester-g13": 0.909,
+  "west-didsbury-manchester-g14": 0.634,
+  "west-didsbury-manchester-g15": 0.0
+ },
+ "classification": "ready_for_review",
+ "reasons": [
+  "Advisory \u00b7 Road types and driving situations: 0 roundabouts, 9 signal-controlled junctions, 10 turns, 4 speed-limit bands, 6 road classes; no roundabouts",
+  "Advisory \u00b7 Similarity to other routes and self-repetition: repeats 2% of its own roads; shares 91% with west-didsbury-manchester-g13"
+ ],
+ "score": 55.7,
+ "version": 1,
+ "generatedAt": "2026-12-22T22:57:00Z"
+}
