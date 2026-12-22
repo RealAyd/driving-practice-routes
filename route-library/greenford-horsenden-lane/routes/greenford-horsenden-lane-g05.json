@@ -1,0 +1,836 @@
+{
+ "id": "greenford-horsenden-lane-g05",
+ "centreId": "greenford-horsenden-lane",
+ "vehicle": "car",
+ "sector": 96,
+ "title": "Bridgewater Road and Bilton Road",
+ "distanceMetres": 11062,
+ "durationSeconds": 1874,
+ "geometry": "wlsyH~q_APSAICKMu@Ik@]eD]mDSsBIq@a@_EIm@]TWPk@b@aAr@cAv@{@h@I@IAMEOKWWMIOQo@q@UUc@c@m@m@_AaAgAcA]_@IKi@{AKWEQAS@mA?UCUESMg@GWGUCGKOcAi@WM??IE{@a@gAi@UKKAqAXM?IEo@_@G?GAKAERIDuAlG]zAu@dDIZuAkA}@y@YWqBmBiC}DIm@@mAJq@dBF`@?d@KZQVYPoABa@?g@Ee@KGC?e@}@Q_@sAsCSw@]NKFi@D_@AK?wAEg@CY?GAS@ASCSGy@C]UsCASCUM{AYwCk@yDg@gDUqBQkCBwBBwA@_@BU?KFu@b@eD@SH_AHsABcBAs@CsAK_G?sBAkEA_AK_CAKUuBj@Q|Bq@TG^IvAU^ARAV?dA@j@@\\@j@?xABX?fA@pA@Z@b@?r@@bC@Z@|@?j@@z@?N?`DDv@@d@AX?N@f@?T?R?X?t@@\\?@dABl@PpFD\\HHjAA~AIXA~@a@TKt@]DXBRJl@Nv@@NFh@Db@B\\?HD`AB~@BdBEt@Gh@_@vCCXSdCCd@K~@G`@G\\E^UdAGXQt@U|@ABa@jBCNLNDJFV@N?PAPj@Nb@JVB|@MXKFCzBuAnDaCb@Sj@QzBk@FC^K??vAg@RMf@Uz@iAn@mAJa@TeAt@qD^sAL]Pg@^}@Vm@Pa@p@mAbC}CfAeAhAeAvBaBn@a@dAe@vAw@n@_@|@u@x@y@r@}@fAeBx@aBp@_BjA}CACAEAG@G@EBEDAB@B@BB@F?F?DAFFLPr@Lz@RjBHj@LdAFZPt@\\zARt@HTNn@`@bB@BFNHXPBfAEpDKXAj@At@CF?`@?p@Bf@BxAFhBHtBLrDd@A^EPa@jAWp@KVu@lBWp@GHGBE?_A?cACiAAsAAECGKAKIuAI}AMeBGaACk@CSq@Ca@?G?u@Bk@@Y@qDJgADQCFZBV@ZA~@A|B?PA`FEzCGjB?LARGhBAH[pFWfF??WzEWzEEv@KhBE~@Ev@E~@QbAIf@o@rB[bA]pAc@~AWrAMfAM`BInAE`A@~@h@`R@Ve@GK?M?[DOHMLORGH?@GFIVKRADEFGLGNEJEFEBSD??GD?@CBEBEDITCHCHKf@AFCREROf@GLKX_@r@y@vAo@bAa@`@{@p@{@f@{@`@g@XeAl@MFKBKBK@SAc@KMCWAYBwAXa@LS?wA`@OHq@\\k@ZIBiAh@o@Pe@L]J}@TQDa@HoBd@m@LSHSLQR",
+ "selfOverlap": 0.033,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.550365,
+   "longitude": -0.330718,
+   "heading": 120.2
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.55578,
+   "longitude": -0.323092,
+   "heading": 20.1
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.559778,
+   "longitude": -0.320594,
+   "heading": 47.8
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.562493,
+   "longitude": -0.30974,
+   "heading": 87.2
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.556854,
+   "longitude": -0.304384,
+   "heading": 180.9
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.551896,
+   "longitude": -0.310589,
+   "heading": 283.1
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.546833,
+   "longitude": -0.309124,
+   "heading": 126.3
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.539815,
+   "longitude": -0.304771,
+   "heading": 238.6
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.53588,
+   "longitude": -0.307985,
+   "heading": 1.1
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.539772,
+   "longitude": -0.312853,
+   "heading": 279.6
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 51.54231,
+   "longitude": -0.32552,
+   "heading": 348.4
+  },
+  {
+   "name": "Greenford (Horsenden Lane) test centre",
+   "latitude": 51.550365,
+   "longitude": -0.330718,
+   "heading": 328.4
+  }
+ ],
+ "contentHash": "738a3d5240950043",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 5,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 8,
+  "rightTurns": 8,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 3908,
+   "tertiary": 3790,
+   "street": 3364,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 6681,
+   "30 mph": 4016,
+   "40 mph": 323
+  },
+  "unknownSpeedLimitMetres": 42,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Bridgewater Road",
+   "Bilton Road",
+   "Manor Farm Road",
+   "Horsenden Lane South",
+   "East Lane",
+   "Harrowdene Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southeast on Horsenden Lane North.",
+   "name": "Horsenden Lane North",
+   "type": "depart",
+   "modifier": "",
+   "distance": 13,
+   "duration": 2,
+   "location": [
+    51.550365,
+    -0.330718
+   ]
+  },
+  {
+   "instruction": "Turn left onto Robin Hood Way.",
+   "name": "Robin Hood Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 313,
+   "duration": 59,
+   "location": [
+    51.550269,
+    -0.330623
+   ]
+  },
+  {
+   "instruction": "Turn left onto Rosewood Avenue.",
+   "name": "Rosewood Avenue",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 677,
+   "duration": 112,
+   "location": [
+    51.551087,
+    -0.326295
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Rosewood Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.555753,
+    -0.323108
+   ]
+  },
+  {
+   "instruction": "Drive north on Maybank Avenue.",
+   "name": "Maybank Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 208,
+   "duration": 35,
+   "location": [
+    51.555753,
+    -0.323108
+   ]
+  },
+  {
+   "instruction": "Turn left onto Harrow Road/A4005.",
+   "name": "Harrow Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 230,
+   "duration": 36,
+   "location": [
+    51.557537,
+    -0.322548
+   ]
+  },
+  {
+   "instruction": "Turn right onto St Andrews Avenue.",
+   "name": "St Andrews Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 349,
+   "duration": 61,
+   "location": [
+    51.558519,
+    -0.325464
+   ]
+  },
+  {
+   "instruction": "Turn right onto Elms Lane.",
+   "name": "Elms Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 130,
+   "duration": 21,
+   "location": [
+    51.560628,
+    -0.322301
+   ]
+  },
+  {
+   "instruction": "Move left to stay on Elms Lane.",
+   "name": "Elms Lane",
+   "type": "continue",
+   "modifier": "slight left",
+   "distance": 69,
+   "duration": 11,
+   "location": [
+    51.559495,
+    -0.322056
+   ]
+  },
+  {
+   "instruction": "Turn left onto Perrin Road.",
+   "name": "Perrin Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 53,
+   "duration": 17,
+   "location": [
+    51.559425,
+    -0.321095
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Perrin Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.559778,
+    -0.320594
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Perrin Road.",
+   "name": "Perrin Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 92,
+   "duration": 17,
+   "location": [
+    51.559778,
+    -0.320594
+   ]
+  },
+  {
+   "instruction": "Turn left onto Watford Road/A404.",
+   "name": "Watford Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 174,
+   "duration": 46,
+   "location": [
+    51.560296,
+    -0.319566
+   ]
+  },
+  {
+   "instruction": "Turn right onto East Lane/A4088.",
+   "name": "East Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 709,
+   "duration": 101,
+   "location": [
+    51.561846,
+    -0.319659
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "East Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.562493,
+    -0.30974
+   ]
+  },
+  {
+   "instruction": "Drive east on East Lane/A4088.",
+   "name": "East Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 343,
+   "duration": 107,
+   "location": [
+    51.562493,
+    -0.30974
+   ]
+  },
+  {
+   "instruction": "Turn right onto Harrowdene Road.",
+   "name": "Harrowdene Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 663,
+   "duration": 120,
+   "location": [
+    51.562772,
+    -0.30483
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Harrowdene Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.556854,
+    -0.304384
+   ]
+  },
+  {
+   "instruction": "Drive south on Harrowdene Road.",
+   "name": "Harrowdene Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 340,
+   "duration": 63,
+   "location": [
+    51.556854,
+    -0.304384
+   ]
+  },
+  {
+   "instruction": "Turn right onto Crawford Avenue.",
+   "name": "Crawford Avenue",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 135,
+   "duration": 23,
+   "location": [
+    51.553798,
+    -0.304437
+   ]
+  },
+  {
+   "instruction": "Turn left onto Copland Avenue.",
+   "name": "Copland Avenue",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 200,
+   "duration": 51,
+   "location": [
+    51.553654,
+    -0.306376
+   ]
+  },
+  {
+   "instruction": "Turn right onto Harrow Road/A404.",
+   "name": "Harrow Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 330,
+   "duration": 63,
+   "location": [
+    51.551907,
+    -0.305985
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Harrow Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.551896,
+    -0.310589
+   ]
+  },
+  {
+   "instruction": "Drive west on Harrow Road/A404.",
+   "name": "Harrow Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 205,
+   "duration": 33,
+   "location": [
+    51.551896,
+    -0.310589
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Bridgewater Road/A4005.",
+   "name": "Bridgewater Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 801,
+   "duration": 106,
+   "location": [
+    51.552643,
+    -0.313278
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bridgewater Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.546833,
+    -0.309124
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Bridgewater Road/A4005.",
+   "name": "Bridgewater Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 860,
+   "duration": 109,
+   "location": [
+    51.546833,
+    -0.309124
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Manor Farm Road.",
+   "name": "Manor Farm Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 256,
+   "duration": 43,
+   "location": [
+    51.540723,
+    -0.301895
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Manor Farm Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.539815,
+    -0.304771
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Manor Farm Road.",
+   "name": "Manor Farm Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 87,
+   "duration": 12,
+   "location": [
+    51.539815,
+    -0.304771
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Manor Farm Road.",
+   "name": "Manor Farm Road",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 568,
+   "duration": 77,
+   "location": [
+    51.539415,
+    -0.305853
+   ]
+  },
+  {
+   "instruction": "Turn right onto Pleasant Way.",
+   "name": "Pleasant Way",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 241,
+   "duration": 43,
+   "location": [
+    51.534329,
+    -0.306131
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Pleasant Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.53588,
+    -0.307985
+   ]
+  },
+  {
+   "instruction": "Drive north on Pleasant Way.",
+   "name": "Pleasant Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 247,
+   "duration": 51,
+   "location": [
+    51.53588,
+    -0.307985
+   ]
+  },
+  {
+   "instruction": "Turn left onto Manor Farm Road.",
+   "name": "Manor Farm Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 270,
+   "duration": 52,
+   "location": [
+    51.536995,
+    -0.305764
+   ]
+  },
+  {
+   "instruction": "Turn left onto Bilton Road.",
+   "name": "Bilton Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 489,
+   "duration": 77,
+   "location": [
+    51.539415,
+    -0.305853
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bilton Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.539772,
+    -0.312856
+   ]
+  },
+  {
+   "instruction": "Drive west on Bilton Road.",
+   "name": "Bilton Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 852,
+   "duration": 134,
+   "location": [
+    51.539772,
+    -0.312856
+   ]
+  },
+  {
+   "instruction": "Turn right onto Horsenden Lane South.",
+   "name": "Horsenden Lane South",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 156,
+   "duration": 70,
+   "location": [
+    51.541153,
+    -0.32463
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Horsenden Lane South",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.542336,
+    -0.325529
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Horsenden Lane South.",
+   "name": "Horsenden Lane South",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1003,
+   "duration": 124,
+   "location": [
+    51.542336,
+    -0.325529
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Horsenden Lane South",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.550365,
+    -0.330718
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "446 geometry points over 11 connected sections; largest checkpoint snap 3.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T17:55:02Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T17:55:02Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "31 min, 6.9 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T17:55:02Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 5 signal-controlled junctions, 16 turns, 3 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T17:55:02Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "warn",
+   "detail": "0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T17:55:02Z",
+   "blocking": true,
+   "incidents": [
+    {
+     "type": "construction",
+     "description": "A4005 Harrow Road: water main work between Maybank Avenue and A4127",
+     "start": "2026-11-09T08:41:00Z",
+     "end": "2027-05-12T16:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "12 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 3.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T17:55:02Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T17:55:02Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 3% of its own roads; shares 81% with greenford-horsenden-lane-g04",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T17:55:19Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.551087,
+    -0.326295
+   ],
+   "missedInstruction": "Turn left onto Rosewood Avenue.",
+   "wrongExitBearing": 159,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 2,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 3,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    51.559425,
+    -0.321095
+   ],
+   "missedInstruction": "Turn left onto Perrin Road.",
+   "wrongExitBearing": 197,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 234,
+   "connectorMetres": 1246,
+   "connector": "ibuyHzw}@bAr@w@?i@Fa@Tq@l@PoABa@?g@Ee@KGC?e@}@eBsDSw@]NKFi@D_@AK?wAEg@CY?GAS@ASCSGy@C]UsCASCUM{AYwCk@yDg@gDUqBQkCBwBBwA@_@BU?KFu@b@eD@SH_AHsABcBAs@"
+  },
+  {
+   "at": [
+    51.553798,
+    -0.304437
+   ],
+   "missedInstruction": "Turn right onto Crawford Avenue.",
+   "wrongExitBearing": 94,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 136,
+   "connectorMetres": 795,
+   "connector": "_btyHhhz@?iABqAjAMTCz@GTCRCbBKDj@D^R~BFr@D^BZB\\BT@F?N@^@r@?VChAAd@@`@Dd@DXBRJl@Nv@@NFh@Db@B\\?HD`AB~@BdBEt@Gh@_@vCCXSdC"
+  },
+  {
+   "at": [
+    51.534329,
+    -0.306131
+   ],
+   "missedInstruction": "Turn right onto Pleasant Way.",
+   "wrongExitBearing": 186,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 110,
+   "connectorMetres": 648,
+   "connector": "gepyHjxz@JE^lBJZPZPPi@bEKn@[jCWhBGFeAJ?~@Q\\_BLKEGQEsAM{DI{BEQGHGBE?_A?cAC"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 96,
+  "loopRadiusMetres": 2169,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    51.562674,
+    -0.305367
+   ],
+   [
+    51.536216,
+    -0.305831
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "greenford-horsenden-lane-g01": 0.111,
+  "greenford-horsenden-lane-g02": 0.222,
+  "greenford-horsenden-lane-g03": 0.092,
+  "greenford-horsenden-lane-g04": 0.808,
+  "greenford-horsenden-lane-g06": 0.518,
+  "greenford-horsenden-lane-g07": 0.141,
+  "greenford-horsenden-lane-g08": 0.344,
+  "greenford-horsenden-lane-g09": 0.114,
+  "greenford-horsenden-lane-g10": 0.038,
+  "greenford-horsenden-lane-g11": 0.038,
+  "greenford-horsenden-lane-g12": 0.0,
+  "greenford-horsenden-lane-g13": 0.0,
+  "greenford-horsenden-lane-g14": 0.0,
+  "greenford-horsenden-lane-g15": 0.0
+ },
+ "classification": "needs_investigation",
+ "reasons": [
+  "Closures and roadworks: 0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving"
+ ],
+ "score": 66.2,
+ "version": 1,
+ "generatedAt": "2026-12-22T17:55:19Z"
+}

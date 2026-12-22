@@ -1,0 +1,581 @@
+{
+ "id": "erith-london-g07",
+ "centreId": "erith-london",
+ "vehicle": "car",
+ "sector": 144,
+ "title": "Bronze Age Way and Dentons Wharf",
+ "distanceMetres": 5533,
+ "durationSeconds": 642,
+ "geometry": "c_jyHa}^n@Lj@LNDPDr@PLa@FQRk@r@kBjBcEXo@BGXo@vAcDjDkIN]BAB?LFLzANtA@NDNJTl@v@X^f@p@JOlBgDj@aA@c@WkB]mCeByKdBxKt@xFAb@k@`AmBfDKNvAjBf@l@x@`ABl@AhDEtEApBEp@Ev@IbAARB@BBBH?HAFCDEBC@ECEJ?F_AxGa@vCCXC`@?T@RBPFR@JBJ@BDFRJLBPETQZ_@V]j@i@xJeJbC}B|CuCzB{B??n@q@lAsA`AgArDyEpBuCnBkCdAoArAaBr@kABED_@B[AQEKEEG?GECECGAECDYf@_@p@GHEFUZId@o@jASb@GNGVATAT?b@@j@ATGDIHGHEHKHkA`B{AtBu@bAsAhA]^qCzCgDfDu@r@kBfB{BvBgKnJg@r@W\\ORQZIZAVEVIPMHI@KAOIIOEOAQ?MBO?_AAs@CQAS?UBa@BY`@wC~@yG?GDKCAAGAE?IGAIEo@QcEiA_@K_@Gy@U}C}@]GCAyA_@}Ae@KEsA]s@QQEOEk@Mo@M",
+ "selfOverlap": 0.269,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.502101,
+   "longitude": 0.163533,
+   "heading": 190.9
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.496897,
+   "longitude": 0.16848,
+   "heading": 71.1
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.49675,
+   "longitude": 0.162442,
+   "heading": 279.3
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.492505,
+   "longitude": 0.162709,
+   "heading": 148.0
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.490187,
+   "longitude": 0.165078,
+   "heading": 321.3
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.496651,
+   "longitude": 0.158523,
+   "heading": 321.5
+  },
+  {
+   "name": "Erith (London) test centre",
+   "latitude": 51.502101,
+   "longitude": 0.163533,
+   "heading": 10.9
+  }
+ ],
+ "contentHash": "ad43a966a052cb4d",
+ "situations": {
+  "roundabouts": 5,
+  "trafficSignals": 1,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 3,
+  "rightTurns": 2,
+  "uTurns": 1,
+  "roadClassMetres": {
+   "street": 2769,
+   "primary": 1522,
+   "secondary_link": 1015,
+   "secondary": 227,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "30 mph": 3261,
+   "50 mph": 2272
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 2272,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Bronze Age Way",
+   "Crabtree Manorway North",
+   "Dentons Wharf",
+   "Anderson Way",
+   "Mulberry Way",
+   "Lower Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Crabtree Manorway North.",
+   "name": "Crabtree Manorway North",
+   "type": "depart",
+   "modifier": "",
+   "distance": 101,
+   "duration": 18,
+   "location": [
+    51.502101,
+    0.163533
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Crabtree Manorway North.",
+   "name": "Crabtree Manorway North",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 478,
+   "duration": 54,
+   "location": [
+    51.501213,
+    0.163235
+   ]
+  },
+  {
+   "instruction": "Turn right onto Mulberry Way.",
+   "name": "Mulberry Way",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 165,
+   "duration": 19,
+   "location": [
+    51.498434,
+    0.168358
+   ]
+  },
+  {
+   "instruction": "Turn left onto Dentons Wharf.",
+   "name": "Dentons Wharf",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 178,
+   "duration": 34,
+   "location": [
+    51.497615,
+    0.166512
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Dentons Wharf",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.496897,
+    0.16848
+   ]
+  },
+  {
+   "instruction": "Drive east on Dentons Wharf.",
+   "name": "Dentons Wharf",
+   "type": "depart",
+   "modifier": "",
+   "distance": 205,
+   "duration": 30,
+   "location": [
+    51.496897,
+    0.16848
+   ]
+  },
+  {
+   "instruction": "Make a right U-turn to stay on Dentons Wharf.",
+   "name": "Dentons Wharf",
+   "type": "continue",
+   "modifier": "uturn",
+   "distance": 383,
+   "duration": 56,
+   "location": [
+    51.497561,
+    0.171236
+   ]
+  },
+  {
+   "instruction": "Turn left onto Mulberry Way.",
+   "name": "Mulberry Way",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 334,
+   "duration": 38,
+   "location": [
+    51.497615,
+    0.166512
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mulberry Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.49675,
+    0.162442
+   ]
+  },
+  {
+   "instruction": "Drive west on Mulberry Way.",
+   "name": "Mulberry Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 51,
+   "duration": 10,
+   "location": [
+    51.49675,
+    0.162442
+   ]
+  },
+  {
+   "instruction": "Enter Crabtree Manorway North and take the 2nd exit onto Anderson Way.",
+   "name": "Anderson Way",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 273,
+   "duration": 39,
+   "location": [
+    51.496836,
+    0.161725
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Bronze Age Way/A2016.",
+   "name": "Bronze Age Way",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 609,
+   "duration": 40,
+   "location": [
+    51.497209,
+    0.158304
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bronze Age Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.492501,
+    0.162713
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Bronze Age Way/A2016.",
+   "name": "Bronze Age Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 521,
+   "duration": 25,
+   "location": [
+    51.492501,
+    0.162713
+   ]
+  },
+  {
+   "instruction": "Move left.",
+   "name": "",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 79,
+   "duration": 9,
+   "location": [
+    51.488735,
+    0.167174
+   ]
+  },
+  {
+   "instruction": "Enter Bronze Age Way and take the 1st exit onto Lower Road/B213.",
+   "name": "Lower Road",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 227,
+   "duration": 50,
+   "location": [
+    51.488485,
+    0.168061
+   ]
+  },
+  {
+   "instruction": "Turn right to take the slip road.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 84,
+   "duration": 14,
+   "location": [
+    51.489588,
+    0.165796
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.490187,
+    0.165078
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Bronze Age Way/A2016.",
+   "name": "Bronze Age Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 852,
+   "duration": 60,
+   "location": [
+    51.490187,
+    0.165078
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bronze Age Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.496651,
+    0.158523
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Bronze Age Way/A2016.",
+   "name": "Bronze Age Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 53,
+   "duration": 4,
+   "location": [
+    51.496651,
+    0.158523
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Anderson Way.",
+   "name": "Anderson Way",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 338,
+   "duration": 41,
+   "location": [
+    51.496989,
+    0.157989
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Crabtree Manorway North.",
+   "name": "Crabtree Manorway North",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 601,
+   "duration": 101,
+   "location": [
+    51.49689,
+    0.161505
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Crabtree Manorway North",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.502101,
+    0.163533
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "190 geometry points over 6 connected sections; largest checkpoint snap 0.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T17:51:28Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "fail",
+   "detail": "1 U-turn manoeuvre(s)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T17:51:28Z",
+   "blocking": true
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "11 min, 3.4 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T17:51:28Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "5 roundabouts, 1 signal-controlled junctions, 5 turns, 2 speed-limit bands, 4 road classes; few turns",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T17:51:28Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T17:51:28Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "7 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T17:51:28Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T17:51:28Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 27% of its own roads; shares 90% with erith-london-g08; near-duplicate of higher-scoring erith-london-g08",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T17:51:39Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.498434,
+    0.168358
+   ],
+   "missedInstruction": "Turn right onto Mulberry Way.",
+   "wrongExitBearing": 79,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 149,
+   "connectorMetres": 731,
+   "connector": "{hiyHq``@MmBj@u@Ny@Ek@?SHM|@YF?BHHt@wAf@Ox@k@t@b@vGLzANtA@NDNJTl@v@X^f@p@JOlBgDj@aA@c@WkB"
+  },
+  {
+   "at": [
+    51.497615,
+    0.166512
+   ],
+   "missedInstruction": "Turn left onto Dentons Wharf.",
+   "wrongExitBearing": 217,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 144,
+   "connectorMetres": 938,
+   "connector": "k`iyHil_@f@l@x@`ABl@AhDEtEApBKhBIbAARB@BBBH?HAFCDEBC@ECCAAGAE?I@C@E@C@ADAB@@SHcAJiB@qBDuE@iDCm@y@aAg@m@wAkBJOlBgDj@aA@c@WkB"
+  },
+  {
+   "at": [
+    51.497615,
+    0.166512
+   ],
+   "missedInstruction": "Turn left onto Mulberry Way.",
+   "wrongExitBearing": 37,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 264,
+   "connectorMetres": 1649,
+   "connector": "weiyH_s_@[_@KUEOAOOuAM{AMGC?C@O\\kDjIwAbDYn@CFYn@kBbEs@jBSj@GPM`@rA\\JD|Ad@xA^B@\\F|C|@x@T^F^JbEhAn@PHDF@@C@E@C@ADAB@@SHcAJiB@qBDuE@iDCm@y@aAg@m@wAkBJOlBgDj@aA@c@WkB"
+  },
+  {
+   "at": [
+    51.489588,
+    0.165796
+   ],
+   "missedInstruction": "Turn right to take the slip road.",
+   "wrongExitBearing": 267,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 196,
+   "connectorMetres": 1748,
+   "connector": "ypgyHue_@AR?JCXaAhEKh@Ef@Iz@OrAHDzHpDb@wDcGkCi@i@KZEHG?G?Dg@Ji@`AiEBY?K@SAeBMWEEMIKHgDvEu@bAsAhA]^qCzCgDfDu@r@kBfB{BvBgKnJg@r@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 144,
+  "loopRadiusMetres": 900,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    51.497561,
+    0.171237
+   ],
+   [
+    51.492885,
+    0.162327
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "erith-london-g01": 0.0,
+  "erith-london-g02": 0.0,
+  "erith-london-g03": 0.0,
+  "erith-london-g04": 0.0,
+  "erith-london-g05": 0.0,
+  "erith-london-g06": 0.0,
+  "erith-london-g08": 0.897,
+  "erith-london-g09": 0.897,
+  "erith-london-g10": 0.0,
+  "erith-london-g11": 0.0,
+  "erith-london-g12": 0.0,
+  "erith-london-g13": 0.0,
+  "erith-london-g14": 0.0,
+  "erith-london-g15": 0.0
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Turn, access and direction restrictions: 1 U-turn manoeuvre(s)",
+  "Estimated duration and distance: 11 min, 3.4 miles (target about 30 min; free-flow estimate, real traffic varies)",
+  "Similarity to other routes and self-repetition: repeats 27% of its own roads; shares 90% with erith-london-g08; near-duplicate of higher-scoring erith-london-g08"
+ ],
+ "score": 30.7,
+ "version": 1,
+ "generatedAt": "2026-12-22T17:51:39Z"
+}

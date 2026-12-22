@@ -1,0 +1,547 @@
+{
+ "id": "goodmayes-london-g15",
+ "centreId": "goodmayes-london",
+ "vehicle": "car",
+ "sector": 336,
+ "title": "Barley Lane and Eastern Avenue",
+ "distanceMetres": 7859,
+ "durationSeconds": 1793,
+ "geometry": "m`vyHapTKAgACW?c@CmAGG?YAe@Cy@EIAOAQAk@E}AOc@EEA[CHh@BJ@LR|AHt@BRBRFd@@FFf@@DPvA@LF^Ht@NlAHn@LdAPxAHp@BVBJJ`APrAHt@DTPtAJt@Hp@`@xCHl@LjA@HZbCBXFf@R|ATlBRlBHx@NpA@RBZHnANz@Fp@@H@LBPBH?^?X?F?b@?p@GT@\\Cd@Eh@K\\]bAITI\\Mp@yAvEmAzCEJEPAFATGfAGhAOrAMh@Id@IXGPm@n@YZ_@j@AFKVIXId@KxAGp@M~BCZEfA?\\AzECrCCtJAvA???L?^?ZYAEA_AGYCwADY@u@FI@E?k@DI@G?K@G?YBC?I@_ADK?g@BG@c@?M?S?I@[?M@q@D_@DoARi@LcAJu@?u@G_AGKAG?[Gk@Mg@Kk@KICMC]C?YAWE_AOyAAKE[ESQkA?CYkBW{A}@sFCUMu@AKEUCOKo@WcBEYGm@EYIm@MaAGm@KwASsBEo@M}ASoB}@{FKw@aA{EEOkAgEUw@w@sBmA{C{AqDMYy@kBQe@Si@EKSg@}@}B[}@kCwGGOcCkGq@cBy@wBq@wBEOi@kBMm@I]Qy@e@cCc@yCUgBAIYmCUoCQgCQkCIoCGqCCyCB{C?]@eBBoAHgD@[BsA?MBe@VDLDF@LBJDTJVLRLRJNJDBFDB@VPJFDBfAt@^XDFR\\Nh@HVF`@?DBPFRBHDHFHDDFDXHVJb@Nd@RF@FBRFJD\\NdA\\JDrAh@l@Xj@XRJv@b@XP\\LTH`@NXJLDn@TTHVJNDXJF@VHNFlA^z@VRDPDD@RDVFD@j@LZDRBNBND`@Hh@HJBj@Lp@LdB\\h@N??d@JZJ^LRFr@Hp@Hh@D~ANjAJxALhBPvBVF@tA`@THbA^NFPFl@NLBRFZHF@JBHDD@ZFZBD@b@D|ANj@DP@N@H@x@Dd@BX@F?lAFb@BV?fABJ@",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.563747,
+   "longitude": 0.110254,
+   "heading": 2.3
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.564936,
+   "longitude": 0.101761,
+   "heading": 251.9
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.566814,
+   "longitude": 0.089066,
+   "heading": 281.1
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.572508,
+   "longitude": 0.083519,
+   "heading": 4.6
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.576176,
+   "longitude": 0.095415,
+   "heading": 58.8
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.58148,
+   "longitude": 0.106738,
+   "heading": 63.2
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.580447,
+   "longitude": 0.115789,
+   "heading": 250.0
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.572468,
+   "longitude": 0.112153,
+   "heading": 191.9
+  },
+  {
+   "name": "Goodmayes (London) test centre",
+   "latitude": 51.563747,
+   "longitude": 0.110254,
+   "heading": 183.3
+  }
+ ],
+ "contentHash": "0e7f29cee43863dd",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 14,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 1,
+  "rightTurns": 3,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "trunk": 2603,
+   "secondary": 2517,
+   "primary": 1627,
+   "tertiary": 754,
+   "street": 358,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1034,
+   "30 mph": 4125,
+   "40 mph": 2058,
+   "50 mph": 642
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 642,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Barley Lane",
+   "Eastern Avenue",
+   "High Road",
+   "Eastern Avenue West",
+   "Ley Street",
+   "Benton Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive north on Goodmayes Road/B177.",
+   "name": "Goodmayes Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 338,
+   "duration": 221,
+   "location": [
+    51.563747,
+    0.110254
+   ]
+  },
+  {
+   "instruction": "Turn left onto High Road/A118.",
+   "name": "High Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 645,
+   "duration": 148,
+   "location": [
+    51.56677,
+    0.110601
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.564936,
+    0.101761
+   ]
+  },
+  {
+   "instruction": "Drive west on High Road/A118.",
+   "name": "High Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 982,
+   "duration": 242,
+   "location": [
+    51.564936,
+    0.101761
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.566814,
+    0.089066
+   ]
+  },
+  {
+   "instruction": "Drive west on Benton Road.",
+   "name": "Benton Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 358,
+   "duration": 93,
+   "location": [
+    51.566814,
+    0.089066
+   ]
+  },
+  {
+   "instruction": "Turn right onto Ley Street.",
+   "name": "Ley Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 624,
+   "duration": 180,
+   "location": [
+    51.566924,
+    0.083895
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ley Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.572508,
+    0.083519
+   ]
+  },
+  {
+   "instruction": "Drive north on Ley Street.",
+   "name": "Ley Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 130,
+   "duration": 84,
+   "location": [
+    51.572508,
+    0.083519
+   ]
+  },
+  {
+   "instruction": "Turn right onto A12/Eastern Avenue.",
+   "name": "Eastern Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 852,
+   "duration": 94,
+   "location": [
+    51.573661,
+    0.083821
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Eastern Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.576176,
+    0.095415
+   ]
+  },
+  {
+   "instruction": "Drive northeast on A12/Eastern Avenue. Continue on A12.",
+   "name": "Eastern Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 982,
+   "duration": 109,
+   "location": [
+    51.576176,
+    0.095415
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Eastern Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.58148,
+    0.106738
+   ]
+  },
+  {
+   "instruction": "Drive northeast on A12/Eastern Avenue West. Continue on A12.",
+   "name": "Eastern Avenue West",
+   "type": "depart",
+   "modifier": "",
+   "distance": 768,
+   "duration": 116,
+   "location": [
+    51.58148,
+    0.106738
+   ]
+  },
+  {
+   "instruction": "Turn right onto Barley Lane/B177.",
+   "name": "Barley Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 264,
+   "duration": 44,
+   "location": [
+    51.582444,
+    0.117559
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Barley Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.580447,
+    0.115789
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Barley Lane/B177.",
+   "name": "Barley Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 933,
+   "duration": 106,
+   "location": [
+    51.580447,
+    0.115789
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Barley Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.572466,
+    0.112152
+   ]
+  },
+  {
+   "instruction": "Drive south on Barley Lane/B177. Continue on B177.",
+   "name": "Barley Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 982,
+   "duration": 355,
+   "location": [
+    51.572466,
+    0.112152
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Barley Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.563747,
+    0.110254
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "364 geometry points over 8 connected sections; largest checkpoint snap 0.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T17:49:44Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T17:49:44Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "30 min, 4.9 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T17:49:44Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 14 signal-controlled junctions, 4 turns, 4 speed-limit bands, 5 road classes; no roundabouts; few turns",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T17:49:44Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T17:49:44Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "9 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T17:49:44Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T17:49:44Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 0% of its own roads; shares 81% with goodmayes-london-g14",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T17:49:46Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.56677,
+    0.110601
+   ],
+   "missedInstruction": "Turn left onto High Road/A118.",
+   "wrongExitBearing": 11,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 241,
+   "connectorMetres": 943,
+   "connector": "yvvyHosTMCm@OQGOGcA_@OjCOpBvB\\xBb@l@Ln@ND?LEBRFd@@FFf@@DPvA@LF^Ht@NlAHn@LdAPxAHp@BVBJJ`APrAHt@DTPtAJt@Hp@`@xCHl@LjA@HZbCBX"
+  },
+  {
+   "at": [
+    51.566924,
+    0.083895
+   ],
+   "missedInstruction": "Turn right onto Ley Street.",
+   "wrongExitBearing": 186,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 256,
+   "connectorMetres": 868,
+   "connector": "}pvyHwjO`@FPB@??NMjAYfCcBGmDOeBAq@Am@BI@AQIuAG{@AM?MAOAQYBC?I@_ADK?g@BG@c@?M?S?I@[?M@q@D_@DoARi@LcAJu@?u@G_AG"
+  },
+  {
+   "at": [
+    51.573661,
+    0.083821
+   ],
+   "missedInstruction": "Turn right onto A12/Eastern Avenue.",
+   "wrongExitBearing": 1,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 326,
+   "connectorMetres": 1580,
+   "connector": "waxyHqjOUB]BOBE?a@BM@e@BG?I@g@@?XDvDARAPIl@AFb@Z^VbAp@@D@FAJc@jELFfB`@LFf@eFNyA^uDD_ABkABc@?I?_@?YAWE_AOyAAKE[ESQkA?CYkBW{A}@sFCUMu@AKEUCOKo@WcBEYGm@EYIm@MaAGm@KwASsBEo@M}ASoB}@{FKw@aA{EEO"
+  },
+  {
+   "at": [
+    51.582444,
+    0.117559
+   ],
+   "missedInstruction": "Turn right onto Barley Lane/B177.",
+   "wrongExitBearing": 6,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 424,
+   "connectorMetres": 2826,
+   "connector": "sxyyHq}UK?cBCq@A]?G?G?a@AcAC[GG_@AGGY_@o@sAwBIMO[EIGUGSMe@EWCOE]AS]oEOgBEg@AQI}@u@yHWkCEe@c@{Ei@uFMoAUkCDADA@Ar@S|FiBm@sGgAPq@TuCdAa@LA@G@GBp@rGTjCLnAh@tFb@zEDd@VjCt@xHH|@@PDf@NfB\\nE@RD\\BNDVLd@FRFTDHNZHLrAvB^n@FX@FF^ZFbAB`@@F?F?\\?p@@bBBL?PCNELCR@L@D@P@VDLDF@LBJDTJVLRLRJNJDBFDB@VPJFDBfAt@^XDFR\\Nh@HVF`@?D"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 336,
+  "loopRadiusMetres": 1862,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    51.570846,
+    0.08363
+   ],
+   [
+    51.580667,
+    0.116394
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "goodmayes-london-g01": 0.379,
+  "goodmayes-london-g02": 0.255,
+  "goodmayes-london-g03": 0.238,
+  "goodmayes-london-g04": 0.238,
+  "goodmayes-london-g05": 0.0,
+  "goodmayes-london-g06": 0.0,
+  "goodmayes-london-g07": 0.0,
+  "goodmayes-london-g08": 0.0,
+  "goodmayes-london-g09": 0.0,
+  "goodmayes-london-g10": 0.0,
+  "goodmayes-london-g11": 0.068,
+  "goodmayes-london-g12": 0.06,
+  "goodmayes-london-g13": 0.617,
+  "goodmayes-london-g14": 0.809
+ },
+ "classification": "ready_for_review",
+ "reasons": [
+  "Advisory \u00b7 Road types and driving situations: 0 roundabouts, 14 signal-controlled junctions, 4 turns, 4 speed-limit bands, 5 road classes; no roundabouts; few turns",
+  "Advisory \u00b7 Similarity to other routes and self-repetition: repeats 0% of its own roads; shares 81% with goodmayes-london-g14"
+ ],
+ "score": 63.7,
+ "version": 1,
+ "generatedAt": "2026-12-22T17:49:46Z"
+}

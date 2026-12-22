@@ -1,0 +1,790 @@
+{
+ "id": "pinner-london-g14",
+ "centreId": "pinner-london",
+ "vehicle": "car",
+ "sector": 312,
+ "title": "Joel Street and Watford Road",
+ "distanceMetres": 11487,
+ "durationSeconds": 1871,
+ "geometry": "in|yHjdmAQbACTANALGXAP@LKRu@zEG^sAlIGXSl@Sn@Ur@Ur@mBvFy@bCcAlKE`@Gj@G`@G^TBNBd@DNBhCZt@JpBPz@DnAF??VFjEyAp@Qn@QTGnB}@p@_@~DcCXYTQp@k@pAgA|@w@~AeAQmCe@}@GOa@}@a@Rg@JgB\\Fr@JbAx@Ql@M`@Mn@c@LUd@|@B^LlB_BdA}@v@qAfAq@j@UPYX_EbCq@^oB|@UFo@Pq@PkExAWGoAG{@EqBQu@KiC[OCe@EOCUCSDcBWSO??KCQCWEC?cAKIFQCa@EkBW[EkBUa@?IRGJIBK?GKEKCQk@LSDsBX[BI@a@VMHEBK?Q?_@AK?YPcFvC]R]ROFUBU@QASCyCcBwAy@KESKs@_@QK[GU?SFe@VO?ADGp@OdAADwC`Tg@~BGR_A|DMf@a@fBQIWI}@SkAUa@Kw@_@KGo@a@k@q@m@q@g@cAcCwFISwA{D[iA}@iCM]GMwB_FeAkAECWScAu@m@e@g@]oGyE_@U_@Ge@?MkBCYEUCMIUOe@qAsCa@aAa@gAWy@Mc@EUEYEk@CoABiHHoG@}@?o@PiCZiALa@T]NUJKXY~EeE^]p@u@Xk@zAjCDDB@D?jAMDABA@CBGZoA^uA@I?G?OUgBGg@QyACGECoBGAd@Cf@Ed@Il@G^Kb@K^M`@Wf@Yj@q@t@_@\\sCbCkA`AYXKJOTU\\M`@[hAQhCAlBInGChHBnADj@DXDTLb@Vx@`@fA`@`ApArCNd@HTBLDTBXLjBd@?^F^TnGxEf@\\l@d@^Vb@\\VRDBdAjAvB~EFLjAfDZhAvAzDHRbCvFf@bAl@p@j@p@n@`@JFv@^`@JjAT|@RVHPH`@gBLg@~@}DFSf@_Ch@wDnBoNNeAFq@@EN?d@WRGT?ZFPJr@^RJJDvAx@xCbBRBP@TATCNG\\S\\SbFwCXQHIRSNQRGNBTFRFB?HAZCrBYREj@M@QDWDKHIHCH@DHDHBP`@Lb@FfANZDpBXj@FHHbAJB?VDPBJBVCbBVNLF_@Fa@Fk@Da@bAmKx@cClBwFTs@Ts@Ro@Rm@FYrAmIF_@t@{EJSAM@QFY@M@OBUPcA",
+ "selfOverlap": 0.459,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.596692,
+   "longitude": -0.400219,
+   "heading": 292.6
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.596742,
+   "longitude": -0.410328,
+   "heading": 188.9
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.59162,
+   "longitude": -0.406579,
+   "heading": 258.4
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.600138,
+   "longitude": -0.409704,
+   "heading": 25.4
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.609026,
+   "longitude": -0.410481,
+   "heading": 290.0
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.614494,
+   "longitude": -0.411339,
+   "heading": 53.4
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.619582,
+   "longitude": -0.400578,
+   "heading": 92.5
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.618518,
+   "longitude": -0.398327,
+   "heading": 331.2
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.615884,
+   "longitude": -0.409354,
+   "heading": 206.6
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.609579,
+   "longitude": -0.412927,
+   "heading": 110.0
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 51.602107,
+   "longitude": -0.409243,
+   "heading": 187.9
+  },
+  {
+   "name": "Pinner (London) test centre",
+   "latitude": 51.596692,
+   "longitude": -0.400219,
+   "heading": 112.6
+  }
+ ],
+ "contentHash": "cbb3155ff50ae07c",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 0,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 7,
+  "rightTurns": 4,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "secondary": 4452,
+   "primary": 3290,
+   "street": 2310,
+   "tertiary": 1435,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1326,
+   "30 mph": 8961,
+   "40 mph": 1200
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Joel Street",
+   "Watford Road",
+   "Tolcarne Drive",
+   "Northwood Way",
+   "The Woods",
+   "Haydon Drive"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive west on Tolcarne Drive.",
+   "name": "Tolcarne Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 742,
+   "duration": 171,
+   "location": [
+    51.596692,
+    -0.400219
+   ]
+  },
+  {
+   "instruction": "Turn left onto Joel Street/B472.",
+   "name": "Joel Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 301,
+   "duration": 39,
+   "location": [
+    51.599439,
+    -0.409869
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Joel Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.596752,
+    -0.410325
+   ]
+  },
+  {
+   "instruction": "Drive south on Joel Street/B472.",
+   "name": "Joel Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 625,
+   "duration": 63,
+   "location": [
+    51.596752,
+    -0.410325
+   ]
+  },
+  {
+   "instruction": "Turn left onto Haydon Drive.",
+   "name": "Haydon Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 217,
+   "duration": 102,
+   "location": [
+    51.59155,
+    -0.407128
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Haydon Drive.",
+   "name": "Haydon Drive",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 43,
+   "duration": 8,
+   "location": [
+    51.592927,
+    -0.40603
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Haydon Drive.",
+   "name": "Haydon Drive",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 119,
+   "duration": 28,
+   "location": [
+    51.592834,
+    -0.406634
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Haydon Drive.",
+   "name": "Haydon Drive",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 41,
+   "duration": 16,
+   "location": [
+    51.591828,
+    -0.406107
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Haydon Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.59162,
+    -0.406579
+   ]
+  },
+  {
+   "instruction": "Drive west on Haydon Drive.",
+   "name": "Haydon Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 39,
+   "duration": 7,
+   "location": [
+    51.59162,
+    -0.406579
+   ]
+  },
+  {
+   "instruction": "Turn right onto Joel Street/B472.",
+   "name": "Joel Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 1006,
+   "duration": 140,
+   "location": [
+    51.59155,
+    -0.407128
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Joel Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.600144,
+    -0.409699
+   ]
+  },
+  {
+   "instruction": "Drive north on Joel Street/B472.",
+   "name": "Joel Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 262,
+   "duration": 105,
+   "location": [
+    51.600144,
+    -0.409699
+   ]
+  },
+  {
+   "instruction": "Enter Northwood Hills Circus and take the 2nd exit.",
+   "name": "",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 763,
+   "duration": 112,
+   "location": [
+    51.602474,
+    -0.409295
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Northwood Way.",
+   "name": "Northwood Way",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 48,
+   "duration": 16,
+   "location": [
+    51.608891,
+    -0.409817
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Northwood Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.609026,
+    -0.410481
+   ]
+  },
+  {
+   "instruction": "Drive west on Northwood Way.",
+   "name": "Northwood Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 437,
+   "duration": 74,
+   "location": [
+    51.609026,
+    -0.410481
+   ]
+  },
+  {
+   "instruction": "Turn right onto Watford Road/A4125.",
+   "name": "Watford Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 577,
+   "duration": 73,
+   "location": [
+    51.610587,
+    -0.416262
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Watford Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.614494,
+    -0.411339
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Watford Road/A4125. Continue on A4125.",
+   "name": "Watford Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 510,
+   "duration": 67,
+   "location": [
+    51.614494,
+    -0.411339
+   ]
+  },
+  {
+   "instruction": "Turn right onto The Woods/B4542. Continue on B4542.",
+   "name": "The Woods",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 534,
+   "duration": 54,
+   "location": [
+    51.618339,
+    -0.407647
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "The Woods",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.619582,
+    -0.400578
+   ]
+  },
+  {
+   "instruction": "Drive east on B4542.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 380,
+   "duration": 32,
+   "location": [
+    51.619582,
+    -0.400578
+   ]
+  },
+  {
+   "instruction": "Turn right onto Bowring Green.",
+   "name": "Bowring Green",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 366,
+   "duration": 57,
+   "location": [
+    51.617236,
+    -0.397026
+   ]
+  },
+  {
+   "instruction": "Turn left onto Prestwick Road/B4542. Continue on B4542.",
+   "name": "Prestwick Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 298,
+   "duration": 32,
+   "location": [
+    51.616781,
+    -0.395354
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Prestwick Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.618518,
+    -0.398327
+   ]
+  },
+  {
+   "instruction": "Drive northwest on B4542.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 744,
+   "duration": 79,
+   "location": [
+    51.618518,
+    -0.398327
+   ]
+  },
+  {
+   "instruction": "Turn left onto Sandy Lane/A4125. Continue on A4125.",
+   "name": "Sandy Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 300,
+   "duration": 42,
+   "location": [
+    51.618339,
+    -0.407647
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Sandy Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.615884,
+    -0.409354
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Watford Road/A4125.",
+   "name": "Watford Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 787,
+   "duration": 106,
+   "location": [
+    51.615884,
+    -0.409354
+   ]
+  },
+  {
+   "instruction": "Turn left onto Green Lane/A4125.",
+   "name": "Green Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 257,
+   "duration": 45,
+   "location": [
+    51.610587,
+    -0.416262
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Green Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.609579,
+    -0.412927
+   ]
+  },
+  {
+   "instruction": "Drive east on Northwood Way.",
+   "name": "Northwood Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 228,
+   "duration": 32,
+   "location": [
+    51.609579,
+    -0.412927
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Northwood Way.",
+   "name": "Northwood Way",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 722,
+   "duration": 116,
+   "location": [
+    51.608891,
+    -0.409817
+   ]
+  },
+  {
+   "instruction": "Enter Northwood Hills Circus and take the 3rd exit onto Joel Street/B472.",
+   "name": "Joel Street",
+   "type": "rotary",
+   "modifier": "left",
+   "distance": 94,
+   "duration": 34,
+   "location": [
+    51.60276,
+    -0.409271
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Joel Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.602107,
+    -0.409243
+   ]
+  },
+  {
+   "instruction": "Drive south on Joel Street/B472.",
+   "name": "Joel Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 302,
+   "duration": 66,
+   "location": [
+    51.602107,
+    -0.409243
+   ]
+  },
+  {
+   "instruction": "Turn left onto Tolcarne Drive.",
+   "name": "Tolcarne Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 742,
+   "duration": 153,
+   "location": [
+    51.599439,
+    -0.409869
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Tolcarne Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.596692,
+    -0.400219
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "390 geometry points over 11 connected sections; largest checkpoint snap 1.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T18:03:40Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T18:03:40Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "31 min, 7.1 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T18:03:40Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 0 signal-controlled junctions, 11 turns, 3 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T18:03:40Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T18:03:40Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "12 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 1.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T18:03:40Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T18:03:40Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 46% of its own roads; shares 96% with pinner-london-g15; near-duplicate of higher-scoring pinner-london-g15",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T18:03:42Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.599439,
+    -0.409869
+   ],
+   "missedInstruction": "Turn left onto Joel Street/B472.",
+   "wrongExitBearing": 358,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 86,
+   "connectorMetres": 498,
+   "connector": "yb}yHf`oAMCSOKCQCWECp@f@HDq@JBVCbBVNLTBNBd@DNBhCZt@JpBPz@DnAF"
+  },
+  {
+   "at": [
+    51.59155,
+    -0.407128
+   ],
+   "missedInstruction": "Turn right onto Joel Street/B472.",
+   "wrongExitBearing": 172,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 280,
+   "connectorMetres": 1580,
+   "connector": "{j{yHbonAj@Bx@ZnAn@`@P`AZv@Dl@Eh@K^Mx@rFfAfHbAk@nAy@YiBAA]mCM]MEaAd@cAt@y@sF_@Li@Jm@Dw@EaA[a@QoAo@y@[iAGkAPQmCe@}@GOa@}@a@Rg@JgB\\Fr@JbAx@Ql@M`@Mn@c@LUd@|@B^"
+  },
+  {
+   "at": [
+    51.618339,
+    -0.407647
+   ],
+   "missedInstruction": "Turn right onto The Woods/B4542. Continue on B4542.",
+   "wrongExitBearing": 352,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 357,
+   "connectorMetres": 3203,
+   "connector": "}x`zHnsnAm@HaB?a@?yFg@eAAgE|EONoAjBGLiEzJkBfE[r@fCdCj@t@V^\\r@`@`A\\bAFN\\hAh@vBPt@XvANl@L^N^DHBFBDJPZb@RVRPNLLFJDVFNFJFHG@ABAD?j@H^Dh@?fEGxCG`BEpDQ@]LwB@Sb@oENcAXeBJe@BOXyA`ByHj@cDJg@LqBfAkGECWScAu@m@e@g@]oGyE_@U_@Ge@?MkBCYEUCMIUOe@qAsCa@aAa@gAWy@Mc@EUEYEk@CoABiHHoG@}@"
+  },
+  {
+   "at": [
+    51.618339,
+    -0.407647
+   ],
+   "missedInstruction": "Turn left onto Sandy Lane/A4125. Continue on A4125.",
+   "wrongExitBearing": 352,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 357,
+   "connectorMetres": 3203,
+   "connector": "}x`zHnsnAm@HaB?a@?yFg@eAAgE|EONoAjBGLiEzJkBfE[r@fCdCj@t@V^\\r@`@`A\\bAFN\\hAh@vBPt@XvANl@L^N^DHBFBDJPZb@RVRPNLLFJDVFNFJFHG@ABAD?j@H^Dh@?fEGxCG`BEpDQ@]LwB@Sb@oENcAXeBJe@BOXyA`ByHj@cDJg@LqBfAkGECWScAu@m@e@g@]oGyE_@U_@Ge@?MkBCYEUCMIUOe@qAsCa@aAa@gAWy@Mc@EUEYEk@CoABiHHoG@}@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 312,
+  "loopRadiusMetres": 1807,
+  "viaCount": 2,
+  "viaSpreadDegrees": 55,
+  "vias": [
+   [
+    51.595325,
+    -0.409805
+   ],
+   [
+    51.616803,
+    -0.395636
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "pinner-london-g01": 0.663,
+  "pinner-london-g02": 0.684,
+  "pinner-london-g03": 0.207,
+  "pinner-london-g04": 0.0,
+  "pinner-london-g05": 0.0,
+  "pinner-london-g06": 0.0,
+  "pinner-london-g07": 0.0,
+  "pinner-london-g08": 0.0,
+  "pinner-london-g09": 0.0,
+  "pinner-london-g10": 0.065,
+  "pinner-london-g11": 0.068,
+  "pinner-london-g12": 0.068,
+  "pinner-london-g13": 0.065,
+  "pinner-london-g15": 0.956
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Similarity to other routes and self-repetition: repeats 46% of its own roads; shares 96% with pinner-london-g15; near-duplicate of higher-scoring pinner-london-g15"
+ ],
+ "score": 43.6,
+ "version": 1,
+ "generatedAt": "2026-12-22T18:03:42Z"
+}

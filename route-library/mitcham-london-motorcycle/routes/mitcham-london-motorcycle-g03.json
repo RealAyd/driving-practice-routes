@@ -1,0 +1,693 @@
+{
+ "id": "mitcham-london-motorcycle-g03",
+ "centreId": "mitcham-london",
+ "vehicle": "motorcycle",
+ "sector": 48,
+ "title": "London Road and Mitcham Road",
+ "distanceMetres": 8603,
+ "durationSeconds": 1729,
+ "geometry": "aetxHnrYQs@c@kBe@uBCGEIEGIIGICJOr@Qv@Mr@Y`BcA`G]vB_@vBs@dEAFGZEVET?DADoBtLo@rDmA~Ga@hBYfAGP?RALCJGZOb@G@A@I@IDUEGAGAKKMCaASw@MQCG?_@AS?W@a@@oBF{ADe@BaABS@K?GAGAIEGECAKIeA_AmAgACCa@rAMb@ELEJILMLQUw@_As@aAQWc@i@ACUWEEQWS[CEQ[Q[KQKWUk@MYO[EK[s@CIEIGOGO]y@i@sAWq@KWe@kAg@qA[y@M]M]ACAEUo@aBwEgAcDSm@CC?Cu@wBI]IWCKI_@ORKJW\\GFGHQTi@l@Y\\a@f@{@bAe@j@STg@l@KLGHGJEJS\\CBABKRCDA@?AGMk@gAq@oA@CtAcBzE}FrCeDFGAMUgAo@eDSiAWiBWgBUaBq@wEU{AOcAYqBUiBK}@Is@YuCK_AGc@o@gGGc@Gs@Gc@SqBa@mDEc@Gc@KcAMiAQaBIi@CWE[_@eC?GSyALG`@SB?LIRMBAFCVK@AJCVOBAVMFEb@QlAg@LGb@S^SXMVMZOPKHClB{@B?BCLE@?\\ODATKd@O`@ILEDA@?VIDAB?RG|@YJCTGJCTGb@Ot@UXILEDAVKB?LE|Aw@j@[jBcABATKLI??BABCRKb@W@ABAVMBCRKBABCDCFCZS@ABAd@[@?ROXQj@_@~@m@RK\\Q@AZO@?FEBABARMNGRILGJCJEDA@A`@On@UVKDABAb@Sd@Qf@SRGd@QJEj@Qv@WbA]NEVI^MDA??BEBC@ABALADAB?FAXE@?TG@Aj@OJCPMDAB?FCLCb@MFB@@HC@?RG@?DAFCNEf@OHCLERIDCPK`@UPMl@c@TOTOhA{@DERMDCNMBCHEFEDCJG@ABAJEZQLGTKZKHCFCHAHC^M@?^MLEFAZIFCFAf@MNGNEZKZKB?XKd@MLEHCZG^KJCDADAFAFC^Kf@MVGBAp@S@PHXJ\\Rt@Lh@v@pCFTDLNl@~@jDJZHVFTFZJj@Jf@Jn@BRDZD\\BVBPBRB^Bb@@L@ZDv@?L@f@@d@?h@?n@?HA\\AVAR?PEz@Af@AH?FA`@?JAV?R?b@@j@@d@@b@Bj@B^D^BTDPBFFJFLBLDAF@DDJFBFBF@LAPCLCJKJUNIJIHQLIFGHKTGDc@pACFEPELCJGRELGNW~@gC|IADITUr@[bAg@bBGNMd@_@fAC\\CLCHCFIFITAFGRCHUr@GP[dAELWv@Y~@ABABGTMZoA`Es@vBOb@g@`BABADGNGRCJIVADABc@tASj@ADEJCJGNCHK^IXEJIXSp@GTADABUn@K\\Y|@GTCHCFQl@FHHHDFDHBFd@tBb@jBPr@",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.390409,
+   "longitude": -0.136236,
+   "heading": 61.7
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.393954,
+   "longitude": -0.145335,
+   "heading": 300.9
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.401154,
+   "longitude": -0.142767,
+   "heading": 50.9
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.406087,
+   "longitude": -0.137963,
+   "heading": 144.2
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.406315,
+   "longitude": -0.126346,
+   "heading": 73.4
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.402295,
+   "longitude": -0.118779,
+   "heading": 165.6
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.394614,
+   "longitude": -0.114548,
+   "heading": 165.3
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.386574,
+   "longitude": -0.112814,
+   "heading": 239.3
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.386957,
+   "longitude": -0.124786,
+   "heading": 301.9
+  },
+  {
+   "name": "Mitcham (London) test centre",
+   "latitude": 51.390409,
+   "longitude": -0.136236,
+   "heading": 241.7
+  }
+ ],
+ "contentHash": "adc38edd096f7d3c",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 10,
+  "stopSigns": 0,
+  "giveWaySigns": 2,
+  "railwayCrossings": 0,
+  "leftTurns": 5,
+  "rightTurns": 6,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "trunk": 2723,
+   "tertiary": 1799,
+   "secondary": 1728,
+   "primary": 1686,
+   "street": 666,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 6343,
+   "30 mph": 2260
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "London Road",
+   "Mitcham Road",
+   "Northborough Road",
+   "Croydon Road",
+   "Manor Road",
+   "Canterbury Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northeast on Red House Road.",
+   "name": "Red House Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 134,
+   "duration": 24,
+   "location": [
+    51.390409,
+    -0.136236
+   ]
+  },
+  {
+   "instruction": "Turn left onto Croydon Road/A236.",
+   "name": "Croydon Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 812,
+   "duration": 114,
+   "location": [
+    51.391036,
+    -0.134624
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Croydon Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.393954,
+    -0.145335
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Croydon Road/A236.",
+   "name": "Croydon Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 51,
+   "duration": 14,
+   "location": [
+    51.393954,
+    -0.145335
+   ]
+  },
+  {
+   "instruction": "Turn right onto Beddington Lane/B272. Continue on B272.",
+   "name": "Beddington Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 516,
+   "duration": 153,
+   "location": [
+    51.394145,
+    -0.145983
+   ]
+  },
+  {
+   "instruction": "Turn left onto Commonside East/B272.",
+   "name": "Commonside East",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 77,
+   "duration": 35,
+   "location": [
+    51.398614,
+    -0.145006
+   ]
+  },
+  {
+   "instruction": "Turn right onto Manor Road/B272.",
+   "name": "Manor Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 322,
+   "duration": 93,
+   "location": [
+    51.399029,
+    -0.14588
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Manor Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.401154,
+    -0.142767
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Manor Road/B272.",
+   "name": "Manor Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 517,
+   "duration": 140,
+   "location": [
+    51.401154,
+    -0.142767
+   ]
+  },
+  {
+   "instruction": "Turn left onto Rowan Road/B272.",
+   "name": "Rowan Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 296,
+   "duration": 44,
+   "location": [
+    51.403899,
+    -0.136762
+   ]
+  },
+  {
+   "instruction": "Turn right onto Stanford Way.",
+   "name": "Stanford Way",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 82,
+   "duration": 14,
+   "location": [
+    51.406016,
+    -0.13932
+   ]
+  },
+  {
+   "instruction": "Turn right onto Avenue Road.",
+   "name": "Avenue Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 61,
+   "duration": 22,
+   "location": [
+    51.406531,
+    -0.138477
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Avenue Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.406087,
+    -0.137963
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Avenue Road.",
+   "name": "Avenue Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 257,
+   "duration": 62,
+   "location": [
+    51.406087,
+    -0.137963
+   ]
+  },
+  {
+   "instruction": "Turn left onto Northborough Road.",
+   "name": "Northborough Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 699,
+   "duration": 115,
+   "location": [
+    51.40421,
+    -0.13582
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Northborough Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.406315,
+    -0.126346
+   ]
+  },
+  {
+   "instruction": "Drive east on Northborough Road.",
+   "name": "Northborough Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 369,
+   "duration": 81,
+   "location": [
+    51.406315,
+    -0.126346
+   ]
+  },
+  {
+   "instruction": "Turn right onto A23/London Road.",
+   "name": "London Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 587,
+   "duration": 105,
+   "location": [
+    51.407322,
+    -0.12128
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "London Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.402295,
+    -0.118779
+   ]
+  },
+  {
+   "instruction": "Drive south on A23/London Road.",
+   "name": "London Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 909,
+   "duration": 220,
+   "location": [
+    51.402295,
+    -0.118779
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "London Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.394586,
+    -0.114536
+   ]
+  },
+  {
+   "instruction": "Drive southeast on A23/London Road.",
+   "name": "London Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 42,
+   "duration": 10,
+   "location": [
+    51.394586,
+    -0.114536
+   ]
+  },
+  {
+   "instruction": "Enter Thornton Heath Pond Roundabout and take the 3rd exit onto London Road/A235.",
+   "name": "London Road",
+   "type": "rotary",
+   "modifier": "straight",
+   "distance": 819,
+   "duration": 159,
+   "location": [
+    51.394224,
+    -0.114407
+   ]
+  },
+  {
+   "instruction": "Turn right onto Canterbury Road.",
+   "name": "Canterbury Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 142,
+   "duration": 28,
+   "location": [
+    51.387212,
+    -0.111052
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Canterbury Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.386574,
+    -0.112814
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Canterbury Road.",
+   "name": "Canterbury Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 589,
+   "duration": 109,
+   "location": [
+    51.386574,
+    -0.112814
+   ]
+  },
+  {
+   "instruction": "Enter Lombard Roundabout and take the 3rd exit onto Mitcham Road/A236.",
+   "name": "Mitcham Road",
+   "type": "rotary",
+   "modifier": "left",
+   "distance": 367,
+   "duration": 57,
+   "location": [
+    51.385383,
+    -0.120814
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mitcham Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.386957,
+    -0.124786
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Mitcham Road/A236.",
+   "name": "Mitcham Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 822,
+   "duration": 99,
+   "location": [
+    51.386957,
+    -0.124786
+   ]
+  },
+  {
+   "instruction": "Turn left onto Red House Road.",
+   "name": "Red House Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 134,
+   "duration": 31,
+   "location": [
+    51.391036,
+    -0.134624
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Red House Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.390409,
+    -0.136236
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "551 geometry points over 9 connected sections; largest checkpoint snap 3.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T18:06:52Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T18:06:52Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "29 min, 5.3 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T18:06:52Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 10 signal-controlled junctions, 11 turns, 2 speed-limit bands, 5 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T18:06:52Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "warn",
+   "detail": "0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T18:06:52Z",
+   "blocking": true,
+   "incidents": [
+    {
+     "type": "construction",
+     "description": "A236 Croydon Road: stop/go boards at Redhouse Road",
+     "start": "2026-12-21T08:08:43Z",
+     "end": "2026-12-23T23:59:59Z"
+    }
+   ]
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "10 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 3.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T18:06:52Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T18:06:52Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 0% of its own roads; shares 83% with mitcham-london-motorcycle-g04",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T18:07:08Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.394145,
+    -0.145983
+   ],
+   "missedInstruction": "Turn right onto Beddington Lane/B272. Continue on B272.",
+   "wrongExitBearing": 166,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 563,
+   "connectorMetres": 2902,
+   "connector": "gytxHtm[lEeClGoDVW`AuA`@o@f@{@vBaDV_@FKHGHKFEXQLGNIBAFEFCFEFCBAHG~Ay@FCdEsB|Ay@xAs@HA`@ULQ?CDMBEHIL?FD@@HL@N?FAREFCFEDC@I?EAIKM@E?c@CI@yAr@}Ax@eErBGB_Bx@IFC@GBGDGBGDC@OHMFYPGDIJIFGJW^wB`Dg@z@a@n@aAtAWVmGnDcGhDE@GB_@JG@A@I@IDUEGAGAKKMCaASw@MQCG?_@AS?W@a@@oBF{ADe@BaABS@K?GAGAIEGECAKIeA_AmAgACCa@rAMb@ELEJILMLQUw@_As@aAQWc@i@ACUWEEQWS[CEQ[Q[KQKWUk@MYO[EK[s@CIEIGOGO"
+  },
+  {
+   "at": [
+    51.399029,
+    -0.14588
+   ],
+   "missedInstruction": "Turn right onto Manor Road/B272.",
+   "wrongExitBearing": 282,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 382,
+   "connectorMetres": 1736,
+   "connector": "e|uxHns[i@nBc@xAu@pCi@rBq@bCe@dBGVk@rBMh@u@jCu@lCk@tBaAfDIXADCJ??EJK\\Sa@EGEIy@sAU_@s@iAk@cA_@m@Wg@KWIQGOIQAEQi@Qm@IW]iAACACGQJOT[RYT[NWFKZk@d@}@b@w@p@qAPYHOJQFKT[RY^k@\\g@b@q@RW@C@Af@w@LSJSFOHQJYBGbAiCJUDKd@mABEf@mABIFOJWN[L[S[CEQ[Q[KQKWUk@MYO[EK[s@CIEIGOGO"
+  },
+  {
+   "at": [
+    51.406016,
+    -0.13932
+   ],
+   "missedInstruction": "Turn right onto Stanford Way.",
+   "wrongExitBearing": 315,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 61,
+   "connectorMetres": 363,
+   "connector": "_iwxHriZKPO\\oA~BAAECACeA}@BEnA_FZsABIBEb@y@DG@CtAcB"
+  },
+  {
+   "at": [
+    51.40421,
+    -0.13582
+   ],
+   "missedInstruction": "Turn left onto Northborough Road.",
+   "wrongExitBearing": 239,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 276,
+   "connectorMetres": 1408,
+   "connector": "wyvxHrtYJb@ORKJW\\GFGHQTi@l@Y\\a@f@{@bAe@j@STg@l@KLGHGJEJS\\CBABKRCDA@?AGMk@gAq@oA@CpHaJrCeDFGAMUgAo@eDSiAWiBWgBUaBq@wEU{AOcAYqBUiBK}@Is@YuCK_AGc@o@gGGc@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 48,
+  "loopRadiusMetres": 1874,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    51.405969,
+    -0.139244
+   ],
+   [
+    51.401204,
+    -0.11826
+   ],
+   [
+    51.3878,
+    -0.11127
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "mitcham-london-motorcycle-g01": 0.595,
+  "mitcham-london-motorcycle-g02": 0.268,
+  "mitcham-london-motorcycle-g04": 0.829,
+  "mitcham-london-motorcycle-g05": 0.089,
+  "mitcham-london-motorcycle-g06": 0.071,
+  "mitcham-london-motorcycle-g07": 0.067,
+  "mitcham-london-motorcycle-g08": 0.067,
+  "mitcham-london-motorcycle-g09": 0.071,
+  "mitcham-london-motorcycle-g10": 0.004,
+  "mitcham-london-motorcycle-g11": 0.004,
+  "mitcham-london-motorcycle-g12": 0.089,
+  "mitcham-london-motorcycle-g13": 0.089,
+  "mitcham-london-motorcycle-g14": 0.212,
+  "mitcham-london-motorcycle-g15": 0.271
+ },
+ "classification": "needs_investigation",
+ "reasons": [
+  "Closures and roadworks: 0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving"
+ ],
+ "score": 68.2,
+ "version": 1,
+ "generatedAt": "2026-12-22T18:07:08Z"
+}

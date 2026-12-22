@@ -1,0 +1,756 @@
+{
+ "id": "goodmayes-london-g11",
+ "centreId": "goodmayes-london",
+ "vehicle": "car",
+ "sector": 240,
+ "title": "Goodmayes Lane and Ley Street",
+ "distanceMetres": 9144,
+ "durationSeconds": 2026,
+ "geometry": "m`vyHapTx@BF@JGL@D?PA@RDT@V?NBHBFBBDFHBF?FFX@B?X@b@@~@BD@T?V@fEHR@LAT?F@V@F?hDZD?R@F@F?TAD?`AGp@A@?\\A\\BZLNHLFRPHDDBFBNJh@`@v@v@\\^LJJJLLn@n@TPBBJFF@F@H@JALCFEXSTQNK\\YVSJGHE@AZOFARIZIl@Ib@AV@B?HBNBD@LFPFxB`Ad@T@@PFNHZL`@PLFPHJDDBZJDCRMHEHEF@J?FABLFLBHDJHP?@?Pf@l@DHJGDDPVFZx@hALPDDDFDDFJ^b@RXDFJLNRRXXd@DFLXBDTl@Nb@FRDNBDFRH\\@BHZHd@Lh@NhA@JHf@F^Lp@DRPx@FXLl@BF?DFRPt@VfABJRv@FTLh@??BJJ`@HZDRRp@\\fARj@Nb@IFIHEDgAhAcA`AkGdGCBGD_@Xc@Te@J]Dk@@gEYAzAGlCCnBEnC?`@Ox@KLMSc@m@c@a@i@[}@UKCICeAYiA]o@OICGAC?u@JyGrA{HtAQDaEv@[FE@wA^E@]HA?@DJl@Jh@TtABHh@zCf@~CNdABd@@XBxBAbA?f@IdCCn@K`D?~@DrC@`C@N?b@AP?LAvCAdBGzBCXCVCXE`@Eb@Ef@MPWHy@XMD[NEFADADCJAJ?PLx@BRXfBV~APt@F\\BPJNFHJ?LDHJFNDPBRARCPENGLIFIDK@KCKIGGSES?KBMF[\\QR_@`@i@Xs@\\sAn@e@ROHSJSP_@j@WOk@u@Wq@Qg@qAiEM_@IYESo@yCe@sBMq@Q{@I]Ka@[gAMg@EIISGOKWCGEEKKKKOKYOGCICOIqAk@u@Y_AS_BUMCA?EAA?QCaAMSCc@EGAIAYAEA_AGYCwADY@u@FI@??E?k@DI@G?K@G?YBC?I@_ADK?g@BG@c@?M?S?I@[?M@AYC]?MAsDAwA?M@UAQC_DAaCAIAG?CBQ?M?aE?UBk@@]Cu@ImACw@?e@?SYCiBECoNCaJCeGBMBMFcB@YDmBJ_F@_@LaEJsELiFN{ENoE@Q?QF}A?GJmCBiABg@HuByA]WgFMkDCk@NsCDm@VoE\\}EjAJxALhBPvBVF@tA`@THbA^NFPFl@NLBRFZHF@JBHDD@ZFZBD@b@D|ANj@DP@N@H@x@Dd@BX@F?lAFb@BV?fABJ@",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.563747,
+   "longitude": 0.110254,
+   "heading": 183.0
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.555244,
+   "longitude": 0.108504,
+   "heading": 165.2
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.548688,
+   "longitude": 0.100505,
+   "heading": 240.6
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.553862,
+   "longitude": 0.094534,
+   "heading": 13.7
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.558959,
+   "longitude": 0.088277,
+   "heading": 276.8
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.561337,
+   "longitude": 0.07782,
+   "heading": 340.7
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.568437,
+   "longitude": 0.083889,
+   "heading": 356.0
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.571132,
+   "longitude": 0.094387,
+   "heading": 88.7
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.571045,
+   "longitude": 0.108372,
+   "heading": 81.9
+  },
+  {
+   "name": "Goodmayes (London) test centre",
+   "latitude": 51.563747,
+   "longitude": 0.110254,
+   "heading": 183.3
+  }
+ ],
+ "contentHash": "0fd50e842a328e72",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 11,
+  "stopSigns": 0,
+  "giveWaySigns": 4,
+  "railwayCrossings": 0,
+  "leftTurns": 5,
+  "rightTurns": 11,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "street": 2778,
+   "secondary": 2135,
+   "tertiary": 2057,
+   "primary": 1817,
+   "primary_link": 357,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 566,
+   "30 mph": 8578
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Goodmayes Lane",
+   "Ley Street",
+   "St Johns Road",
+   "Green Lane",
+   "South Park Drive",
+   "Barley Lane"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Goodmayes Road/B177.",
+   "name": "Goodmayes Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 65,
+   "duration": 41,
+   "location": [
+    51.563747,
+    0.110254
+   ]
+  },
+  {
+   "instruction": "Turn right onto Green Lane/A1083.",
+   "name": "Green Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 29,
+   "duration": 5,
+   "location": [
+    51.563166,
+    0.110258
+   ]
+  },
+  {
+   "instruction": "Move left onto Goodmayes Lane/B177.",
+   "name": "Goodmayes Lane",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 922,
+   "duration": 126,
+   "location": [
+    51.563119,
+    0.109852
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Goodmayes Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.555244,
+    0.108504
+   ]
+  },
+  {
+   "instruction": "Drive south on Goodmayes Lane/B177.",
+   "name": "Goodmayes Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 367,
+   "duration": 75,
+   "location": [
+    51.555244,
+    0.108504
+   ]
+  },
+  {
+   "instruction": "Turn right onto Longbridge Road/A124.",
+   "name": "Longbridge Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 653,
+   "duration": 89,
+   "location": [
+    51.552075,
+    0.107767
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Longbridge Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.548671,
+    0.100456
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Longbridge Road/A124.",
+   "name": "Longbridge Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 121,
+   "duration": 25,
+   "location": [
+    51.548671,
+    0.100456
+   ]
+  },
+  {
+   "instruction": "Turn right onto Meadway.",
+   "name": "Meadway",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 506,
+   "duration": 86,
+   "location": [
+    51.548081,
+    0.098985
+   ]
+  },
+  {
+   "instruction": "Turn left onto Dawlish Drive.",
+   "name": "Dawlish Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 212,
+   "duration": 48,
+   "location": [
+    51.552208,
+    0.096588
+   ]
+  },
+  {
+   "instruction": "Turn right onto South Park Drive.",
+   "name": "South Park Drive",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 173,
+   "duration": 27,
+   "location": [
+    51.552451,
+    0.093612
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "South Park Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.553862,
+    0.094534
+   ]
+  },
+  {
+   "instruction": "Drive north on South Park Drive.",
+   "name": "South Park Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 661,
+   "duration": 146,
+   "location": [
+    51.553862,
+    0.094534
+   ]
+  },
+  {
+   "instruction": "Turn left onto Green Lane/A1083.",
+   "name": "Green Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 365,
+   "duration": 65,
+   "location": [
+    51.559698,
+    0.093299
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Green Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.558959,
+    0.088277
+   ]
+  },
+  {
+   "instruction": "Drive west on Green Lane/A1083.",
+   "name": "Green Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 418,
+   "duration": 143,
+   "location": [
+    51.558959,
+    0.088277
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Green Lane/A1083.",
+   "name": "Green Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 89,
+   "duration": 25,
+   "location": [
+    51.559209,
+    0.08228
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Green Lane/A1083.",
+   "name": "Green Lane",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 18,
+   "duration": 5,
+   "location": [
+    51.559943,
+    0.081827
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Winston Way/A118.",
+   "name": "Winston Way",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 124,
+   "duration": 13,
+   "location": [
+    51.559976,
+    0.081585
+   ]
+  },
+  {
+   "instruction": "Take the slip road on the right.",
+   "name": "Winston Way",
+   "type": "off ramp",
+   "modifier": "slight right",
+   "distance": 32,
+   "duration": 9,
+   "location": [
+    51.559551,
+    0.079928
+   ]
+  },
+  {
+   "instruction": "Enter Eastern Roundabout and take the 3rd exit onto Griggs Approach.",
+   "name": "Griggs Approach",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 325,
+   "duration": 54,
+   "location": [
+    51.559391,
+    0.079562
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Griggs Approach",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.561337,
+    0.07782
+   ]
+  },
+  {
+   "instruction": "Drive north on Griggs Approach.",
+   "name": "Griggs Approach",
+   "type": "depart",
+   "modifier": "",
+   "distance": 58,
+   "duration": 9,
+   "location": [
+    51.561337,
+    0.07782
+   ]
+  },
+  {
+   "instruction": "Turn right onto Ley Street.",
+   "name": "Ley Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 957,
+   "duration": 218,
+   "location": [
+    51.56178,
+    0.077398
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ley Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.568425,
+    0.08389
+   ]
+  },
+  {
+   "instruction": "Drive north on Ley Street.",
+   "name": "Ley Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 208,
+   "duration": 54,
+   "location": [
+    51.568425,
+    0.08389
+   ]
+  },
+  {
+   "instruction": "Turn right onto Wards Road.",
+   "name": "Wards Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 442,
+   "duration": 66,
+   "location": [
+    51.570294,
+    0.083732
+   ]
+  },
+  {
+   "instruction": "Turn left onto Stainforth Road.",
+   "name": "Stainforth Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 73,
+   "duration": 17,
+   "location": [
+    51.570432,
+    0.090093
+   ]
+  },
+  {
+   "instruction": "Turn right onto St Johns Road.",
+   "name": "St Johns Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 294,
+   "duration": 93,
+   "location": [
+    51.571086,
+    0.090144
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "St Johns Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.571132,
+    0.094387
+   ]
+  },
+  {
+   "instruction": "Drive east on St Johns Road.",
+   "name": "St Johns Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 823,
+   "duration": 164,
+   "location": [
+    51.571132,
+    0.094387
+   ]
+  },
+  {
+   "instruction": "Turn left onto Westwood Road.",
+   "name": "Westwood Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 51,
+   "duration": 9,
+   "location": [
+    51.570396,
+    0.1062
+   ]
+  },
+  {
+   "instruction": "Turn right onto Percy Road.",
+   "name": "Percy Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 142,
+   "duration": 30,
+   "location": [
+    51.570849,
+    0.10635
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Percy Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.571045,
+    0.108372
+   ]
+  },
+  {
+   "instruction": "Drive east on Percy Road.",
+   "name": "Percy Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 235,
+   "duration": 54,
+   "location": [
+    51.571045,
+    0.108372
+   ]
+  },
+  {
+   "instruction": "Turn right onto Barley Lane/B177. Continue on B177.",
+   "name": "Barley Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 781,
+   "duration": 327,
+   "location": [
+    51.570681,
+    0.11171
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Barley Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.563747,
+    0.110254
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "468 geometry points over 9 connected sections; largest checkpoint snap 3.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T17:49:40Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T17:49:40Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "34 min, 5.7 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T17:49:40Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 11 signal-controlled junctions, 16 turns, 2 speed-limit bands, 5 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T17:49:40Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T17:49:40Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "10 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 3.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T17:49:40Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T17:49:40Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 36% with goodmayes-london-g14",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T17:49:46Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.548081,
+    0.098985
+   ],
+   "missedInstruction": "Turn right onto Meadway.",
+   "wrongExitBearing": 232,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 225,
+   "connectorMetres": 1112,
+   "connector": "k|ryHmeRXp@p@`B`@lAQRGFgAdAaA`AsHnHXtA@\\JdDH|BAX?Ns@Ua@Kk@?K?wBLK@M?ODk@LW@a@AWGWMSOIIaCmCMOMSc@m@c@a@i@[}@UKCICeAY"
+  },
+  {
+   "at": [
+    51.559698,
+    0.093299
+   ],
+   "missedInstruction": "Turn left onto Green Lane/A1083.",
+   "wrongExitBearing": 68,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 253,
+   "connectorMetres": 871,
+   "connector": "mhuyHckQCQCMCKe@oCEWg@{CESMs@s@^c@TBL~AtKBHzAkABLXdBDVFZ??DV@DJl@Jh@TtABHh@zCf@~CNdABd@@XBxBAbA?f@IdC"
+  },
+  {
+   "at": [
+    51.570294,
+    0.083732
+   ],
+   "missedInstruction": "Turn right onto Wards Road.",
+   "wrongExitBearing": 355,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 201,
+   "connectorMetres": 943,
+   "connector": "ulwyHwiOu@L?KAoA?c@CaE@oGGuK|CNBk@@]Cu@ImACw@?e@?SYCiBECoNCaJ"
+  },
+  {
+   "at": [
+    51.570396,
+    0.1062
+   ],
+   "missedInstruction": "Turn left onto Westwood Road.",
+   "wrongExitBearing": 191,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 152,
+   "connectorMetres": 507,
+   "connector": "ufwyHsuS~Bl@lAZXkEmBg@cBe@eBe@wA_@s@SMkD"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 240,
+  "loopRadiusMetres": 1728,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    51.549884,
+    0.104426
+   ],
+   [
+    51.558909,
+    0.088953
+   ],
+   [
+    51.568928,
+    0.08383
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "goodmayes-london-g01": 0.136,
+  "goodmayes-london-g02": 0.136,
+  "goodmayes-london-g03": 0.0,
+  "goodmayes-london-g04": 0.0,
+  "goodmayes-london-g05": 0.078,
+  "goodmayes-london-g06": 0.078,
+  "goodmayes-london-g07": 0.184,
+  "goodmayes-london-g08": 0.15,
+  "goodmayes-london-g09": 0.231,
+  "goodmayes-london-g10": 0.201,
+  "goodmayes-london-g12": 0.303,
+  "goodmayes-london-g13": 0.088,
+  "goodmayes-london-g14": 0.357,
+  "goodmayes-london-g15": 0.054
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 77.8,
+ "version": 1,
+ "generatedAt": "2026-12-22T17:49:46Z"
+}

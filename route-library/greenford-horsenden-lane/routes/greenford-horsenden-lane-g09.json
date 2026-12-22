@@ -1,0 +1,665 @@
+{
+ "id": "greenford-horsenden-lane-g09",
+ "centreId": "greenford-horsenden-lane",
+ "vehicle": "car",
+ "sector": 192,
+ "title": "Horsenden Lane South and Greenford Road",
+ "distanceMetres": 9415,
+ "durationSeconds": 1743,
+ "geometry": "wlsyH~q_APSRMRIl@MnBe@`@IPE|@U\\Kd@Mn@QhAi@HCj@[p@]NIvAa@R?`@MvAYXCV@LBb@JR@JAJCJCLGdAm@f@Yz@a@z@g@z@q@`@a@n@cAx@wA^s@JYFMNg@DSBS@GJg@BIBIHUDEDCBC?AFEREDCDGDKFOFMDG??@EJSHWFG?AFINSLMNIZEL?J?d@FAWi@aRA_ADaAHoALaBLgAVsAb@_B\\qAZcAn@sBHg@PcAD_ADw@D_AJiBnCr@t@NRFVFhB`@JBF@z@RPV`AxADF\\h@VZJPNT^j@`@l@DVBn@NfCDVHZZj@\\RLHnAl@^VNDp@PtAb@t@TtA`@`AZD@n@PNFF@NDIzCW`FUdDEr@ADIrAQEECIAEACASCQ@IB[F}@Pm@L]Hi@L??W@UAs@Mc@OSG[CO@E?e@BE?M@M@QBO@C?O@UBQ@[@Q@M@K@[?{@GC?]Gu@ISAe@Ag@Ay@?O@I?O?M?u@D]B[FK@K@]FYFOFi@XKF_@Le@LO@MAe@GK?M?[DOHMLORGH?@GFIVKRADEFGLGNEJEFEBSDGD?@CBEBEDITCHCHKf@AFCREROf@GLKX_@r@y@vAo@bA[XEF{@p@{@f@{@`@g@XeAl@MFKBKBK@SAc@KMCWAYBwAXa@LS?wA`@OHq@\\k@ZIBiAh@o@Pe@L]J}@TQDa@HoBd@m@LSHSLs@r@q@~@Wb@OTWXUT@H?TAd@AvAAlA?lA@fB?J@hB@z@BVD\\Z|ADTDf@Bh@HhB?LFjAHvBFzA?pA@vA@`A?L@HC^A\\?FAN?D?dA?f@Dj@D\\Lz@Jj@BNj@dD^tBHb@R|@JVZf@VXBCBABAD@BB@F@FAJNPTTPJXHbADF@\\Br@J\\DJ?J@~@HB?N@vAHl@FXBfB`@p@Lj@PbAd@n@d@~@d@t@Vh@Nb@Fd@Dj@@dAEj@CH?R@PBVDVLn@\\dAh@JDFDDBDB`@\\LJNN^^nApAf@f@^b@rAzAl@v@`AlA~AmNJw@P{AV{BB[[MiDoAqDqAKEGCsCgA{@YICC?CCSG]MGCECe@QwAk@iBu@QGE@QDg@QECEAKSSIk@Oi@SoCcACAWIyBu@yBu@AAMEuAg@g@SiBo@uAe@SIGCGAWIWKGCGCSGyAa@mDi@QCEA_@GB_@AI?MAaAAwA?qAG{AIwBGkA?MIiBCi@Eg@EU[}AE]CWA{@AuBAgB?mA@mA@wA@e@?UAITUVYNUVc@p@_A`@_@",
+ "selfOverlap": 0.06,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.550365,
+   "longitude": -0.330718,
+   "heading": 151.1
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.542035,
+   "longitude": -0.32517,
+   "heading": 132.0
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.53781,
+   "longitude": -0.316177,
+   "heading": 220.1
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.535235,
+   "longitude": -0.324294,
+   "heading": 357.5
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.543676,
+   "longitude": -0.327859,
+   "heading": 328.6
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.551217,
+   "longitude": -0.333877,
+   "heading": 268.1
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.546893,
+   "longitude": -0.344418,
+   "heading": 191.4
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.539372,
+   "longitude": -0.345755,
+   "heading": 107.5
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.547376,
+   "longitude": -0.340716,
+   "heading": 16.3
+  },
+  {
+   "name": "Greenford (Horsenden Lane) test centre",
+   "latitude": 51.550365,
+   "longitude": -0.330718,
+   "heading": 148.6
+  }
+ ],
+ "contentHash": "fd764098e2951719",
+ "situations": {
+  "roundabouts": 1,
+  "trafficSignals": 11,
+  "stopSigns": 0,
+  "giveWaySigns": 1,
+  "railwayCrossings": 0,
+  "leftTurns": 3,
+  "rightTurns": 6,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 6131,
+   "street": 1698,
+   "primary": 1343,
+   "secondary": 243,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 9127,
+   "30 mph": 288
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Horsenden Lane North",
+   "Horsenden Lane South",
+   "Greenford Road",
+   "Oldfield Lane North",
+   "Aintree Road",
+   "Bilton Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southeast on Horsenden Lane North.",
+   "name": "Horsenden Lane North",
+   "type": "depart",
+   "modifier": "",
+   "distance": 987,
+   "duration": 129,
+   "location": [
+    51.550365,
+    -0.330718
+   ]
+  },
+  {
+   "instruction": "Move right onto Horsenden Lane South.",
+   "name": "Horsenden Lane South",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 58,
+   "duration": 19,
+   "location": [
+    51.54246,
+    -0.325641
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Horsenden Lane South",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.542045,
+    -0.325188
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Horsenden Lane South.",
+   "name": "Horsenden Lane South",
+   "type": "depart",
+   "modifier": "",
+   "distance": 115,
+   "duration": 23,
+   "location": [
+    51.542045,
+    -0.325188
+   ]
+  },
+  {
+   "instruction": "Turn left onto Bilton Road.",
+   "name": "Bilton Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 677,
+   "duration": 104,
+   "location": [
+    51.541153,
+    -0.32463
+   ]
+  },
+  {
+   "instruction": "Turn right onto Aintree Road.",
+   "name": "Aintree Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 256,
+   "duration": 43,
+   "location": [
+    51.540036,
+    -0.315344
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Aintree Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.53781,
+    -0.316177
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Aintree Road.",
+   "name": "Aintree Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 628,
+   "duration": 119,
+   "location": [
+    51.53781,
+    -0.316177
+   ]
+  },
+  {
+   "instruction": "Turn right onto Teignmouth Gardens/B452.",
+   "name": "Teignmouth Gardens",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 243,
+   "duration": 49,
+   "location": [
+    51.533324,
+    -0.320589
+   ]
+  },
+  {
+   "instruction": "Turn right onto Horsenden Lane South.",
+   "name": "Horsenden Lane South",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 170,
+   "duration": 22,
+   "location": [
+    51.533687,
+    -0.324041
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Horsenden Lane South",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.535192,
+    -0.324291
+   ]
+  },
+  {
+   "instruction": "Drive north on Horsenden Lane South.",
+   "name": "Horsenden Lane South",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1051,
+   "duration": 203,
+   "location": [
+    51.535192,
+    -0.324291
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Horsenden Lane South",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.543676,
+    -0.327859
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Horsenden Lane North.",
+   "name": "Horsenden Lane North",
+   "type": "depart",
+   "modifier": "",
+   "distance": 897,
+   "duration": 107,
+   "location": [
+    51.543676,
+    -0.327859
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Horsenden Lane North.",
+   "name": "Horsenden Lane North",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 149,
+   "duration": 33,
+   "location": [
+    51.551214,
+    -0.331726
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Horsenden Lane North",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.551217,
+    -0.333877
+   ]
+  },
+  {
+   "instruction": "Drive west on Horsenden Lane North.",
+   "name": "Horsenden Lane North",
+   "type": "depart",
+   "modifier": "",
+   "distance": 717,
+   "duration": 180,
+   "location": [
+    51.551217,
+    -0.333877
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Oldfield Lane North.",
+   "name": "Oldfield Lane North",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 329,
+   "duration": 55,
+   "location": [
+    51.549696,
+    -0.343654
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Oldfield Lane North",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.546893,
+    -0.344418
+   ]
+  },
+  {
+   "instruction": "Drive south on Oldfield Lane North.",
+   "name": "Oldfield Lane North",
+   "type": "depart",
+   "modifier": "",
+   "distance": 846,
+   "duration": 187,
+   "location": [
+    51.546893,
+    -0.344418
+   ]
+  },
+  {
+   "instruction": "Turn left onto Ingram Way.",
+   "name": "Ingram Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 200,
+   "duration": 58,
+   "location": [
+    51.53991,
+    -0.34851
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ingram Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.539372,
+    -0.345755
+   ]
+  },
+  {
+   "instruction": "Drive east on Ingram Way.",
+   "name": "Ingram Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 88,
+   "duration": 39,
+   "location": [
+    51.539372,
+    -0.345755
+   ]
+  },
+  {
+   "instruction": "Turn left onto Greenford Road/A4127.",
+   "name": "Greenford Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 958,
+   "duration": 175,
+   "location": [
+    51.539135,
+    -0.344544
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Greenford Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.547376,
+    -0.340716
+   ]
+  },
+  {
+   "instruction": "Drive north on Greenford Road/A4127.",
+   "name": "Greenford Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 385,
+   "duration": 72,
+   "location": [
+    51.547376,
+    -0.340716
+   ]
+  },
+  {
+   "instruction": "Turn right onto Horsenden Lane North.",
+   "name": "Horsenden Lane North",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 543,
+   "duration": 107,
+   "location": [
+    51.55074,
+    -0.339468
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Horsenden Lane North.",
+   "name": "Horsenden Lane North",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 118,
+   "duration": 20,
+   "location": [
+    51.551214,
+    -0.331726
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Horsenden Lane North",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.550365,
+    -0.330718
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "471 geometry points over 9 connected sections; largest checkpoint snap 4.8 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T17:55:09Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T17:55:09Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "29 min, 5.9 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T17:55:09Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "1 roundabouts, 11 signal-controlled junctions, 9 turns, 1 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T17:55:09Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T17:55:09Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "10 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.8 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T17:55:09Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "warn",
+   "detail": "2/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T17:55:09Z",
+   "blocking": true
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 6% of its own roads; shares 57% with greenford-horsenden-lane-g06",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T17:55:19Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.54246,
+    -0.325641
+   ],
+   "missedInstruction": "Move right onto Horsenden Lane South.",
+   "wrongExitBearing": 80,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 3,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    51.540036,
+    -0.315344
+   ],
+   "missedInstruction": "Turn right onto Aintree Road.",
+   "wrongExitBearing": 99,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 177,
+   "connectorMetres": 857,
+   "connector": "ukqyHpl|@JiBiB_@iBa@sCk@m@MW??RBhB@vAvAZpBd@rBd@pAXEv@nCr@t@NRFVFhB`@JBF@z@RPV"
+  },
+  {
+   "at": [
+    51.533687,
+    -0.324041
+   ],
+   "missedInstruction": "Turn right onto Horsenden Lane South.",
+   "wrongExitBearing": 282,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    51.539135,
+    -0.344544
+   ],
+   "missedInstruction": "Turn left onto Greenford Road/A4127.",
+   "wrongExitBearing": 107,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 210,
+   "connectorMetres": 1141,
+   "connector": "ueqyHrcbAPiBD[}HaHEC[bASv@]fBQhAQhA?FCLGCsCgA{@YICC?CCSG]MGCECe@QwAk@iBu@QGE@QDg@QECEAKSSIk@Oi@SoCcACAWIyBu@yBu@AAMEuAg@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 192,
+  "loopRadiusMetres": 1671,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    51.536529,
+    -0.31889
+   ],
+   [
+    51.54031,
+    -0.348031
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "greenford-horsenden-lane-g01": 0.0,
+  "greenford-horsenden-lane-g02": 0.0,
+  "greenford-horsenden-lane-g03": 0.0,
+  "greenford-horsenden-lane-g04": 0.245,
+  "greenford-horsenden-lane-g05": 0.245,
+  "greenford-horsenden-lane-g06": 0.575,
+  "greenford-horsenden-lane-g07": 0.433,
+  "greenford-horsenden-lane-g08": 0.403,
+  "greenford-horsenden-lane-g10": 0.524,
+  "greenford-horsenden-lane-g11": 0.468,
+  "greenford-horsenden-lane-g12": 0.159,
+  "greenford-horsenden-lane-g13": 0.034,
+  "greenford-horsenden-lane-g14": 0.0,
+  "greenford-horsenden-lane-g15": 0.0
+ },
+ "classification": "needs_investigation",
+ "reasons": [
+  "Forward reconnection after a missed turn: 2/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km"
+ ],
+ "score": 59.4,
+ "version": 1,
+ "generatedAt": "2026-12-22T17:55:19Z"
+}

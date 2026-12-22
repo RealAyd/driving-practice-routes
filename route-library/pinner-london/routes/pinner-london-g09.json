@@ -1,0 +1,984 @@
+{
+ "id": "pinner-london-g09",
+ "centreId": "pinner-london",
+ "vehicle": "car",
+ "sector": 192,
+ "title": "North View and Park Avenue",
+ "distanceMetres": 11757,
+ "durationSeconds": 2012,
+ "geometry": "in|yHjdmAQbACTANALBDDHDFDFd@WrBuAxAcAbBeAa@_Cc@{Bg@sCCKa@yBLKDCb@a@^W`@Qd@I\\?fCC^CFAl@Gn@Wr@Yt@]PIlBs@LGf@QPGpBEF?t@Dh@RTVJUHElAYh@C`@UjAeAbA{@~A_@d@RPJTf@JS?ARq@\\eAIgFX]vAYhB]jB[tBE|BEpBEAa@?_@zAI|BK~DQbAIJEn@]l@]p@|CF@lAw@J@hDnODEfAw@vAgAyAoGjGiEn@a@bAGSsH@qCBmC@_DBwFDgFHaF@i@A_@Ca@C]Ks@G[Ka@M]Wk@CEEKGU]IEAGCc@Oo@fKQpCAx@?TBj@H`ATnCfAWvBFCvFA~CClCApCRrHRtHJjEAd@G^Sf@G^Ch@@p@j@tG`@dE??B\\D^BLDNHVPb@@BF\\Lr@VtAh@|C|AbJh@fDDT`EvZb@~CbAlHPpAFb@@z@ArA?X?rA@XBVj@~CBJf@jCBL@DH^QJEBGDc@XcBfAKHOJk@\\eCxAOPGNGVGHWRUNYPSNI?KCI?G?MB{@n@eAt@uCxBWNS@_DpByDhCk@`@SLkAv@k@d@aAx@y@p@[RGDOHiBdAuAx@gAj@BN@NANELGHGDI@ICGGEICMmBvABL?PCNEJGDrBxKlAtG?l@?zAArBGlCEpCGnCF?hDD@?D?FgCHiC@q@@u@?cBByBAeBAi@KcAy@aEEUcC}MGDI@ICGGEICMAO?MBMFKFGyDyR[aB_AcFWa@_@e@?e@L{@Re@Zw@nA_Dr@gBJSHGFAB?VAF?PAJ?j@@XBxC`ARHzAmIM[Qi@AEEMi@yBe@qAACACGKOKmASKCwAMCEaAmB??c@_Ak@uAg@}Ao@qBMc@KWOi@Qk@c@qAg@eAQM{@uAKAC?wAG}AEcAaAi@kAi@oAIGQGU@G?I@c@HMBU?OGSMKSGYK_AIo@SoAIg@CSg@kC[mBQaAEUIOSc@m@}@GIEKMJa@?a@@E?YFs@To@j@_@N]B_@CSAa@?_@BI@mAJUDmAPy@DUBk@HUAq@Ra@PaAn@_BhAeAqF[cBcBdAyAbAsBtAe@V]XAM@QFY@M@OBUPcA",
+ "selfOverlap": 0.047,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.596692,
+   "longitude": -0.400219,
+   "heading": 292.6
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.591333,
+   "longitude": -0.395565,
+   "heading": 178.2
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.584092,
+   "longitude": -0.392054,
+   "heading": 176.7
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.578315,
+   "longitude": -0.39165,
+   "heading": 155.1
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.578916,
+   "longitude": -0.38523,
+   "heading": 264.4
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.577398,
+   "longitude": -0.397532,
+   "heading": 254.4
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.574367,
+   "longitude": -0.410755,
+   "heading": 270.3
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.580191,
+   "longitude": -0.418018,
+   "heading": 335.1
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.583101,
+   "longitude": -0.427279,
+   "heading": 274.4
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.584207,
+   "longitude": -0.416874,
+   "heading": 64.8
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 51.583805,
+   "longitude": -0.408755,
+   "heading": 47.3
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 51.590037,
+   "longitude": -0.399908,
+   "heading": 357.8
+  },
+  {
+   "name": "Pinner (London) test centre",
+   "latitude": 51.596692,
+   "longitude": -0.400219,
+   "heading": 112.6
+  }
+ ],
+ "contentHash": "b3900b0d8ccc811e",
+ "situations": {
+  "roundabouts": 4,
+  "trafficSignals": 3,
+  "stopSigns": 0,
+  "giveWaySigns": 1,
+  "railwayCrossings": 0,
+  "leftTurns": 16,
+  "rightTurns": 8,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "street": 6491,
+   "tertiary": 3413,
+   "secondary": 1853,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1915,
+   "30 mph": 9842
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "North View",
+   "Park Avenue",
+   "High Road Eastcote",
+   "Windmill Hill",
+   "Eastern Avenue",
+   "Cuckoo Hill"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive west on Tolcarne Drive.",
+   "name": "Tolcarne Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 44,
+   "duration": 28,
+   "location": [
+    51.596692,
+    -0.400219
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Tolcarne Drive.",
+   "name": "Tolcarne Drive",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 17,
+   "duration": 13,
+   "location": [
+    51.596823,
+    -0.400821
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Tolcarne Drive.",
+   "name": "Tolcarne Drive",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 210,
+   "duration": 42,
+   "location": [
+    51.59671,
+    -0.400981
+   ]
+  },
+  {
+   "instruction": "Turn left onto Chamberlain Way.",
+   "name": "Chamberlain Way",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 202,
+   "duration": 41,
+   "location": [
+    51.594988,
+    -0.399743
+   ]
+  },
+  {
+   "instruction": "Turn right onto Cuckoo Hill/B466.",
+   "name": "Cuckoo Hill",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 506,
+   "duration": 79,
+   "location": [
+    51.595729,
+    -0.397073
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cuckoo Hill",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.591333,
+    -0.395565
+   ]
+  },
+  {
+   "instruction": "Drive south on Cuckoo Hill/B466. Continue on B466.",
+   "name": "Cuckoo Hill",
+   "type": "depart",
+   "modifier": "",
+   "distance": 74,
+   "duration": 12,
+   "location": [
+    51.591333,
+    -0.395565
+   ]
+  },
+  {
+   "instruction": "Turn left onto Cheney Street.",
+   "name": "Cheney Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 302,
+   "duration": 43,
+   "location": [
+    51.590697,
+    -0.395812
+   ]
+  },
+  {
+   "instruction": "Turn left onto Barnhill.",
+   "name": "Barnhill",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 529,
+   "duration": 81,
+   "location": [
+    51.588228,
+    -0.394958
+   ]
+  },
+  {
+   "instruction": "Turn left onto Bridle Road/RN7.",
+   "name": "Bridle Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 23,
+   "duration": 3,
+   "location": [
+    51.58454,
+    -0.392431
+   ]
+  },
+  {
+   "instruction": "Turn right onto Rushdene Road.",
+   "name": "Rushdene Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 51,
+   "duration": 14,
+   "location": [
+    51.584553,
+    -0.392097
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Rushdene Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.584092,
+    -0.392054
+   ]
+  },
+  {
+   "instruction": "Drive south on Rushdene Road.",
+   "name": "Rushdene Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 279,
+   "duration": 44,
+   "location": [
+    51.584092,
+    -0.392054
+   ]
+  },
+  {
+   "instruction": "Turn right onto Lowlands Road.",
+   "name": "Lowlands Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 325,
+   "duration": 56,
+   "location": [
+    51.581629,
+    -0.391523
+   ]
+  },
+  {
+   "instruction": "Turn left onto The Link.",
+   "name": "The Link",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 104,
+   "duration": 16,
+   "location": [
+    51.580043,
+    -0.394688
+   ]
+  },
+  {
+   "instruction": "Turn left onto Boldmere Road.",
+   "name": "Boldmere Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 107,
+   "duration": 20,
+   "location": [
+    51.57921,
+    -0.394019
+   ]
+  },
+  {
+   "instruction": "Turn right onto Chandos Road.",
+   "name": "Chandos Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 165,
+   "duration": 35,
+   "location": [
+    51.579661,
+    -0.392657
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Chandos Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.578315,
+    -0.39165
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Chandos Road.",
+   "name": "Chandos Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 67,
+   "duration": 11,
+   "location": [
+    51.578315,
+    -0.39165
+   ]
+  },
+  {
+   "instruction": "Turn left onto North View.",
+   "name": "North View",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 649,
+   "duration": 74,
+   "location": [
+    51.577739,
+    -0.391443
+   ]
+  },
+  {
+   "instruction": "Turn left onto Cannon Lane.",
+   "name": "Cannon Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 47,
+   "duration": 6,
+   "location": [
+    51.578178,
+    -0.382301
+   ]
+  },
+  {
+   "instruction": "Turn left onto Wimborne Drive.",
+   "name": "Wimborne Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 218,
+   "duration": 68,
+   "location": [
+    51.578583,
+    -0.382135
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Wimborne Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.578916,
+    -0.38523
+   ]
+  },
+  {
+   "instruction": "Drive west on Wimborne Drive.",
+   "name": "Wimborne Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 90,
+   "duration": 30,
+   "location": [
+    51.578916,
+    -0.38523
+   ]
+  },
+  {
+   "instruction": "Turn left onto Beaulieu Drive.",
+   "name": "Beaulieu Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 108,
+   "duration": 46,
+   "location": [
+    51.578736,
+    -0.386501
+   ]
+  },
+  {
+   "instruction": "Turn right onto Eastern Avenue.",
+   "name": "Eastern Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 783,
+   "duration": 150,
+   "location": [
+    51.577775,
+    -0.386416
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Eastern Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.577393,
+    -0.397558
+   ]
+  },
+  {
+   "instruction": "Drive west on North View.",
+   "name": "North View",
+   "type": "depart",
+   "modifier": "",
+   "distance": 978,
+   "duration": 131,
+   "location": [
+    51.577393,
+    -0.397558
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "North View",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.574367,
+    -0.410755
+   ]
+  },
+  {
+   "instruction": "Drive west on Park Way.",
+   "name": "Park Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 194,
+   "duration": 69,
+   "location": [
+    51.574367,
+    -0.410755
+   ]
+  },
+  {
+   "instruction": "Turn right onto Windmill Hill.",
+   "name": "Windmill Hill",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 227,
+   "duration": 35,
+   "location": [
+    51.57382,
+    -0.413375
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Windmill Hill.",
+   "name": "Windmill Hill",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 558,
+   "duration": 123,
+   "location": [
+    51.575689,
+    -0.414689
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Windmill Hill",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.580191,
+    -0.418018
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Kings College Road.",
+   "name": "Kings College Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 355,
+   "duration": 44,
+   "location": [
+    51.580191,
+    -0.418018
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 128,
+   "duration": 18,
+   "location": [
+    51.583086,
+    -0.42014
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Broadwood Avenue.",
+   "name": "Broadwood Avenue",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 477,
+   "duration": 88,
+   "location": [
+    51.58392,
+    -0.4208
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Broadwood Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.583101,
+    -0.427279
+   ]
+  },
+  {
+   "instruction": "Drive west on Broadwood Avenue.",
+   "name": "Broadwood Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 50,
+   "duration": 8,
+   "location": [
+    51.583101,
+    -0.427279
+   ]
+  },
+  {
+   "instruction": "Turn left onto Sherwood Avenue.",
+   "name": "Sherwood Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 103,
+   "duration": 19,
+   "location": [
+    51.583135,
+    -0.427997
+   ]
+  },
+  {
+   "instruction": "Turn left onto Park Avenue.",
+   "name": "Park Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 546,
+   "duration": 59,
+   "location": [
+    51.582206,
+    -0.428031
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Park Avenue.",
+   "name": "Park Avenue",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 300,
+   "duration": 38,
+   "location": [
+    51.583141,
+    -0.420501
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Park Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.584207,
+    -0.416874
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Park Avenue.",
+   "name": "Park Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 164,
+   "duration": 20,
+   "location": [
+    51.584207,
+    -0.416874
+   ]
+  },
+  {
+   "instruction": "Turn right onto Elmbridge Drive.",
+   "name": "Elmbridge Drive",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 392,
+   "duration": 49,
+   "location": [
+    51.584946,
+    -0.414884
+   ]
+  },
+  {
+   "instruction": "Turn left onto Evelyn Avenue.",
+   "name": "Evelyn Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 126,
+   "duration": 30,
+   "location": [
+    51.582277,
+    -0.412841
+   ]
+  },
+  {
+   "instruction": "Turn left onto Eastcote Road/B466. Continue on B466.",
+   "name": "Eastcote Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 297,
+   "duration": 46,
+   "location": [
+    51.581822,
+    -0.411166
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Eastcote Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.583797,
+    -0.408769
+   ]
+  },
+  {
+   "instruction": "Drive northeast on High Road Eastcote/B466.",
+   "name": "High Road Eastcote",
+   "type": "depart",
+   "modifier": "",
+   "distance": 975,
+   "duration": 139,
+   "location": [
+    51.583797,
+    -0.408769
+   ]
+  },
+  {
+   "instruction": "Turn left onto Catlin's Lane.",
+   "name": "Catlin's Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 46,
+   "duration": 14,
+   "location": [
+    51.589634,
+    -0.399845
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Catlin's Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.590037,
+    -0.399908
+   ]
+  },
+  {
+   "instruction": "Drive north on Catlin's Lane.",
+   "name": "Catlin's Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 516,
+   "duration": 66,
+   "location": [
+    51.590037,
+    -0.399908
+   ]
+  },
+  {
+   "instruction": "Turn right onto Chamberlain Way.",
+   "name": "Chamberlain Way",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 130,
+   "duration": 21,
+   "location": [
+    51.594504,
+    -0.401452
+   ]
+  },
+  {
+   "instruction": "Turn left onto Tolcarne Drive.",
+   "name": "Tolcarne Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 229,
+   "duration": 41,
+   "location": [
+    51.594988,
+    -0.399743
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Tolcarne Drive.",
+   "name": "Tolcarne Drive",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 65,
+   "duration": 44,
+   "location": [
+    51.59686,
+    -0.401106
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Tolcarne Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.596692,
+    -0.400219
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "382 geometry points over 12 connected sections; largest checkpoint snap 1.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T18:03:34Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T18:03:34Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "34 min, 7.3 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T18:03:34Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "4 roundabouts, 3 signal-controlled junctions, 24 turns, 2 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T18:03:34Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T18:03:34Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "13 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 1.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T18:03:34Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T18:03:34Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 5% of its own roads; shares 49% with pinner-london-g08",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T18:03:42Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.595729,
+    -0.397073
+   ],
+   "missedInstruction": "Turn right onto Cuckoo Hill/B466.",
+   "wrongExitBearing": 329,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 244,
+   "connectorMetres": 1353,
+   "connector": "ek|yHnslA_@^g@ZIB]D]GWMCAUS]c@Se@[u@Q{@CMS{CGg@EUK]Ba@DqACm@Ee@COGRAH@\\?fAGv@E^E^LJPo@J\\DTFf@RzCBLPz@Zt@Rd@\\b@TRB@VL\\F\\EHCf@[Z[dAcAXYLKDCb@a@^W`@Qd@I\\?fCC^CFAl@Gn@Wr@Yt@]PIlBs@LGf@QPGpBE"
+  },
+  {
+   "at": [
+    51.581629,
+    -0.391523
+   ],
+   "missedInstruction": "Turn right onto Lowlands Road.",
+   "wrongExitBearing": 83,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 276,
+   "connectorMetres": 1508,
+   "connector": "kpyyHrhkA?q@?GuELcHR_CZPr@Hh@Lx@Bd@BTDfAxEU~DQbAIJEn@]l@]p@|CF@lAw@J@hDnODEfAw@vAgAyAoGjGiE"
+  },
+  {
+   "at": [
+    51.578178,
+    -0.382301
+   ],
+   "missedInstruction": "Turn left onto Cannon Lane.",
+   "wrongExitBearing": 70,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 218,
+   "connectorMetres": 1399,
+   "connector": "gzxyHfpiA@EXaBr@qDDUDQD[bAwIl@gFKCy@CqBCsDGM?MdFFNJJdIEcAvIEZEPETs@pDY`BSpA?J?F?H@HBN]IEAGCc@Oo@fKQpCAx@?T"
+  },
+  {
+   "at": [
+    51.583135,
+    -0.427997
+   ],
+   "missedInstruction": "Turn left onto Sherwood Avenue.",
+   "wrongExitBearing": 272,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 9,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 9,
+   "reason": "legal forward connector to checkpoint 9",
+   "connectorSeconds": 144,
+   "connectorMetres": 970,
+   "connector": "{yyyHdwrA??AACCAE@E@E@CBAD_C?GLaHFmC@sB?{A?m@mAuGsByKI@KCGIEMAO?ODMHKHCJ@FFDJlBwAAO?MBMFKFGyDyR"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 192,
+  "loopRadiusMetres": 2063,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    51.577772,
+    -0.38628
+   ],
+   [
+    51.5836,
+    -0.42251
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "pinner-london-g01": 0.0,
+  "pinner-london-g02": 0.0,
+  "pinner-london-g03": 0.0,
+  "pinner-london-g04": 0.0,
+  "pinner-london-g05": 0.083,
+  "pinner-london-g06": 0.231,
+  "pinner-london-g07": 0.223,
+  "pinner-london-g08": 0.486,
+  "pinner-london-g10": 0.21,
+  "pinner-london-g11": 0.171,
+  "pinner-london-g12": 0.135,
+  "pinner-london-g13": 0.135,
+  "pinner-london-g14": 0.0,
+  "pinner-london-g15": 0.0
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 75.3,
+ "version": 1,
+ "generatedAt": "2026-12-22T18:03:42Z"
+}

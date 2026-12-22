@@ -1,0 +1,772 @@
+{
+ "id": "morden-london-g10",
+ "centreId": "morden-london",
+ "vehicle": "car",
+ "sector": 216,
+ "title": "Church Hill Road and Browning Avenue",
+ "distanceMetres": 10145,
+ "durationSeconds": 1833,
+ "geometry": "clsxH~oh@DIN[BGHQ@AL_@FUBGDMNg@AODMBIBGLGFUHWFSDOTs@DKNi@J]HYFSTw@HUdDqKfAoDdAiDFQDMJ[BIlBmGP_@Z]b@a@\\WfA{@DEjCmB\\YxAiAd@[??TOf@_@JG\\W\\WNMv@i@VQHG`@]DANKLKHG@ATQXl@JRXl@@BNXDFx@dAb@h@~@~@pAlAf@`@p@^bA`@DBFBPDHGL@F@H@FBHNj@PPFVJv@r@\\FPLDBJHHDBB^ZDDH\\r@t@h@x@b@n@FHPVrAlBPDFHDHXZFHBDFFFJDHDFRZ~A`CLRnBzCDDDFZf@TUJKDEFE\\YROhAy@NKj@[ZQfCeAx@]xBcA`Ag@`@Qj@Wl@ShA_@d@OlAc@^Kb@KTEVA?J\\lJBf@J|B@\\Bh@Fd@NlAdArER`ANj@h@lBHZNf@J`@Jj@PjATjA^xA`@xANd@NXXp@DL?XeA?I?I?}@EIAEFKAAFINAHId@ILc@\\GB{@n@gBnAcAt@eD`C]X_@\\]d@S^g@lACHMTCTA\\MRU~@ENW|@gAzD[nAmAlEiBzGy@xCcAxDIXo@~BQp@GXI`@AXAV@d@@N@NDTHVHVDLJZH^Hn@BHDNw@dAMNGHSV[f@GHg@z@e@x@_AnB[p@Uh@EHIVKVSf@_@pACJ]fAENiArCuAzCABCDS`@MVw@hAgAzAMPcGlIQT_@j@EDEFILWZg@x@KLYh@MOi@k@gAeAk@o@m@o@MOQQYO[Ga@Ma@WKKw@w@USm@m@}@{@_@]]]_@]QMOLu@x@eAjAq@t@eAhAc@d@ORITI?MHeBjBi@j@a@d@{AbBKXGTCTAPKPM^w@zCETUSSQYUECGCK?G?IBKDIHIL{A|BY\\CDEFHPFLPZz@xAd@z@Xf@NVJLHLHHTNDONm@Rw@VcAr@oCLi@@G{AsADUv@{CL_@JQ@QBUFUJYzAcB`@e@h@k@dBkBLIH?HUNSb@e@dAiAp@u@dAkAt@y@NM@]?_@@_@B]FYII[]k@k@]c@OUIQGQGOCWA[?]@_@@a@DcA??@e@DqADyAHwCB_BBu@Ds@@UHsADo@Fu@@IHu@Lw@VmAJa@|@gCRi@To@t@yBRk@Rk@DIb@qAzAaEBGx@aCl@cB\\aAyA{ACEe@i@c@i@W[EGOQMOQUMMIMe@k@EG??kA_B{@gAY_@_@a@SUQUMOSWeAoAu@}@kBuBCE}@eAgAoAw@{@Y]UWs@}@_AiAc@i@e@k@a@g@W]OUCCCEyAoB]e@KMAAkA{AEIOGMIe@m@CCQW?VGRCFMBOf@ELCFGTM^A@IPCFOZEH",
+ "selfOverlap": 0.068,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.38642,
+   "longitude": -0.212639,
+   "heading": 133.3
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.380466,
+   "longitude": -0.202162,
+   "heading": 154.2
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.372737,
+   "longitude": -0.20671,
+   "heading": 220.6
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.365854,
+   "longitude": -0.208281,
+   "heading": 261.8
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.367895,
+   "longitude": -0.21771,
+   "heading": 308.3
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.372147,
+   "longitude": -0.229946,
+   "heading": 307.8
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.378908,
+   "longitude": -0.234883,
+   "heading": 31.5
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.383662,
+   "longitude": -0.24042,
+   "heading": 119.6
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.380682,
+   "longitude": -0.231033,
+   "heading": 98.0
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.379271,
+   "longitude": -0.219101,
+   "heading": 37.7
+  },
+  {
+   "name": "Morden (London) test centre",
+   "latitude": 51.38642,
+   "longitude": -0.212639,
+   "heading": 316.6
+  }
+ ],
+ "contentHash": "32f9066ff186f9b7",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 15,
+  "stopSigns": 0,
+  "giveWaySigns": 1,
+  "railwayCrossings": 0,
+  "leftTurns": 10,
+  "rightTurns": 7,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "street": 3637,
+   "trunk": 2217,
+   "tertiary": 2005,
+   "secondary": 1332,
+   "primary": 952,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 6646,
+   "30 mph": 2389,
+   "40 mph": 1111
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Church Hill Road",
+   "Browning Avenue",
+   "London Road",
+   "Tudor Drive",
+   "Oldfields Road",
+   "Dorchester Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southeast on Tudor Drive/B279. Continue on B279.",
+   "name": "Tudor Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1012,
+   "duration": 201,
+   "location": [
+    51.38642,
+    -0.212639
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Tudor Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.380488,
+    -0.202179
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Sutton Common Road/B279.",
+   "name": "Sutton Common Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 213,
+   "duration": 67,
+   "location": [
+    51.380488,
+    -0.202179
+   ]
+  },
+  {
+   "instruction": "Turn right onto A217/Oldfields Road.",
+   "name": "Oldfields Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 804,
+   "duration": 129,
+   "location": [
+    51.378771,
+    -0.200828
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Oldfields Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.372737,
+    -0.20671
+   ]
+  },
+  {
+   "instruction": "Drive southwest on A217/Oldfields Road.",
+   "name": "Oldfields Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 192,
+   "duration": 42,
+   "location": [
+    51.372737,
+    -0.20671
+   ]
+  },
+  {
+   "instruction": "Turn left onto Gander Green Lane.",
+   "name": "Gander Green Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 632,
+   "duration": 96,
+   "location": [
+    51.371428,
+    -0.208507
+   ]
+  },
+  {
+   "instruction": "Turn right onto Frederick Road.",
+   "name": "Frederick Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 191,
+   "duration": 36,
+   "location": [
+    51.366085,
+    -0.205561
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Frederick Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.365854,
+    -0.208281
+   ]
+  },
+  {
+   "instruction": "Drive west on Frederick Road.",
+   "name": "Frederick Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 493,
+   "duration": 81,
+   "location": [
+    51.365854,
+    -0.208281
+   ]
+  },
+  {
+   "instruction": "Turn right onto A217/St Dunstan's Hill.",
+   "name": "St Dunstan's Hill",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 101,
+   "duration": 12,
+   "location": [
+    51.363862,
+    -0.214544
+   ]
+  },
+  {
+   "instruction": "Turn left onto Church Hill Road.",
+   "name": "Church Hill Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 421,
+   "duration": 71,
+   "location": [
+    51.364758,
+    -0.214533
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Church Hill Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.367895,
+    -0.21771
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Church Hill Road.",
+   "name": "Church Hill Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 780,
+   "duration": 151,
+   "location": [
+    51.367895,
+    -0.21771
+   ]
+  },
+  {
+   "instruction": "Turn right onto Malden Road/A2043. Continue on A2043.",
+   "name": "Malden Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 254,
+   "duration": 75,
+   "location": [
+    51.370493,
+    -0.227439
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Malden Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.372147,
+    -0.229946
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Cheam Common Road/A2043.",
+   "name": "Cheam Common Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 698,
+   "duration": 99,
+   "location": [
+    51.372147,
+    -0.229946
+   ]
+  },
+  {
+   "instruction": "Turn right onto Lindsay Road.",
+   "name": "Lindsay Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 296,
+   "duration": 55,
+   "location": [
+    51.376596,
+    -0.236931
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lindsay Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.378908,
+    -0.234883
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Lindsay Road.",
+   "name": "Lindsay Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 143,
+   "duration": 24,
+   "location": [
+    51.378908,
+    -0.234883
+   ]
+  },
+  {
+   "instruction": "Turn left onto Browning Avenue.",
+   "name": "Browning Avenue",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 541,
+   "duration": 103,
+   "location": [
+    51.380012,
+    -0.23383
+   ]
+  },
+  {
+   "instruction": "Turn right onto Longfellow Road.",
+   "name": "Longfellow Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 181,
+   "duration": 33,
+   "location": [
+    51.383662,
+    -0.238687
+   ]
+  },
+  {
+   "instruction": "Turn left onto Green Lane.",
+   "name": "Green Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 172,
+   "duration": 25,
+   "location": [
+    51.385019,
+    -0.239368
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lincoln Road.",
+   "name": "Lincoln Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 47,
+   "duration": 17,
+   "location": [
+    51.383868,
+    -0.24101
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lincoln Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.383662,
+    -0.24042
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Lincoln Road.",
+   "name": "Lincoln Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 105,
+   "duration": 21,
+   "location": [
+    51.383662,
+    -0.24042
+   ]
+  },
+  {
+   "instruction": "Turn left onto Longfellow Road.",
+   "name": "Longfellow Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 60,
+   "duration": 17,
+   "location": [
+    51.383196,
+    -0.239107
+   ]
+  },
+  {
+   "instruction": "Turn right onto Browning Avenue.",
+   "name": "Browning Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 541,
+   "duration": 92,
+   "location": [
+    51.383662,
+    -0.238687
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Browning Avenue.",
+   "name": "Browning Avenue",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 54,
+   "duration": 11,
+   "location": [
+    51.380012,
+    -0.23383
+   ]
+  },
+  {
+   "instruction": "Turn left onto Dorchester Road.",
+   "name": "Dorchester Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 186,
+   "duration": 35,
+   "location": [
+    51.379926,
+    -0.233081
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Dorchester Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.380681,
+    -0.231027
+   ]
+  },
+  {
+   "instruction": "Drive east on Dorchester Road.",
+   "name": "Dorchester Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 800,
+   "duration": 136,
+   "location": [
+    51.380681,
+    -0.231027
+   ]
+  },
+  {
+   "instruction": "Turn left onto A24/London Road.",
+   "name": "London Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 213,
+   "duration": 44,
+   "location": [
+    51.377705,
+    -0.220883
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "London Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.379266,
+    -0.219107
+   ]
+  },
+  {
+   "instruction": "Drive northeast on A24/London Road. Continue on A24.",
+   "name": "London Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 908,
+   "duration": 139,
+   "location": [
+    51.379266,
+    -0.219107
+   ]
+  },
+  {
+   "instruction": "Turn left onto Tudor Drive/B279.",
+   "name": "Tudor Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 108,
+   "duration": 21,
+   "location": [
+    51.38586,
+    -0.211446
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Tudor Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.38642,
+    -0.212639
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "476 geometry points over 10 connected sections; largest checkpoint snap 2.7 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T18:03:07Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T18:03:07Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "31 min, 6.3 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T18:03:07Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 15 signal-controlled junctions, 17 turns, 3 speed-limit bands, 5 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T18:03:07Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "warn",
+   "detail": "0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T18:03:07Z",
+   "blocking": true,
+   "incidents": [
+    {
+     "type": "construction",
+     "description": "A217 Oldfields Road: water main work at Gander Green Lane",
+     "start": "2026-12-18T13:00:00Z",
+     "end": "2026-12-24T23:59:00Z"
+    }
+   ]
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "11 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 2.7 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T18:03:07Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T18:03:07Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 7% of its own roads; shares 54% with morden-london-g09",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T18:03:14Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.378771,
+    -0.200828
+   ],
+   "missedInstruction": "Turn right onto A217/Oldfields Road.",
+   "wrongExitBearing": 51,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 349,
+   "connectorMetres": 2230,
+   "connector": "o~qxH~af@u@gB[u@iEgKu@gBmAwCMPA@CHGFY`@]f@[`@Uk@CIk@yAWo@]f@IL}@z@{@v@eA`A~@vDr@k@lAaAn@a@r@m@^e@Za@\\g@Xa@FGBI@ALQlAvCt@fBhEfKZt@fAfCLXBJJVTf@Xl@JRXl@@BNXDFx@dAb@h@~@~@pAlAf@`@p@^bA`@DBFBPDHGL@F@H@FBHNj@PPFVJv@r@\\FPLDBJHHDBB^ZDDH\\r@t@h@x@b@n@FHPVrAlBPDFHDHXZFHBDFFFJDHDFRZ"
+  },
+  {
+   "at": [
+    51.364758,
+    -0.214533
+   ],
+   "missedInstruction": "Turn left onto Church Hill Road.",
+   "wrongExitBearing": 7,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 218,
+   "connectorMetres": 1614,
+   "connector": "ahoxHb{h@ICGGgAWw@SgAa@o@WWMu@_@{@g@iAy@aAu@_@]c@a@}AeBuAiB{BeDq@aAS]ITCFCJAH@FBNTzA@DBJf@|C\\rBX`BZtBDTHd@J`@@FJd@XfADCbCiATGLFp@d@jAx@f@X|Av@f@TfAb@^Nj@THDDHBD@HcAt@eD`C]X_@\\]d@S^g@lA"
+  },
+  {
+   "at": [
+    51.383662,
+    -0.238687
+   ],
+   "missedInstruction": "Turn right onto Longfellow Road.",
+   "wrongExitBearing": 208,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 157,
+   "connectorMetres": 901,
+   "connector": "_xrxHlum@??AFMh@s@nCk@zBOl@ENf@ZXRd@Zh@`@bA|@h@d@b@^HDH@H@z@IRAL?LBJBHFVT@@TPBM`@aB?IAGCECAE@CDa@~AENAAWUIGKCMCM?S@{@HIAIAIEc@_@i@e@cA}@i@a@e@[YSg@[DONm@Rw@"
+  },
+  {
+   "at": [
+    51.383662,
+    -0.238687
+   ],
+   "missedInstruction": "Turn right onto Browning Avenue.",
+   "wrongExitBearing": 28,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 66,
+   "connectorMetres": 342,
+   "connector": "{}rxHtpm@E?IBKDIHIL{A|BY\\CDEFHPFLPZz@xAd@z@Xf@NVJLHLHHTNDONm@Rw@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 216,
+  "loopRadiusMetres": 2048,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    51.368318,
+    -0.206511
+   ],
+   [
+    51.371879,
+    -0.229458
+   ],
+   [
+    51.384241,
+    -0.240588
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "morden-london-g01": 0.0,
+  "morden-london-g02": 0.0,
+  "morden-london-g03": 0.056,
+  "morden-london-g04": 0.05,
+  "morden-london-g05": 0.05,
+  "morden-london-g06": 0.142,
+  "morden-london-g07": 0.184,
+  "morden-london-g08": 0.163,
+  "morden-london-g09": 0.54,
+  "morden-london-g11": 0.053,
+  "morden-london-g12": 0.151,
+  "morden-london-g13": 0.151,
+  "morden-london-g14": 0.338,
+  "morden-london-g15": 0.0
+ },
+ "classification": "needs_investigation",
+ "reasons": [
+  "Closures and roadworks: 0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving"
+ ],
+ "score": 72.9,
+ "version": 1,
+ "generatedAt": "2026-12-22T18:03:14Z"
+}

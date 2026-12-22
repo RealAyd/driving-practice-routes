@@ -1,0 +1,753 @@
+{
+ "id": "pinner-london-g15",
+ "centreId": "pinner-london",
+ "vehicle": "car",
+ "sector": 336,
+ "title": "Watford Road and The Woods",
+ "distanceMetres": 11050,
+ "durationSeconds": 1761,
+ "geometry": "in|yHjdmAQbACTANALGXAP@LKRu@zEG^sAlIGXSl@Sn@Ur@Ur@mBvFy@bCcAlKE`@Gj@G`@G^SDcBWSOKCQCWEC?cAKIFQCa@EkBW[E??kBUa@?IRGJIBK?Eh@IZU~@c@jCMr@CHCPId@Kh@AHUpAQ~@Ih@Kj@Mt@Kh@I`@Oz@gA~FYdBAJABYhBI`@In@G\\CTId@Gb@A@CNCNQ`AStAgApHEXCN[tBUxAG`@Gb@E\\eAvHIp@KtACx@?x@?H@\\BnA?B@N@x@?z@Cp@Cb@WzAYbASh@iEhJwAtCo@iA[i@MMEGUYSWg@m@EEQQGGGIKKQSYW[WEESU[]MSWc@We@g@}@EGe@{@??cAiBWe@KQGKAAU_@{@uAIMSYJaA@ETcBBIBYD_@?I@ODmAB}@@o@?YCUEo@Ea@Ew@K}AEm@?KAe@@mABy@TqC@GD_@RqABQLy@BILm@FWHa@H[Lm@TkAF[XwAQIWI}@SkAUa@Kw@_@KGo@a@k@q@??m@q@g@cAcCwFISwA{D[iAkAgDGMwB_FeAkAECWScAu@m@e@g@]oGyE_@U_@Ge@?MkBCYEUCMIUOe@cAyBMYa@aAa@gAWy@Mc@EUEYEk@CoABiHHoG@mBPiCZiALa@T]NUJKXY~EeE^]p@u@Xk@Vg@La@J_@Jc@F_@Hm@De@Bg@@e@?m@Aq@Cm@CUG_@AKAMMmA??OuAQ{AYwBMy@Mm@Su@Y{@c@_A_A~AQVORMNMHEBMJ_Al@SPKNKNGHKROXA@ITKZoA`GQt@Sz@CNAN?N?LBPNr@j@nCx@bEFTxA`HYXKJOTU\\M`@[hACf@M`BAlBInGChHBnADj@DXDTLb@Vx@`@fA`@`ApArCNd@HTBLDTBXLjBd@?^F^TnGxEf@\\l@d@bAt@VRDBdAjAb@`ArA|CFLjAfDZhAvAzDHRbCvFf@bAl@p@j@p@n@`@JFv@^`@JjAT|@RVHPH`@gBLg@~@}DFSf@_CzAoK|@wGNeAFq@@EN?d@WRGT?ZFPJr@^RJJDvAx@xCbBRBP@TATCNG\\S\\SbFwCXQHIRSNQRGNBTFRFB?HAZCrBYREj@M@QDWDKHIHCH@DHDHBP`@LjBVZDpBXj@FHHN@r@HB?VDPBJBVCbBVNLF_@Fa@Fk@Da@bAmKx@cClBwFTs@Ts@Ro@Rm@FYrAmIF_@t@{EJSAM@QFY@M@OBUPcA",
+ "selfOverlap": 0.215,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.596692,
+   "longitude": -0.400219,
+   "heading": 292.6
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.601758,
+   "longitude": -0.409411,
+   "heading": 8.7
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.605742,
+   "longitude": -0.421464,
+   "heading": 289.5
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.610552,
+   "longitude": -0.426332,
+   "heading": 43.9
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.612489,
+   "longitude": -0.415241,
+   "heading": 35.3
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.61895,
+   "longitude": -0.405891,
+   "heading": 48.0
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.616954,
+   "longitude": -0.393879,
+   "heading": 73.3
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.619512,
+   "longitude": -0.399849,
+   "heading": 281.8
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.615019,
+   "longitude": -0.410333,
+   "heading": 229.4
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.609334,
+   "longitude": -0.411847,
+   "heading": 110.0
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 51.600692,
+   "longitude": -0.409584,
+   "heading": 186.2
+  },
+  {
+   "name": "Pinner (London) test centre",
+   "latitude": 51.596692,
+   "longitude": -0.400219,
+   "heading": 112.6
+  }
+ ],
+ "contentHash": "7465e07fd494f989",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 2,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 5,
+  "rightTurns": 5,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 4333,
+   "secondary": 3167,
+   "street": 2680,
+   "tertiary": 870,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1746,
+   "30 mph": 8104,
+   "40 mph": 1200
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Watford Road",
+   "Tolcarne Drive",
+   "The Woods",
+   "Green Lane",
+   "Northwood Way",
+   "Joel Street"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive west on Tolcarne Drive.",
+   "name": "Tolcarne Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 742,
+   "duration": 161,
+   "location": [
+    51.596692,
+    -0.400219
+   ]
+  },
+  {
+   "instruction": "Turn right onto Joel Street/B472.",
+   "name": "Joel Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 263,
+   "duration": 79,
+   "location": [
+    51.599439,
+    -0.409869
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Joel Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.60176,
+    -0.409411
+   ]
+  },
+  {
+   "instruction": "Drive north on Joel Street/B472.",
+   "name": "Joel Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 80,
+   "duration": 29,
+   "location": [
+    51.60176,
+    -0.409411
+   ]
+  },
+  {
+   "instruction": "Enter Northwood Hills Circus and take the 1st exit onto Pinner Road/A404.",
+   "name": "",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 924,
+   "duration": 103,
+   "location": [
+    51.602474,
+    -0.409295
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.605742,
+    -0.421464
+   ]
+  },
+  {
+   "instruction": "Drive west on Rickmansworth Road/A404.",
+   "name": "Rickmansworth Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 643,
+   "duration": 66,
+   "location": [
+    51.605742,
+    -0.421464
+   ]
+  },
+  {
+   "instruction": "Turn right onto Maxwell Road.",
+   "name": "Maxwell Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 357,
+   "duration": 60,
+   "location": [
+    51.608011,
+    -0.429566
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Maxwell Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.610522,
+    -0.426379
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Maxwell Road.",
+   "name": "Maxwell Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 171,
+   "duration": 56,
+   "location": [
+    51.610522,
+    -0.426379
+   ]
+  },
+  {
+   "instruction": "Turn right onto Green Lane/B469.",
+   "name": "Green Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 613,
+   "duration": 127,
+   "location": [
+    51.611652,
+    -0.424713
+   ]
+  },
+  {
+   "instruction": "Turn left onto Watford Road/A4125.",
+   "name": "Watford Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 222,
+   "duration": 32,
+   "location": [
+    51.610587,
+    -0.416262
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Watford Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.61246,
+    -0.415274
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Watford Road/A4125. Continue on A4125.",
+   "name": "Watford Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 866,
+   "duration": 104,
+   "location": [
+    51.61246,
+    -0.415274
+   ]
+  },
+  {
+   "instruction": "Turn right onto The Woods/B4542.",
+   "name": "The Woods",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 143,
+   "duration": 21,
+   "location": [
+    51.618339,
+    -0.407647
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "The Woods",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.61895,
+    -0.405891
+   ]
+  },
+  {
+   "instruction": "Drive northeast on The Woods/B4542. Continue on B4542.",
+   "name": "The Woods",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1007,
+   "duration": 90,
+   "location": [
+    51.61895,
+    -0.405891
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "The Woods",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.61696,
+    -0.393849
+   ]
+  },
+  {
+   "instruction": "Drive east on Prestwick Road/B4542.",
+   "name": "Prestwick Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 224,
+   "duration": 21,
+   "location": [
+    51.61696,
+    -0.393849
+   ]
+  },
+  {
+   "instruction": "Turn left onto Ashridge Drive.",
+   "name": "Ashridge Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 668,
+   "duration": 97,
+   "location": [
+    51.617808,
+    -0.390951
+   ]
+  },
+  {
+   "instruction": "Turn right onto B4542.",
+   "name": "",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 111,
+   "duration": 16,
+   "location": [
+    51.618897,
+    -0.398662
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.619512,
+    -0.399849
+   ]
+  },
+  {
+   "instruction": "Drive west on B4542.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 585,
+   "duration": 66,
+   "location": [
+    51.619512,
+    -0.399849
+   ]
+  },
+  {
+   "instruction": "Turn left onto Sandy Lane/A4125. Continue on A4125.",
+   "name": "Sandy Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 419,
+   "duration": 54,
+   "location": [
+    51.618339,
+    -0.407647
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Sandy Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.615019,
+    -0.410334
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Watford Road/A4125.",
+   "name": "Watford Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 668,
+   "duration": 93,
+   "location": [
+    51.615019,
+    -0.410334
+   ]
+  },
+  {
+   "instruction": "Turn left onto Green Lane/A4125.",
+   "name": "Green Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 337,
+   "duration": 57,
+   "location": [
+    51.610587,
+    -0.416262
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Green Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.609334,
+    -0.411847
+   ]
+  },
+  {
+   "instruction": "Drive east on Northwood Way.",
+   "name": "Northwood Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 149,
+   "duration": 24,
+   "location": [
+    51.609334,
+    -0.411847
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Northwood Way.",
+   "name": "Northwood Way",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 722,
+   "duration": 135,
+   "location": [
+    51.608891,
+    -0.409817
+   ]
+  },
+  {
+   "instruction": "Enter Northwood Hills Circus and take the 3rd exit onto Joel Street/B472.",
+   "name": "Joel Street",
+   "type": "rotary",
+   "modifier": "left",
+   "distance": 254,
+   "duration": 90,
+   "location": [
+    51.60276,
+    -0.409271
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Joel Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.600692,
+    -0.409584
+   ]
+  },
+  {
+   "instruction": "Drive south on Joel Street/B472.",
+   "name": "Joel Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 142,
+   "duration": 24,
+   "location": [
+    51.600692,
+    -0.409584
+   ]
+  },
+  {
+   "instruction": "Turn left onto Tolcarne Drive.",
+   "name": "Tolcarne Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 742,
+   "duration": 156,
+   "location": [
+    51.599439,
+    -0.409869
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Tolcarne Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.596692,
+    -0.400219
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "436 geometry points over 11 connected sections; largest checkpoint snap 4.7 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T18:03:41Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T18:03:41Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "29 min, 6.9 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T18:03:41Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 2 signal-controlled junctions, 10 turns, 3 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T18:03:41Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "warn",
+   "detail": "0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T18:03:41Z",
+   "blocking": true,
+   "incidents": [
+    {
+     "type": "construction",
+     "description": "A404 Pinner Road: emergency repairs at Addison Way",
+     "start": "2026-12-21T14:00:00Z",
+     "end": "2026-12-29T23:59:00Z"
+    }
+   ]
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "12 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.7 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T18:03:41Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T18:03:41Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 22% of its own roads; shares 66% with pinner-london-g01",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T18:03:42Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.599439,
+    -0.409869
+   ],
+   "missedInstruction": "Turn right onto Joel Street/B472.",
+   "wrongExitBearing": 187,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 228,
+   "connectorMetres": 1109,
+   "connector": "c||yHjaoAxBVt@JpBPz@DnAFVFNpAd@tEwAd@_@Z]d@y@kDuIiAN}AHkCOCe@EOCUCSDcBWSOKCQCWEC?cAKIFQCa@EkBW[E"
+  },
+  {
+   "at": [
+    51.611652,
+    -0.424713
+   ],
+   "missedInstruction": "Turn right onto Green Lane/B469.",
+   "wrongExitBearing": 291,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 364,
+   "connectorMetres": 2392,
+   "connector": "_m_zHpbrAETEVALAFKdACRG`AC`@Cj@@~@DvA?FDnB@n@@|@?z@@`@?f@@lA@nA?f@AtABbA@r@@FFr@Hj@DZRv@Nl@j@|B`@_@fAoAZa@vBuCx@eALO@Cp@u@^a@RWNSJKVUDEdA_Ad@a@V_@V_@b@u@o@iA[i@MMEGUYSWg@m@EEQQGGGIKKQSYW[WEESU[]MSWc@We@g@}@EGe@{@cAiBWe@KQGKAAU_@{@uAIMSYJaA@ETcBBIBYD_@?I@ODmAB}@@o@?YCUEo@Ea@Ew@K}AEm@?KAe@@mABy@TqC@GD_@RqABQLy@BILm@FWHa@H[Lm@TkAF[XwAQIWI}@SkAUa@Kw@_@KGo@a@k@q@"
+  },
+  {
+   "at": [
+    51.617808,
+    -0.390951
+   ],
+   "missedInstruction": "Turn left onto Ashridge Drive.",
+   "wrongExitBearing": 44,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 277,
+   "connectorMetres": 2044,
+   "connector": "{t`zH~fkAYY_@]g@]s@o@s@m@aAw@][WWW[QWO[KWK[Mc@LIr@w@T[Ra@@@HLHPBNALEj@?NFRl@dAFDH?FErAqCbAyBFYFY?W?y@?Cw@B{CPK?E?A^C\\Gj@I^K^S`@UZs@v@MHLb@JZJVNZPVVZVV\\Z`Av@r@l@r@n@f@\\^\\\\^TVTZ`@r@b@~@Xz@Rt@Ll@Lx@XvBPzANtALlA@L@JF^BTBl@@p@?l@Ad@Cf@Ed@Il@G^Kb@K^M`@Wf@Yj@q@t@_@\\_FdEYXKJOTU\\M`@[hACf@"
+  },
+  {
+   "at": [
+    51.618339,
+    -0.407647
+   ],
+   "missedInstruction": "Turn left onto Sandy Lane/A4125. Continue on A4125.",
+   "wrongExitBearing": 352,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 311,
+   "connectorMetres": 2812,
+   "connector": "}x`zHnsnAm@HaB?a@?yFg@eAAgE|EONoAjBGLiEzJkBfE[r@fCdCj@t@V^\\r@`@`A\\bAFN\\hAh@vBPt@XvANl@L^N^DHBFBDJPZb@RVRPNLLFJDVFNFJFHG@ABAD?j@H^Dh@?fEGxCG`BEpDQ@]LwB@Sb@oENcAXeBJe@BOXyA`ByHj@cDJg@LqBfAkGECWScAu@m@e@g@]oGyE_@U_@Ge@?MkBCYEUCMIUOe@cAyB"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 336,
+  "loopRadiusMetres": 2023,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    51.606205,
+    -0.425969
+   ],
+   [
+    51.613838,
+    -0.412833
+   ],
+   [
+    51.617526,
+    -0.391514
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "pinner-london-g01": 0.658,
+  "pinner-london-g02": 0.416,
+  "pinner-london-g03": 0.087,
+  "pinner-london-g04": 0.0,
+  "pinner-london-g05": 0.0,
+  "pinner-london-g06": 0.0,
+  "pinner-london-g07": 0.0,
+  "pinner-london-g08": 0.0,
+  "pinner-london-g09": 0.0,
+  "pinner-london-g10": 0.215,
+  "pinner-london-g11": 0.215,
+  "pinner-london-g12": 0.215,
+  "pinner-london-g13": 0.215,
+  "pinner-london-g14": 0.611
+ },
+ "classification": "needs_investigation",
+ "reasons": [
+  "Closures and roadworks: 0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving"
+ ],
+ "score": 63.7,
+ "version": 1,
+ "generatedAt": "2026-12-22T18:03:42Z"
+}

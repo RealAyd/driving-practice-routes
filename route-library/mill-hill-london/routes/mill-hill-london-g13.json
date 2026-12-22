@@ -1,0 +1,717 @@
+{
+ "id": "mill-hill-london-g13",
+ "centreId": "mill-hill-london",
+ "vehicle": "car",
+ "sector": 288,
+ "title": "Woodcroft Avenue and Station Road",
+ "distanceMetres": 9126,
+ "durationSeconds": 1706,
+ "geometry": "ub_zHhho@g@~@DLxHfQ`@~@pCjGHRHNvBdFdB~DxAjDv@dBl@hA`@n@Xh@V^^p@fAnCV`AHf@DZPxA^jDVzAJn@~@vDDLt@pB|@tBxA|C`@x@JVNXP`@@DfAdCZr@i@nA[l@Iv@ATAZ@NHz@T`A^dAz@xBf@rAQPQVWb@e@r@]b@MPMNIJW^??k@v@}@lAQTABKNQVKNAB]b@o@`ASXCDIL]f@iA~AiAzAa@j@_BxBGHGFEDoArAgAz@cBpAOLGDWVWXEDA@KLC@OPED]`@OPs@v@ABk@r@EFm@v@W`@EJCJS\\S`@[h@INEFy@bAc@f@SVED_@`@GHML_@`@EFGDUVCBWVGFcAhACBQTCBKUKUEMo@wAAE_@s@OUi@m@_@]EEUSGGKIEEIIiBqACCSOKI[SSQWUMQAAc@i@UWQUEEUSECKG]Qs@W[Ec@Ca@CWAKA}AKm@EUEOMGGKKOQSa@M[e@wAOc@]s@IQ_@i@y@_A]Ye@a@oAsA[[ITINIH[La@RaBj@iCz@}FnAMBIBI@w@LE@OFKBO?Em@S_Co@gFg@uGWuEKoECwF@qC?YLuENkDPuCJiBz@wKFuAFyABkAByB@aCDuCDqG@O?m@?_@?]CYCSOo@MMMc@M[EISYSUQOYKWCYG_@EUAqISy@A{DK}BEOXI\\k@tDDB~Dp@`DRvDRT@|BLH?pCPApAx@Td@NN@PEJGTUPOJI???m@?_@?]CYCSOo@MMMc@Ao@BSDOBILQLGJCNBJFFBJPFTBTPZLTJRPJHBRLHFHFFHBFjArDFPRj@JNJPT`@LN`@h@v@z@~CjDj@j@VPl@X`@T\\Vn@l@DBXVNJNF@?HBTBLc@HWRcAFYHYf@_Cb@_CP{@RiADUZ{AVaA^iAh@sATe@HQP_@PYJMRUPOFINQLYLc@No@Hi@Dg@Bs@@k@?AAsA?aA@u@B[Ho@F_@Jc@Lc@Vo@Pc@BS`@_ANKLBHHHFNDxBqAJGROf@Y^UNKv@_@RMXQTM\\U^_@BANSLUr@gAP[Xe@b@w@f@_A",
+ "selfOverlap": 0.017,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.610186,
+   "longitude": -0.247247,
+   "heading": 315.4
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.604611,
+   "longitude": -0.258364,
+   "heading": 247.7
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.602402,
+   "longitude": -0.269588,
+   "heading": 321.3
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.609751,
+   "longitude": -0.278299,
+   "heading": 326.1
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.617406,
+   "longitude": -0.273172,
+   "heading": 28.8
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.62232,
+   "longitude": -0.266628,
+   "heading": 91.0
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.624506,
+   "longitude": -0.254505,
+   "heading": 2.1
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.621524,
+   "longitude": -0.256491,
+   "heading": 93.2
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.616028,
+   "longitude": -0.257036,
+   "heading": 114.0
+  },
+  {
+   "name": "Mill Hill (London) test centre",
+   "latitude": 51.610186,
+   "longitude": -0.247247,
+   "heading": 135.4
+  }
+ ],
+ "contentHash": "0650d3d608d555f0",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 13,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 7,
+  "rightTurns": 6,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "trunk": 2657,
+   "primary": 2153,
+   "tertiary": 2032,
+   "street": 1396,
+   "secondary": 888,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 467,
+   "30 mph": 6600,
+   "50 mph": 2059
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 2059,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Woodcroft Avenue",
+   "Station Road",
+   "Hale Lane",
+   "Edgware Way",
+   "Selvage Lane",
+   "Watford By-pass"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northwest on Bunn's Lane.",
+   "name": "Bunn's Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 32,
+   "duration": 6,
+   "location": [
+    51.610186,
+    -0.247247
+   ]
+  },
+  {
+   "instruction": "Turn left onto Woodcroft Avenue.",
+   "name": "Woodcroft Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 987,
+   "duration": 130,
+   "location": [
+    51.610391,
+    -0.247573
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Woodcroft Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.604611,
+    -0.258364
+   ]
+  },
+  {
+   "instruction": "Drive west on Watling Avenue.",
+   "name": "Watling Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 567,
+   "duration": 135,
+   "location": [
+    51.604611,
+    -0.258364
+   ]
+  },
+  {
+   "instruction": "Turn right onto Barnfield Road.",
+   "name": "Barnfield Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 269,
+   "duration": 69,
+   "location": [
+    51.601862,
+    -0.265125
+   ]
+  },
+  {
+   "instruction": "Turn right onto A5.",
+   "name": "",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 135,
+   "duration": 31,
+   "location": [
+    51.601452,
+    -0.268368
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.602402,
+    -0.269588
+   ]
+  },
+  {
+   "instruction": "Drive northwest on A5.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1019,
+   "duration": 207,
+   "location": [
+    51.602402,
+    -0.269588
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.609751,
+    -0.278299
+   ]
+  },
+  {
+   "instruction": "Drive northwest on High Street/A5.",
+   "name": "High Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 132,
+   "duration": 42,
+   "location": [
+    51.609751,
+    -0.278299
+   ]
+  },
+  {
+   "instruction": "Turn right onto Station Road/A5100. Continue on A5100.",
+   "name": "Station Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 888,
+   "duration": 209,
+   "location": [
+    51.610735,
+    -0.279358
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Station Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.617406,
+    -0.273172
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Hale Lane/A5100.",
+   "name": "Hale Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 72,
+   "duration": 11,
+   "location": [
+    51.617406,
+    -0.273172
+   ]
+  },
+  {
+   "instruction": "Turn left onto Broadfields Avenue.",
+   "name": "Broadfields Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 419,
+   "duration": 165,
+   "location": [
+    51.617948,
+    -0.272614
+   ]
+  },
+  {
+   "instruction": "Turn right onto A41/Watford By-pass. Continue on A41.",
+   "name": "Watford By-pass",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 529,
+   "duration": 38,
+   "location": [
+    51.621555,
+    -0.274132
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Watford By-pass",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.62232,
+    -0.266628
+   ]
+  },
+  {
+   "instruction": "Drive east on A41/Edgware Way. Continue on A41.",
+   "name": "Edgware Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 778,
+   "duration": 96,
+   "location": [
+    51.62232,
+    -0.266628
+   ]
+  },
+  {
+   "instruction": "Enter Apex Corner and take the 1st exit onto A1/Barnet Way.",
+   "name": "Barnet Way",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 341,
+   "duration": 32,
+   "location": [
+    51.62164,
+    -0.25552
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Barnet Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.624506,
+    -0.254505
+   ]
+  },
+  {
+   "instruction": "Drive north on A1/Barnet Way.",
+   "name": "Barnet Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 208,
+   "duration": 11,
+   "location": [
+    51.624506,
+    -0.254505
+   ]
+  },
+  {
+   "instruction": "Turn left onto The Fairway.",
+   "name": "The Fairway",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 92,
+   "duration": 15,
+   "location": [
+    51.626374,
+    -0.254398
+   ]
+  },
+  {
+   "instruction": "Turn left onto Fernside Avenue.",
+   "name": "Fernside Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 475,
+   "duration": 88,
+   "location": [
+    51.626718,
+    -0.255593
+   ]
+  },
+  {
+   "instruction": "Turn right onto Ellesmere Avenue.",
+   "name": "Ellesmere Avenue",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 28,
+   "duration": 4,
+   "location": [
+    51.622477,
+    -0.256234
+   ]
+  },
+  {
+   "instruction": "Turn left onto Pike Road.",
+   "name": "Pike Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 114,
+   "duration": 31,
+   "location": [
+    51.622488,
+    -0.256644
+   ]
+  },
+  {
+   "instruction": "Turn left onto A41/Watford By-pass.",
+   "name": "Watford By-pass",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.621525,
+    -0.256529
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Watford By-pass",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.621525,
+    -0.256529
+   ]
+  },
+  {
+   "instruction": "Drive east on A41/Watford By-pass.",
+   "name": "Watford By-pass",
+   "type": "depart",
+   "modifier": "",
+   "distance": 73,
+   "duration": 34,
+   "location": [
+    51.621525,
+    -0.256529
+   ]
+  },
+  {
+   "instruction": "Enter Apex Corner and take the 3rd exit onto Selvage Lane/A5109.",
+   "name": "Selvage Lane",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 728,
+   "duration": 99,
+   "location": [
+    51.62164,
+    -0.25552
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hale Lane/A5100.",
+   "name": "Hale Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 221,
+   "duration": 31,
+   "location": [
+    51.616913,
+    -0.259894
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hale Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.616028,
+    -0.257036
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Hale Lane/A5100.",
+   "name": "Hale Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 574,
+   "duration": 141,
+   "location": [
+    51.616028,
+    -0.257036
+   ]
+  },
+  {
+   "instruction": "Turn right onto Bunn's Lane.",
+   "name": "Bunn's Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 445,
+   "duration": 84,
+   "location": [
+    51.613612,
+    -0.250112
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bunn's Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.610186,
+    -0.247247
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "385 geometry points over 9 connected sections; largest checkpoint snap 2.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T17:56:05Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T17:56:05Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "28 min, 5.7 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T17:56:05Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 13 signal-controlled junctions, 13 turns, 3 speed-limit bands, 5 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T17:56:05Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T17:56:05Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "10 checkpoints with headings reproduce 97% of the route (0.5% length change); every snap within 2.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T17:56:05Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T17:56:05Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 2% of its own roads; shares 56% with mill-hill-london-g15",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T17:56:09Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.601862,
+    -0.265125
+   ],
+   "missedInstruction": "Turn right onto Barnfield Road.",
+   "wrongExitBearing": 131,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 156,
+   "connectorMetres": 569,
+   "connector": "ml}yH|sr@Tc@HOFRDHbA|DBNBL_@JYVg@x@CDLXXn@h@nARd@Xt@BHPb@UXCDi@t@yAfBQPQVWb@e@r@]b@MPMNIJW^"
+  },
+  {
+   "at": [
+    51.610735,
+    -0.279358
+   ],
+   "missedInstruction": "Turn right onto Station Road/A5100. Continue on A5100.",
+   "wrongExitBearing": 227,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 323,
+   "connectorMetres": 1273,
+   "connector": "{c_zHrtu@nB|DDDb@|@HPFVe@`@u@sAd@u@EEoB}DKSe@}@EGOYKUKUEMo@wAAE_@s@OUi@m@_@]EEUSGGKIEEIIiBqACCSOKI[SSQWUMQAAc@i@UWQUEEUSECKG]Qs@W[Ec@Ca@CWAKA}AKm@EUEOMGGKKOQSa@M[e@wAOc@]s@IQ_@i@y@_A]Ye@a@"
+  },
+  {
+   "at": [
+    51.626374,
+    -0.254398
+   ],
+   "missedInstruction": "Turn left onto The Fairway.",
+   "wrongExitBearing": 1,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 655,
+   "connectorMetres": 5342,
+   "connector": "ekbzHxtp@IAeCGqACk@CqKY_DYaDe@mCe@mCU}A?{AHiAJu@LoBd@kBt@}DrBgEhBwG`Cm@P}@\\UHe@Hc@He@@gA?mAUc@Ky@[o@]k@]iBkAGCM?QAMHQFMGKGKGGIM[OYGUEUCKD]@QBOHUFILELAL@NFPRRZHRHTBR@PLVJRDJFHJJnA|@r@^hAj@|@VhARfABz@MnA_@hJiDdE_B|DuBdBq@LE`Be@`AOjAO|AGbB?d@FbCXhBRbDd@dDXrITpABt@@xCHr@BdELzDHZ?V@tCH~ADhABh@B|@BTB@?PBRDrAb@\\FLGJCNBJFFBJPFTBTPZLTJRPJHBRLHFHFFHBFjArDFPRj@JNJPT`@LN`@h@v@z@~CjDj@j@VPl@X`@T\\Vn@l@DBXVNJNF@?HBTBLc@HWRcAFYHYf@_Cb@_CP{@RiA"
+  },
+  {
+   "at": [
+    51.622477,
+    -0.256234
+   ],
+   "missedInstruction": "Turn right onto Ellesmere Avenue.",
+   "wrongExitBearing": 94,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "approach 57\u00b0 off"
+    },
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 215,
+   "connectorMetres": 1160,
+   "connector": "goazHzzp@??\\DPJRGH]HDr@pBDJFT@T@b@J?L??_@?]CYCSOo@MMMc@Ao@BSDOBILQLGJCNBJFFBJPFTBTPZLTJRPJHBRLHFHFFHBFjArDFPRj@JNJPT`@LN`@h@v@z@~CjDj@j@VPl@X`@T\\Vn@l@DBXVNJNF@?HBTBLc@HWRcAFYHYf@_Cb@_CP{@RiA"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 288,
+  "loopRadiusMetres": 1654,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    51.601538,
+    -0.268456
+   ],
+   [
+    51.616743,
+    -0.27384
+   ],
+   [
+    51.624096,
+    -0.254529
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "mill-hill-london-g01": 0.378,
+  "mill-hill-london-g02": 0.321,
+  "mill-hill-london-g03": 0.22,
+  "mill-hill-london-g04": 0.0,
+  "mill-hill-london-g05": 0.0,
+  "mill-hill-london-g06": 0.0,
+  "mill-hill-london-g07": 0.0,
+  "mill-hill-london-g08": 0.007,
+  "mill-hill-london-g09": 0.007,
+  "mill-hill-london-g10": 0.007,
+  "mill-hill-london-g11": 0.179,
+  "mill-hill-london-g12": 0.297,
+  "mill-hill-london-g14": 0.361,
+  "mill-hill-london-g15": 0.561
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 76.6,
+ "version": 1,
+ "generatedAt": "2026-12-22T17:56:09Z"
+}

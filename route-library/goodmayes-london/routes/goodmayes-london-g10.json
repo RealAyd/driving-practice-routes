@@ -1,0 +1,754 @@
+{
+ "id": "goodmayes-london-g10",
+ "centreId": "goodmayes-london",
+ "vehicle": "car",
+ "sector": 216,
+ "title": "Green Lane and Upney Lane",
+ "distanceMetres": 10149,
+ "durationSeconds": 2074,
+ "geometry": "m`vyHapTx@BF@JGL@D?PA@RDT@V?NBHBFBBDFHBF?FFX@B?X@b@@~@BD@T?V@fEHR@LAT?F@V@F?hDZD?R@F@F?TAD?`AGp@A@?\\A\\BZLNHLFRPHDDBFBNJh@`@v@v@\\^LJJJLLn@n@TPBBJFF@F@H@JALCFEXSTQNK\\YVSJGHE@AZODATIZIl@Ib@AV@B?HBNBD@LFPFxB`Ad@T@@PFNHZL`@PLFPHJDDBZJDCRMHEHEF@J?FABLFLBHDJHP?@?Pf@l@DHJGDDPVFZx@hALPDDDFDDFJ^b@RXDFJLNRRXXd@DFLXBDTl@RSNK@A`@]TOn@e@HCHCFKJKt@k@jBmAfAi@dA]VIt@Oj@Kl@I`BEr@@hAFrAPpATj@TfBzAfBtAzBfBd@`@j@l@\\`@|@zABHZ`B`@nBt@c@~AeAb@[`@W\\WbE_D`Au@J@HLLfB`@|M?NERENEFkDfCP~@FRURU\\IPENOZK`@Kf@Id@U|AGVIXMXORQVy@fAe@l@CDMNKLEHGFIJCDIHABWZuCpD_@^o@d@gAv@gBbAu@ZIDSHEBA?w@^MFGBs@\\m@b@o@p@a@d@[\\STIHGHMLKNKNGHEFKHEBEBUHkA^KBm@RWFIBQD}C|@s@Ry@T]FSBSAUGOGs@Ws@Ua@Kk@?K?wBLK@M?@\\@JNtBJ|ANnBRvCDh@Bb@@NHrA\\fDR|Ar@fFHd@Nr@Rv@HZJZTt@Rb@JPPRDDFDHFHD`@Jt@Jt@PVNLLDDRXRf@DLJf@FZLj@@JBLJl@Jl@F`@Jz@NbB@Db@lDD\\BP@N^vC@B^zCFb@Jp@NlANz@Hl@Lr@Jp@BNHr@@L?LD`@]FG@E?a@Hs@LcAT_APu@ROFQHWLKDQHGDEBMFKFcBfAYNIDa@NeAZKD]LGBGBMDa@PUJUJ_@NUJEBQHoAh@EBUH{Ar@QHQH_@Na@RIDSHGBG@GBKD_@L[Lo@RWJw@oFa@{CQqAU_B]{Bq@cFM_A]_CO_Ac@_DGc@u@_FAMVwBGm@KaAOcBWcC_HxB[oDKmCQ}Eo@Dm@DmAJW@a@By@HS@UBaANM@AaCEsC?_AJaDLuD?g@@cACyBAYCe@OeAg@_Di@{CCIUuAKi@Km@AEEW??G[EWYeBCMCKe@oCEWg@{CESMs@E[OaAG[??OqACa@Ee@CWC_@OcCM{BCQCKAMCSk@gES}AWgBIo@a@wCKy@[kCAOc@uDi@mEe@eEc@{DCQ[gCG_@Ig@Gc@OgACYAICMAICWMaA?AGOEKIOKGKGGAy@C",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.563747,
+   "longitude": 0.110254,
+   "heading": 183.0
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.555253,
+   "longitude": 0.1085,
+   "heading": 165.2
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.547273,
+   "longitude": 0.106755,
+   "heading": 169.7
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.539561,
+   "longitude": 0.104707,
+   "heading": 153.3
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.54399,
+   "longitude": 0.095209,
+   "heading": 341.9
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.550348,
+   "longitude": 0.089617,
+   "heading": 258.4
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.54624,
+   "longitude": 0.077395,
+   "heading": 248.0
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.553641,
+   "longitude": 0.075332,
+   "heading": 70.9
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.557421,
+   "longitude": 0.085776,
+   "heading": 355.4
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.560641,
+   "longitude": 0.09693,
+   "heading": 72.2
+  },
+  {
+   "name": "Goodmayes (London) test centre",
+   "latitude": 51.563747,
+   "longitude": 0.110254,
+   "heading": 3.0
+  }
+ ],
+ "contentHash": "318dc5da92ea137e",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 14,
+  "stopSigns": 0,
+  "giveWaySigns": 2,
+  "railwayCrossings": 0,
+  "leftTurns": 8,
+  "rightTurns": 7,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "street": 3094,
+   "primary": 2928,
+   "tertiary": 2700,
+   "secondary": 1427,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 4038,
+   "30 mph": 6103
+  },
+  "unknownSpeedLimitMetres": 8,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Green Lane",
+   "Upney Lane",
+   "Goodmayes Lane",
+   "Loxford Lane",
+   "Westrow Drive",
+   "Ilford Lane"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Goodmayes Road/B177.",
+   "name": "Goodmayes Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 65,
+   "duration": 41,
+   "location": [
+    51.563747,
+    0.110254
+   ]
+  },
+  {
+   "instruction": "Turn right onto Green Lane/A1083.",
+   "name": "Green Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 29,
+   "duration": 5,
+   "location": [
+    51.563166,
+    0.110258
+   ]
+  },
+  {
+   "instruction": "Move left onto Goodmayes Lane/B177.",
+   "name": "Goodmayes Lane",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 921,
+   "duration": 125,
+   "location": [
+    51.563119,
+    0.109852
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Goodmayes Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.555253,
+    0.1085
+   ]
+  },
+  {
+   "instruction": "Drive south on Goodmayes Lane/B177.",
+   "name": "Goodmayes Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 368,
+   "duration": 79,
+   "location": [
+    51.555253,
+    0.1085
+   ]
+  },
+  {
+   "instruction": "Turn right onto Longbridge Road/A124.",
+   "name": "Longbridge Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 306,
+   "duration": 48,
+   "location": [
+    51.552075,
+    0.107767
+   ]
+  },
+  {
+   "instruction": "Turn left onto Westrow Drive.",
+   "name": "Westrow Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 341,
+   "duration": 72,
+   "location": [
+    51.550087,
+    0.104907
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Westrow Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.547273,
+    0.106755
+   ]
+  },
+  {
+   "instruction": "Drive south on Westrow Drive.",
+   "name": "Westrow Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 710,
+   "duration": 119,
+   "location": [
+    51.547273,
+    0.106755
+   ]
+  },
+  {
+   "instruction": "Turn left onto Clare Gardens.",
+   "name": "Clare Gardens",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 275,
+   "duration": 68,
+   "location": [
+    51.541792,
+    0.102995
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Clare Gardens",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.539561,
+    0.104707
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Clare Gardens.",
+   "name": "Clare Gardens",
+   "type": "depart",
+   "modifier": "",
+   "distance": 48,
+   "duration": 10,
+   "location": [
+    51.539561,
+    0.104707
+   ]
+  },
+  {
+   "instruction": "Turn right onto Edgefield Avenue.",
+   "name": "Edgefield Avenue",
+   "type": "new name",
+   "modifier": "right",
+   "distance": 341,
+   "duration": 73,
+   "location": [
+    51.539166,
+    0.10497
+   ]
+  },
+  {
+   "instruction": "Turn left onto The Drive.",
+   "name": "The Drive",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 32,
+   "duration": 18,
+   "location": [
+    51.539828,
+    0.101011
+   ]
+  },
+  {
+   "instruction": "Turn right onto Upney Lane.",
+   "name": "Upney Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 624,
+   "duration": 82,
+   "location": [
+    51.539705,
+    0.100594
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Upney Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.54399,
+    0.095209
+   ]
+  },
+  {
+   "instruction": "Drive north on Upney Lane.",
+   "name": "Upney Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 798,
+   "duration": 181,
+   "location": [
+    51.54399,
+    0.095209
+   ]
+  },
+  {
+   "instruction": "Turn left onto Loxford Lane.",
+   "name": "Loxford Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 217,
+   "duration": 37,
+   "location": [
+    51.550753,
+    0.092676
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Loxford Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.550348,
+    0.089617
+   ]
+  },
+  {
+   "instruction": "Drive west on Loxford Lane.",
+   "name": "Loxford Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1015,
+   "duration": 142,
+   "location": [
+    51.550348,
+    0.089617
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Loxford Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.54624,
+    0.077395
+   ]
+  },
+  {
+   "instruction": "Drive west on Loxford Lane.",
+   "name": "Loxford Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 47,
+   "duration": 31,
+   "location": [
+    51.54624,
+    0.077395
+   ]
+  },
+  {
+   "instruction": "Turn right onto Ilford Lane/A123.",
+   "name": "Ilford Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 822,
+   "duration": 217,
+   "location": [
+    51.546128,
+    0.076748
+   ]
+  },
+  {
+   "instruction": "Turn right onto Grange Road.",
+   "name": "Grange Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 146,
+   "duration": 38,
+   "location": [
+    51.553188,
+    0.073353
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Grange Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.553641,
+    0.075332
+   ]
+  },
+  {
+   "instruction": "Drive east on Grange Road.",
+   "name": "Grange Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 617,
+   "duration": 114,
+   "location": [
+    51.553641,
+    0.075332
+   ]
+  },
+  {
+   "instruction": "Turn left onto Sunnyside Road.",
+   "name": "Sunnyside Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 166,
+   "duration": 21,
+   "location": [
+    51.555217,
+    0.08375
+   ]
+  },
+  {
+   "instruction": "Turn right onto Winchester Road.",
+   "name": "Winchester Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 190,
+   "duration": 44,
+   "location": [
+    51.556662,
+    0.083142
+   ]
+  },
+  {
+   "instruction": "Turn left onto Gordon Road.",
+   "name": "Gordon Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 52,
+   "duration": 14,
+   "location": [
+    51.556953,
+    0.085836
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Gordon Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.557421,
+    0.085776
+   ]
+  },
+  {
+   "instruction": "Drive north on Gordon Road.",
+   "name": "Gordon Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 176,
+   "duration": 47,
+   "location": [
+    51.557421,
+    0.085776
+   ]
+  },
+  {
+   "instruction": "Turn right onto Green Lane/A1083.",
+   "name": "Green Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 827,
+   "duration": 178,
+   "location": [
+    51.558995,
+    0.085519
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Green Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.560637,
+    0.096909
+   ]
+  },
+  {
+   "instruction": "Drive east on Green Lane/A1083.",
+   "name": "Green Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 944,
+   "duration": 228,
+   "location": [
+    51.560637,
+    0.096909
+   ]
+  },
+  {
+   "instruction": "Move left onto Goodmayes Road/B177.",
+   "name": "Goodmayes Road",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 72,
+   "duration": 37,
+   "location": [
+    51.563175,
+    0.109909
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Goodmayes Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.563747,
+    0.110254
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "495 geometry points over 10 connected sections; largest checkpoint snap 1.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T17:49:39Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T17:49:39Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "35 min, 6.3 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T17:49:39Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 14 signal-controlled junctions, 15 turns, 2 speed-limit bands, 4 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T17:49:39Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "warn",
+   "detail": "0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T17:49:39Z",
+   "blocking": true,
+   "incidents": [
+    {
+     "type": "construction",
+     "description": "Upney Lane: construction at Mulberry Court",
+     "start": "2026-10-05T08:30:00Z",
+     "end": "2027-01-31T17:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "11 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 1.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T17:49:39Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T17:49:39Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 41% with goodmayes-london-g07",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T17:49:46Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.550087,
+    0.104907
+   ],
+   "missedInstruction": "Turn left onto Westrow Drive.",
+   "wrongExitBearing": 234,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 176,
+   "connectorMetres": 923,
+   "connector": "gisyHcjSDLHd@Lh@NhA@JHf@F^Lp@DRPx@FXLl@BF?DFRPt@VfABJRv@ROHGQs@iA_Fk@yC]{BQoA]_B]gAK_@@A`@]TOn@e@HCHCFKJKt@k@jBmAfAi@dA]VIt@O"
+  },
+  {
+   "at": [
+    51.539828,
+    0.101011
+   ],
+   "missedInstruction": "Turn left onto The Drive.",
+   "wrongExitBearing": 63,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 126,
+   "connectorMetres": 783,
+   "connector": "olqyHi{R??IFuE~C^lB`@vBZbBJh@FLHJ@BLJBBDXMXORQVy@fAe@l@CDMNKLEHGFIJCDIHABWZuCpD_@^o@d@gAv@gBbAu@ZID"
+  },
+  {
+   "at": [
+    51.546128,
+    0.076748
+   ],
+   "missedInstruction": "Turn right onto Ilford Lane/A123.",
+   "wrongExitBearing": 169,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 369,
+   "connectorMetres": 1311,
+   "connector": "_oryH}_Np@YbAg@AI?Cc@cECBwAt@yBhA?@E@N`AHr@@L?LD`@]FG@E?a@Hs@LcAT_APu@ROFQHWLKDQHGDEBMFKFcBfAYNIDa@NeAZKD]LGBGBMDa@PUJUJ_@NUJEBQHoAh@EBUH{Ar@QHQH_@Na@RIDSHGBG@GBKD_@L[Lo@RWJw@oFa@{C"
+  },
+  {
+   "at": [
+    51.556662,
+    0.083142
+   ],
+   "missedInstruction": "Turn right onto Winchester Road.",
+   "wrongExitBearing": 345,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 172,
+   "connectorMetres": 746,
+   "connector": "kwtyHgeOuDjA}Bn@i@DM@O@G?QEDg@Dc@Da@BYBWBYF{B@eBbEc@xC]nAKQ}Eo@Dm@D"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 216,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    51.540306,
+    0.104105
+   ],
+   [
+    51.552983,
+    0.073442
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "goodmayes-london-g01": 0.0,
+  "goodmayes-london-g02": 0.0,
+  "goodmayes-london-g03": 0.0,
+  "goodmayes-london-g04": 0.0,
+  "goodmayes-london-g05": 0.068,
+  "goodmayes-london-g06": 0.068,
+  "goodmayes-london-g07": 0.41,
+  "goodmayes-london-g08": 0.118,
+  "goodmayes-london-g09": 0.183,
+  "goodmayes-london-g11": 0.171,
+  "goodmayes-london-g12": 0.032,
+  "goodmayes-london-g13": 0.121,
+  "goodmayes-london-g14": 0.121,
+  "goodmayes-london-g15": 0.0
+ },
+ "classification": "needs_investigation",
+ "reasons": [
+  "Closures and roadworks: 0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving"
+ ],
+ "score": 70.1,
+ "version": 1,
+ "generatedAt": "2026-12-22T17:49:46Z"
+}

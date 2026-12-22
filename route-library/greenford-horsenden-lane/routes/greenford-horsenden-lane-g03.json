@@ -1,0 +1,806 @@
+{
+ "id": "greenford-horsenden-lane-g03",
+ "centreId": "greenford-horsenden-lane",
+ "vehicle": "car",
+ "sector": 48,
+ "title": "Harrow Road and Watford Road",
+ "distanceMetres": 9259,
+ "durationSeconds": 1908,
+ "geometry": "wlsyH~q_Aa@^q@~@Wb@OTWXUTa@PIBm@R_AP{@H_@Bs@D}@?w@AKAE?AVK|BEzACd@Er@?NALCZQvCG|@]fFQjCBTGdAAL?LAHAT?NSMOKGEGEGO_@UMMa@YOIGESOCAOQIMA?CACCCAEEIAe@[mA{@MIw@_@a@OG?KCKEWIKEGCg@OYIIAIC[MKESKUMa@Q{@YI?SAEAk@?M?G?GAICGCGCICWKMGCAUOIGMKGGw@_Ai@m@Y_@SUMOcAiAkBuBKKGIIISWEEGGIKAACEg@i@IKIKIMKCECGKGQCIEWCSFKRe@@U@K?I?KC[?KWm@Yo@EMuAyCAEo@uAWk@Wm@Wm@Sg@CIQa@CGY[aCiFaCkFuBsEiB{DuBoEe@gAO]MYS_@W]IAKIGKGW?]DYJQJGL?JDJJpA`@LA~@EhEOv@CdCOVCj@IJCj@Sr@]bA{@PQz@{@p@a@j@SFCPERAF@X?f@BvADJ?^@h@EJG\\OZQf@[zG}Dn@_@^Ux@e@t@a@xAy@z@g@lAq@\\QHCJ?HD@I@EBE@CBAB?B?B?BBBDPQR]J[Pa@^k@fAsADGFGf@e@^_@DEFIVSPMn@_@VKVMJENGHCZ[XSR]HGPSLSRo@?Y@QDQFKJOJEHCJ?PHBO`@kB@CT}@Pu@FYTeAD_@F]Fa@J_AVmDBW^wCFi@Du@CeBC_AEaA?IC]Ec@Gi@AOOw@Km@CSEYEe@Aa@@e@BiA?WAs@A_@?OAGCUC]C[E_@Gs@S_CE_@Ek@MsBB_ADaAFcADm@L_B?C?EG?A?o@EIAuDUMA?O?sB?Q{@Ls@N??q@LSHSL}@n@c@X}BbBVpAHbB@LFD~ASDOMyDEoAb@Y|@o@RMRIp@Mr@OPCh@I?P?rB?NL@tDTH@n@D@?F??D?BM~AEl@GbAE`AC~@LrBDj@D^R~BFr@D^BZB\\BT@F?N@^@r@?VChAAd@@`@Dd@DXBRJl@Nv@@NFh@Db@B\\?HD`AB~@BdBEt@Gh@_@vCCXWjDIn@ANG`@G\\E^UdAGXQt@U|@ABa@jBCNLNDJFV@N?PAPCNELOTOJBRHf@HZJb@xAfHZxAHf@\\rBFPHJTZBFBN@VAnA?Z?\\Br@@VJvANrBFn@Hn@Lp@N^b@l@_@lBELAJQv@gBbH??}FfUQp@Kt@Gp@Ez@EhAIrCC|A?hCCpCClACx@Ad@D?J@v@@|@?r@E^Cz@I~@Ql@SHC`@QTUVYNUVc@p@_A`@_@",
+ "selfOverlap": 0.199,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.550365,
+   "longitude": -0.330718,
+   "heading": 328.6
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.555781,
+   "longitude": -0.3364,
+   "heading": 25.1
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.562679,
+   "longitude": -0.329244,
+   "heading": 48.6
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.565819,
+   "longitude": -0.32361,
+   "heading": 47.7
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.5666,
+   "longitude": -0.32221,
+   "heading": 49.3
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.565012,
+   "longitude": -0.321114,
+   "heading": 177.5
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.558538,
+   "longitude": -0.318389,
+   "heading": 157.4
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.551798,
+   "longitude": -0.309908,
+   "heading": 103.3
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.553994,
+   "longitude": -0.299467,
+   "heading": 348.8
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.553651,
+   "longitude": -0.299366,
+   "heading": 171.9
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 51.551966,
+   "longitude": -0.311015,
+   "heading": 285.8
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 51.551738,
+   "longitude": -0.323662,
+   "heading": 299.9
+  },
+  {
+   "name": "Greenford (Horsenden Lane) test centre",
+   "latitude": 51.550365,
+   "longitude": -0.330718,
+   "heading": 148.6
+  }
+ ],
+ "contentHash": "28a9371cdf5a07ea",
+ "situations": {
+  "roundabouts": 4,
+  "trafficSignals": 10,
+  "stopSigns": 0,
+  "giveWaySigns": 3,
+  "railwayCrossings": 0,
+  "leftTurns": 6,
+  "rightTurns": 6,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 7479,
+   "street": 1056,
+   "tertiary": 724,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 3970,
+   "30 mph": 5146
+  },
+  "unknownSpeedLimitMetres": 143,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Harrow Road",
+   "Watford Road",
+   "Whitton Avenue East",
+   "Greenford Road",
+   "Sudbury Court Drive",
+   "High Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northwest on Horsenden Lane North.",
+   "name": "Horsenden Lane North",
+   "type": "depart",
+   "modifier": "",
+   "distance": 118,
+   "duration": 21,
+   "location": [
+    51.550365,
+    -0.330718
+   ]
+  },
+  {
+   "instruction": "Move right onto Melville Avenue.",
+   "name": "Melville Avenue",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 244,
+   "duration": 66,
+   "location": [
+    51.551214,
+    -0.331726
+   ]
+  },
+  {
+   "instruction": "Turn left onto Whitton Avenue East/A4090.",
+   "name": "Whitton Avenue East",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 403,
+   "duration": 132,
+   "location": [
+    51.55338,
+    -0.332109
+   ]
+  },
+  {
+   "instruction": "Turn right onto Greenford Road/A4127.",
+   "name": "Greenford Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 224,
+   "duration": 69,
+   "location": [
+    51.553983,
+    -0.337833
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Greenford Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.555781,
+    -0.3364
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Greenford Road/A4127. Continue on A4127.",
+   "name": "Greenford Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 793,
+   "duration": 207,
+   "location": [
+    51.555781,
+    -0.3364
+   ]
+  },
+  {
+   "instruction": "Move left onto Sudbury Court Drive/A4127.",
+   "name": "Sudbury Court Drive",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 196,
+   "duration": 34,
+   "location": [
+    51.561721,
+    -0.331493
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Sudbury Court Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.562679,
+    -0.329244
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Sudbury Court Drive/A4127.",
+   "name": "Sudbury Court Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 524,
+   "duration": 53,
+   "location": [
+    51.562679,
+    -0.329244
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Sudbury Court Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.565819,
+    -0.32361
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Sudbury Court Drive/A4127.",
+   "name": "Sudbury Court Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 130,
+   "duration": 15,
+   "location": [
+    51.565819,
+    -0.32361
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Sudbury Court Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.5666,
+    -0.32221
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Sudbury Court Drive/A4127.",
+   "name": "Sudbury Court Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 58,
+   "duration": 15,
+   "location": [
+    51.5666,
+    -0.32221
+   ]
+  },
+  {
+   "instruction": "Enter John Lyon Roundabout and take the 3rd exit onto Watford Road/A404.",
+   "name": "Watford Road",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 291,
+   "duration": 37,
+   "location": [
+    51.566968,
+    -0.321621
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Watford Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.565012,
+    -0.321114
+   ]
+  },
+  {
+   "instruction": "Drive south on Watford Road/A404.",
+   "name": "Watford Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 759,
+   "duration": 158,
+   "location": [
+    51.565012,
+    -0.321114
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Watford Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.558538,
+    -0.318389
+   ]
+  },
+  {
+   "instruction": "Drive south on Watford Road/A404.",
+   "name": "Watford Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 288,
+   "duration": 110,
+   "location": [
+    51.558538,
+    -0.318389
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Harrow Road/A404.",
+   "name": "Harrow Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 422,
+   "duration": 100,
+   "location": [
+    51.556129,
+    -0.316939
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Harrow Road/A404.",
+   "name": "Harrow Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 319,
+   "duration": 56,
+   "location": [
+    51.553044,
+    -0.313727
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Harrow Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.551798,
+    -0.309908
+   ]
+  },
+  {
+   "instruction": "Drive east on Harrow Road/A404. Continue on A404.",
+   "name": "Harrow Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 688,
+   "duration": 125,
+   "location": [
+    51.551798,
+    -0.309908
+   ]
+  },
+  {
+   "instruction": "Turn left onto Thurlow Gardens.",
+   "name": "Thurlow Gardens",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 199,
+   "duration": 39,
+   "location": [
+    51.552118,
+    -0.300228
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lancelot Road.",
+   "name": "Lancelot Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 63,
+   "duration": 10,
+   "location": [
+    51.553442,
+    -0.299318
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lancelot Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.554003,
+    -0.29947
+   ]
+  },
+  {
+   "instruction": "Drive north on Lancelot Road.",
+   "name": "Lancelot Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 190,
+   "duration": 29,
+   "location": [
+    51.554003,
+    -0.29947
+   ]
+  },
+  {
+   "instruction": "Turn left onto King George Crescent.",
+   "name": "King George Crescent",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 229,
+   "duration": 43,
+   "location": [
+    51.555572,
+    -0.300534
+   ]
+  },
+  {
+   "instruction": "Turn right onto Lancelot Road.",
+   "name": "Lancelot Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 152,
+   "duration": 24,
+   "location": [
+    51.554937,
+    -0.300033
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lancelot Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.553651,
+    -0.299366
+   ]
+  },
+  {
+   "instruction": "Drive south on Lancelot Road.",
+   "name": "Lancelot Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 24,
+   "duration": 6,
+   "location": [
+    51.553651,
+    -0.299366
+   ]
+  },
+  {
+   "instruction": "Turn right onto Thurlow Gardens.",
+   "name": "Thurlow Gardens",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 199,
+   "duration": 50,
+   "location": [
+    51.553442,
+    -0.299318
+   ]
+  },
+  {
+   "instruction": "Turn right onto High Road/A404. Continue on A404.",
+   "name": "High Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 767,
+   "duration": 121,
+   "location": [
+    51.552118,
+    -0.300228
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.551966,
+    -0.311015
+   ]
+  },
+  {
+   "instruction": "Drive west on Harrow Road/A404.",
+   "name": "Harrow Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 174,
+   "duration": 35,
+   "location": [
+    51.551966,
+    -0.311015
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Allendale Road.",
+   "name": "Allendale Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 620,
+   "duration": 164,
+   "location": [
+    51.552643,
+    -0.313278
+   ]
+  },
+  {
+   "instruction": "Turn right onto Whitton Avenue East/A4090.",
+   "name": "Whitton Avenue East",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 190,
+   "duration": 33,
+   "location": [
+    51.550907,
+    -0.321189
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Whitton Avenue East",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.551718,
+    -0.323606
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Whitton Avenue East/A4090.",
+   "name": "Whitton Avenue East",
+   "type": "depart",
+   "modifier": "",
+   "distance": 632,
+   "duration": 92,
+   "location": [
+    51.551718,
+    -0.323606
+   ]
+  },
+  {
+   "instruction": "Turn left onto Melville Avenue.",
+   "name": "Melville Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 362,
+   "duration": 65,
+   "location": [
+    51.55338,
+    -0.332109
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Melville Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.550365,
+    -0.330718
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "476 geometry points over 12 connected sections; largest checkpoint snap 4.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T17:55:00Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T17:55:00Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "32 min, 5.8 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T17:55:00Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "4 roundabouts, 10 signal-controlled junctions, 12 turns, 2 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T17:55:00Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T17:55:00Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "fail",
+   "detail": "checkpoints reproduce only 93% of the route (6.4% length change)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T17:55:00Z",
+   "blocking": true
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T17:55:00Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 20% of its own roads; shares 56% with greenford-horsenden-lane-g02",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T17:55:19Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.55338,
+    -0.332109
+   ],
+   "missedInstruction": "Turn left onto Whitton Avenue East/A4090.",
+   "wrongExitBearing": 96,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 400,
+   "connectorMetres": 1684,
+   "connector": "i_tyHfu_ABqC?iCB}AHsCDiAD{@Fq@Ju@Pq@OQo@q@UUc@c@m@m@_AaAGTg@hAOb@Sj@k@nBUfApCtCz@|@LPDR@TaAvGOvAYdEAJ`@Pf@HbADTBL?D@K|BEzACd@Er@?NALCZQvCG|@]fFQjCBTGdAAL?LAHAT?NSMOKGEGEGO_@UMMa@YOIGESOCAOQIMA?CACCCAEEIAe@[mA{@"
+  },
+  {
+   "at": [
+    51.561721,
+    -0.331493
+   ],
+   "missedInstruction": "Move left onto Sudbury Court Drive/A4127.",
+   "wrongExitBearing": 144,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 107,
+   "connectorMetres": 497,
+   "connector": "gquyHvs_AJOTc@v@uAQa@w@rAPb@Ub@KNQ\\EDABCDKPETGPGPCNCXELEFINCIEWCSFKRe@@U@K?I?KC[?KWm@Yo@EMuAyCAEo@uA"
+  },
+  {
+   "at": [
+    51.555572,
+    -0.300534
+   ],
+   "missedInstruction": "Turn left onto King George Crescent.",
+   "wrongExitBearing": 332,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 9,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 9,
+   "reason": "legal forward connector to checkpoint 9",
+   "connectorSeconds": 135,
+   "connectorMetres": 814,
+   "connector": "cptyHtwy@}@p@s@d@sAPq@Z_Ad@FfBHrB`@?FEHEHK@SQuEp@[rAQr@e@|@q@xAkA|BcBb@Y|@o@RMRIp@Mr@OPC"
+  },
+  {
+   "at": [
+    51.552118,
+    -0.300228
+   ],
+   "missedInstruction": "Turn right onto High Road/A404. Continue on A404.",
+   "wrongExitBearing": 100,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 67,
+   "connectorMetres": 245,
+   "connector": "ewsyH`ny@?Q@K?E?[UB]Hu@F[FcCRQB{@Ls@N"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 48,
+  "loopRadiusMetres": 2028,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    51.567523,
+    -0.321355
+   ],
+   [
+    51.555075,
+    -0.302532
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "greenford-horsenden-lane-g01": 0.206,
+  "greenford-horsenden-lane-g02": 0.562,
+  "greenford-horsenden-lane-g04": 0.276,
+  "greenford-horsenden-lane-g05": 0.206,
+  "greenford-horsenden-lane-g06": 0.287,
+  "greenford-horsenden-lane-g07": 0.316,
+  "greenford-horsenden-lane-g08": 0.0,
+  "greenford-horsenden-lane-g09": 0.0,
+  "greenford-horsenden-lane-g10": 0.0,
+  "greenford-horsenden-lane-g11": 0.0,
+  "greenford-horsenden-lane-g12": 0.0,
+  "greenford-horsenden-lane-g13": 0.0,
+  "greenford-horsenden-lane-g14": 0.099,
+  "greenford-horsenden-lane-g15": 0.239
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Valid for the iOS navigation engine: checkpoints reproduce only 93% of the route (6.4% length change)"
+ ],
+ "score": 69.9,
+ "version": 1,
+ "generatedAt": "2026-12-22T17:55:19Z"
+}

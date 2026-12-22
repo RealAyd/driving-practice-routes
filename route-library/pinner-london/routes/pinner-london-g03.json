@@ -1,0 +1,857 @@
+{
+ "id": "pinner-london-g03",
+ "centreId": "pinner-london",
+ "vehicle": "car",
+ "sector": 48,
+ "title": "Pinner Green and Pinner Road",
+ "distanceMetres": 10586,
+ "durationSeconds": 1687,
+ "geometry": "in|yHjdmAQbACTANALBDDHDFDFd@WrBuAxAcAbBeAa@_Cc@{Bg@sCCKa@yBYXeAbA[Zg@ZIB]D]GWMCAUS]c@Se@[u@Q{@CMS{CGg@EUK]Ba@DqACm@Ee@COCKEM[s@a@w@??CGeAuBCGMSS`@CDYl@q@|AWh@cAbC]v@yClCe@`@{@z@g@x@GJ]f@QLWJi@NYNmBhAULi@Zm@@]Aa@@wBb@}AZmATMBs@PQRITa@fBcBnHSx@g@xBu@zCETEROvAOjAUhAIRmArBg@|@o@lAq@bBs@xBMp@a@pFSzCg@~HANN?d@WRGT?ZFPJ??r@^RJJDvAx@xCbBRBP@TATCNG\\S\\SbFwCXQHIRSNQRGNBTFRFB?HAZCrBYREj@M@QDWDKHIHCH@He@ReANw@t@eEj@cDReAX_BLm@z@wEJg@jAcHPcAX{ALe@BM\\}@Ne@X{@J]x@gCPi@ZaABGr@sBDQn@kBX}@~A{E^iAf@_BFYPo@Ba@DqACm@Ee@COCKEM[s@a@w@CG_@s@e@aACGMSM[EKg@kAUe@iA{BgAoAcAw@YQyAeAu@s@o@}@c@cAOg@i@aB_AmD]sAK_@EQO}@_@aCQyAMiACSY{BKu@Qo@Wg@q@s@m@k@m@k@W]k@y@??g@kAi@gBe@oBuAqGW_BEUA?EAACAE?C@E?CBE@?B?@?B@@B@D?DADADE@DTV~AtApGd@nBh@fBf@jAj@x@V\\Z{@n@cA@A~A{Bd@o@z@yAr@iCMc@Oe@G_@?IBgAViETu@LOdAY`AKxAC~C?xB^`@Ev@s@l@g@Ji@?CFYZwBNk@tCiC|A_Bl@i@^M`@C^BRXZx@JJNAr@i@TGb@???X@f@EzAYLEhAe@RKTG^GXC\\Gd@Mh@UTd@Lj@H\\Ph@HFF~@@t@Ah@Mp@Qd@kAzBOn@?HGv@Kj@OZiAlAe@zAy@`BPZX|@Pj@^jBLr@Pv@ZrBHj@QTCBCBA@ABGFIJMNg@p@??OTIHWFKf@a@dAIPSd@oAvCQ^Wj@g@vA}@lDELMf@_A|Dc@nB_@`BW`AMXIPeA|Ae@x@GPELK^UtAM|@OfAERQjAMl@a@~@s@vACDABITLRBFdAtBBF`@v@??Zr@DLBJBNDd@Bl@EpAC`@J\\DTFf@RzCBLPz@Zt@Rd@\\b@TRB@VL\\F\\EHCf@[Z[dAcAXY`@xBBJf@rCb@zB`@~BcBdAyAbAsBtAe@V]XAM@QFY@M@OBUPcA",
+ "selfOverlap": 0.033,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.596692,
+   "longitude": -0.400219,
+   "heading": 292.6
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.598228,
+   "longitude": -0.3937,
+   "heading": 45.8
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.605548,
+   "longitude": -0.39881,
+   "heading": 298.0
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.608226,
+   "longitude": -0.409731,
+   "heading": 200.3
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.601525,
+   "longitude": -0.405251,
+   "heading": 114.7
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.598436,
+   "longitude": -0.393351,
+   "heading": 46.3
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.604194,
+   "longitude": -0.382875,
+   "heading": 50.8
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.602415,
+   "longitude": -0.380088,
+   "heading": 93.1
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.595668,
+   "longitude": -0.375424,
+   "heading": 182.8
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.594373,
+   "longitude": -0.382816,
+   "heading": 323.0
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 51.598086,
+   "longitude": -0.393935,
+   "heading": 228.8
+  },
+  {
+   "name": "Pinner (London) test centre",
+   "latitude": 51.596692,
+   "longitude": -0.400219,
+   "heading": 112.6
+  }
+ ],
+ "contentHash": "be9b6451c11190c0",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 3,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 11,
+  "rightTurns": 6,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 5572,
+   "primary": 3333,
+   "street": 969,
+   "secondary": 712,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1161,
+   "30 mph": 9426
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Pinner Green",
+   "Pinner Road",
+   "Moss Lane",
+   "Bridge Street",
+   "Potter Street",
+   "Pinner Hill Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive west on Tolcarne Drive.",
+   "name": "Tolcarne Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 44,
+   "duration": 32,
+   "location": [
+    51.596692,
+    -0.400219
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Tolcarne Drive.",
+   "name": "Tolcarne Drive",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 17,
+   "duration": 14,
+   "location": [
+    51.596823,
+    -0.400821
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Tolcarne Drive.",
+   "name": "Tolcarne Drive",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 210,
+   "duration": 47,
+   "location": [
+    51.59671,
+    -0.400981
+   ]
+  },
+  {
+   "instruction": "Turn left onto Chamberlain Way.",
+   "name": "Chamberlain Way",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 202,
+   "duration": 41,
+   "location": [
+    51.594988,
+    -0.399743
+   ]
+  },
+  {
+   "instruction": "Turn left onto Cuckoo Hill/B466.",
+   "name": "Cuckoo Hill",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 356,
+   "duration": 97,
+   "location": [
+    51.595729,
+    -0.397073
+   ]
+  },
+  {
+   "instruction": "Move right onto Pinner Green/A404.",
+   "name": "Pinner Green",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 138,
+   "duration": 23,
+   "location": [
+    51.597881,
+    -0.395404
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Pinner Green",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.598257,
+    -0.393651
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Pinner Green/A404.",
+   "name": "Pinner Green",
+   "type": "depart",
+   "modifier": "",
+   "distance": 74,
+   "duration": 27,
+   "location": [
+    51.598257,
+    -0.393651
+   ]
+  },
+  {
+   "instruction": "Turn left onto Pinner Hill Road.",
+   "name": "Pinner Hill Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 854,
+   "duration": 101,
+   "location": [
+    51.598718,
+    -0.392879
+   ]
+  },
+  {
+   "instruction": "Move left onto Potter Street.",
+   "name": "Potter Street",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 50,
+   "duration": 15,
+   "location": [
+    51.605328,
+    -0.398183
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Potter Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.605548,
+    -0.39881
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Potter Street.",
+   "name": "Potter Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 866,
+   "duration": 98,
+   "location": [
+    51.605548,
+    -0.39881
+   ]
+  },
+  {
+   "instruction": "Turn left onto Northwood Way.",
+   "name": "Northwood Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 82,
+   "duration": 11,
+   "location": [
+    51.608891,
+    -0.409817
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Northwood Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.608184,
+    -0.409756
+   ]
+  },
+  {
+   "instruction": "Drive south on Northwood Way.",
+   "name": "Northwood Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 640,
+   "duration": 101,
+   "location": [
+    51.608184,
+    -0.409756
+   ]
+  },
+  {
+   "instruction": "Enter Northwood Hills Circus and take the 2nd exit onto Pinner Road/A404.",
+   "name": "Pinner Road",
+   "type": "rotary",
+   "modifier": "left",
+   "distance": 317,
+   "duration": 50,
+   "location": [
+    51.60276,
+    -0.409271
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Pinner Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.601525,
+    -0.405251
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Pinner Road/A404. Continue on A404.",
+   "name": "Pinner Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 962,
+   "duration": 145,
+   "location": [
+    51.601525,
+    -0.405251
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Pinner Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.598436,
+    -0.393351
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Pinner Green/A404. Continue on A404.",
+   "name": "Pinner Green",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1002,
+   "duration": 117,
+   "location": [
+    51.598436,
+    -0.393351
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Pinner Green",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.604194,
+    -0.382876
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Uxbridge Road/A404.",
+   "name": "Uxbridge Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 271,
+   "duration": 37,
+   "location": [
+    51.604194,
+    -0.382876
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Uxbridge Road/A404.",
+   "name": "Uxbridge Road",
+   "type": "roundabout",
+   "modifier": "straight",
+   "distance": 357,
+   "duration": 37,
+   "location": [
+    51.605366,
+    -0.379462
+   ]
+  },
+  {
+   "instruction": "Turn left onto Paines Lane.",
+   "name": "Paines Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 259,
+   "duration": 30,
+   "location": [
+    51.603847,
+    -0.383323
+   ]
+  },
+  {
+   "instruction": "Turn left onto Moss Lane.",
+   "name": "Moss Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 46,
+   "duration": 14,
+   "location": [
+    51.602234,
+    -0.380673
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Moss Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.602415,
+    -0.380088
+   ]
+  },
+  {
+   "instruction": "Drive east on Moss Lane.",
+   "name": "Moss Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 868,
+   "duration": 119,
+   "location": [
+    51.602415,
+    -0.380088
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Moss Lane.",
+   "name": "Moss Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 83,
+   "duration": 13,
+   "location": [
+    51.596382,
+    -0.375624
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Moss Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.595686,
+    -0.375423
+   ]
+  },
+  {
+   "instruction": "Drive south on Moss Lane.",
+   "name": "Moss Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 260,
+   "duration": 29,
+   "location": [
+    51.595686,
+    -0.375423
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 70,
+   "duration": 12,
+   "location": [
+    51.593406,
+    -0.374666
+   ]
+  },
+  {
+   "instruction": "Move right onto Church Lane.",
+   "name": "Church Lane",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 358,
+   "duration": 53,
+   "location": [
+    51.593041,
+    -0.375476
+   ]
+  },
+  {
+   "instruction": "Turn left onto High Street.",
+   "name": "High Street",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 200,
+   "duration": 64,
+   "location": [
+    51.594651,
+    -0.379612
+   ]
+  },
+  {
+   "instruction": "Turn right onto Bridge Street.",
+   "name": "Bridge Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 71,
+   "duration": 22,
+   "location": [
+    51.593829,
+    -0.38216
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bridge Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.594338,
+    -0.382773
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Bridge Street.",
+   "name": "Bridge Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 866,
+   "duration": 137,
+   "location": [
+    51.594338,
+    -0.382773
+   ]
+  },
+  {
+   "instruction": "Turn left onto Pinner Green/A404.",
+   "name": "Pinner Green",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 101,
+   "duration": 12,
+   "location": [
+    51.598718,
+    -0.392879
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Pinner Green",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.59809,
+    -0.393927
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Pinner Green/A404.",
+   "name": "Pinner Green",
+   "type": "depart",
+   "modifier": "",
+   "distance": 111,
+   "duration": 23,
+   "location": [
+    51.59809,
+    -0.393927
+   ]
+  },
+  {
+   "instruction": "Move left onto Cuckoo Hill/B466.",
+   "name": "Cuckoo Hill",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 356,
+   "duration": 43,
+   "location": [
+    51.597881,
+    -0.395404
+   ]
+  },
+  {
+   "instruction": "Turn right onto Chamberlain Way.",
+   "name": "Chamberlain Way",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 202,
+   "duration": 32,
+   "location": [
+    51.595729,
+    -0.397073
+   ]
+  },
+  {
+   "instruction": "Turn right onto Tolcarne Drive.",
+   "name": "Tolcarne Drive",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 229,
+   "duration": 42,
+   "location": [
+    51.594988,
+    -0.399743
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Tolcarne Drive.",
+   "name": "Tolcarne Drive",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 65,
+   "duration": 48,
+   "location": [
+    51.59686,
+    -0.401106
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Tolcarne Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.596692,
+    -0.400219
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "430 geometry points over 11 connected sections; largest checkpoint snap 5.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T18:03:27Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T18:03:27Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "28 min, 6.6 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T18:03:27Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 3 signal-controlled junctions, 17 turns, 2 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T18:03:27Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "warn",
+   "detail": "0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T18:03:27Z",
+   "blocking": true,
+   "incidents": [
+    {
+     "type": "construction",
+     "description": "A404 Rickmansworth Road: emergency repairs from B466 Cuckoo Hill to Wynlie Gardens",
+     "start": "2026-12-17T15:00:00Z",
+     "end": "2026-12-23T23:59:00Z"
+    }
+   ]
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "12 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 5.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T18:03:27Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "warn",
+   "detail": "2/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T18:03:27Z",
+   "blocking": true
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 3% of its own roads; shares 35% with pinner-london-g02",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T18:03:42Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.595729,
+    -0.397073
+   ],
+   "missedInstruction": "Turn left onto Cuckoo Hill/B466.",
+   "wrongExitBearing": 152,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 284,
+   "connectorMetres": 1773,
+   "connector": "ie|yHfnlAXMd@I\\?fCC^CFAl@Gn@Wr@Yt@]PIlBs@LGf@QPGxBEt@DCf@VZ`@l@v@`DV]SkAIe@Ka@K[OYUWi@Su@EyBDQFg@PMFmBr@QHu@\\s@Xo@Vm@FG@_@BgCB]?e@Ha@P_@Vc@`@EBMJYXeAbA[Zg@ZIB]D]GWMCAUS]c@Se@[u@Q{@CMS{CGg@EUK]Ba@DqACm@Ee@COCKEM[s@a@w@"
+  },
+  {
+   "at": [
+    51.605328,
+    -0.398183
+   ],
+   "missedInstruction": "Move left onto Potter Street.",
+   "wrongExitBearing": 8,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 172,
+   "connectorMetres": 1205,
+   "connector": "og~yH`xlAYFiAHi@?Y?g@KmA][BmAp@VvCj@rDNv@|@rCbA~BTx@ETEROvAOjAUhAIRmArBg@|@o@lAq@bBs@xBMp@a@pFSzCg@~HANN?d@WRGT?ZFPJ"
+  },
+  {
+   "at": [
+    51.596382,
+    -0.375624
+   ],
+   "missedInstruction": "Turn left to stay on Moss Lane.",
+   "wrongExitBearing": 301,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 9,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 10,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn"
+  },
+  {
+   "at": [
+    51.593829,
+    -0.38216
+   ],
+   "missedInstruction": "Turn right onto Bridge Street.",
+   "wrongExitBearing": 163,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 10,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 48,
+  "loopRadiusMetres": 1656,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    51.60796,
+    -0.405054
+   ],
+   [
+    51.604992,
+    -0.380778
+   ],
+   [
+    51.594997,
+    -0.375295
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "pinner-london-g01": 0.229,
+  "pinner-london-g02": 0.35,
+  "pinner-london-g04": 0.325,
+  "pinner-london-g05": 0.225,
+  "pinner-london-g06": 0.225,
+  "pinner-london-g07": 0.225,
+  "pinner-london-g08": 0.1,
+  "pinner-london-g09": 0.0,
+  "pinner-london-g10": 0.013,
+  "pinner-london-g11": 0.013,
+  "pinner-london-g12": 0.013,
+  "pinner-london-g13": 0.013,
+  "pinner-london-g14": 0.133,
+  "pinner-london-g15": 0.133
+ },
+ "classification": "needs_investigation",
+ "reasons": [
+  "Closures and roadworks: 0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+  "Forward reconnection after a missed turn: 2/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km"
+ ],
+ "score": 71.0,
+ "version": 1,
+ "generatedAt": "2026-12-22T18:03:42Z"
+}

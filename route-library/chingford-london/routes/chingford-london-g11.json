@@ -1,0 +1,657 @@
+{
+ "id": "chingford-london-g11",
+ "centreId": "chingford-london",
+ "vehicle": "car",
+ "sector": 240,
+ "title": "Old Church Road and New Road",
+ "distanceMetres": 8498,
+ "durationSeconds": 1543,
+ "geometry": "ksczHwx@FRd@|AHX|@rCp@jC\\pAZlA?B@@DRl@jCV`AT`AHTT~@R~@FX@H@F@NBTD`@@^BR@R@JDXFb@DTNn@Nb@Jd@BFL`@Ph@JVDHTb@DFDHNf@JODEFGDGVSfAcAhAgAjAkAX[JMHKHMLS^aA\\cAFULg@Jg@LF`Bn@HDz@Z|Ar@pAf@jAb@TJ|Al@dEdBb@Rj@`@NNPNTHzAXtAPh@Nn@Nn@Pb@P|@d@b@V|@z@xA|ALLNLLHLDTHP?P?RCXEfAUXGXO@ANMFGDEHEFAF?H?D@HFBFBJ@J@F?PBh@@J@PNnAf@jBLh@Pt@DTNv@DZDf@Bb@DbABr@PpEHlCDdABb@NhEJ|BDbA?J@V?V?PAr@CxA?bB@xA@bAB\\B\\Fh@N~@ZzAXxATnAJj@Jn@J~@HnADbABbADxB@hB?J?lAAdBAZAp@Al@Cr@?NAL?h@IDMHC@I@O?G?UA_@GeCUYCaAKi@IeAKg@Eo@Gu@Kw@Kq@Iu@IKCWESCgAOgAQMC_@GgAM_@?c@D_@DaAD[AWAsAIC?qAGUC]EUEKCKCICIEMGKIMIKMIMKUK[EUAMK}@EUEYE[K]CGO_@Wg@Qa@o@yAEGeAkCaAaCQc@KYWq@ACEDE@ECEGKBSHe@TYLi@\\QDOBy@?y@Fg@HQFSJ[Vq@l@g@`@_@VOHOFSB_@@k@@k@?Y?g@Bq@Fc@Fi@He@Hu@LQFWRQPHXTh@`@l@TZt@hAHUFMHKHEJCJ@HDj@d@^`@X^bHpKbEjGLY\\e@NQRIXCT?X@^F`@Lx@^vBdAHD@OXkBVoBTgB@E?I@Q?S?_@BUDQVw@h@}ADKFINKEUEYE[K]CGCEKYWg@Qa@o@yAEGeAkCaAaCQc@KYWq@ACEDE@ECEGAK?G@G@E@CDAD?B?Bq@Bm@Dy@b@cIBy@@a@?W?IAOAKKo@AEEYCSCKGSOa@Se@_AcBc@s@IMMQGGOOII]U]Sk@a@MMKSQ[O_@Yq@YaAIUQi@Si@[y@Ua@CEi@cAq@gAGOS[_@o@Yi@w@_BU]CGOWIKKOe@q@_@g@EGEC?AGEKGHe@BMBKDQDM`@kABE@CHULSNSNQ`@k@d@g@@CFGDET_@Og@EIEGUc@EIKWQi@Ma@CGKe@Oc@Oo@EUGc@EYAKASCSA_@Ea@CUAOAGAIGYS_AU_AIUUaAWaAm@kCESAA?C[mA]qAq@kC}@sCIYe@}AGS",
+ "selfOverlap": 0.054,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.633344,
+   "longitude": 0.009243,
+   "heading": 236.7
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.627599,
+   "longitude": 0.003653,
+   "heading": 197.0
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.61961,
+   "longitude": -0.000158,
+   "heading": 168.8
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.616927,
+   "longitude": -0.015285,
+   "heading": 268.0
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.625095,
+   "longitude": -0.016241,
+   "heading": 27.6
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.632076,
+   "longitude": -0.014301,
+   "heading": 219.2
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.625617,
+   "longitude": -0.014755,
+   "heading": 50.2
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.630225,
+   "longitude": -0.002981,
+   "heading": 41.3
+  },
+  {
+   "name": "Chingford (London) test centre",
+   "latitude": 51.633344,
+   "longitude": 0.009243,
+   "heading": 56.2
+  }
+ ],
+ "contentHash": "1bcf63c20d2eddf1",
+ "situations": {
+  "roundabouts": 3,
+  "trafficSignals": 4,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 7,
+  "rightTurns": 3,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 6260,
+   "secondary": 1268,
+   "street": 970,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 8399,
+   "30 mph": 99
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Old Church Road",
+   "Station Road",
+   "New Road",
+   "Larkshall Road",
+   "The Ridgeway",
+   "Mansfield Hill"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southwest on Station Road/A1069.",
+   "name": "Station Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 662,
+   "duration": 152,
+   "location": [
+    51.633344,
+    0.009243
+   ]
+  },
+  {
+   "instruction": "Turn left onto King's Road/A110.",
+   "name": "King's Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 329,
+   "duration": 66,
+   "location": [
+    51.630437,
+    0.000969
+   ]
+  },
+  {
+   "instruction": "Turn right onto Larkshall Road/B160.",
+   "name": "Larkshall Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 71,
+   "duration": 18,
+   "location": [
+    51.628213,
+    0.003956
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Larkshall Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.627599,
+    0.003653
+   ]
+  },
+  {
+   "instruction": "Drive south on Larkshall Road/B160.",
+   "name": "Larkshall Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 942,
+   "duration": 112,
+   "location": [
+    51.627599,
+    0.003653
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Larkshall Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.61961,
+    -0.000158
+   ]
+  },
+  {
+   "instruction": "Drive south on Larkshall Road/B160.",
+   "name": "Larkshall Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 47,
+   "duration": 11,
+   "location": [
+    51.61961,
+    -0.000158
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto New Road/A1009.",
+   "name": "New Road",
+   "type": "roundabout",
+   "modifier": "straight",
+   "distance": 1135,
+   "duration": 194,
+   "location": [
+    51.619215,
+    7.6e-05
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "New Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.616927,
+    -0.015285
+   ]
+  },
+  {
+   "instruction": "Drive west on New Road/A1009.",
+   "name": "New Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 152,
+   "duration": 72,
+   "location": [
+    51.616927,
+    -0.015285
+   ]
+  },
+  {
+   "instruction": "Turn right onto Old Church Road/A112.",
+   "name": "Old Church Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 910,
+   "duration": 140,
+   "location": [
+    51.617003,
+    -0.017477
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Old Church Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.625095,
+    -0.016241
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Old Church Road/A112.",
+   "name": "Old Church Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 382,
+   "duration": 53,
+   "location": [
+    51.625095,
+    -0.016241
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Mansfield Hill/A112.",
+   "name": "Mansfield Hill",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 615,
+   "duration": 85,
+   "location": [
+    51.62712,
+    -0.011845
+   ]
+  },
+  {
+   "instruction": "Turn left onto Waltham Way/A1037.",
+   "name": "Waltham Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 55,
+   "duration": 13,
+   "location": [
+    51.632412,
+    -0.01373
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Waltham Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.632076,
+    -0.014301
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Waltham Way/A1037.",
+   "name": "Waltham Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 55,
+   "duration": 6,
+   "location": [
+    51.632076,
+    -0.014301
+   ]
+  },
+  {
+   "instruction": "Turn left onto Valley Side.",
+   "name": "Valley Side",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 471,
+   "duration": 96,
+   "location": [
+    51.631697,
+    -0.014806
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lawrence Hill.",
+   "name": "Lawrence Hill",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 245,
+   "duration": 50,
+   "location": [
+    51.628394,
+    -0.018427
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lambourne Gardens.",
+   "name": "Lambourne Gardens",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 254,
+   "duration": 65,
+   "location": [
+    51.626354,
+    -0.01861
+   ]
+  },
+  {
+   "instruction": "Turn left onto Old Church Road/A112.",
+   "name": "Old Church Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 47,
+   "duration": 15,
+   "location": [
+    51.625434,
+    -0.015363
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Old Church Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.625617,
+    -0.014755
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Old Church Road/A112.",
+   "name": "Old Church Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 262,
+   "duration": 37,
+   "location": [
+    51.625617,
+    -0.014755
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto The Ridgeway/B169.",
+   "name": "The Ridgeway",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 801,
+   "duration": 106,
+   "location": [
+    51.62712,
+    -0.011845
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "The Ridgeway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.630225,
+    -0.002981
+   ]
+  },
+  {
+   "instruction": "Drive northeast on The Ridgeway/B169.",
+   "name": "The Ridgeway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 207,
+   "duration": 61,
+   "location": [
+    51.630225,
+    -0.002981
+   ]
+  },
+  {
+   "instruction": "Turn right onto The Green/A110.",
+   "name": "The Green",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 193,
+   "duration": 63,
+   "location": [
+    51.631616,
+    -0.001013
+   ]
+  },
+  {
+   "instruction": "Turn left onto Station Road/A1069.",
+   "name": "Station Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 662,
+   "duration": 128,
+   "location": [
+    51.630437,
+    0.000969
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Station Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.633344,
+    0.009243
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "464 geometry points over 8 connected sections; largest checkpoint snap 0.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T17:55:08Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T17:55:08Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "26 min, 5.3 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T17:55:08Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "3 roundabouts, 4 signal-controlled junctions, 10 turns, 1 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T17:55:08Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "warn",
+   "detail": "0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T17:55:08Z",
+   "blocking": true,
+   "incidents": [
+    {
+     "type": "construction",
+     "description": "A110 Kings Road: emergency repairs near B160 Larkshall Road",
+     "start": "2026-12-21T13:14:00Z",
+     "end": "2026-12-29T23:59:00Z"
+    }
+   ]
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "9 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T17:55:08Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.2 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T17:55:08Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 5% of its own roads; shares 60% with chingford-london-g09",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T17:55:15Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.630437,
+    0.000969
+   ],
+   "missedInstruction": "Turn left onto King's Road/A110.",
+   "wrongExitBearing": 321,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 266,
+   "connectorMetres": 1212,
+   "connector": "}cczHyAW\\OPORMRITABCDa@jAELEPCJCLId@JFFD?@DBDF^f@d@p@JNHJNVBFT\\v@~AOVjAzBFLFKHOGOW_@[k@Yi@w@_BU]CGOWIKKOe@q@_@g@EGEC?AGEKGHe@BMBKDQDM`@kABE@CHULSNSNQ`@k@d@g@@CFGDET_@JODEFGDGVSfAcAhAgAjAkAX[JMHKHMLS^aA\\cAFULg@Jg@LF`Bn@HD"
+  },
+  {
+   "at": [
+    51.617003,
+    -0.017477
+   ],
+   "missedInstruction": "Turn right onto Old Church Road/A112.",
+   "wrongExitBearing": 172,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 348,
+   "connectorMetres": 1521,
+   "connector": "}i`zHzkBRAR?d@Ar@B?rB?xA?xB?xB?|Ck@?kBD_@DK?K?AUEi@C{@Aa@E_CC}@AgAAg@AUAs@?G?E@o@@KIDMHC@I@O?G?UA_@GeCUYCaAKi@IeAKg@Eo@Gu@Kw@Kq@Iu@IKCWESCgAOgAQMC_@GgAM_@?c@D_@DaAD[AWAsAIC?qAGUC]EUEKCKCICIEMGKIMI"
+  },
+  {
+   "at": [
+    51.628394,
+    -0.018427
+   ],
+   "missedInstruction": "Turn left onto Lawrence Hill.",
+   "wrongExitBearing": 220,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 251,
+   "connectorMetres": 1301,
+   "connector": "{qbzHruBjBnCJNLLEV?L@LBNBHHFtAdAvBzA`B|@d@TF?DA@A@ADIHJFHBJ@LAJ?@ANCNrBxAdAt@fAx@BIBSBwAVuMBq@BWB]n@oFHgABq@DgEsAIC?qAGUC]EUEKCKCICIEMGKIMIKMIMKUK[EUAMK}@EUEYE[K]CGCE"
+  },
+  {
+   "at": [
+    51.625434,
+    -0.015363
+   ],
+   "missedInstruction": "Turn left onto Old Church Road/A112.",
+   "wrongExitBearing": 252,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 276,
+   "connectorMetres": 1832,
+   "connector": "q`bzHrcBHLJLLHJHLFHDHBJBJBTD\\DTB?S?iA?_@@a@?gA?c@?}A?S?]B{ABaBDsA@o@@{@BA@ABE?E?EACACCAC?CBABAF@FBBBBAz@An@ErAC`BCzA?\\?R?|A?b@?fAA`@?^?hA?RUC]EUEKCKCICIEMGKIMIKMIMKUK[EUAMK}@EUEYE[K]CGO_@Wg@Qa@o@yAEGeAkCaAaCQc@KYWq@ACEDE@ECEGKBSHe@TYLi@\\QDOBy@?y@Fg@HQFSJ[Vq@l@g@`@_@VOHOFSB_@@k@@k@?Y?g@Bq@Fc@Fi@He@Hu@LQFWRQPHXTh@`@l@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 240,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    51.617125,
+    -0.012775
+   ],
+   [
+    51.631697,
+    -0.014806
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "chingford-london-g01": 0.0,
+  "chingford-london-g02": 0.0,
+  "chingford-london-g03": 0.0,
+  "chingford-london-g04": 0.0,
+  "chingford-london-g05": 0.0,
+  "chingford-london-g06": 0.0,
+  "chingford-london-g07": 0.0,
+  "chingford-london-g08": 0.295,
+  "chingford-london-g09": 0.597,
+  "chingford-london-g10": 0.233,
+  "chingford-london-g12": 0.496,
+  "chingford-london-g13": 0.372,
+  "chingford-london-g14": 0.023,
+  "chingford-london-g15": 0.0
+ },
+ "classification": "needs_investigation",
+ "reasons": [
+  "Closures and roadworks: 0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving"
+ ],
+ "score": 65.1,
+ "version": 1,
+ "generatedAt": "2026-12-22T17:55:15Z"
+}

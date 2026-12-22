@@ -1,0 +1,747 @@
+{
+ "id": "mill-hill-london-g08",
+ "centreId": "mill-hill-london",
+ "vehicle": "car",
+ "sector": 168,
+ "title": "Church End and Great North Way",
+ "distanceMetres": 9974,
+ "durationSeconds": 1797,
+ "geometry": "ub_zHhho@P[\\m@LSA[Bm@FmBDk@l@oCP_AN_AJw@@m@@]CaABiAL_AL_@Rc@b@{@lAaBNS~@kATi@Re@Rq@Lo@DWLy@NyADc@@a@BcA@k@@q@Ao@?m@A[EgAMsBMgBKmAUyBOmAEg@MkAKw@Is@Li@HMVQTMPE\\IZC^A~ACXCn@Aj@FlAVt@Xb@NZNPNPVb@n@|@vAV`@^`@RP\\RPHRHNDt@LxDt@l@HJBPBD@TB`@cAL_@La@N_@@EDc@Lc@@IJMBEJc@Jc@Jc@DUBIP{@DS@GF[He@He@Hc@He@Hc@He@RkAb@gCXcBf@sCvAyGj@eCt@gE`@{BtA_I`@sB^gBf@yBn@}B^sA`@oAb@oAVu@FM\\}@d@iAKKCCKKQAcCO@SPcBJiADw@@kAB_D?UDQDOFIrDiEVh@Tb@XZ`@`@h@`@TPLJf@\\DD\\RNHLJRJBBLFRLTNBB`@VTVJVNb@J^HT\\z@z@nAPVPTzB|D??JR`@v@j@hAR^LXd@|@PTNLNHD@RD|@HrAJTBr@Ht@Dp@FHEBAD@`@EGZCV?JM`BStCE~@Cd@Cr@Cd@?z@?f@Bd@BhBD~A@z@?v@?dAM@WD{@Py@RUHMLGHOXUl@GZ?RCd@?jA@f@?J?JAJ?R?NAHAP]~ACPIb@A@?BIXy@zDw@lEI`@k@xCYxAGTK`@CRQn@AFIZKHMJMFI\\CNALO|@G`@Eb@c@bDM~@E`@UdCEb@ALEh@Gl@CZCVQdBM|@[fBMh@[nAYjAk@tBg@lBM`@IZKZKd@]bBG\\SnA[xBeAtIAFEXE\\EXOt@Gj@Md@IT?@O^EREz@?VB`@NVVj@L^LZl@~ADLZ|@FNNb@HRFLDJBFBHFPHVHT@@JZLRHVJTRj@Vp@JZ`@hAt@xBTf@Rj@H\\BZ?~@?l@Fd@|@lCFR??p@pBEJc@x@gAtBe@x@xAlEh@pBDJ?@DLDJ\\dAHVeAfAw@`AA@w@z@cBjBA@MPW\\KJc@h@CBUXOR}@lAUXwCpDOTg@l@qAlBA@MTc@n@o@~@SZKWa@iA??e@}AuCiJg@oBi@qBm@eBK]c@iACE[s@GK_@c@[]c@a@UUqAmAC?EEUQIIQQSQyEqEoAcASQu@Ai@HcDbAKB_@HwD~@EB]NYi@a@o@m@iAw@eByAkDeB_EwBeFIOISqCkGa@_AyHgQEMf@_A",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.610186,
+   "longitude": -0.247247,
+   "heading": 135.4
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.607943,
+   "longitude": -0.234418,
+   "heading": 73.7
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.60108,
+   "longitude": -0.232982,
+   "heading": 116.5
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.597122,
+   "longitude": -0.220081,
+   "heading": 128.1
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.592804,
+   "longitude": -0.219786,
+   "heading": 223.5
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.591217,
+   "longitude": -0.228927,
+   "heading": 286.3
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.594902,
+   "longitude": -0.241912,
+   "heading": 302.5
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.59348,
+   "longitude": -0.254384,
+   "heading": 239.0
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.597801,
+   "longitude": -0.263414,
+   "heading": 56.5
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.604319,
+   "longitude": -0.256284,
+   "heading": 348.0
+  },
+  {
+   "name": "Mill Hill (London) test centre",
+   "latitude": 51.610186,
+   "longitude": -0.247247,
+   "heading": 135.4
+  }
+ ],
+ "contentHash": "51aa50bce91e96ec",
+ "situations": {
+  "roundabouts": 1,
+  "trafficSignals": 7,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 4,
+  "rightTurns": 10,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 6096,
+   "trunk": 1252,
+   "primary": 990,
+   "secondary": 905,
+   "street": 730,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 932,
+   "30 mph": 7726,
+   "50 mph": 1315
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 1315,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Church End",
+   "Great North Way",
+   "Montrose Avenue",
+   "Bunn's Lane",
+   "Watling Avenue",
+   "Page Street"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southeast on Bunn's Lane.",
+   "name": "Bunn's Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 47,
+   "duration": 9,
+   "location": [
+    51.610186,
+    -0.247247
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Bunn's Lane.",
+   "name": "Bunn's Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 950,
+   "duration": 133,
+   "location": [
+    51.609876,
+    -0.246779
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bunn's Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.607943,
+    -0.234418
+   ]
+  },
+  {
+   "instruction": "Drive east on Bunn's Lane.",
+   "name": "Bunn's Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 67,
+   "duration": 20,
+   "location": [
+    51.607943,
+    -0.234418
+   ]
+  },
+  {
+   "instruction": "Turn right onto Page Street.",
+   "name": "Page Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 736,
+   "duration": 99,
+   "location": [
+    51.60812,
+    -0.233497
+   ]
+  },
+  {
+   "instruction": "Turn left onto A1/Watford Way.",
+   "name": "Watford Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 74,
+   "duration": 9,
+   "location": [
+    51.601993,
+    -0.235352
+   ]
+  },
+  {
+   "instruction": "Keep left to take A1/Great North Way.",
+   "name": "Great North Way",
+   "type": "fork",
+   "modifier": "slight left",
+   "distance": 120,
+   "duration": 22,
+   "location": [
+    51.601593,
+    -0.23449
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Great North Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.60108,
+    -0.232982
+   ]
+  },
+  {
+   "instruction": "Drive southeast on A1/Great North Way.",
+   "name": "Great North Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 997,
+   "duration": 65,
+   "location": [
+    51.60108,
+    -0.232982
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Great North Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.597122,
+    -0.220081
+   ]
+  },
+  {
+   "instruction": "Drive southeast on A1/Great North Way.",
+   "name": "Great North Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 61,
+   "duration": 4,
+   "location": [
+    51.597122,
+    -0.220081
+   ]
+  },
+  {
+   "instruction": "Turn left onto Ashley Lane.",
+   "name": "Ashley Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 102,
+   "duration": 21,
+   "location": [
+    51.59678,
+    -0.2194
+   ]
+  },
+  {
+   "instruction": "Turn right onto Manor Hall Avenue.",
+   "name": "Manor Hall Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 319,
+   "duration": 57,
+   "location": [
+    51.597668,
+    -0.219173
+   ]
+  },
+  {
+   "instruction": "Turn right onto Holders Hill Road/B552. Continue on B552.",
+   "name": "Holders Hill Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 516,
+   "duration": 125,
+   "location": [
+    51.596453,
+    -0.2154
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Holders Hill Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.592802,
+    -0.219789
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Parson Street/B552.",
+   "name": "Parson Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 389,
+   "duration": 62,
+   "location": [
+    51.592802,
+    -0.219789
+   ]
+  },
+  {
+   "instruction": "Turn right onto Church Road/A504.",
+   "name": "Church Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 360,
+   "duration": 80,
+   "location": [
+    51.589717,
+    -0.221603
+   ]
+  },
+  {
+   "instruction": "Turn right onto Church End.",
+   "name": "Church End",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 248,
+   "duration": 40,
+   "location": [
+    51.589958,
+    -0.226746
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Church End",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.591217,
+    -0.228927
+   ]
+  },
+  {
+   "instruction": "Drive west on Church End.",
+   "name": "Church End",
+   "type": "depart",
+   "modifier": "",
+   "distance": 997,
+   "duration": 238,
+   "location": [
+    51.591217,
+    -0.228927
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Church End",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.594902,
+    -0.241912
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Aerodrome Road.",
+   "name": "Aerodrome Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 384,
+   "duration": 89,
+   "location": [
+    51.594902,
+    -0.241912
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Colindale Avenue.",
+   "name": "Colindale Avenue",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 617,
+   "duration": 124,
+   "location": [
+    51.596223,
+    -0.247022
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Colindale Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.593461,
+    -0.254436
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Colindale Avenue.",
+   "name": "Colindale Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 49,
+   "duration": 11,
+   "location": [
+    51.593461,
+    -0.254436
+   ]
+  },
+  {
+   "instruction": "Turn right onto Annesley Avenue.",
+   "name": "Annesley Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 120,
+   "duration": 20,
+   "location": [
+    51.593209,
+    -0.255012
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Annesley Avenue.",
+   "name": "Annesley Avenue",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 189,
+   "duration": 60,
+   "location": [
+    51.593969,
+    -0.256244
+   ]
+  },
+  {
+   "instruction": "Turn right onto A5.",
+   "name": "",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 630,
+   "duration": 134,
+   "location": [
+    51.593024,
+    -0.25851
+   ]
+  },
+  {
+   "instruction": "Turn right onto Montrose Avenue.",
+   "name": "Montrose Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 42,
+   "duration": 9,
+   "location": [
+    51.597564,
+    -0.263945
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Montrose Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.597787,
+    -0.263449
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Montrose Avenue.",
+   "name": "Montrose Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 960,
+   "duration": 135,
+   "location": [
+    51.597787,
+    -0.263449
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Montrose Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.604319,
+    -0.256284
+   ]
+  },
+  {
+   "instruction": "Drive north on Montrose Avenue.",
+   "name": "Montrose Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 126,
+   "duration": 31,
+   "location": [
+    51.604319,
+    -0.256284
+   ]
+  },
+  {
+   "instruction": "Turn right onto Watling Avenue.",
+   "name": "Watling Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 840,
+   "duration": 185,
+   "location": [
+    51.605418,
+    -0.256695
+   ]
+  },
+  {
+   "instruction": "Turn right onto Bunn's Lane.",
+   "name": "Bunn's Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 32,
+   "duration": 14,
+   "location": [
+    51.610391,
+    -0.247573
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bunn's Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.610186,
+    -0.247247
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "422 geometry points over 10 connected sections; largest checkpoint snap 4.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T17:55:58Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T17:55:58Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "30 min, 6.2 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T17:55:58Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "1 roundabouts, 7 signal-controlled junctions, 14 turns, 3 speed-limit bands, 5 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T17:55:58Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T17:55:58Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "11 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T17:55:58Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T17:55:58Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 50% with mill-hill-london-g06",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T17:56:09Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.60812,
+    -0.233497
+   ],
+   "missedInstruction": "Turn right onto Page Street.",
+   "wrongExitBearing": 6,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 223,
+   "connectorMetres": 2048,
+   "connector": "ay~yHprl@i@@u@?i@AyAOyBo@Cp@Gp@Gh@Mr@Kd@Wn@aAxBq@`B[l@k@z@KTnBrELRbEnGVTVN\\L^DAH?JPvEBl@@f@?F@LhG{@zAS^Et@K`C_@^Gd@Ml@Qn@Yv@c@v@i@XSvCoCjDsDh@m@jAkBlAmCLW`@aATk@HURe@`@cAL_@La@N_@@EDc@Lc@@IJMBEJc@Jc@Jc@DUBIP{@"
+  },
+  {
+   "at": [
+    51.59678,
+    -0.2194
+   ],
+   "missedInstruction": "Turn left onto Ashley Lane.",
+   "wrongExitBearing": 131,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 238,
+   "connectorMetres": 914,
+   "connector": "sl|yHdvi@FM^w@IMs@sAS_@MMOIYCoBMB_D?UDQDOFIrDiEVh@Tb@XZ`@`@h@`@TPLJf@\\DD\\RNHLJRJBBLFRLTNBB`@VTVJVNb@J^HT\\z@z@nAPVPTzB|D"
+  },
+  {
+   "at": [
+    51.589717,
+    -0.221603
+   ],
+   "missedInstruction": "Turn right onto Church Road/A504.",
+   "wrongExitBearing": 115,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 228,
+   "connectorMetres": 941,
+   "connector": "}a{yH~bj@DkAMAa@GOAO?s@N{@RKDKHGJCLENCz@A~@APr@Ht@Dp@FHEBAD@`@EGZCV?JM`BStCE~@Cd@Cr@Cd@?z@?f@Bd@BhBD~A@z@?v@?dAM@WD{@Py@RUHMLGHOXUl@GZ?RCd@?jA@f@?J?JAJ?R?NAH"
+  },
+  {
+   "at": [
+    51.593024,
+    -0.25851
+   ],
+   "missedInstruction": "Turn right onto A5.",
+   "wrongExitBearing": 145,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 294,
+   "connectorMetres": 1255,
+   "connector": "st{yHrkq@JMDGd@g@@ABOFKBCJCBEISM_@Qg@GQo@kBGSc@oAOe@y@kCEJc@x@gAtBe@x@xAlEh@pBDJ?@DLDJ\\dAHVeAfAw@`AA@w@z@cBjBA@MPW\\KJc@h@CBUXOR}@lAUXwCpDOTg@l@qAlBA@MTc@n@o@~@SZKWa@iA"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 168,
+  "loopRadiusMetres": 2189,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    51.598039,
+    -0.222301
+   ],
+   [
+    51.594023,
+    -0.259598
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "mill-hill-london-g01": 0.027,
+  "mill-hill-london-g02": 0.033,
+  "mill-hill-london-g03": 0.033,
+  "mill-hill-london-g04": 0.033,
+  "mill-hill-london-g05": 0.356,
+  "mill-hill-london-g06": 0.495,
+  "mill-hill-london-g07": 0.272,
+  "mill-hill-london-g09": 0.375,
+  "mill-hill-london-g10": 0.16,
+  "mill-hill-london-g11": 0.088,
+  "mill-hill-london-g12": 0.154,
+  "mill-hill-london-g13": 0.009,
+  "mill-hill-london-g14": 0.0,
+  "mill-hill-london-g15": 0.027
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 79.5,
+ "version": 1,
+ "generatedAt": "2026-12-22T17:56:09Z"
+}
