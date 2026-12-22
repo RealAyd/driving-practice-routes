@@ -1,6 +1,7 @@
 """Mapbox Directions and Tilequery client. Requests mirror the iOS app's
 RouteOptions so generated routes behave the same on the phone."""
 import datetime
+import http.client
 import json
 import time
 import urllib.error
@@ -50,7 +51,7 @@ class Mapbox:
                     time.sleep(2 ** attempt)
                     continue
                 raise MapboxError(f"{label} HTTP {error.code}: {detail}") from None
-            except (urllib.error.URLError, TimeoutError) as error:
+            except (OSError, http.client.HTTPException, ValueError) as error:  # network, dropped connection, bad JSON
                 self.log.append({"api": label, "path": path, "at": started, "status": "network"})
                 if attempt < 3:
                     time.sleep(2 ** attempt)

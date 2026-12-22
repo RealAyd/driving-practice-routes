@@ -182,7 +182,8 @@ def check_restrictions(analysis, at, vehicle=CAR):
     if analysis["roadClassMetres"].get("street_limited", 0) > 0:
         warnings.append(f"{analysis['roadClassMetres']['street_limited']} m of limited-access street")
     outcome = FAIL if problems else WARN if warnings else PASS
-    detail = "; ".join(problems + warnings) or "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data"
+    detail = "; ".join(problems + warnings) or (
+        "No U-turns, " + ", ".join(sorted(vehicle.forbidden_flags)) + " or service roads in the routing data")
     if notes:
         detail += "; note: " + "; ".join(notes)
     return check("restrictions", "Turn, access and direction restrictions", outcome, detail,

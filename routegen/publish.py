@@ -18,6 +18,12 @@ def _when(text):
     return datetime.datetime.strptime(text, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc)
 
 
+# Vehicles the iOS app can navigate. The app always asks Mapbox for car options
+# (no motorways, no vehicle size), so a lorry route would be rerouted off its
+# motorway sections and could be sent under a low bridge between checkpoints.
+APP_VEHICLES = {"car", "motorcycle"}
+
+
 def gate(routes, decisions, today=None):
     today = today or datetime.datetime.now(datetime.timezone.utc)
     by_route = {}
@@ -39,6 +45,8 @@ def gate(routes, decisions, today=None):
             reasons.append("approval was not made by the library owner")
         if latest.get("hash") != route.get("contentHash") or latest.get("version") != route.get("version"):
             reasons.append(f"approval was for version {latest.get('version')}, current is {route.get('version')}")
+        if route.get("vehicle", "car") not in APP_VEHICLES:
+            reasons.append(f"the app cannot navigate {route['vehicle']} routes yet (it routes with car options)")
         if route.get("classification") != READY:
             reasons.append(f"classified {route.get('classification')}")
         blocking = [c["name"] for c in route.get("checks", [])

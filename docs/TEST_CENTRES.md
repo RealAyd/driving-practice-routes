@@ -67,6 +67,24 @@ Never invent an address, postcode or position. Every value must come from a list
 
 Each centre's generation uses several hundred Mapbox requests (Brentwood: 435). Generate centre by centre, within the account's free allowance, and only with the owner's agreement. On the `route-library` branch, a commit message containing `[generate centre=<id>]` runs generation for that centre. The generator refuses any centre that is not `active` and complete.
 
+### Cars, motorcycles and lorries (22 December 2026)
+
+A centre gets practice routes for each vehicle class that has on-road tests there, read from its GOV.UK test types (`routegen/vehicles.py`):
+
+| Class | Test types | Library | Routing (Mapbox `driving`) | Target |
+| --- | --- | --- | --- | --- |
+| Car | car, Cars, Cars (and trailer), Extended test (category B) | `<id>` | no motorways, tolls or ferries | about 30 min |
+| Motorcycle | motorcycle module 2 (on-road), Motorcycles (DVA) | `<id>-motorcycle` | no motorways, tolls or ferries; learner riders must not use motorways (Highway Code rule 253) | about 30 min |
+| Lorry and bus | lorry and bus, LGV Cat C/C1, Buses Cat D, Minibus Cat D1 | `<id>-lorry` | motorways allowed; no tolls or ferries; `max_height` 4.0 m, `max_width` 2.55 m, `max_weight` 18 t | about 60 min |
+
+Motorcycle module 1 is off-road manoeuvres only and gets no route. Lorry routes also get a **lorry limits** check against OpenStreetMap `maxheight`, `maxwidth`, `maxweight` and `hgv` tags (ways and height-restrictor nodes). A route that follows a restricted road fails. A short restricted section (under 40 m, which may be a branch at a junction), a height limit within 15 cm of the lorry, or an Overpass failure needs a person to look. The iOS app routes with car options only, so lorry routes cannot be published until it sends lorry options; the publication gate refuses them.
+
+The ten lorry-only centres closed for car practice on 4 December are `active` again for lorry routes only (owner request, 22 December). Their earlier note is kept in `previousNotes`, and the generator still refuses them for cars.
+
+**Monthly Mapbox cap.** Directions and Tilequery are each free up to 100,000 requests a month. `python3 -m routegen budget` counts this month's requests from every committed `requests-log.json` and generation stops at 80,000 per API (`MAPBOX_MONTHLY_CAP`). A failed run still logs its requests. Via points come from OpenStreetMap through roads, so a centre now needs only a few Tilequery requests.
+
+**Batches.** `[generate batch=<name>]` runs `route-library/batches/<name>.txt` (lines of `centre-id vehicle`), five at a time, each checked against the cap first; one failure does not stop the rest. Workflow runs queue one at a time so the cap always sees the previous run's committed logs. A single centre: `[generate centre=<id> vehicle=<car|motorcycle|lorry>]`.
+
 ## Registry status (4 December 2026)
 
 385 centres: 322 `active`, 11 `needs_review`, 52 `closed`. Every region has been completed with the procedure above; `check` reports 0 problems. `active` still means desk-checked from public sources, not visited. Nothing has been generated for any centre except Brentwood.

@@ -121,7 +121,7 @@ class LorryLimitTests(unittest.TestCase):
         return {"osm": "way/1", "name": "Test Road", "tags": tags, "line": line}
 
     def test_route_under_a_low_bridge_fails_and_crossing_it_does_not(self):
-        self.assertEqual(hgv.check_limits(ROAD, [self.way(ALONG, maxheight="3.6")], LORRY, AT)["outcome"], v.FAIL)
+        self.assertEqual(hgv.check_limits(ROAD, [self.way(ALONG, maxheight="3.6")], LORRY, AT)["outcome"], v.FAIL)  # 68 m
         self.assertEqual(hgv.check_limits(ROAD, [self.way(ACROSS, maxheight="3.6")], LORRY, AT)["outcome"], v.PASS)
         near = hgv.check_limits(ROAD, [self.way(ALONG, maxheight="4.1")], LORRY, AT)
         self.assertEqual(near["outcome"], v.WARN)
@@ -182,6 +182,96 @@ class ViaRoadTests(unittest.TestCase):
         def down(query):
             raise RuntimeError("Overpass unavailable")
         self.assertIsNone(osm.via_roads((52.0, -0.995), 8000, overpass_fn=down))
+
+
+def go(start, bearing, metres):
+    return geo.destination(start, bearing, metres)
+
+
+J = (52.0, -1.0)  # a junction
+
+
+class LorryMatchingTests(unittest.TestCase):
+    """Geometry cases from the independent review of the lorry limits check."""
+
+    def test_short_under_bridge_way_on_the_route_needs_a_person(self):
+        route = [go(J, 270, 300), go(J, 90, 300)]
+        bridge = [go(go(J, 0, 7), 270, 7.5), go(go(J, 0, 7), 90, 7.5)]  # 15 m, 7 m to the side
+        self.assertTrue(hgv.matches(route, bridge))
+        result = hgv.check_limits(route, [{"osm": "way/9", "name": "Bridge", "tags": {"maxheight": "3.6"}, "line": bridge}], LORRY, AT)
+        self.assertEqual(result["outcome"], v.WARN)
+        self.assertTrue(result["blocking"])
+
+    def test_branch_not_taken_at_a_fork_is_never_a_rejection(self):
+        route = [go(J, 180, 300), J, go(J, 10, 300)]  # takes the right branch of a 20 degree Y
+        branch = [J, go(J, -10, 15)]  # 15 m restricted left branch starting at the junction
+        result = hgv.check_limits(route, [{"osm": "way/8", "name": "Branch", "tags": {"maxheight": "3.6"}, "line": branch}], LORRY, AT)
+        self.assertNotEqual(result["outcome"], v.FAIL)
+        # A longer branch the route does not take does not match at all.
+        self.assertFalse(hgv.matches(route, [J, go(J, -10, 120)]))
+
+    def test_straight_on_stub_at_a_right_turn_does_not_match(self):
+        route = [go(J, 180, 300), J, go(J, 90, 300)]
+        self.assertFalse(hgv.matches(route, [J, go(J, 0, 18)]))
+
+    def test_skewed_crossing_and_parallel_roads_do_not_match(self):
+        route = [go(J, 270, 300), go(J, 90, 300)]
+        self.assertFalse(hgv.matches(route, [go(J, 160, 40), go(J, 340, 40)]))  # crosses at 20 degrees
+        for gap in (12, 15, 20):
+            side = go(J, 0, gap)
+            self.assertFalse(hgv.matches(route, [go(side, 270, 100), go(side, 90, 100)]), gap)
+
+    def test_part_of_a_long_restricted_way_matches(self):
+        route = [go(J, 180, 300), J, go(go(J, 90, 100), 0, 0.1), go(go(J, 90, 100), 0, 300)]
+        weight_limit = [go(J, 270, 400), go(J, 90, 400)]  # the route uses 100 m of this 800 m road
+        self.assertTrue(hgv.matches(route, weight_limit))
+
+    def test_height_restrictor_node_on_the_route(self):
+        route = [go(J, 270, 300), go(J, 90, 300)]
+        nodes = hgv.restrictions({"elements": [{"type": "node", "id": 5, "lat": J[0], "lon": J[1], "tags": {"maxheight": "3.9"}},
+                                               {"type": "node", "id": 6, "lat": go(J, 0, 30)[0], "lon": J[1], "tags": {"maxheight": "2.1"}}]})
+        result = hgv.check_limits(route, nodes, LORRY, AT)
+        self.assertEqual(result["outcome"], v.FAIL)
+        self.assertIn("node/5", result["detail"])
+        self.assertNotIn("node/6", result["detail"])
+
+    def test_comma_decimal(self):
+        self.assertEqual(hgv.parse_metres("4,2 m"), 4.2)
+
+
+class ReviewFixTests(unittest.TestCase):
+    def test_northern_ireland_car_centres_keep_car_routes(self):
+        records = {r["id"]: r for r in centres.load()}
+        for rid in ("coleraine", "omagh"):
+            if rid in records and records[rid]["status"] == "active":
+                self.assertTrue(centres.generation_ready(records[rid], "car"), rid)
+        self.assertEqual(classes_of({"testTypes": ["Buses Cat D", "Minibus Cat D1"]}), {"lorry"})
+        self.assertEqual(classes_of({"testTypes": ["Cars (and trailer)"]}), {"car"})
+
+    def test_partial_overpass_answer_is_an_error(self):
+        class Answer(io.BytesIO):
+            def __enter__(self):
+                return self
+        body = json.dumps({"elements": [], "remark": "runtime error: Query timed out in \"query\" at line 1"}).encode()
+        with mock.patch.object(osm.time, "sleep"), tempfile.NamedTemporaryFile() as lock, \
+                mock.patch.object(osm, "LOCK", lock.name):
+            with self.assertRaises(RuntimeError):
+                osm.overpass("[out:json];", opener=lambda req, timeout=0: Answer(body))
+        with mock.patch.object(osm, "overpass", side_effect=RuntimeError("partial")):
+            self.assertIsNone(osm.via_roads((52.0, -1.0), 1000))
+
+    def test_lorry_routes_cannot_be_published_until_the_app_supports_them(self):
+        from routegen import publish
+        route = {"id": "watnall-lorry-g01", "vehicle": "lorry", "version": 1, "contentHash": "h", "classification": v.READY,
+                 "checks": [{"name": "x", "outcome": v.PASS, "checkedAt": AT}]}
+        decision = {"routeId": route["id"], "version": 1, "hash": "h", "byOwner": True, "decision": "approve", "at": AT}
+        import datetime
+        published, refused = publish.gate([route], [decision], datetime.datetime(2026, 12, 23, tzinfo=datetime.timezone.utc))
+        self.assertEqual(published, [])
+        self.assertIn("cannot navigate lorry", refused[0]["reasons"][0])
+        published, _ = publish.gate([dict(route, vehicle="motorcycle")], [decision],
+                                    datetime.datetime(2026, 12, 23, tzinfo=datetime.timezone.utc))
+        self.assertEqual(len(published), 1)
 
 
 if __name__ == "__main__":

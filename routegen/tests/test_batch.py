@@ -54,6 +54,20 @@ class BatchTests(unittest.TestCase):
             self.assertIn("no road", results[1]["detail"])
             self.assertEqual(len(calls), 3)
 
+    def test_a_crash_or_timeout_in_one_item_still_gives_a_summary(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            listing = pathlib.Path(tmp) / "b.txt"
+            listing.write_text("a car\nb lorry\nc bus\n")
+
+            def runner(cmd, **kw):
+                if "a" in cmd:
+                    raise subprocess.TimeoutExpired(cmd, 3600)
+                return subprocess.CompletedProcess(cmd, 0, "not json\n", "")
+            results = batch.run_batch(listing, jobs=3, library=tmp, runner=runner)
+            self.assertEqual([r["status"] for r in results], ["failed"] * 3)
+            self.assertIn("TimeoutExpired", results[0]["detail"])
+            self.assertIn("unknown vehicle", results[2]["detail"])
+
 
 if __name__ == "__main__":
     unittest.main()

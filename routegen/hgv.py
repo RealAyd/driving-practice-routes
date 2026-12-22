@@ -15,14 +15,21 @@ SOURCE = ("OpenStreetMap maxheight, maxwidth, maxweight and hgv tags via the Ove
 BANNED = {"no", "destination", "delivery", "private", "agricultural", "discouraged"}
 HEIGHT_MARGIN = 0.15  # metres: a limit this close to the vehicle height needs a person to look
 MATCH_RADIUS = 8.0
-STEP = 10.0
+POINT_RADIUS = 6.0  # a restriction tagged on a node (barrier, bridge pier)
+STEP = 5.0
+END_TRIM = 10.0  # ignore a way's ends: they sit on the junctions the route passes through
+PARALLEL = 20.0  # degrees
+# A restricted way shorter than this cannot be told apart, at map accuracy, from
+# a branch the route passes at a narrow fork: a match needs a person to look
+# instead of rejecting the route. Longer ways the route follows are certain.
+SHORT_WAY = 40.0
 
 
 def parse_metres(text):
     """'4.2', '4.2 m', "14'6\"", '14 ft 6 in' -> metres; None for 'default', 'none' and the like."""
     if text is None:
         return None
-    t = str(text).strip().lower().replace("\u2032", "'").replace("\u2033", '"').replace("\u2019", "'")
+    t = str(text).strip().lower().replace(",", ".").replace("\u2032", "'").replace("\u2033", '"').replace("\u2019", "'")
     m = re.fullmatch(r"(\d+(?:\.\d+)?)\s*(?:m|metres|meters)?", t)
     if m:
         return float(m.group(1))
@@ -49,14 +56,19 @@ def parse_tonnes(text):
 def restrictions(body):
     """Restricted ways from an Overpass response: [{osm, name, tags, line}]."""
     found = []
-    for way in body.get("elements", []):
-        if way.get("type") != "way" or "geometry" not in way:
+    for e in body.get("elements", []):
+        tags = e.get("tags", {})
+        if e.get("type") == "way" and "geometry" in e:
+            line, point = [(g["lat"], g["lon"]) for g in e["geometry"]], False
+        elif e.get("type") == "node" and "lat" in e:
+            line, point = [(e["lat"], e["lon"])], True
+        else:
             continue
-        tags = way.get("tags", {})
-        found.append({"osm": f"way/{way['id']}", "name": tags.get("name") or tags.get("ref") or "unnamed road",
+        found.append({"osm": f"{e['type']}/{e['id']}", "name": tags.get("name") or tags.get("ref") or
+                      ("height restrictor" if point else "unnamed road"),
                       "tags": {k: tags[k] for k in ("maxheight", "maxheight:physical", "maxwidth", "maxwidth:physical",
                                                    "maxweight", "hgv") if k in tags},
-                      "line": [(g["lat"], g["lon"]) for g in way["geometry"]]})
+                      "line": line, "point": point})
     return found
 
 
@@ -66,7 +78,9 @@ def fetch(bbox, overpass=osm.overpass):
     query = ("[out:json][timeout:90];("
              + "".join(f"way[highway][{k}]{box};" for k in ("maxheight", "maxheight:physical", "maxwidth",
                                                              "maxwidth:physical", "maxweight"))
-             + f"way[highway][hgv~\"^({'|'.join(sorted(BANNED))})$\"]{box};);out geom;")
+             + f"way[highway][hgv~\"^({'|'.join(sorted(BANNED))})$\"]{box};"
+             + "".join(f"node[{k}]{box};" for k in ("maxheight", "maxwidth", "maxweight"))
+             + ");out geom;")
     return restrictions(overpass(query))
 
 
@@ -91,25 +105,62 @@ def conflicts(tags, vehicle):
     return problems, close
 
 
-def matches(route_line, way_line):
-    """True when the route drives along this way (not just across it)."""
-    route = geo.densify(route_line, STEP)
-    way = geo.densify(way_line, STEP)
-    if len(way) < 2:
+class RouteIndex:
+    """A route sampled every STEP metres with headings, indexed once."""
+
+    def __init__(self, route_line):
+        self.points = geo.densify(route_line, STEP)
+        self.index = geo.GridIndex(self.points, cell=20.0)
+        lats = [p[0] for p in route_line]
+        lons = [p[1] for p in route_line]
+        self.bbox = (min(lats) - 0.001, min(lons) - 0.0015, max(lats) + 0.001, max(lons) + 0.0015)
+
+    def heading_at(self, i):
+        a = self.points[max(i - 1, 0)][0]
+        b = self.points[min(i + 1, len(self.points) - 1)][0]
+        return geo.bearing(a, b) if a != b else None
+
+    def touches(self, line):
+        """Bounding boxes overlap (a long way can pass through with no vertex inside)."""
+        lats = [p[0] for p in line]
+        lons = [p[1] for p in line]
+        return not (max(lats) < self.bbox[0] or min(lats) > self.bbox[2] or
+                    max(lons) < self.bbox[1] or min(lons) > self.bbox[3])
+
+
+def matches(route, way_line):
+    """True when the route drives along this way, not merely across it or past
+    its end. The way's ends are left out (they are the junctions the route
+    passes through, where a branch it did not take meets it), and the route
+    must run parallel to the rest for min(30 m, 60%) of it."""
+    if not isinstance(route, RouteIndex):
+        route = RouteIndex(route)
+    if not route.touches(way_line):
         return False
-    index = geo.GridIndex(route)
+    way = geo.densify(way_line, STEP)
+    total = way[-1][1] if way else 0.0
+    if total < 1.0:
+        return False
+    trim = min(END_TRIM, total / 3)
+    interior = [(p, along) for p, along in way if trim < along < total - trim] or [geo.point_at(way_line, total / 2)[:1] + (total / 2,)]
+    needed = max(1, round(min(30.0, 0.6 * (total - 2 * trim)) / STEP))
     hits = 0
-    for (p, along), (q, _) in zip(way, way[1:] + way[-1:]):
-        heading = geo.bearing(p, q) if p != q else None
-        for r, r_along, i in index.near(p, MATCH_RADIUS):
-            nxt = route[min(i + 1, len(route) - 1)][0]
-            if heading is None or r == nxt:
-                continue
-            diff = geo.angle_difference(heading, geo.bearing(r, nxt))
-            if diff < 30 or diff > 150:  # same road, either direction
-                hits += 1
-                break
-    return hits >= min(3, max(1, len(way) // 2))
+    for p, along in interior:
+        heading = geo.point_at(way_line, along)[1]
+        for _, _, i in route.index.near(p, MATCH_RADIUS):
+            h = route.heading_at(i)
+            if h is not None:
+                diff = geo.angle_difference(heading, h)
+                if diff < PARALLEL or diff > 180 - PARALLEL:  # same road, either direction
+                    hits += 1
+                    break
+    return hits >= min(needed, len(interior))
+
+
+def passes_point(route, point):
+    if not isinstance(route, RouteIndex):
+        route = RouteIndex(route)
+    return next(route.index.near(point, POINT_RADIUS), None) is not None
 
 
 def check_limits(route_line, found, vehicle, at):
@@ -117,13 +168,21 @@ def check_limits(route_line, found, vehicle, at):
         return check("lorry_limits", "Lorry height, width, weight and access limits", WARN,
                      "OpenStreetMap restrictions could not be fetched, so lorry limits were not checked", SOURCE, at)
     problems, close = [], []
+    route = RouteIndex(route_line)
     for way in found:
         bad, near = conflicts(way["tags"], vehicle)
-        if not (bad or near) or not matches(route_line, way["line"]):
+        if not (bad or near):
+            continue
+        on_route = passes_point(route, way["line"][0]) if way.get("point") else matches(route, way["line"])
+        if not on_route:
             continue
         where = f"{way['name']} ({way['osm']})"
-        problems += [f"{where}: {b}" for b in bad]
-        close += [f"{where}: {n}" for n in near]
+        short = not way.get("point") and geo.length(way["line"]) < SHORT_WAY
+        if short:
+            close += [f"{where}: possibly on the route (short section, could be a branch at a junction): {b}" for b in bad + near]
+        else:
+            problems += [f"{where}: {b}" for b in bad]
+            close += [f"{where}: {n}" for n in near]
     outcome = FAIL if problems else WARN if close else PASS
     detail = "; ".join(problems + close) or (f"No height, width, weight or HGV access limit below the test vehicle "
                                              f"({', '.join(f'{k} {v}' for k, v in vehicle.dimensions.items())}) "

@@ -26,6 +26,7 @@ def main(argv=None):
     base.add_argument("--library", default="route-library")
     bud = sub.add_parser("budget", help="Mapbox requests used this month against the cap")
     bud.add_argument("--library", default="route-library")
+    bud.add_argument("--vehicle", help="fail (exit 3) when one more library of this vehicle would pass the cap")
     bat = sub.add_parser("batch", help="generate a list of centre/vehicle pairs in parallel, within the budget")
     bat.add_argument("--file", required=True, help="lines of 'centre-id vehicle'")
     bat.add_argument("--jobs", type=int, default=5)
@@ -56,18 +57,20 @@ def main(argv=None):
         centre = g.centre_for_generation(args.centre, vehicle)
         # Free OpenStreetMap through roads for via points; Tilequery only where none is near.
         roads = osm.via_roads(tuple(centre["approximate"]), vehicle.max_radius + 1500)
+        library_id = vehicle.library_id(args.centre)
+        written = False
         try:
             generated = g.generate(mapbox, args.centre, count=args.count, only=set(args.only or []), attempt=args.attempt,
                                    vehicle=vehicle, roads=roads)
-        except Exception:
+            hgv.attach(generated, vehicle)
+            existing = [r for r in library.load_routes(args.library, library_id) if r["id"] not in {d["id"] for d in generated["drafts"]}]
+            routes = g.validate_all(mapbox, generated, existing=[r for r in existing if "geometry" in r])
+            index = library.write(args.library, generated, routes, mapbox.log)
+            written = True
+        finally:
             # Requests spent on a failed run still count against the monthly budget.
-            library.append_log(args.library, vehicle.library_id(args.centre), mapbox.log)
-            raise
-        library_id = generated["centre"]["id"]
-        hgv.attach(generated, vehicle)
-        existing = [r for r in library.load_routes(args.library, library_id) if r["id"] not in {d["id"] for d in generated["drafts"]}]
-        routes = g.validate_all(mapbox, generated, existing=[r for r in existing if "geometry" in r])
-        index = library.write(args.library, generated, routes, mapbox.log)
+            if not written:
+                library.append_log(args.library, library_id, mapbox.log)
         summary = {k: sum(1 for r in index["routes"] if r["classification"] == k)
                    for k in ("ready_for_review", "needs_investigation", "rejected")}
         print(json.dumps({"centre": args.centre, "library": library_id, "vehicle": vehicle.key, "routes": len(index["routes"]),
@@ -78,9 +81,15 @@ def main(argv=None):
         index = json.loads((pathlib.Path(args.library) / args.centre / "library.json").read_text())
         vehicle = vehicle_of(index["centre"].get("vehicle", "car"))
         mapbox = Mapbox(os.environ.get("MAPBOX_PUBLIC_TOKEN", ""), options=vehicle.mapbox_options())
-        generated = hgv.attach(g.revalidation(mapbox, index, library.load_routes(args.library, args.centre)), vehicle)
-        routes = g.validate_all(mapbox, generated)
-        index = library.write(args.library, generated, routes, mapbox.log)
+        written = False
+        try:
+            generated = hgv.attach(g.revalidation(mapbox, index, library.load_routes(args.library, args.centre)), vehicle)
+            routes = g.validate_all(mapbox, generated)
+            index = library.write(args.library, generated, routes, mapbox.log)
+            written = True
+        finally:
+            if not written:
+                library.append_log(args.library, args.centre, mapbox.log)
         summary = {k: sum(1 for r in index["routes"] if r["classification"] == k)
                    for k in ("ready_for_review", "needs_investigation", "rejected")}
         print(json.dumps({"centre": args.centre, "revalidated": len(routes), **summary, "mapboxRequests": len(mapbox.log)}))
@@ -99,6 +108,11 @@ def main(argv=None):
         from . import batch
         month, used = batch.month_usage(args.library)
         print(json.dumps({"month": month, "used": used, "cap": batch.cap(), "freeMonthly": batch.FREE_MONTHLY}))
+        if args.vehicle:
+            ok, detail = batch.room_for(args.vehicle, args.library)
+            print(detail)
+            if not ok:
+                return 3
     elif args.cmd == "batch":
         from . import batch
         results = batch.run_batch(args.file, jobs=args.jobs, library=args.library)

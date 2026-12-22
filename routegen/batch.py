@@ -73,14 +73,19 @@ def run_batch(path, jobs=5, library="route-library", runner=None):
     first. One failure does not stop the others. Returns one result per item."""
     def generate(item):
         centre, vehicle = item
-        ok, detail = room_for(vehicle, library)
-        if not ok:
-            return {"centre": centre, "vehicle": vehicle, "status": "skipped_budget", "detail": detail}
-        cmd = [sys.executable, "-m", "routegen", "generate", "--centre", centre, "--vehicle", vehicle, "--library", library]
-        done = (runner or subprocess.run)(cmd, capture_output=True, text=True, timeout=3600)
-        if done.returncode != 0:
-            return {"centre": centre, "vehicle": vehicle, "status": "failed", "detail": (done.stderr or "")[-600:]}
-        result = json.loads(done.stdout.strip().splitlines()[-1])
-        return {**result, "status": "generated"}
+        try:
+            if vehicle not in ESTIMATE:
+                return {"centre": centre, "vehicle": vehicle, "status": "failed", "detail": f"unknown vehicle {vehicle!r}"}
+            ok, detail = room_for(vehicle, library)
+            if not ok:
+                return {"centre": centre, "vehicle": vehicle, "status": "skipped_budget", "detail": detail}
+            cmd = [sys.executable, "-m", "routegen", "generate", "--centre", centre, "--vehicle", vehicle, "--library", library]
+            done = (runner or subprocess.run)(cmd, capture_output=True, text=True, timeout=3600)
+            if done.returncode != 0:
+                return {"centre": centre, "vehicle": vehicle, "status": "failed", "detail": (done.stderr or "")[-600:]}
+            result = json.loads(done.stdout.strip().splitlines()[-1])
+            return {**result, "status": "generated"}
+        except Exception as error:  # one bad item never stops the batch or its summary
+            return {"centre": centre, "vehicle": vehicle, "status": "failed", "detail": f"{type(error).__name__}: {error}"[-600:]}
     with concurrent.futures.ThreadPoolExecutor(max_workers=jobs) as pool:
         return list(pool.map(generate, read_batch(path)))

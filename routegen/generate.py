@@ -339,6 +339,9 @@ def validate_all(mapbox, generated, existing=None):
             checks.extend(extra_checks(app_route, line, at))
         for c in checks:  # every check names the options this vehicle was routed with
             c["source"] = c["source"].replace(v.DIRECTIONS_SOURCE, vehicle.source())
+            if c["id"] in ("app", "recovery") and vehicle.dimensions:
+                c["detail"] += ("; replayed with lorry options, which the current app does not send: "
+                                "lorry routes cannot be published until it does")
         names = ["Test centre (start)"] + [f"Checkpoint {i}" for i in range(1, len(d["checkpoints"]) - 1)] + [f"{centre['name']} test centre"]
         routes.append({
             "id": d["id"], "centreId": centre.get("registryId", centre["id"]), "vehicle": vehicle.key, "sector": d["sector"],

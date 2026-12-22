@@ -61,10 +61,13 @@ VEHICLES = {v.key: v for v in (CAR, MOTORCYCLE, LORRY)}
 # GOV.UK finder test types that mean on-road tests of each kind run from a centre.
 # Motorcycle module 1 (off-road manoeuvres) has no road route.
 _TYPES = {
-    "car": {"car", "cars", "extended practical driving test (category b)"},
-    "motorcycle": {"motorcycle module 2 (on-road)", "motorcycles"},
-    "lorry": {"lorry and bus", "lgv cat c (and trailer)", "lgv cat c1 (and trailer)", "buses cat d (and trailer)",
-              "minibus cat d1 (and trailer)"},
+    "car": {"car", "cars", "cars (and trailer)", "extended practical driving test (category b)",
+            "extended practical driving test (category b) extended practical driving test (category a)"},
+    # GB finder: module 2; DVA (Northern Ireland): "Motorcycles" on-road tests.
+    "motorcycle": {"motorcycle module 2 (on-road)", "motorcycles",
+                   "extended practical driving test (category b) extended practical driving test (category a)"},
+    "lorry": {"lorry and bus", "lgv cat c (and trailer)", "lgv cat c1 (and trailer)", "buses cat d",
+              "buses cat d (and trailer)", "minibus cat d1", "minibus cat d1 (and trailer)"},
 }
 
 

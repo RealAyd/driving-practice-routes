@@ -11,6 +11,13 @@ on:
 permissions:
   contents: read
 
+# One generation at a time: the monthly Mapbox cap counts the request logs
+# committed so far, so a second run must not start before the first one's
+# output is committed. (Runs queue; none is cancelled.)
+concurrency:
+  group: route-library
+  cancel-in-progress: false
+
 jobs:
   tests:
     runs-on: ubuntu-latest
@@ -60,7 +67,9 @@ jobs:
           python3 -m routegen revalidate --centre "${{ steps.request.outputs.centre }}" | tee generation-summary.json
       - name: Mapbox requests used this month
         if: contains(github.event.head_commit.message, '[generate')
-        run: python3 -m routegen budget
+        run: |
+          if [ -n "${{ steps.request.outputs.batch }}" ]; then python3 -m routegen budget
+          else python3 -m routegen budget --vehicle "${{ steps.request.outputs.vehicle }}"; fi
       - name: Generate a batch of centres
         if: contains(github.event.head_commit.message, '[generate') && steps.request.outputs.batch != ''
         run: |

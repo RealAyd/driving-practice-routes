@@ -1,7 +1,9 @@
 """OpenStreetMap road network for the review dashboard's own map (the page
 cannot load map tiles). Data © OpenStreetMap contributors, ODbL."""
+import fcntl
 import json
 import math
+import os
 import time
 import urllib.parse
 import urllib.request
@@ -15,16 +17,31 @@ LINKS = {"motorway_link": "motorway", "trunk_link": "trunk", "primary_link": "pr
          "secondary_link": "secondary", "tertiary_link": "tertiary"}
 
 
+# Public Overpass servers allow about two requests at a time per address; batch
+# jobs run in parallel, so they take turns through this lock file.
+LOCK = os.environ.get("ROUTEGEN_OVERPASS_LOCK", "/tmp/routegen-overpass.lock")
+
+
 def overpass(query, opener=urllib.request.urlopen):
     data = urllib.parse.urlencode({"data": query}).encode()
     last = None
-    for attempt, url in enumerate(OVERPASS * 3):
+    with open(LOCK, "a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
         try:
-            with opener(urllib.request.Request(url, data=data, headers={"User-Agent": "driving-practice-routes/1.0"}), timeout=120) as r:
-                return json.loads(r.read().decode())
-        except Exception as error:  # mirror busy or unreachable: back off, try the next one
-            last = error
-            time.sleep(min(60, 5 + 10 * attempt))
+            for attempt, url in enumerate(OVERPASS * 3):
+                try:
+                    with opener(urllib.request.Request(url, data=data, headers={"User-Agent": "driving-practice-routes/1.0"}), timeout=180) as r:
+                        body = json.loads(r.read().decode())
+                    # A timeout or memory limit still answers HTTP 200, with a
+                    # remark and partial elements: never treat that as the data.
+                    if "error" in str(body.get("remark", "")).lower():
+                        raise RuntimeError(f"partial answer: {body['remark'][:160]}")
+                    return body
+                except Exception as error:  # mirror busy or unreachable: back off, try the next one
+                    last = error
+                    time.sleep(min(60, 5 + 10 * attempt))
+        finally:
+            fcntl.flock(lock, fcntl.LOCK_UN)
     raise RuntimeError(f"Overpass unavailable: {last}")
 
 
@@ -58,7 +75,11 @@ def simplify(points, tolerance=3.0):
 
 def basemap(bbox):
     south, west, north, east = bbox
-    query = (f"[out:json][timeout:90];(way[highway~\"^({'|'.join(CLASSES[:-1] + list(LINKS))})$\"]({south},{west},{north},{east});"
+    # Lorry libraries span 40 km or more: leave out residential streets there,
+    # or the download times out.
+    wide = geo.distance((south, west), (north, east)) > 30_000
+    kinds = [c for c in CLASSES[:-1] if not (wide and c in ("residential", "living_street"))]
+    query = (f"[out:json][timeout:90];(way[highway~\"^({'|'.join(kinds + list(LINKS))})$\"]({south},{west},{north},{east});"
              f"way[railway=rail]({south},{west},{north},{east}););out geom;")
     body = overpass(query)
     roads = []
