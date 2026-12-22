@@ -1,0 +1,785 @@
+{
+ "id": "st-albans-g08",
+ "centreId": "st-albans",
+ "vehicle": "car",
+ "sector": 168,
+ "title": "Cell Barnes Lane and Cottonmill Lane",
+ "distanceMetres": 8821,
+ "durationSeconds": 1699,
+ "geometry": "c`{zHfm`AWMa@QECEGCGCK?K?K@GR}@Jg@@K?EAKCGCEGIGGQQw@u@QI?OB_@Be@FSNcAD[Hi@NiAFg@B_@FiBDiABc@HsBB[P{AD]NgANwA@KD]BSBYNaBN_BBWFSF[JYJUDKDIHWL[DOFMDKrAeD|@wB^aADQ@ADS?E@M?Q?ETKF?JADJBSNWRa@LW??Tg@LQZYj@i@d@a@NORQTUT[HQFWFg@Fi@NwBJy@NmANq@F_@FYBSBYDe@?a@AQCm@A]?WBWDWFQHOVe@HMFODOd@gBPm@J_@VoAJi@N{@PiAHu@@MF]XLFHz@jA~@pATLTFB@TSVSxAu@n@]PKr@g@PK`@Yb@Y^[TS|@w@^[PQl@k@\\]b@g@t@y@bBiB|@cA\\[T[LM^a@f@g@^c@XWNOZ[ZYFG\\Y^UPMl@]t@e@f@]JGHKNVfClIJZ~@zC??BF^fAN^Rf@Vb@Zf@b@r@DHT\\Uh@CFi@lA]x@[r@o@zAQ`@w@fBc@bACFO\\PXDHPV??jD~ErAnB\\d@DLBH?J?J?JARQz@Ih@Ep@ALAz@E^?TBNFNr@xAzDnHbAjBhBnDFNFTBXBb@NrFBh@LtAB\\?TCVGx@CZ@R@b@?H?DADWVCH?J?JBRF`@@HAFADKPINKTETCRAPAVARCNCFcFnG}AnBmA|Ai@n@sAdAZ~A\\pBDZAPCNDb@Hd@J~@BTD^TnCV|Bl@tFDp@G@]Hg@Fs@?y@Q?JFnJA\\AVCXEVGTIPMVk@x@cBdCi@t@eA~AQz@ElA?fA?xA?JN?j@APAVEPIVQHCPIJAL?D@Cf@?`@Dh@@NBFF\\HXJXHPJNLPRL\\LJHHB`Aj@PBTVvCdBb@XPRLX@JBLe@R{Ap@WNi@T{Ar@oAr@}@h@GBGBKFsAl@KDWJy@\\}Ap@}@`@aA\\GDi@V]PEDUTILOEm@u@QWMUIUEQEUE[SeC]eBe@wAWm@[g@{BwCOU_@o@KMIOKOEIKSIMGCCEEMQGCAKKq@y@s@_AW[Yc@QSo@e@KGGEKIMIi@e@U[IGMKSOAACAIGcAe@GEoAq@kBaAEAGCWOMGeAi@{@c@GEc@UUMYOc@WKGCAICGCs@YGCMIcAc@SKKGUISMYMA?OID]Fc@@IFe@BMBSX_CF]VcBLy@T{A@CFa@DOBUHg@PkALg@H[BKFOBKIGAAAAKOc@W[OSKUGECICy@UQEi@MGAMCGf@CJa@fCG\\ECCAWKoAg@u@[y@[e@Qk@WME",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.753138,
+   "longitude": -0.335076,
+   "heading": 17.4
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.750899,
+   "longitude": -0.32291,
+   "heading": 133.1
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.746073,
+   "longitude": -0.314979,
+   "heading": 158.7
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.739065,
+   "longitude": -0.312358,
+   "heading": 235.9
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.736937,
+   "longitude": -0.322888,
+   "heading": 224.8
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.738409,
+   "longitude": -0.334502,
+   "heading": 252.6
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.739355,
+   "longitude": -0.344015,
+   "heading": 249.1
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.742273,
+   "longitude": -0.348715,
+   "heading": 41.4
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.748996,
+   "longitude": -0.340881,
+   "heading": 21.0
+  },
+  {
+   "name": "St Albans test centre",
+   "latitude": 51.753138,
+   "longitude": -0.335076,
+   "heading": 17.2
+  }
+ ],
+ "contentHash": "ca23fd72b8fed12f",
+ "situations": {
+  "roundabouts": 1,
+  "trafficSignals": 12,
+  "stopSigns": 0,
+  "giveWaySigns": 4,
+  "railwayCrossings": 0,
+  "leftTurns": 9,
+  "rightTurns": 11,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 3565,
+   "primary": 3153,
+   "street": 1994,
+   "secondary": 109,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 2935,
+   "30 mph": 4841,
+   "40 mph": 292,
+   "60 mph": 753
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 753,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Cell Barnes Lane",
+   "Cottonmill Lane",
+   "Holywell Hill",
+   "Hatfield Road",
+   "Camp Road",
+   "London Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive north on Bricket Road.",
+   "name": "Bricket Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 107,
+   "duration": 28,
+   "location": [
+    51.753138,
+    -0.335076
+   ]
+  },
+  {
+   "instruction": "Turn left onto Upper Marlborough Road.",
+   "name": "Upper Marlborough Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 80,
+   "duration": 32,
+   "location": [
+    51.753351,
+    -0.334003
+   ]
+  },
+  {
+   "instruction": "Turn right onto Hatfield Road/A1057.",
+   "name": "Hatfield Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 757,
+   "duration": 191,
+   "location": [
+    51.753936,
+    -0.333373
+   ]
+  },
+  {
+   "instruction": "Turn right onto Stanhope Road/B691.",
+   "name": "Stanhope Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 29,
+   "duration": 5,
+   "location": [
+    51.751406,
+    -0.32344
+   ]
+  },
+  {
+   "instruction": "Turn left onto Camp Road.",
+   "name": "Camp Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 46,
+   "duration": 7,
+   "location": [
+    51.751166,
+    -0.323426
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Camp Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.750904,
+    -0.322918
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Camp Road.",
+   "name": "Camp Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 694,
+   "duration": 87,
+   "location": [
+    51.750904,
+    -0.322918
+   ]
+  },
+  {
+   "instruction": "Turn right onto Cell Barnes Lane.",
+   "name": "Cell Barnes Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 247,
+   "duration": 41,
+   "location": [
+    51.748015,
+    -0.314567
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cell Barnes Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.746073,
+    -0.314979
+   ]
+  },
+  {
+   "instruction": "Drive south on Cell Barnes Lane.",
+   "name": "Cell Barnes Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 751,
+   "duration": 116,
+   "location": [
+    51.746073,
+    -0.314979
+   ]
+  },
+  {
+   "instruction": "Turn right onto Drakes Drive.",
+   "name": "Drakes Drive",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 226,
+   "duration": 28,
+   "location": [
+    51.740218,
+    -0.309614
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Drakes Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.739081,
+    -0.312319
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Drakes Drive.",
+   "name": "Drakes Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 153,
+   "duration": 32,
+   "location": [
+    51.739081,
+    -0.312319
+   ]
+  },
+  {
+   "instruction": "Turn right onto London Road/A1081.",
+   "name": "London Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 261,
+   "duration": 65,
+   "location": [
+    51.738137,
+    -0.313924
+   ]
+  },
+  {
+   "instruction": "Turn left onto Mile House Lane.",
+   "name": "Mile House Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 570,
+   "duration": 80,
+   "location": [
+    51.739664,
+    -0.316791
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mile House Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.736937,
+    -0.322888
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Cottonmill Lane.",
+   "name": "Cottonmill Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 878,
+   "duration": 127,
+   "location": [
+    51.736937,
+    -0.322888
+   ]
+  },
+  {
+   "instruction": "Turn left onto Abbots Avenue.",
+   "name": "Abbots Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 102,
+   "duration": 17,
+   "location": [
+    51.738842,
+    -0.332446
+   ]
+  },
+  {
+   "instruction": "Move left onto Abbots Avenue West.",
+   "name": "Abbots Avenue West",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 50,
+   "duration": 13,
+   "location": [
+    51.738554,
+    -0.333811
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Abbots Avenue West",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.738409,
+    -0.334502
+   ]
+  },
+  {
+   "instruction": "Drive west on Abbots Avenue West.",
+   "name": "Abbots Avenue West",
+   "type": "depart",
+   "modifier": "",
+   "distance": 222,
+   "duration": 31,
+   "location": [
+    51.738409,
+    -0.334502
+   ]
+  },
+  {
+   "instruction": "Turn right onto Trumpington Drive.",
+   "name": "Trumpington Drive",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 106,
+   "duration": 16,
+   "location": [
+    51.737873,
+    -0.337595
+   ]
+  },
+  {
+   "instruction": "Turn left onto Maynard Drive.",
+   "name": "Maynard Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 491,
+   "duration": 73,
+   "location": [
+    51.738812,
+    -0.337613
+   ]
+  },
+  {
+   "instruction": "Turn left onto Doggetts Way.",
+   "name": "Doggetts Way",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 117,
+   "duration": 23,
+   "location": [
+    51.740399,
+    -0.343616
+   ]
+  },
+  {
+   "instruction": "Turn right onto Vesta Avenue.",
+   "name": "Vesta Avenue",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 46,
+   "duration": 14,
+   "location": [
+    51.739379,
+    -0.343364
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Vesta Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.739355,
+    -0.344015
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Vesta Avenue.",
+   "name": "Vesta Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 318,
+   "duration": 60,
+   "location": [
+    51.739355,
+    -0.344015
+   ]
+  },
+  {
+   "instruction": "Turn right onto Watling Street/A5183.",
+   "name": "Watling Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 578,
+   "duration": 106,
+   "location": [
+    51.736994,
+    -0.346303
+   ]
+  },
+  {
+   "instruction": "Turn right onto St Stephen's Hill/A5183.",
+   "name": "St Stephen's Hill",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 54,
+   "duration": 15,
+   "location": [
+    51.741867,
+    -0.349138
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "St Stephen's Hill",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.742273,
+    -0.348715
+   ]
+  },
+  {
+   "instruction": "Drive northeast on St Stephen's Hill/A5183.",
+   "name": "St Stephen's Hill",
+   "type": "depart",
+   "modifier": "",
+   "distance": 379,
+   "duration": 55,
+   "location": [
+    51.742273,
+    -0.348715
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Holywell Hill/A5183.",
+   "name": "Holywell Hill",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 581,
+   "duration": 155,
+   "location": [
+    51.74435,
+    -0.344553
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Holywell Hill",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.748996,
+    -0.340881
+   ]
+  },
+  {
+   "instruction": "Drive north on Holywell Hill/A5183.",
+   "name": "Holywell Hill",
+   "type": "depart",
+   "modifier": "",
+   "distance": 224,
+   "duration": 123,
+   "location": [
+    51.748996,
+    -0.340881
+   ]
+  },
+  {
+   "instruction": "Turn right onto London Road/A1081.",
+   "name": "London Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 319,
+   "duration": 49,
+   "location": [
+    51.750893,
+    -0.339796
+   ]
+  },
+  {
+   "instruction": "Turn left onto Marlborough Road.",
+   "name": "Marlborough Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 169,
+   "duration": 48,
+   "location": [
+    51.749819,
+    -0.335518
+   ]
+  },
+  {
+   "instruction": "Turn left onto Victoria Street/B691.",
+   "name": "Victoria Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 80,
+   "duration": 20,
+   "location": [
+    51.751258,
+    -0.334804
+   ]
+  },
+  {
+   "instruction": "Turn right onto Bricket Road.",
+   "name": "Bricket Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 188,
+   "duration": 43,
+   "location": [
+    51.751527,
+    -0.335888
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bricket Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.753138,
+    -0.335076
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "482 geometry points over 9 connected sections; largest checkpoint snap 3.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T13:55:33Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T13:55:33Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "28 min, 5.5 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T13:55:33Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "1 roundabouts, 12 signal-controlled junctions, 20 turns, 3 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T13:55:33Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T13:55:33Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "10 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 3.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T13:55:33Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T13:55:33Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 64% with st-albans-g09",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T13:55:45Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.751406,
+    -0.32344
+   ],
+   "missedInstruction": "Turn right onto Stanhope Road/B691.",
+   "wrongExitBearing": 92,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 154,
+   "connectorMetres": 1018,
+   "connector": "kuzzHh~}@TOfBuAfBwAb@jBRQTUT[HQFWFg@Fi@NwBJy@NmANq@F_@FYBSBYDe@?a@AQCm@A]?WBWDWFQHOVe@HMFODOd@gBPm@J_@VoAJi@N{@PiAHu@@MF]XLFHz@jA~@pATLTFB@TSVSxAu@n@]"
+  },
+  {
+   "at": [
+    51.740218,
+    -0.309614
+   ],
+   "missedInstruction": "Turn right onto Drakes Drive.",
+   "wrongExitBearing": 61,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 194,
+   "connectorMetres": 1267,
+   "connector": "gqxzHti{@_@y@OYKUIOk@_Au@gAg@m@{@}@Y~@a@~@Ud@Yf@uBxCMN[d@QZMZMb@Kj@QjAERKZa@bABD^l@Rb@Vp@Rp@b@tABHBH|@cA\\[T[LM^a@f@g@^c@XWNOZ[ZYFG\\Y^UPMl@]t@e@f@]JGHKNVfClIJZ~@zC"
+  },
+  {
+   "at": [
+    51.738554,
+    -0.333811
+   ],
+   "missedInstruction": "Move left onto Abbots Avenue West.",
+   "wrongExitBearing": 15,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 7,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 354,
+   "connectorMetres": 1658,
+   "connector": "mhxzH`d`AV~AgAt@i@d@oAlAaBnBqAmDUi@CKGFSZW^Ub@Wj@Ob@Mh@Kh@Gd@Gv@Ad@AZAZCNKPKJMDKB[CoAAi@Cq@GQCeAIy@Mu@SG\\Ml@gAnFCHg@`DQrASpAMz@OhAWfBGZANa@rCIn@EVStAALAHCFAFABCNKGGEKIMIi@e@U[IGMKSOAACAIGcAe@GEoAq@kBaAEAGCWOMGeAi@{@c@GEc@U"
+  },
+  {
+   "at": [
+    51.739379,
+    -0.343364
+   ],
+   "missedInstruction": "Turn right onto Vesta Avenue.",
+   "wrongExitBearing": 113,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 254,
+   "connectorMetres": 1401,
+   "connector": "ghxzH||aAf@{@|BuDV_@\\Y\\E\\FZXZp@`@bALf@VjBBLPnA^lCi@XMHa@RGBCDgBfA]PQJWNGNCJAD?l@TVvCdBb@XPRLX@JBLe@R{Ap@WNi@T{Ar@oAr@}@h@GBGBKFsAl@KDWJy@\\}Ap@}@`@aA\\GDi@V]PEDUTILOEm@u@QW"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 168,
+  "loopRadiusMetres": 1975,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    51.742583,
+    -0.311684
+   ],
+   [
+    51.737651,
+    -0.34666
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "st-albans-g01": 0.0,
+  "st-albans-g02": 0.0,
+  "st-albans-g03": 0.0,
+  "st-albans-g04": 0.007,
+  "st-albans-g05": 0.316,
+  "st-albans-g06": 0.361,
+  "st-albans-g07": 0.483,
+  "st-albans-g09": 0.639,
+  "st-albans-g10": 0.353,
+  "st-albans-g11": 0.145,
+  "st-albans-g12": 0.208,
+  "st-albans-g13": 0.0,
+  "st-albans-g14": 0.0,
+  "st-albans-g15": 0.0
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 72.2,
+ "version": 1,
+ "generatedAt": "2026-12-22T13:55:45Z"
+}

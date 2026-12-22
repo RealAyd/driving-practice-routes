@@ -1,0 +1,695 @@
+{
+ "id": "barnet-london-g09",
+ "centreId": "barnet-london",
+ "vehicle": "car",
+ "sector": 192,
+ "title": "Totteridge Lane and High Road",
+ "distanceMetres": 8964,
+ "durationSeconds": 1458,
+ "geometry": "iafzHblc@nAcBl@w@@AFICIAAEMXa@hAuAx@iALOHMd@k@jBeCxAmBn@{@X_@p@y@@?`@i@p@y@BC@Ar@y@Na@@ADG`@]HIFEJG\\WNELEFBf@On@WNEPGh@KXGBAf@K\\Kp@[XOh@[NKnAw@h@]DC??hAu@PMJI^Yf@g@p@s@z@mANSFIt@cA~@{@\\Yb@]ZOLKv@c@\\SPINIh@UTG`@KLCnAW~@OXCbAOz@MTEj@IHCHOLCF?DALF~Co@d@KnBa@DAHATGb@WJCDCNERGb@KJERELC`@IDAFAD@H@RB\\EJSd@CB?XAXLF?VALIj@Dp@J\\JD@FBFBFLTHLGFDFDj@^`Al@bAl@NJb@Rd@RJPd@TB@t@TpA^H@HBD?j@BZDB?F@F?TBh@DH@H@XBb@FL@NBR@D@F?ZBbCHENm@bCa@|BQxAG\\??E^Gb@K`AEXARANAR?N@PD\\TlA`@tBR`ABV?N?NCROlA{BuAyCeB{@c@cAg@}GiDiAc@a@OuAi@uCgA{Ai@}B}@yAm@s@SGxBAF?RAZ?X?^?n@ANA|@A^Gl@Gl@SzAOjAMx@AFEZYhB??SvAO~@Ih@Gf@GlACb@AZ?VAz@@n@?R@b@FnB?z@?|AArA?JAd@?nABvDBh@Bz@Dv@Bb@@J?FHz@DdA@|@DdAD^Dl@Hz@Db@D^D`@@PJz@PhAH`@Fl@Ft@D|A@`B@pA@V@dA@h@Ab@EbAAJAZ_@nCGd@Id@G`@Oj@EJ_AxBGPWh@m@zAKTS`@Ud@GLg@`AeAnBCDCDGBA@G@U@E@K@I?K@_@BaAFQDIDABIFKJIHSVQTOVIRQ^EJGNADe@fB_@`Bw@i@UIME_@G[Kw@i@OGwBm@CbBBcBvBl@NFv@h@ZJ^Fb@Nv@h@^aBd@gB@EFODKP_@HSJi@H]DKH]@G@Q@G?I?E?IGKS[QUq@o@aBmAuAkAw@k@oBoA??qAw@i@Qe@M{@COEQOKKc@g@]De@TmA`@gCn@k@Nc@EMAUGUOq@{@[qBc@aBMWyC}BmB{AuAgA_@WIG{@]]KqC{@qBy@a@OGCECMGWMuEaC_@QQIQGkBYMCQGOKUQi@e@s@m@KGME@K?cE@aA@k@@aB?G@I}@AI?i@LK?IEAAEACCAG?G?Oj@qCBKDSJMLi@FUb@qBLm@Pk@Pg@Pc@N[DGHM`@k@dBaCDLDJJM",
+ "selfOverlap": 0.036,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.645812,
+   "longitude": -0.186415,
+   "heading": 142.9
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.638332,
+   "longitude": -0.179292,
+   "heading": 155.2
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.630012,
+   "longitude": -0.174747,
+   "heading": 166.9
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.623246,
+   "longitude": -0.178495,
+   "heading": 288.9
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.629374,
+   "longitude": -0.178455,
+   "heading": 17.0
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.630712,
+   "longitude": -0.19108,
+   "heading": 257.2
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.63467,
+   "longitude": -0.202632,
+   "heading": 15.3
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.635744,
+   "longitude": -0.198634,
+   "heading": 23.7
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.643702,
+   "longitude": -0.194392,
+   "heading": 17.2
+  },
+  {
+   "name": "Barnet (London) test centre",
+   "latitude": 51.645812,
+   "longitude": -0.186415,
+   "heading": 142.5
+  }
+ ],
+ "contentHash": "a3d80d1f9dfdc874",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 9,
+  "stopSigns": 1,
+  "giveWaySigns": 4,
+  "railwayCrossings": 0,
+  "leftTurns": 6,
+  "rightTurns": 7,
+  "uTurns": 1,
+  "roadClassMetres": {
+   "primary": 4812,
+   "street": 2295,
+   "tertiary": 1742,
+   "service": 115,
+   "unknown": 0
+  },
+  "centreAccessMetres": {
+   "service": 104
+  },
+  "speedLimitMetres": {
+   "20 mph": 1456,
+   "30 mph": 7393
+  },
+  "unknownSpeedLimitMetres": 115,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Totteridge Lane",
+   "High Road",
+   "Barnet Lane",
+   "Pricklers Hill",
+   "Ridgeview Road",
+   "Lime Grove"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southeast on Western Parade.",
+   "name": "Western Parade",
+   "type": "depart",
+   "modifier": "",
+   "distance": 96,
+   "duration": 54,
+   "location": [
+    51.645812,
+    -0.186415
+   ]
+  },
+  {
+   "instruction": "Turn left onto Raydean Road.",
+   "name": "Raydean Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 11,
+   "duration": 12,
+   "location": [
+    51.645128,
+    -0.185579
+   ]
+  },
+  {
+   "instruction": "Turn right onto Pricklers Hill/A1000. Continue on A1000.",
+   "name": "Pricklers Hill",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 887,
+   "duration": 91,
+   "location": [
+    51.645193,
+    -0.18545
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Pricklers Hill",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.638346,
+    -0.179303
+   ]
+  },
+  {
+   "instruction": "Drive southeast on High Road/A1000.",
+   "name": "High Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 998,
+   "duration": 255,
+   "location": [
+    51.638346,
+    -0.179303
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.630012,
+    -0.174747
+   ]
+  },
+  {
+   "instruction": "Drive south on High Road/A1000.",
+   "name": "High Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 846,
+   "duration": 105,
+   "location": [
+    51.630012,
+    -0.174747
+   ]
+  },
+  {
+   "instruction": "Turn right onto Woodside Lane.",
+   "name": "Woodside Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 150,
+   "duration": 26,
+   "location": [
+    51.622686,
+    -0.176529
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Woodside Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.623247,
+    -0.178501
+   ]
+  },
+  {
+   "instruction": "Drive west on Woodside Lane.",
+   "name": "Woodside Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 256,
+   "duration": 36,
+   "location": [
+    51.623247,
+    -0.178501
+   ]
+  },
+  {
+   "instruction": "Turn right onto Ridgeview Road.",
+   "name": "Ridgeview Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 740,
+   "duration": 121,
+   "location": [
+    51.623105,
+    -0.181976
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ridgeview Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.629374,
+    -0.178455
+   ]
+  },
+  {
+   "instruction": "Drive north on Naylor Road.",
+   "name": "Naylor Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 82,
+   "duration": 23,
+   "location": [
+    51.629374,
+    -0.178455
+   ]
+  },
+  {
+   "instruction": "Turn left onto Totteridge Lane/A5109.",
+   "name": "Totteridge Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 914,
+   "duration": 113,
+   "location": [
+    51.630085,
+    -0.178126
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Totteridge Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.630712,
+    -0.19108
+   ]
+  },
+  {
+   "instruction": "Drive west on Totteridge Lane/A5109. Continue on A5109.",
+   "name": "Totteridge Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1049,
+   "duration": 111,
+   "location": [
+    51.630712,
+    -0.19108
+   ]
+  },
+  {
+   "instruction": "Turn right onto Lime Grove.",
+   "name": "Lime Grove",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 47,
+   "duration": 16,
+   "location": [
+    51.634278,
+    -0.202888
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lime Grove",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.63467,
+    -0.202632
+   ]
+  },
+  {
+   "instruction": "Drive north on Lime Grove.",
+   "name": "Lime Grove",
+   "type": "depart",
+   "modifier": "",
+   "distance": 189,
+   "duration": 32,
+   "location": [
+    51.63467,
+    -0.202632
+   ]
+  },
+  {
+   "instruction": "Make a right U-turn to stay on Lime Grove.",
+   "name": "Lime Grove",
+   "type": "continue",
+   "modifier": "uturn",
+   "distance": 236,
+   "duration": 41,
+   "location": [
+    51.636025,
+    -0.202518
+   ]
+  },
+  {
+   "instruction": "Turn left onto Totteridge Village/A5109.",
+   "name": "Totteridge Village",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 118,
+   "duration": 11,
+   "location": [
+    51.634278,
+    -0.202888
+   ]
+  },
+  {
+   "instruction": "Turn left onto Barnet Lane.",
+   "name": "Barnet Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 350,
+   "duration": 43,
+   "location": [
+    51.633707,
+    -0.20145
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Barnet Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.635733,
+    -0.198642
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Barnet Lane.",
+   "name": "Barnet Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 997,
+   "duration": 115,
+   "location": [
+    51.635733,
+    -0.198642
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Barnet Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.643702,
+    -0.194392
+   ]
+  },
+  {
+   "instruction": "Drive north on Barnet Lane.",
+   "name": "Barnet Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 395,
+   "duration": 66,
+   "location": [
+    51.643702,
+    -0.194392
+   ]
+  },
+  {
+   "instruction": "Turn right onto Westcombe Drive.",
+   "name": "Westcombe Drive",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 150,
+   "duration": 37,
+   "location": [
+    51.647026,
+    -0.192502
+   ]
+  },
+  {
+   "instruction": "Turn left onto Fairfield Way.",
+   "name": "Fairfield Way",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 83,
+   "duration": 52,
+   "location": [
+    51.646985,
+    -0.190327
+   ]
+  },
+  {
+   "instruction": "Turn right onto Barnet Hill/A1000. Continue on A1000.",
+   "name": "Barnet Hill",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 348,
+   "duration": 81,
+   "location": [
+    51.647722,
+    -0.190324
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 11,
+   "duration": 8,
+   "location": [
+    51.645932,
+    -0.186357
+   ]
+  },
+  {
+   "instruction": "Turn left onto Western Parade.",
+   "name": "Western Parade",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 8,
+   "duration": 11,
+   "location": [
+    51.645871,
+    -0.186488
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Western Parade",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.645812,
+    -0.186415
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "442 geometry points over 9 connected sections; largest checkpoint snap 1.7 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T14:06:13Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "fail",
+   "detail": "1 U-turn manoeuvre(s); short unsuitable section: service 11 m; note: starts and finishes on the centre's own access road (service 104 m)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T14:06:13Z",
+   "blocking": true
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "24 min, 5.6 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T14:06:13Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 9 signal-controlled junctions, 13 turns, 2 speed-limit bands, 3 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T14:06:13Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T14:06:13Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "10 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 1.7 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T14:06:13Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T14:06:13Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 4% of its own roads; shares 79% with barnet-london-g08",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T14:06:22Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.622686,
+    -0.176529
+   ],
+   "missedInstruction": "Turn right onto Woodside Lane.",
+   "wrongExitBearing": 179,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 143,
+   "connectorMetres": 668,
+   "connector": "smazHlna@|@@T@E{AE{@A[ImB_DKwCKGtBA\\GnCF?ZBbCHENm@bCa@|BQxAG\\"
+  },
+  {
+   "at": [
+    51.623105,
+    -0.181976
+   ],
+   "missedInstruction": "Turn right onto Ridgeview Road.",
+   "wrongExitBearing": 289,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 372,
+   "connectorMetres": 2291,
+   "connector": "itazHxub@Ah@BVDNDL~AdBq@vCGVw@pDGZCHALg@rCG^IVCJCLDDb@^l@l@\\\\RVLZf@zAL`@dB`Gj@hBEFANEt@EZCXCFFBHDVHRJHBF@B]DYH_@@O?KOEOGMIMQMSk@iBeBaGMa@g@{AM[SW]]m@m@c@_@EEBMBKHWF_@f@sC@MBIF[v@qDFWp@wC_BeBEMEOCW@i@@S@SHs@@SJu@@G{BuAyCeB{@c@cAg@}GiDiAc@a@OuAi@uCgA{Ai@}B}@"
+  },
+  {
+   "at": [
+    51.634278,
+    -0.202888
+   ],
+   "missedInstruction": "Turn right onto Lime Grove.",
+   "wrongExitBearing": 296,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 795,
+   "connectorMetres": 7072,
+   "connector": "gzczH`xf@Ch@EtAMzBApA@jB?RB`@@^FtABjBBtADlAFpABn@Df@Dp@Bb@@DDb@BVBP@BPtADVJv@Hj@NbBJvAFt@NvAHt@b@`DD\\L~@BRLdAT|A@FN`ABJTnAh@~Cf@nELlBHlAT|Bd@xEH|@HlARnBZfDDb@NbAFj@TlADRFd@NbANzARfC^jEHdAFb@BXNdAF\\DZFr@@b@?xA@^Dh@D^D^@FBNHf@Jr@B\\?`@?b@Cr@AFCp@?n@BnABx@Bz@A~B?b@?bB?l@?V?H?jCAvCAlAFr@DRLl@f@lBDRXlAV`AZdATp@h@zAJX`@jAd@vAP`@FLJPV\\RZJN`@n@V\\ZZh@l@z@r@RJd@L@UHk@T}AJUHa@n@eBBGn@}AZu@`@_AtB{DVk@FQNc@DMT}@Ha@DYFFB@HPH^?RSAOHMHSVELOb@GPWj@uBzDa@~@[t@o@|ACFo@dBI`@Ez@?FDrACLAHCDCJKEEAMCe@MSK{@s@i@m@[[W]a@o@KOS[W]KQGMQa@e@wAa@kAKYi@{AUq@[eAWaAYmAESg@mBMm@ESGs@@mA@wC?kC?I?W?m@?cB?c@@_CC{@Cy@CoA?o@Bq@@GBs@?c@?a@C]Ks@Ig@COAGE_@E_@Ei@A_@?yAAc@Gs@E[G]OeACYGc@IeA_@kESgCO{AOcAGe@ESUmAGk@OcAEc@[gDSoBImAI}@e@yEU}BImAMmBg@oEi@_DUoACKOaAAGU}AMeACSM_AE]c@aDIu@OwAGu@KwAOcBIk@Kw@EWQuAACCQCWEc@AECc@Eq@Eg@Co@GqAEmACuACkBGuAA_@Ca@?SAkB@qAL{BDuAFoAFm@Ls@DW^aBd@gB@EFODKP_@HSJi@H]DKH]@G@Q@G?I?E?IGKS[QUq@o@aBmAuAkAw@k@oBoA"
+  },
+  {
+   "at": [
+    51.634278,
+    -0.202888
+   ],
+   "missedInstruction": "Turn left onto Totteridge Village/A5109.",
+   "wrongExitBearing": 296,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 795,
+   "connectorMetres": 7072,
+   "connector": "gzczH`xf@Ch@EtAMzBApA@jB?RB`@@^FtABjBBtADlAFpABn@Df@Dp@Bb@@DDb@BVBP@BPtADVJv@Hj@NbBJvAFt@NvAHt@b@`DD\\L~@BRLdAT|A@FN`ABJTnAh@~Cf@nELlBHlAT|Bd@xEH|@HlARnBZfDDb@NbAFj@TlADRFd@NbANzARfC^jEHdAFb@BXNdAF\\DZFr@@b@?xA@^Dh@D^D^@FBNHf@Jr@B\\?`@?b@Cr@AFCp@?n@BnABx@Bz@A~B?b@?bB?l@?V?H?jCAvCAlAFr@DRLl@f@lBDRXlAV`AZdATp@h@zAJX`@jAd@vAP`@FLJPV\\RZJN`@n@V\\ZZh@l@z@r@RJd@L@UHk@T}AJUHa@n@eBBGn@}AZu@`@_AtB{DVk@FQNc@DMT}@Ha@DYFFB@HPH^?RSAOHMHSVELOb@GPWj@uBzDa@~@[t@o@|ACFo@dBI`@Ez@?FDrACLAHCDCJKEEAMCe@MSK{@s@i@m@[[W]a@o@KOS[W]KQGMQa@e@wAa@kAKYi@{AUq@[eAWaAYmAESg@mBMm@ESGs@@mA@wC?kC?I?W?m@?cB?c@@_CC{@Cy@CoA?o@Bq@@GBs@?c@?a@C]Ks@Ig@COAGE_@E_@Ei@A_@?yAAc@Gs@E[G]OeACYGc@IeA_@kESgCO{AOcAGe@ESUmAGk@OcAEc@[gDSoBImAI}@e@yEU}BImAMmBg@oEi@_DUoACKOaAAGU}AMeACSM_AE]c@aDIu@OwAGu@KwAOcBIk@Kw@EWQuAACCQCWEc@AECc@Eq@Eg@Co@GqAEmACuACkBGuAA_@Ca@?SAkB@qAL{BDuAFoAFm@Ls@DW^aBd@gB@EFODKP_@HSJi@H]DKH]@G@Q@G?I?E?IGKS[QUq@o@aBmAuAkAw@k@oBoA"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 192,
+  "loopRadiusMetres": 2511,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    51.624101,
+    -0.176353
+   ],
+   [
+    51.634129,
+    -0.202428
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "barnet-london-g01": 0.0,
+  "barnet-london-g02": 0.0,
+  "barnet-london-g03": 0.0,
+  "barnet-london-g04": 0.0,
+  "barnet-london-g05": 0.212,
+  "barnet-london-g06": 0.212,
+  "barnet-london-g07": 0.339,
+  "barnet-london-g08": 0.792,
+  "barnet-london-g10": 0.526,
+  "barnet-london-g11": 0.405,
+  "barnet-london-g12": 0.208,
+  "barnet-london-g13": 0.208,
+  "barnet-london-g14": 0.0,
+  "barnet-london-g15": 0.0
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Turn, access and direction restrictions: 1 U-turn manoeuvre(s); short unsuitable section: service 11 m; note: starts and finishes on the centre's own access road (service 104 m)"
+ ],
+ "score": 54.7,
+ "version": 1,
+ "generatedAt": "2026-12-22T14:06:22Z"
+}

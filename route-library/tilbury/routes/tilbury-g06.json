@@ -1,0 +1,573 @@
+{
+ "id": "tilbury-g06",
+ "centreId": "tilbury",
+ "vehicle": "car",
+ "sector": 120,
+ "title": "Dock Road and St Andrew's Road",
+ "distanceMetres": 7448,
+ "durationSeconds": 846,
+ "geometry": "}rbyHmqcAHIJQ\\w@rEiK~AkDL[J[DMD[NkB@SHg@Hg@Ak@J}Af@wGHqADmC@y@@y@?}@FiE@gAB_B@i@?y@BiABsB?U?G?E?O@MOASAyCKO?kDMcBGo@AMD{@TMDa@LYD_@@_@Ea@EwB]QCkAUg@MKEg@Qm@Su@UWIgAQ]EMAAUGuDIuFFsK@qC@eA?]L@J@|@F??`BLxBVJ@dCTd@DbAHvCXdCRT@P@Z@fAJpDXB?D?BCJMAUCQOaBWgCKeAE]]uDMoAQaBK}@K_AQkBASCW?YAcAAmA?s@CaDAaB@kB@sC@iB?{@?GB_@~@TVFt@PnAT`@HRB^FF@NBH@HBPHFBHDHDJHFBDDJHJJHHFHTZ`@n@Xd@RZHJHJV\\VXVVVTf@`@Kf@O^U^WZ]\\WZd@|BdB|GhBpFv@bCbA`DDNpC|I`@rA`@tAZtATfANtALxADb@NxBB|@?p@?j@Bj@?XCVI^CVCXIf@Kl@Kh@I^ADUp@{@xBUd@c@vAc@dBYhAEPa@lA]t@_@x@u@lAa@l@aAtAeCdEeAjBgAzBqDnIc@bAc@jAOh@W|@Ql@I^Uv@aGjNO\\Yr@KVAVqApCeAzBa@r@c@j@SR_@Va@Ru@P_@?_@?s@K}@Q_AUu@ScAUk@OA?SCOAI@GDSPGJEJGHQLQFQ@SCWQMMISIUEWCY?Y@YDYFUHSJQHIJGJELAJ?H@HBHDNGVCNEHEREJERGXEbAAT?TFRHHBJBTKDCTOBIDGDEDCF?F@D@DFN@\\?`@?`@HTARCh@KVIZSf@g@Zi@R]h@gATk@La@DQ",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.464313,
+   "longitude": 0.351108,
+   "heading": 139.7
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.462598,
+   "longitude": 0.363697,
+   "heading": 2.7
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.467877,
+   "longitude": 0.369909,
+   "heading": 183.7
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.463225,
+   "longitude": 0.375331,
+   "heading": 88.2
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.45899,
+   "longitude": 0.372246,
+   "heading": 235.2
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.459022,
+   "longitude": 0.359124,
+   "heading": 320.6
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.465369,
+   "longitude": 0.347792,
+   "heading": 340.4
+  },
+  {
+   "name": "Tilbury test centre",
+   "latitude": 51.464313,
+   "longitude": 0.351108,
+   "heading": 112.5
+  }
+ ],
+ "contentHash": "868f893ec2ef9248",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 1,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 3,
+  "rightTurns": 4,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 3267,
+   "primary": 1983,
+   "trunk": 1817,
+   "street": 382,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "30 mph": 1603,
+   "40 mph": 1376
+  },
+  "unknownSpeedLimitMetres": 4468,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Dock Road",
+   "St Andrew's Road",
+   "St Chad's Road",
+   "Brennan Road",
+   "Feenan Highway",
+   "Fort Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southeast on Dock Road.",
+   "name": "Dock Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 959,
+   "duration": 154,
+   "location": [
+    51.464313,
+    0.351108
+   ]
+  },
+  {
+   "instruction": "Turn left onto St Chad's Road/A126.",
+   "name": "St Chad's Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 105,
+   "duration": 20,
+   "location": [
+    51.461654,
+    0.363623
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "St Chad's Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.462598,
+    0.363697
+   ]
+  },
+  {
+   "instruction": "Drive north on St Chad's Road/A126.",
+   "name": "St Chad's Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 637,
+   "duration": 80,
+   "location": [
+    51.462598,
+    0.363697
+   ]
+  },
+  {
+   "instruction": "Turn right onto Raphael Avenue.",
+   "name": "Raphael Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 382,
+   "duration": 48,
+   "location": [
+    51.468243,
+    0.364464
+   ]
+  },
+  {
+   "instruction": "Turn right onto Feenan Highway.",
+   "name": "Feenan Highway",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 49,
+   "duration": 5,
+   "location": [
+    51.468281,
+    0.369962
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Feenan Highway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.46784,
+    0.369905
+   ]
+  },
+  {
+   "instruction": "Drive south on Feenan Highway.",
+   "name": "Feenan Highway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 618,
+   "duration": 74,
+   "location": [
+    51.46784,
+    0.369905
+   ]
+  },
+  {
+   "instruction": "Turn left onto Brennan Road.",
+   "name": "Brennan Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 442,
+   "duration": 59,
+   "location": [
+    51.462334,
+    0.369147
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Brennan Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.463225,
+    0.375331
+   ]
+  },
+  {
+   "instruction": "Drive east on Brennan Road.",
+   "name": "Brennan Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 250,
+   "duration": 35,
+   "location": [
+    51.463225,
+    0.375331
+   ]
+  },
+  {
+   "instruction": "Turn right onto Fort Road.",
+   "name": "Fort Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 449,
+   "duration": 37,
+   "location": [
+    51.463203,
+    0.378935
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 99,
+   "duration": 16,
+   "location": [
+    51.459578,
+    0.376473
+   ]
+  },
+  {
+   "instruction": "Turn left.",
+   "name": "",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 266,
+   "duration": 25,
+   "location": [
+    51.460223,
+    0.375518
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.45899,
+    0.372246
+   ]
+  },
+  {
+   "instruction": "Drive southwest on A1089.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1064,
+   "duration": 80,
+   "location": [
+    51.45899,
+    0.372246
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.459022,
+    0.359124
+   ]
+  },
+  {
+   "instruction": "Drive northwest on A1089/St Andrew's Road.",
+   "name": "St Andrew's Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1064,
+   "duration": 91,
+   "location": [
+    51.459022,
+    0.359124
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "St Andrew's Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.465369,
+    0.347792
+   ]
+  },
+  {
+   "instruction": "Drive north on A1089/St Andrew's Road.",
+   "name": "St Andrew's Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 327,
+   "duration": 34,
+   "location": [
+    51.465369,
+    0.347792
+   ]
+  },
+  {
+   "instruction": "Enter Thurrock Park Way Roundabout and take the 4th exit onto Dock Road.",
+   "name": "Dock Road",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 426,
+   "duration": 46,
+   "location": [
+    51.468234,
+    0.348047
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Dock Road.",
+   "name": "Dock Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 311,
+   "duration": 44,
+   "location": [
+    51.466667,
+    0.349454
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Dock Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.464313,
+    0.351108
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "302 geometry points over 7 connected sections; largest checkpoint snap 4.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T13:59:56Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T13:59:56Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "14 min, 4.6 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T13:59:56Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 1 signal-controlled junctions, 7 turns, 2 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T13:59:56Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T13:59:56Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "8 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T13:59:56Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T13:59:56Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 0% of its own roads; shares 71% with tilbury-g05",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T14:00:12Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.461654,
+    0.363623
+   ],
+   "missedInstruction": "Turn left onto St Chad's Road/A126.",
+   "wrongExitBearing": 93,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 104,
+   "connectorMetres": 531,
+   "connector": "ebbyHsdfA??MEKIIOMIEOBgB?wCDi@Bg@F\\BBJLDAPARBJ?NNFBDFBFBJC`CAjAAb@?LENW?QRSFAtA?LA`@?XOASAyCK"
+  },
+  {
+   "at": [
+    51.468243,
+    0.364464
+   ],
+   "missedInstruction": "Turn right onto Raphael Avenue.",
+   "wrongExitBearing": 8,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 96,
+   "connectorMetres": 724,
+   "connector": "yncyHyefAUGc@O{Ae@{@[s@e@uAeADONm@Jm@Bw@@o@As@Ks@Ki@Sm@K[PUvCoDlBaCX]\\_@JMBAFEDCFCBCDAFCBADCDAFAB?B?BAB?B?B?J?B?@?D@L@J@|@F"
+  },
+  {
+   "at": [
+    51.462334,
+    0.369147
+   ],
+   "missedInstruction": "Turn left onto Brennan Road.",
+   "wrongExitBearing": 244,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 172,
+   "connectorMetres": 1149,
+   "connector": "qebyHa}fAPrARvBZtDF\\BBJLDAPARBJ?NNFBDFBFBJC`CAjAAb@?LENW?QRSFMEKIIOMIEOBgB?wCDi@Bg@[uDSwBc@oDCe@Ia@AUCQOaBWgCKeAE]]uDMoAQaBK}@K_AQkBASCW?YAcAAmA?s@"
+  },
+  {
+   "at": [
+    51.459578,
+    0.376473
+   ],
+   "missedInstruction": "Turn right.",
+   "wrongExitBearing": 206,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 384,
+   "connectorMetres": 3207,
+   "connector": "krayHmmhANHb@Xf@^n@f@`@ZJFh@`@TNXPTLRJd@PXH^J`@Ht@Jf@HLBF@FBDBDBBDDDBDBDBF@FBD@H@H@JB^VvETzDFbADtADtA@nA?F@fA?fA@^?N?F@J?H?H@N@LBP@LBRDP?@@FDLDRFRFJDLDHFLJPJNFFLLFDHHFDJFFBNFJB\\Fv@HrBVnBTd@FF@F@JBZHFHB@@B@BJNPZDHTd@FL@DBDHVDRFZLr@Hr@@b@B`@?Z@\\?b@?J?fABP?D?DBR@N@B@B?D@B?D?DADADABC@C@A@C?CACCACCE?EAG@E?C@C@C@A@QBO?I@EBQ?gA?K?c@A]?[Ca@Ac@Is@Ms@G[ESIWCEAEGMUe@EIQ[KOACACCAGI[IKCGAGAe@GoBUsBWw@I]GKCOGGCKGGEIIGEMMGGKOKQGMEIEMGKGSESEMAG?AEQCSAMCQAMAO?I?IAK?G?OA_@?gAAgA?GAoAEuAEuAGcAU{DWwEC_@AKAIAICEAGCGCECEEECEECECGCGAMCg@Iu@Ka@I_@KYIe@QSKUMYQUOi@a@KGa@[o@g@g@_@c@YOIMMo@g@a@YKf@O^U^WZ]\\WZd@|BdB|GhBpF"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 120,
+  "loopRadiusMetres": 900,
+  "viaCount": 2,
+  "viaSpreadDegrees": 55,
+  "vias": [
+   [
+    51.467336,
+    0.364199
+   ],
+   [
+    51.459754,
+    0.358094
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "tilbury-g01": 0.196,
+  "tilbury-g02": 0.358,
+  "tilbury-g03": 0.358,
+  "tilbury-g04": 0.408,
+  "tilbury-g05": 0.709,
+  "tilbury-g07": 0.134,
+  "tilbury-g08": 0.0,
+  "tilbury-g09": 0.101,
+  "tilbury-g10": 0.101,
+  "tilbury-g11": 0.101,
+  "tilbury-g12": 0.0,
+  "tilbury-g13": 0.196,
+  "tilbury-g14": 0.196,
+  "tilbury-g15": 0.196
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Estimated duration and distance: 14 min, 4.6 miles (target about 30 min; free-flow estimate, real traffic varies)"
+ ],
+ "score": 42.3,
+ "version": 1,
+ "generatedAt": "2026-12-22T14:00:12Z"
+}

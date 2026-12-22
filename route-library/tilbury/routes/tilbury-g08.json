@@ -1,0 +1,639 @@
+{
+ "id": "tilbury-g08",
+ "centreId": "tilbury",
+ "vehicle": "car",
+ "sector": 168,
+ "title": "Dock Road and St Andrew's Road",
+ "distanceMetres": 5512,
+ "durationSeconds": 813,
+ "geometry": "}rbyHmqcAHIJQ\\w@rEiK~AkDL[J[DMD[NkB@SHg@Hg@NI@CFMp@aBrAuCRg@z@mBh@oATg@LW`@eAj@mAn@wAb@_AvAeDRa@m@_AIGIGMAoBGKAw@CE`D?F@L~@|Av@pAo@vAk@lAa@dAMVUf@i@nA{@lBSf@sAtCq@`BGLABOHIf@If@AROjBEZELKZMZ_BjDs@~A_DhH]v@KPIHEPM`@Uj@i@fAS\\[h@g@f@[RWHi@JSBU@a@H[?G?MFQRAJCFEHCDGBI@GAGEGIKGCAe@OKCICSIUGU?cA@YDSFKDO\\INCJCFCJAX@HZp@FLHHNJF@JD`@JtD~@dAPl@FF@`@?d@Ep@W\\SVWd@k@xAkC~AmDLIJWXs@LLJNLPRZ@BX^v@pABr@FLRh@Zt@H\\Nr@Dj@B^?d@^Fd@Dv@@\\Cb@Eb@Md@U`@_@JKL^X|@V~A\\rB^p@_@q@UoAGc@W_BY}@M_@KJa@^e@Tc@Lc@D]Bw@Ae@E_@G?e@C_@Ek@Os@I][u@Si@GMSE[IGIU_@OSk@_AMKC?GAI?MHqApCeAzBa@r@c@j@SR]Vc@Ru@P_@?_@?s@Ks@MIC_AUu@ScAUk@OA?SCOAI@GDSPGJEJGHQLQFQ@SCWQMMISIUEWCY?Y@YDYFUHSJQHIJGJELAJ?H@HBHDNGVCNEHEREJERGXEbAAT?TFRHHBJBTKDCTOBIDGDEDCF?F@D@DFN@\\?`@?`@HTARCh@KVIZSf@g@Zi@R]h@gATk@La@DQ",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.464313,
+   "longitude": 0.351108,
+   "heading": 139.7
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.459593,
+   "longitude": 0.36165,
+   "heading": 2.8
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.46325,
+   "longitude": 0.353019,
+   "heading": 310.6
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.466101,
+   "longitude": 0.347755,
+   "heading": 186.2
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.460676,
+   "longitude": 0.346825,
+   "heading": 67.6
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.466651,
+   "longitude": 0.347733,
+   "heading": 10.2
+  },
+  {
+   "name": "Tilbury test centre",
+   "latitude": 51.464313,
+   "longitude": 0.351108,
+   "heading": 112.5
+  }
+ ],
+ "contentHash": "a51debd23b06d09c",
+ "situations": {
+  "roundabouts": 4,
+  "trafficSignals": 0,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 7,
+  "rightTurns": 4,
+  "uTurns": 1,
+  "roadClassMetres": {
+   "tertiary": 2529,
+   "street": 1799,
+   "trunk": 1184,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "10 mph": 287,
+   "30 mph": 2797,
+   "40 mph": 1077
+  },
+  "unknownSpeedLimitMetres": 1351,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Dock Road",
+   "St Andrew's Road",
+   "Calcutta Road",
+   "Sydney Road",
+   "Auckland Close"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southeast on Dock Road.",
+   "name": "Dock Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 418,
+   "duration": 68,
+   "location": [
+    51.464313,
+    0.351108
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Dock Road.",
+   "name": "Dock Road",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 496,
+   "duration": 71,
+   "location": [
+    51.462132,
+    0.355893
+   ]
+  },
+  {
+   "instruction": "Turn left onto Auckland Close.",
+   "name": "Auckland Close",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 55,
+   "duration": 16,
+   "location": [
+    51.459189,
+    0.36124
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Auckland Close",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.459593,
+    0.36165
+   ]
+  },
+  {
+   "instruction": "Drive north on Auckland Close.",
+   "name": "Auckland Close",
+   "type": "depart",
+   "modifier": "",
+   "distance": 100,
+   "duration": 16,
+   "location": [
+    51.459593,
+    0.36165
+   ]
+  },
+  {
+   "instruction": "Turn left onto Sydney Road.",
+   "name": "Sydney Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 155,
+   "duration": 34,
+   "location": [
+    51.460486,
+    0.361722
+   ]
+  },
+  {
+   "instruction": "Turn right onto Dock Road.",
+   "name": "Dock Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 374,
+   "duration": 50,
+   "location": [
+    51.459909,
+    0.35992
+   ]
+  },
+  {
+   "instruction": "Turn left onto Calcutta Road.",
+   "name": "Calcutta Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 240,
+   "duration": 47,
+   "location": [
+    51.462132,
+    0.355893
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Calcutta Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.46325,
+    0.353019
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Dock Road.",
+   "name": "Dock Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 453,
+   "duration": 57,
+   "location": [
+    51.46325,
+    0.353019
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Dock Road.",
+   "name": "Dock Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 236,
+   "duration": 36,
+   "location": [
+    51.466362,
+    0.349281
+   ]
+  },
+  {
+   "instruction": "Enter Thurrock Park Way Roundabout and take the 1st exit onto A1089/St Andrew's Road.",
+   "name": "St Andrew's Road",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 250,
+   "duration": 26,
+   "location": [
+    51.46818,
+    0.348792
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "St Andrew's Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.466101,
+    0.347755
+   ]
+  },
+  {
+   "instruction": "Drive south on A1089/St Andrew's Road.",
+   "name": "St Andrew's Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 327,
+   "duration": 24,
+   "location": [
+    51.466101,
+    0.347755
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 244,
+   "duration": 46,
+   "location": [
+    51.463796,
+    0.350341
+   ]
+  },
+  {
+   "instruction": "Turn left.",
+   "name": "",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 179,
+   "duration": 19,
+   "location": [
+    51.462598,
+    0.347575
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 144,
+   "duration": 25,
+   "location": [
+    51.461044,
+    0.347946
+   ]
+  },
+  {
+   "instruction": "Make a right U-turn.",
+   "name": "",
+   "type": "continue",
+   "modifier": "uturn",
+   "distance": 55,
+   "duration": 17,
+   "location": [
+    51.460414,
+    0.346169
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.460676,
+    0.346825
+   ]
+  },
+  {
+   "instruction": "Drive east.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 89,
+   "duration": 16,
+   "location": [
+    51.460676,
+    0.346825
+   ]
+  },
+  {
+   "instruction": "Turn left.",
+   "name": "",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 179,
+   "duration": 28,
+   "location": [
+    51.461044,
+    0.347946
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 121,
+   "duration": 21,
+   "location": [
+    51.462598,
+    0.347575
+   ]
+  },
+  {
+   "instruction": "Move left.",
+   "name": "",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 105,
+   "duration": 38,
+   "location": [
+    51.463055,
+    0.349107
+   ]
+  },
+  {
+   "instruction": "Turn left onto A1089/St Andrew's Road.",
+   "name": "St Andrew's Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 374,
+   "duration": 50,
+   "location": [
+    51.463841,
+    0.349882
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "St Andrew's Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.466651,
+    0.347733
+   ]
+  },
+  {
+   "instruction": "Drive north on A1089/St Andrew's Road.",
+   "name": "St Andrew's Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 182,
+   "duration": 19,
+   "location": [
+    51.466651,
+    0.347733
+   ]
+  },
+  {
+   "instruction": "Enter Thurrock Park Way Roundabout and take the 4th exit onto Dock Road.",
+   "name": "Dock Road",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 426,
+   "duration": 45,
+   "location": [
+    51.468234,
+    0.348047
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Dock Road.",
+   "name": "Dock Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 311,
+   "duration": 43,
+   "location": [
+    51.466667,
+    0.349454
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Dock Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.464313,
+    0.351108
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "291 geometry points over 6 connected sections; largest checkpoint snap 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T13:59:59Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "fail",
+   "detail": "1 U-turn manoeuvre(s)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T13:59:59Z",
+   "blocking": true
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "14 min, 3.4 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T13:59:59Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "4 roundabouts, 0 signal-controlled junctions, 11 turns, 2 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T13:59:59Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T13:59:59Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "7 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T13:59:59Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "warn",
+   "detail": "2/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T13:59:59Z",
+   "blocking": true
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 42% with tilbury-g07",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T14:00:12Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.459189,
+    0.36124
+   ],
+   "missedInstruction": "Turn left onto Auckland Close.",
+   "wrongExitBearing": 130,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 191,
+   "connectorMetres": 1233,
+   "connector": "ypayH}teAP_@t@gBN[{@wA[]g@Sq@G_FOiAC{BIG?UAQ?AL?N?D?F?TCrBChA?x@Ah@C~AAfAGhE?|@Ax@Ax@ElCIpAg@vGK|A@j@If@If@AROjBEZELKZMZ_BjDs@~A"
+  },
+  {
+   "at": [
+    51.459909,
+    0.35992
+   ],
+   "missedInstruction": "Turn right onto Dock Road.",
+   "wrongExitBearing": 132,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 17,
+   "connectorMetres": 116,
+   "connector": "euayHqleAr@cBRa@m@_AIGIGMA"
+  },
+  {
+   "at": [
+    51.462598,
+    0.347575
+   ],
+   "missedInstruction": "Turn left.",
+   "wrongExitBearing": 351,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn"
+  },
+  {
+   "at": [
+    51.461044,
+    0.347946
+   ],
+   "missedInstruction": "Turn left.",
+   "wrongExitBearing": 152,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 168,
+  "loopRadiusMetres": 900,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    51.459189,
+    0.36124
+   ],
+   [
+    51.460414,
+    0.346169
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "tilbury-g01": 0.0,
+  "tilbury-g02": 0.0,
+  "tilbury-g03": 0.0,
+  "tilbury-g04": 0.0,
+  "tilbury-g05": 0.0,
+  "tilbury-g06": 0.0,
+  "tilbury-g07": 0.417,
+  "tilbury-g09": 0.0,
+  "tilbury-g10": 0.0,
+  "tilbury-g11": 0.0,
+  "tilbury-g12": 0.0,
+  "tilbury-g13": 0.0,
+  "tilbury-g14": 0.0,
+  "tilbury-g15": 0.0
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Turn, access and direction restrictions: 1 U-turn manoeuvre(s)",
+  "Estimated duration and distance: 14 min, 3.4 miles (target about 30 min; free-flow estimate, real traffic varies)"
+ ],
+ "score": 46.4,
+ "version": 1,
+ "generatedAt": "2026-12-22T14:00:12Z"
+}

@@ -1,0 +1,803 @@
+{
+ "id": "southend-on-sea-g11",
+ "centreId": "southend-on-sea",
+ "vehicle": "car",
+ "sector": 240,
+ "title": "Western Esplanade and East Street",
+ "distanceMetres": 10854,
+ "durationSeconds": 1838,
+ "geometry": "cbsyHcniC_An@IFu@f@@HJr@@FDPF`@h@rCXdBLt@Hn@@D?FLdADZHZ?DDLDR@F@LF^JZBH@BRn@Lh@f@rBBJb@fBXtAPx@Lh@Jd@Lf@l@pC`BzDn@|AN^~@vBp@vAHNdAvAVXZb@DENQn@g@??h@a@RKJGL?T@VBLDHNVn@JLNF^HhATb@LvAb@h@NNFFFFFJPR^BHDFFRDR@PF\\@BBDBFFNFJPPJDRFVFNFfBxBd@h@^h@PTFHDHRVBDFFn@j@JHrAhAFAB@fBxADB@@BHVPXRFA~@n@VJJBHDFLF@PD~@^JDLDF@BAFEDEDIBKBOJoADq@@KFI@SBOBKHSRm@n@uAFc@Je@J]@ILw@Hm@F]LL`@l@Zf@^f@LNZb@d@f@JLBH@L@RARC`@GbACZ?\\?b@?JE^Et@AP@JB@D@D@JsAFu@Fu@HgAFcAHw@F_A@IDe@`@aEBOd@qEZeDLoABOTwB@GJuAPeC@KHeBj@kKDgA@WZDAXGfA]vGMpBS~DGz@WnCMjAU|BUpBg@bFAN]vCQlAAHSdAIh@O`AIfAGt@Gt@KrAQxCEx@Ev@_@`Ia@vJGvAIpCCr@Cv@At@GdCEjAGlB]tKSjEEb@Iz@Kl@kApI]bCGd@AFCDEBE?C@G?a@EqBKKAkAEm@KUGIAE?g@Eg@?i@FM@c@E[G[K]Sa@YSQKGQMOOII[[e@c@_Ae@i@Kc@IcB[eAQq@OEASEYEIAq@?C?k@?{AA??_@AE?A?_@?U?a@Ag@A]?]Bk@?w@CG?W?C`@Df@GvBGhDG\\W@u@@sABs@@[EiASyAOcAKiEEgHCG?QCBTBVVnCBt@JpCDt@d@fJNdBDf@DTJRS^S^Wf@OV[^GFKFC@SH]LIBwAh@_@LYJyAh@yAh@c@LsA^YNc@RGDE@CBQHA@I]CWAIAWa@{FO{CEs@IkDAs@?E?uAB{BF{AN{BZoD@SH{A?W@[@YT{F@CFiB@K@WBYb@sKb@mLTuE@Q?ITuG@a@?qC?aAAaB?Q?M?wC?oAn@qGBk@DuC?UB}B?Q?IBsA?uK?O@y@PmADOxDwLTw@j@aBVw@v@cCl@kBBM??j@aBIa@CMMm@Q{@SeACI?ECIAIJGFEDElAs@hCcB^WRMv@e@d@WBA~@k@BATOG_@AMAGESEM?EI[E[MeA?GAEIo@Mu@YeBi@sCGa@EQAGKs@AIAGy@sEGWYgAd@U|Aw@xAhH",
+ "selfOverlap": 0.02,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.548655,
+   "longitude": 0.708979,
+   "heading": 335.0
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.544693,
+   "longitude": 0.69798,
+   "heading": 152.4
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.53735,
+   "longitude": 0.692487,
+   "heading": 197.1
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.534186,
+   "longitude": 0.698297,
+   "heading": 106.6
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.5339,
+   "longitude": 0.700118,
+   "heading": 101.8
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.534815,
+   "longitude": 0.694327,
+   "heading": 292.4
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.536258,
+   "longitude": 0.680299,
+   "heading": 290.2
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.543785,
+   "longitude": 0.679592,
+   "heading": 1.0
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.550541,
+   "longitude": 0.676724,
+   "heading": 261.7
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.554178,
+   "longitude": 0.674544,
+   "heading": 88.1
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 51.553021,
+   "longitude": 0.688649,
+   "heading": 88.2
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 51.55068,
+   "longitude": 0.701434,
+   "heading": 125.2
+  },
+  {
+   "name": "Southend-on-Sea test centre",
+   "latitude": 51.548655,
+   "longitude": 0.708979,
+   "heading": 244.1
+  }
+ ],
+ "contentHash": "e06de5436c0b386a",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 13,
+  "stopSigns": 0,
+  "giveWaySigns": 2,
+  "railwayCrossings": 0,
+  "leftTurns": 7,
+  "rightTurns": 6,
+  "uTurns": 1,
+  "roadClassMetres": {
+   "tertiary": 7661,
+   "secondary": 1286,
+   "primary": 695,
+   "service": 645,
+   "trunk": 292,
+   "street": 273,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 599,
+   "30 mph": 10160
+  },
+  "unknownSpeedLimitMetres": 95,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Western Esplanade",
+   "East Street",
+   "Hamlet Court Road",
+   "Kenilworth Gardens",
+   "Prittlewell Chase",
+   "Chalkwell Esplanade"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northwest on Penhurst Avenue.",
+   "name": "Penhurst Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 80,
+   "duration": 27,
+   "location": [
+    51.548655,
+    0.708979
+   ]
+  },
+  {
+   "instruction": "Turn left onto East Street/B1015. Continue on B1015.",
+   "name": "East Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 901,
+   "duration": 187,
+   "location": [
+    51.549304,
+    0.708495
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hamlet Court Road.",
+   "name": "Hamlet Court Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 44,
+   "duration": 8,
+   "location": [
+    51.545055,
+    0.697651
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hamlet Court Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.544709,
+    0.697966
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Hamlet Court Road.",
+   "name": "Hamlet Court Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 949,
+   "duration": 236,
+   "location": [
+    51.544709,
+    0.697966
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hamlet Court Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.53735,
+    0.692487
+   ]
+  },
+  {
+   "instruction": "Drive south on Hamlet Court Road.",
+   "name": "Hamlet Court Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 281,
+   "duration": 36,
+   "location": [
+    51.53735,
+    0.692487
+   ]
+  },
+  {
+   "instruction": "Turn right onto Shorefield Road.",
+   "name": "Shorefield Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 286,
+   "duration": 59,
+   "location": [
+    51.536107,
+    0.69567
+   ]
+  },
+  {
+   "instruction": "Turn left onto Western Esplanade.",
+   "name": "Western Esplanade",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 418,
+   "duration": 65,
+   "location": [
+    51.535136,
+    0.692467
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Western Esplanade",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.534186,
+    0.698297
+   ]
+  },
+  {
+   "instruction": "Drive east on Western Esplanade.",
+   "name": "Western Esplanade",
+   "type": "depart",
+   "modifier": "",
+   "distance": 130,
+   "duration": 18,
+   "location": [
+    51.534186,
+    0.698297
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Western Esplanade",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.5339,
+    0.700118
+   ]
+  },
+  {
+   "instruction": "Drive east on Western Esplanade.",
+   "name": "Western Esplanade",
+   "type": "depart",
+   "modifier": "",
+   "distance": 213,
+   "duration": 23,
+   "location": [
+    51.5339,
+    0.700118
+   ]
+  },
+  {
+   "instruction": "Make a right U-turn to stay on Western Esplanade.",
+   "name": "Western Esplanade",
+   "type": "continue",
+   "modifier": "uturn",
+   "distance": 645,
+   "duration": 82,
+   "location": [
+    51.533576,
+    0.703152
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Western Esplanade",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.534815,
+    0.694327
+   ]
+  },
+  {
+   "instruction": "Drive west on Western Esplanade.",
+   "name": "Western Esplanade",
+   "type": "depart",
+   "modifier": "",
+   "distance": 987,
+   "duration": 106,
+   "location": [
+    51.534815,
+    0.694327
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Western Esplanade",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.536258,
+    0.680299
+   ]
+  },
+  {
+   "instruction": "Drive west on Chalkwell Esplanade.",
+   "name": "Chalkwell Esplanade",
+   "type": "depart",
+   "modifier": "",
+   "distance": 991,
+   "duration": 144,
+   "location": [
+    51.536258,
+    0.680299
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Chalkwell Esplanade",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.543823,
+    0.679593
+   ]
+  },
+  {
+   "instruction": "Drive north on Chalkwell Avenue.",
+   "name": "Chalkwell Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 201,
+   "duration": 62,
+   "location": [
+    51.543823,
+    0.679593
+   ]
+  },
+  {
+   "instruction": "Turn left onto London Road/A13.",
+   "name": "London Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 138,
+   "duration": 35,
+   "location": [
+    51.545624,
+    0.679625
+   ]
+  },
+  {
+   "instruction": "Turn right onto Southbourne Grove/A1158.",
+   "name": "Southbourne Grove",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 557,
+   "duration": 83,
+   "location": [
+    51.545729,
+    0.677652
+   ]
+  },
+  {
+   "instruction": "Turn left onto Cavendish Gardens.",
+   "name": "Cavendish Gardens",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 86,
+   "duration": 19,
+   "location": [
+    51.550723,
+    0.677937
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cavendish Gardens",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.550541,
+    0.676724
+   ]
+  },
+  {
+   "instruction": "Drive west on Cavendish Gardens.",
+   "name": "Cavendish Gardens",
+   "type": "depart",
+   "modifier": "",
+   "distance": 265,
+   "duration": 34,
+   "location": [
+    51.550541,
+    0.676724
+   ]
+  },
+  {
+   "instruction": "Turn right onto Eastwood Boulevard.",
+   "name": "Eastwood Boulevard",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 449,
+   "duration": 70,
+   "location": [
+    51.55006,
+    0.673005
+   ]
+  },
+  {
+   "instruction": "Turn right onto Kenilworth Gardens.",
+   "name": "Kenilworth Gardens",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 273,
+   "duration": 32,
+   "location": [
+    51.553753,
+    0.670679
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kenilworth Gardens",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.554178,
+    0.674544
+   ]
+  },
+  {
+   "instruction": "Drive east on Kenilworth Gardens.",
+   "name": "Kenilworth Gardens",
+   "type": "depart",
+   "modifier": "",
+   "distance": 987,
+   "duration": 162,
+   "location": [
+    51.554178,
+    0.674544
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kenilworth Gardens",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.553021,
+    0.688649
+   ]
+  },
+  {
+   "instruction": "Drive east on Prittlewell Chase.",
+   "name": "Prittlewell Chase",
+   "type": "depart",
+   "modifier": "",
+   "distance": 961,
+   "duration": 126,
+   "location": [
+    51.553021,
+    0.688649
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Prittlewell Chase",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.550656,
+    0.70149
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Prittlewell Chase.",
+   "name": "Prittlewell Chase",
+   "type": "depart",
+   "modifier": "",
+   "distance": 42,
+   "duration": 15,
+   "location": [
+    51.550656,
+    0.70149
+   ]
+  },
+  {
+   "instruction": "Turn left onto Fairfax Drive.",
+   "name": "Fairfax Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 99,
+   "duration": 51,
+   "location": [
+    51.550443,
+    0.701983
+   ]
+  },
+  {
+   "instruction": "Turn right onto A127/Victoria Avenue.",
+   "name": "Victoria Avenue",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 292,
+   "duration": 64,
+   "location": [
+    51.55082,
+    0.703276
+   ]
+  },
+  {
+   "instruction": "Turn left onto East Street/B1015.",
+   "name": "East Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 386,
+   "duration": 49,
+   "location": [
+    51.548414,
+    0.704964
+   ]
+  },
+  {
+   "instruction": "Turn right onto Tickfield Avenue.",
+   "name": "Tickfield Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 79,
+   "duration": 18,
+   "location": [
+    51.54977,
+    0.710079
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Tickfield Avenue.",
+   "name": "Tickfield Avenue",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 115,
+   "duration": 28,
+   "location": [
+    51.549106,
+    0.710473
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Tickfield Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.548655,
+    0.708979
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "458 geometry points over 12 connected sections; largest checkpoint snap 4.7 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T13:56:14Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "fail",
+   "detail": "1 U-turn manoeuvre(s); unsuitable road classes: service 645 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T13:56:14Z",
+   "blocking": true
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "31 min, 6.7 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T13:56:14Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 13 signal-controlled junctions, 13 turns, 2 speed-limit bands, 6 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T13:56:14Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "warn",
+   "detail": "0 closed segment(s) and 2 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T13:56:14Z",
+   "blocking": true,
+   "incidents": [
+    {
+     "type": "construction",
+     "description": "B1015 East Street: give take traffic at A127 Victoria Avenue",
+     "start": "2026-12-16T11:18:05Z",
+     "end": "2026-12-22T23:59:00Z"
+    },
+    {
+     "type": "construction",
+     "description": "B1015 East Street: give take traffic at A127 Victoria Avenue",
+     "start": "2026-12-16T11:18:05Z",
+     "end": "2026-12-22T23:59:00Z"
+    }
+   ]
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "13 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.7 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T13:56:14Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T13:56:14Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 2% of its own roads; shares 47% with southend-on-sea-g12",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T13:56:21Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.545055,
+    0.697651
+   ],
+   "missedInstruction": "Turn left onto Hamlet Court Road.",
+   "wrongExitBearing": 227,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 206,
+   "connectorMetres": 1016,
+   "connector": "kiryHgcgCPf@Hf@Hb@BP\\{@`@qAdA{CBGJLNF^HhATb@LvAb@h@NNFFFFFJPR^BHDFFRDR@PF\\@BBDBFFNFJPPJDRFVFNFfBxBd@h@^h@PTFHDHRVBDFFn@j@JHrAhAFAB@fBxADB@@BHVPXRFA~@n@VJJBHDFLF@PD~@^"
+  },
+  {
+   "at": [
+    51.535136,
+    0.692467
+   ],
+   "missedInstruction": "Turn left onto Western Esplanade.",
+   "wrongExitBearing": 282,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 336,
+   "connectorMetres": 2273,
+   "connector": "gnpyHsafCCh@Ev@_@`Ia@vJGvAIpCCr@Cv@At@GdCEjAGlBGAEAMCIA}@Wc@S{@m@iFeE_Au@XqBVmBJiA@GJmAPsAd@oDFk@DWPmBDWBUD]DQHWRm@Je@@G@C?CPkANgAJaA@OJmBDy@@a@@M?G?GIU@SBOBKHSRm@n@uAFc@Je@J]@ILw@Hm@F]LL`@l@Zf@^f@LNZb@d@f@JLBH@L@RARC`@GbACZ?\\?b@?JE^Et@AP@JB@D@D@JsAFu@Fu@HgAFcAHw@F_A@IDe@`@aEBOd@qEZeDLoA"
+  },
+  {
+   "at": [
+    51.550723,
+    0.677937
+   ],
+   "missedInstruction": "Turn left onto Cavendish Gardens.",
+   "wrongExitBearing": 4,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 9,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 10,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 10,
+   "reason": "legal forward connector to checkpoint 10",
+   "connectorSeconds": 151,
+   "connectorMetres": 1008,
+   "connector": "crsyHilcCS?I?KAMAkAOkAMcBOmCWO@E?GAOCUECA@YT{F@CFiB@K@WBYb@sKb@mLTuE@Q?ITuG@a@?qC?aA"
+  },
+  {
+   "at": [
+    51.550443,
+    0.701983
+   ],
+   "missedInstruction": "Turn left onto Fairfax Drive.",
+   "ok": false,
+   "reason": "no forward checkpoint left"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 240,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    51.53378,
+    0.699976
+   ],
+   [
+    51.552511,
+    0.671276
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "southend-on-sea-g01": 0.0,
+  "southend-on-sea-g02": 0.0,
+  "southend-on-sea-g03": 0.0,
+  "southend-on-sea-g04": 0.0,
+  "southend-on-sea-g05": 0.0,
+  "southend-on-sea-g06": 0.0,
+  "southend-on-sea-g07": 0.213,
+  "southend-on-sea-g08": 0.213,
+  "southend-on-sea-g09": 0.345,
+  "southend-on-sea-g10": 0.422,
+  "southend-on-sea-g12": 0.468,
+  "southend-on-sea-g13": 0.172,
+  "southend-on-sea-g14": 0.241,
+  "southend-on-sea-g15": 0.0
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Turn, access and direction restrictions: 1 U-turn manoeuvre(s); unsuitable road classes: service 645 m"
+ ],
+ "score": 69.6,
+ "version": 1,
+ "generatedAt": "2026-12-22T13:56:21Z"
+}

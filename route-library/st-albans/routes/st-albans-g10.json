@@ -1,0 +1,848 @@
+{
+ "id": "st-albans-g10",
+ "centreId": "st-albans",
+ "vehicle": "car",
+ "sector": 216,
+ "title": "Cottonmill Lane and King Harry Lane",
+ "distanceMetres": 9179,
+ "durationSeconds": 1563,
+ "geometry": "c`{zHfm`ALDj@Vd@Px@Zt@ZnAf@VJB@DBF]`@gCBKFg@@E@MBg@HgAL_BDs@@O@MJyA?I@I@UPHDBDBnAr@n@ZHFZLPJfB~@p@\\BBFBTZ[r@JNPVDFDFTVr@l@BBv@n@LJp@n@B@??LBN?FBPBd@Hl@NRFtA\\d@JPDXHN@d@@J@N?b@?lABf@Hf@RZP@@hBbATLt@Rx@LdAHPBp@Fh@BnA@ZBJCLEJKJQBO@[@[@e@Fw@Fe@Ji@Li@Nc@Vk@Tc@V_@R[FGT[X[rAoAfDiCdBuAZUlAaADCh@o@lA}A|AoB??bFoGBGBOFDFFr@rAb@rAJ`@rCzMYPYLa@La@Hs@@kBCcCAwAJm@Jm@P}@^_@TWNE@G?I?APCNDb@Hd@NtAD^TnCV|Bl@tFDp@G@]Hg@Fs@?y@Q?JFnJA\\AVCXEVGTIPMVk@x@cBdCi@t@eA~AQz@ElA?fA?xA?JN?j@APAVEPIVQHCPIJAL?D@Cf@?`@Dh@DVBNBLHXJXHPJNLPRL\\LJHHB`Aj@PBTVvCdBb@XPRLX@JBLe@R{Ap@WNi@T{Ar@oAr@}@h@GBGBKFsAl@KDWJy@\\}Ap@}@`@aA\\GDi@V]PEDUTILJd@@T_@`@ILEJMVSr@??o@xCQr@Q~@On@[tAOh@Qh@Qd@Qd@Wr@a@`AIPGJW\\QPMDOFe@La@JQDOFUJKHOJEFGFAJCHAHEJ?@?N?FCDCBE@A?C?A?AAAAGFCBOAOLKJMPMRKTIPIRSt@Sx@CHCHQv@y@vCKd@Cf@K^Y~@On@Qh@K^KXQ^O\\S^OVSX]`@a@h@]\\_@d@[d@OXSZMVO\\EFEFWr@aAxBIhA?HAHAJEHEFGDG@IAIEEIEMAM?O@OIw@_B{Cs@eAc@k@QSEGEEs@y@iHuHW]]a@wAaBcA_B_AoAMQGICEKOMOMOIMGA_@c@ACCKAAoCyCQQ][u@q@KIgCoBo@c@qDaC[G_@G?@GBG?GEEGEI?AAM@K@KDGDE@A`@cAP{@Py@Js@l@_EP}@BQDY@GXuANs@BKF_@BIBSEULqCJsB?M?I?[KaACk@?e@BgB?yAEiC?QBQBSDSLi@HYNc@DM@I?E@IBq@Bo@@K?M@O?GDqADgADcC?_@?]?SSmEAME]I_@?KAGAWIyA?Y@SD_@BSHSJUZg@DIDGJS`@y@FMN]Ra@Rc@Pc@Vm@BEXu@BIDIDKRk@FMAEAG?G@GBEBCB?B?B@@BN_@BIBK@KJk@NcAL{@Fm@DYDYHq@Hq@@I@KBM?IJa@FWPHv@t@PPFFFHBDBF@J?DAJKf@S|@AF?J?JBJBFDFDB`@PVL",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.753138,
+   "longitude": -0.335076,
+   "heading": 197.6
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.746369,
+   "longitude": -0.335833,
+   "heading": 191.5
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.739492,
+   "longitude": -0.332988,
+   "heading": 152.9
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.738452,
+   "longitude": -0.332124,
+   "heading": 152.9
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.73736,
+   "longitude": -0.330848,
+   "heading": 143.7
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.738117,
+   "longitude": -0.333441,
+   "heading": 338.1
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.739321,
+   "longitude": -0.344138,
+   "heading": 243.6
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.742185,
+   "longitude": -0.350064,
+   "heading": 300.8
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.748052,
+   "longitude": -0.360567,
+   "heading": 317.0
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.754854,
+   "longitude": -0.355254,
+   "heading": 31.9
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 51.756115,
+   "longitude": -0.344056,
+   "heading": 102.2
+  },
+  {
+   "name": "St Albans test centre",
+   "latitude": 51.753138,
+   "longitude": -0.335076,
+   "heading": 197.1
+  }
+ ],
+ "contentHash": "185bfc0ba8751603",
+ "situations": {
+  "roundabouts": 4,
+  "trafficSignals": 14,
+  "stopSigns": 0,
+  "giveWaySigns": 5,
+  "railwayCrossings": 0,
+  "leftTurns": 8,
+  "rightTurns": 10,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 3321,
+   "tertiary": 2921,
+   "street": 2678,
+   "secondary": 259,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 5824,
+   "30 mph": 2177,
+   "40 mph": 1178
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Cottonmill Lane",
+   "King Harry Lane",
+   "Bluehouse Hill",
+   "Folly Lane",
+   "Watling Street",
+   "Maynard Drive"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Bricket Road.",
+   "name": "Bricket Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 188,
+   "duration": 38,
+   "location": [
+    51.753138,
+    -0.335076
+   ]
+  },
+  {
+   "instruction": "Turn left onto Victoria Street/B691.",
+   "name": "Victoria Street",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 237,
+   "duration": 78,
+   "location": [
+    51.751527,
+    -0.335888
+   ]
+  },
+  {
+   "instruction": "Turn right onto Lattimore Road.",
+   "name": "Lattimore Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 241,
+   "duration": 107,
+   "location": [
+    51.750966,
+    -0.332586
+   ]
+  },
+  {
+   "instruction": "Turn right onto London Road/A1081.",
+   "name": "London Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 23,
+   "duration": 4,
+   "location": [
+    51.748962,
+    -0.333898
+   ]
+  },
+  {
+   "instruction": "Turn left onto Watson's Walk.",
+   "name": "Watson's Walk",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 331,
+   "duration": 56,
+   "location": [
+    51.749095,
+    -0.33416
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Watson's Walk",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.746369,
+    -0.335833
+   ]
+  },
+  {
+   "instruction": "Drive south on Cottonmill Lane.",
+   "name": "Cottonmill Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 907,
+   "duration": 118,
+   "location": [
+    51.746369,
+    -0.335833
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cottonmill Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.739492,
+    -0.332988
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Cottonmill Lane.",
+   "name": "Cottonmill Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 130,
+   "duration": 26,
+   "location": [
+    51.739492,
+    -0.332988
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cottonmill Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.738452,
+    -0.332124
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Cottonmill Lane.",
+   "name": "Cottonmill Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 152,
+   "duration": 24,
+   "location": [
+    51.738452,
+    -0.332124
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cottonmill Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.737346,
+    -0.330831
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Cottonmill Lane.",
+   "name": "Cottonmill Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 167,
+   "duration": 21,
+   "location": [
+    51.737346,
+    -0.330831
+   ]
+  },
+  {
+   "instruction": "Turn right onto Butterfield Lane.",
+   "name": "Butterfield Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 283,
+   "duration": 54,
+   "location": [
+    51.736168,
+    -0.329351
+   ]
+  },
+  {
+   "instruction": "Turn right onto Gorham Drive.",
+   "name": "Gorham Drive",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 370,
+   "duration": 57,
+   "location": [
+    51.734848,
+    -0.332809
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Gorham Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.738117,
+    -0.333441
+   ]
+  },
+  {
+   "instruction": "Drive north on Gorham Drive.",
+   "name": "Gorham Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 48,
+   "duration": 11,
+   "location": [
+    51.738117,
+    -0.333441
+   ]
+  },
+  {
+   "instruction": "Turn left onto Abbots Avenue.",
+   "name": "Abbots Avenue",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 12,
+   "duration": 2,
+   "location": [
+    51.738524,
+    -0.333641
+   ]
+  },
+  {
+   "instruction": "Move left onto Abbots Avenue West.",
+   "name": "Abbots Avenue West",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 272,
+   "duration": 36,
+   "location": [
+    51.738554,
+    -0.333811
+   ]
+  },
+  {
+   "instruction": "Turn right onto Trumpington Drive.",
+   "name": "Trumpington Drive",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 106,
+   "duration": 16,
+   "location": [
+    51.737873,
+    -0.337595
+   ]
+  },
+  {
+   "instruction": "Turn left onto Maynard Drive.",
+   "name": "Maynard Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 491,
+   "duration": 73,
+   "location": [
+    51.738812,
+    -0.337613
+   ]
+  },
+  {
+   "instruction": "Turn left onto Doggetts Way.",
+   "name": "Doggetts Way",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 117,
+   "duration": 22,
+   "location": [
+    51.740399,
+    -0.343616
+   ]
+  },
+  {
+   "instruction": "Turn right onto Vesta Avenue.",
+   "name": "Vesta Avenue",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 55,
+   "duration": 16,
+   "location": [
+    51.739379,
+    -0.343364
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Vesta Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.739321,
+    -0.344138
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Vesta Avenue.",
+   "name": "Vesta Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 309,
+   "duration": 60,
+   "location": [
+    51.739321,
+    -0.344138
+   ]
+  },
+  {
+   "instruction": "Turn right onto Watling Street/A5183.",
+   "name": "Watling Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 578,
+   "duration": 100,
+   "location": [
+    51.736994,
+    -0.346303
+   ]
+  },
+  {
+   "instruction": "Turn left onto Watford Road/B4630.",
+   "name": "Watford Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 22,
+   "duration": 10,
+   "location": [
+    51.741867,
+    -0.349138
+   ]
+  },
+  {
+   "instruction": "Turn right onto King Harry Lane.",
+   "name": "King Harry Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 66,
+   "duration": 9,
+   "location": [
+    51.741803,
+    -0.349437
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "King Harry Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.742207,
+    -0.350124
+   ]
+  },
+  {
+   "instruction": "Drive northwest on King Harry Lane.",
+   "name": "King Harry Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 454,
+   "duration": 56,
+   "location": [
+    51.742207,
+    -0.350124
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto King Harry Lane.",
+   "name": "King Harry Lane",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 561,
+   "duration": 81,
+   "location": [
+    51.744862,
+    -0.354655
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "King Harry Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.748052,
+    -0.360567
+   ]
+  },
+  {
+   "instruction": "Drive northwest on King Harry Lane.",
+   "name": "King Harry Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 152,
+   "duration": 22,
+   "location": [
+    51.748052,
+    -0.360567
+   ]
+  },
+  {
+   "instruction": "Enter Bluehouse Hill Roundabout and take the 3rd exit onto Bluehouse Hill/A4147.",
+   "name": "Bluehouse Hill",
+   "type": "rotary",
+   "modifier": "straight",
+   "distance": 868,
+   "duration": 89,
+   "location": [
+    51.748861,
+    -0.362299
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bluehouse Hill",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.754854,
+    -0.355254
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Bluehouse Hill/A4147.",
+   "name": "Bluehouse Hill",
+   "type": "depart",
+   "modifier": "",
+   "distance": 318,
+   "duration": 38,
+   "location": [
+    51.754854,
+    -0.355254
+   ]
+  },
+  {
+   "instruction": "Enter Batchwood Roundabout and take the 3rd exit onto Redbourn Road/A5183.",
+   "name": "",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 336,
+   "duration": 41,
+   "location": [
+    51.757439,
+    -0.353344
+   ]
+  },
+  {
+   "instruction": "Move left onto Folly Lane/A4147.",
+   "name": "Folly Lane",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 366,
+   "duration": 48,
+   "location": [
+    51.756443,
+    -0.349189
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Folly Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.756115,
+    -0.344056
+   ]
+  },
+  {
+   "instruction": "Drive east on Folly Lane/A4147. Continue on A4147.",
+   "name": "Folly Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 605,
+   "duration": 162,
+   "location": [
+    51.756115,
+    -0.344056
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Hatfield Road/A1057.",
+   "name": "Hatfield Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 227,
+   "duration": 43,
+   "location": [
+    51.754719,
+    -0.336241
+   ]
+  },
+  {
+   "instruction": "Turn right onto Upper Marlborough Road.",
+   "name": "Upper Marlborough Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 80,
+   "duration": 16,
+   "location": [
+    51.753936,
+    -0.333373
+   ]
+  },
+  {
+   "instruction": "Turn right onto Bricket Road.",
+   "name": "Bricket Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 107,
+   "duration": 29,
+   "location": [
+    51.753351,
+    -0.334003
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bricket Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.753138,
+    -0.335076
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "515 geometry points over 11 connected sections; largest checkpoint snap 4.8 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T13:55:36Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T13:55:36Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "26 min, 5.7 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T13:55:36Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "4 roundabouts, 14 signal-controlled junctions, 18 turns, 3 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T13:55:36Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T13:55:36Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "12 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.8 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T13:55:36Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T13:55:36Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 52% with st-albans-g11",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T13:55:45Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.750966,
+    -0.332586
+   ],
+   "missedInstruction": "Turn right onto Lattimore Road.",
+   "wrongExitBearing": 18,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 392,
+   "connectorMetres": 1690,
+   "connector": "uuzzHv{_As@_@CC[Oc@WYOo@a@s@e@OKYSmBmA?AC?GADiABc@HsBB[P{AD]NgANwA@KD]JDJDv@RPF\\JrA\\rBj@z@Xn@Pf@ZRJLJLNLPHHDBFDTNTPHF|@n@lA|@XPPJVRVNDBNJp@d@ZRTPBBZTdAr@DBLTI`@Uf@Q`@IBGL[n@EHEHGPEHMVo@|A}@lBKTIP[r@JNPVDFDFTVr@l@BBv@n@LJp@n@B@??LBN?FBPBd@Hl@NRFtA\\d@JPD"
+  },
+  {
+   "at": [
+    51.736168,
+    -0.329351
+   ],
+   "missedInstruction": "Turn right onto Butterfield Lane.",
+   "wrongExitBearing": 97,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 511,
+   "connectorMetres": 3882,
+   "connector": "_uwzHde_ABEJQ@E@GAIGa@CS?K?KBIVW@E?E?IAc@ASB[Fy@BW?UC]MuACi@OsFCc@CYGUGOiBoD_G{Ks@yAGOCO?UD_@tEEl@En@Mb@E`BCr@AdBi@hAo@z@W~@UxAm@VSJIBCJMl@yAJIz@]r@Yn@WLGLEv@c@~BmAVI?I?G?I@G@IRcAR{@D]Hs@C@G@EFEPMp@Mh@Sv@MZSZc@^a@X_@VCBAD?D?B@Fw@b@MDMFo@Vs@X{@\\KHm@xAKLCBKHWRyAl@_AT{@ViAn@eBh@s@@aBBc@Do@Lm@DuEDE^?TBNFNr@xA~FzKhBnDFNFTBXBb@NrFBh@LtAB\\?TCVGx@CZ@R@b@?H?DADWVCH?J?JBRF`@@HAFADKPINKTETCRAPAVARFDFFr@rAb@rAJ`@rCzMYPYLa@La@Hs@@kBCcCAwAJm@Jm@P}@^"
+  },
+  {
+   "at": [
+    51.738812,
+    -0.337613
+   ],
+   "missedInstruction": "Turn left onto Maynard Drive.",
+   "wrongExitBearing": 8,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 187,
+   "connectorMetres": 1216,
+   "connector": "{ixzHf|`AaBW?I?ILgC@OBIDIFGj@]hAq@fAm@RIx@]FEDAV|Bl@tFDp@G@]Hg@Fs@?y@Q?JFnJA\\AVCXEVGTIPMVk@x@cBdCi@t@eA~AQz@ElA?fA?xA?JN?j@APAVEPIVQHCPIJAL?D@Cf@?`@Dh@DVBN"
+  },
+  {
+   "at": [
+    51.736994,
+    -0.346303
+   ],
+   "missedInstruction": "Turn right onto Watling Street/A5183.",
+   "wrongExitBearing": 159,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 174,
+   "connectorMetres": 818,
+   "connector": "axwzHnqbAt@[@JBR?LAHCFCDEB_@LkAd@s@XGB]Nq@VGBEGIUAKWNi@T{Ar@oAr@}@h@GBGBKFsAl@KDWJy@\\}Ap@}@`@aA\\GDi@V]PEDUTILJd@@T_@`@ILEJMVSr@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 216,
+  "loopRadiusMetres": 1805,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    51.737708,
+    -0.331261
+   ],
+   [
+    51.749757,
+    -0.361071
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "st-albans-g01": 0.0,
+  "st-albans-g02": 0.0,
+  "st-albans-g03": 0.0,
+  "st-albans-g04": 0.0,
+  "st-albans-g05": 0.189,
+  "st-albans-g06": 0.089,
+  "st-albans-g07": 0.089,
+  "st-albans-g08": 0.339,
+  "st-albans-g09": 0.421,
+  "st-albans-g11": 0.521,
+  "st-albans-g12": 0.443,
+  "st-albans-g13": 0.261,
+  "st-albans-g14": 0.261,
+  "st-albans-g15": 0.089
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 80.4,
+ "version": 1,
+ "generatedAt": "2026-12-22T13:55:45Z"
+}

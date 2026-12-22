@@ -1,0 +1,579 @@
+{
+ "id": "erith-london-motorcycle-g14",
+ "centreId": "erith-london",
+ "vehicle": "motorcycle",
+ "sector": 312,
+ "title": "Norman Road and Picardy Manorway",
+ "distanceMetres": 6203,
+ "durationSeconds": 1102,
+ "geometry": "c_jyHa}^n@Lj@LNDPDr@PrA\\JD|Ad@xA^B@\\F|C|@x@T^F^JbEhAn@PHDF@@C@E@C@ADAB@B@BBBH?HAFCDEBC@ECEJ?F_AxGa@vCCXC`@?T@RBPFR@JBJ@BDFRJLBLHDHDJBXAVEVIPMHI@KASDQFGDMHKLU\\Od@Op@QlAUnBMtBAnA?Z?LBXHn@Lj@L`@N^NNLDH?JCH?JBJJHPBT@XETKVIFKBI?OGIKEOCOAQM]KW[s@Oe@Ka@Q_@GMGGGIQKGEGAi@K[CsAHgDFmJDa@@UAeDs@}Be@UKYEIBIHGLCPMrCg@PaA^SAu@o@AHEFEFI@KAKKEQ?O@OBIHMDCHADBJJBFBTAJAFt@n@R@`A_@f@QLsCBQFMHIHCXDTJbHxAT@`@AlJEbAAbBErAIZBh@JF@FDRGDGFIBGLg@FqBJ{ANqAVkBV}@Rc@R_@TUHQH]?MBO?_AAs@CQAS?UBa@BY`@wC~@yG?GDKCAAGAE?IGAIEo@QcEiA_@K_@Gy@U}C}@]GCAKCmA[}Ae@KEsA]s@QQEOEk@M}@SW?IJG`@MzAa@fF?`@J\\JLXNPNPVdA`CHr@IxAQLwEqAoI}B@w@h@gGv@eJb@BbHnBF`@O`BsAjPvEpAPMHyAIs@eAaCQWQOYOKMK]?a@`@gFL{AFa@HKV?LD",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.502101,
+   "longitude": 0.163533,
+   "heading": 190.9
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.498088,
+   "longitude": 0.155846,
+   "heading": 280.7
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.503152,
+   "longitude": 0.154817,
+   "heading": 10.9
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.499873,
+   "longitude": 0.154605,
+   "heading": 178.5
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.499868,
+   "longitude": 0.162729,
+   "heading": 12.7
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.504471,
+   "longitude": 0.162251,
+   "heading": 104.3
+  },
+  {
+   "name": "Erith (London) test centre",
+   "latitude": 51.502101,
+   "longitude": 0.163533,
+   "heading": 190.9
+  }
+ ],
+ "contentHash": "dcf2aad56b2d64be",
+ "situations": {
+  "roundabouts": 6,
+  "trafficSignals": 3,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 5,
+  "rightTurns": 2,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "street": 2993,
+   "service": 2086,
+   "primary": 1124,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1389,
+   "30 mph": 1722,
+   "50 mph": 1006
+  },
+  "unknownSpeedLimitMetres": 2086,
+  "highSpeedMetres": 1006,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Norman Road",
+   "Crabtree Manorway North",
+   "Picardy Manorway",
+   "Anderson Way"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Crabtree Manorway North.",
+   "name": "Crabtree Manorway North",
+   "type": "depart",
+   "modifier": "",
+   "distance": 591,
+   "duration": 83,
+   "location": [
+    51.502101,
+    0.163533
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Anderson Way.",
+   "name": "Anderson Way",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 286,
+   "duration": 44,
+   "location": [
+    51.49693,
+    0.161635
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Picardy Manorway/A2016.",
+   "name": "Picardy Manorway",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 247,
+   "duration": 33,
+   "location": [
+    51.497209,
+    0.158304
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Picardy Manorway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.498088,
+    0.155846
+   ]
+  },
+  {
+   "instruction": "Drive west on Picardy Manorway/A2016.",
+   "name": "Picardy Manorway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 180,
+   "duration": 16,
+   "location": [
+    51.498088,
+    0.155846
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 4th exit onto Picardy Manorway/A2016.",
+   "name": "Picardy Manorway",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 201,
+   "duration": 23,
+   "location": [
+    51.497677,
+    0.153617
+   ]
+  },
+  {
+   "instruction": "Keep left to take Norman Road.",
+   "name": "Norman Road",
+   "type": "fork",
+   "modifier": "slight left",
+   "distance": 562,
+   "duration": 73,
+   "location": [
+    51.498219,
+    0.154175
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Norman Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.503152,
+    0.154817
+   ]
+  },
+  {
+   "instruction": "Drive north on Norman Road.",
+   "name": "Norman Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 176,
+   "duration": 29,
+   "location": [
+    51.503152,
+    0.154817
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 107,
+   "duration": 35,
+   "location": [
+    51.504249,
+    0.154126
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 4th exit.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 209,
+   "duration": 66,
+   "location": [
+    51.505149,
+    0.154127
+   ]
+  },
+  {
+   "instruction": "Turn left onto Norman Road.",
+   "name": "Norman Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 543,
+   "duration": 98,
+   "location": [
+    51.504249,
+    0.154126
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Norman Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.499873,
+    0.154605
+   ]
+  },
+  {
+   "instruction": "Drive south on Norman Road.",
+   "name": "Norman Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 192,
+   "duration": 35,
+   "location": [
+    51.499873,
+    0.154605
+   ]
+  },
+  {
+   "instruction": "Move left onto Picardy Manorway/A2016.",
+   "name": "Picardy Manorway",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 234,
+   "duration": 24,
+   "location": [
+    51.498263,
+    0.154927
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Anderson Way.",
+   "name": "Anderson Way",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 261,
+   "duration": 33,
+   "location": [
+    51.497429,
+    0.157909
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Crabtree Manorway North.",
+   "name": "Crabtree Manorway North",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 347,
+   "duration": 63,
+   "location": [
+    51.49689,
+    0.161505
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Crabtree Manorway North",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.499868,
+    0.162729
+   ]
+  },
+  {
+   "instruction": "Drive north on Crabtree Manorway North.",
+   "name": "Crabtree Manorway North",
+   "type": "depart",
+   "modifier": "",
+   "distance": 276,
+   "duration": 38,
+   "location": [
+    51.499868,
+    0.162729
+   ]
+  },
+  {
+   "instruction": "Turn left.",
+   "name": "",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 758,
+   "duration": 180,
+   "location": [
+    51.50229,
+    0.163559
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.504471,
+    0.162251
+   ]
+  },
+  {
+   "instruction": "Drive east.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 561,
+   "duration": 140,
+   "location": [
+    51.504471,
+    0.162251
+   ]
+  },
+  {
+   "instruction": "Turn left.",
+   "name": "",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 452,
+   "duration": 85,
+   "location": [
+    51.503008,
+    0.160019
+   ]
+  },
+  {
+   "instruction": "Turn right onto Crabtree Manorway North.",
+   "name": "Crabtree Manorway North",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 21,
+   "duration": 4,
+   "location": [
+    51.50229,
+    0.163559
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Crabtree Manorway North",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.502101,
+    0.163533
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "267 geometry points over 6 connected sections; largest checkpoint snap 0.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T14:20:10Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "fail",
+   "detail": "unsuitable road classes: service 2086 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T14:20:10Z",
+   "blocking": true
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "warn",
+   "detail": "18 min, 3.9 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T14:20:10Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "6 roundabouts, 3 signal-controlled junctions, 7 turns, 3 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T14:20:10Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T14:20:10Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "7 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T14:20:10Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "fail",
+   "detail": "1/3 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T14:20:10Z",
+   "blocking": true
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 0% of its own roads; shares 100% with erith-london-motorcycle-g01; near-duplicate of higher-scoring erith-london-motorcycle-g02",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T14:20:15Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.504249,
+    0.154126
+   ],
+   "missedInstruction": "Turn right.",
+   "wrongExitBearing": 283,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    51.504249,
+    0.154126
+   ],
+   "missedInstruction": "Turn left onto Norman Road.",
+   "wrongExitBearing": 283,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    51.503008,
+    0.160019
+   ],
+   "missedInstruction": "Turn left.",
+   "wrongExitBearing": 13,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 65,
+   "connectorMetres": 246,
+   "connector": "ahjyHkh^gFuA@w@h@gG"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 312,
+  "loopRadiusMetres": 900,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    51.502277,
+    0.154558
+   ],
+   [
+    51.50229,
+    0.16356
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "erith-london-motorcycle-g01": 1.0,
+  "erith-london-motorcycle-g02": 1.0,
+  "erith-london-motorcycle-g03": 1.0,
+  "erith-london-motorcycle-g04": 0.0,
+  "erith-london-motorcycle-g05": 1.0,
+  "erith-london-motorcycle-g06": 1.0,
+  "erith-london-motorcycle-g07": 0.0,
+  "erith-london-motorcycle-g08": 0.0,
+  "erith-london-motorcycle-g09": 0.0,
+  "erith-london-motorcycle-g10": 1.0,
+  "erith-london-motorcycle-g11": 0.556,
+  "erith-london-motorcycle-g12": 0.556,
+  "erith-london-motorcycle-g13": 1.0,
+  "erith-london-motorcycle-g15": 1.0
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Turn, access and direction restrictions: unsuitable road classes: service 2086 m",
+  "Forward reconnection after a missed turn: 1/3 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+  "Similarity to other routes and self-repetition: repeats 0% of its own roads; shares 100% with erith-london-motorcycle-g01; near-duplicate of higher-scoring erith-london-motorcycle-g02"
+ ],
+ "score": 38.6,
+ "version": 1,
+ "generatedAt": "2026-12-22T14:20:15Z"
+}

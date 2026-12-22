@@ -1,0 +1,628 @@
+{
+ "id": "enfield-innova-business-park-motorcycle-g09",
+ "centreId": "enfield-innova-business-park",
+ "vehicle": "motorcycle",
+ "sector": 192,
+ "title": "Mollison Avenue and Hertford Road",
+ "distanceMetres": 7801,
+ "durationSeconds": 1270,
+ "geometry": "malzHxaCh@D`@Bb@Dt@Jz@Jl@P^B@OBMFIHCA]JaD@_@@YBgADaBBy@?I???G@S@c@h@FpCj@p@T|ARfE~@n@Lp@N`AXPC`@FH@J@N@RBZBZDNLT?H?T?RB^H^JVLZTr@t@~@tA~@|Ah@z@t@lAj@n@p@h@bAd@`@LlDlAj@Pz@Zh@V\\VTVPRFJLNPZ\\z@\\z@Pd@p@fBRh@jCzGVr@JTLPLTJTNd@R^NZJRP`@JRN\\HJ\\b@FFv@f@~A~@x@Tp@LnBTB?h@Dh@D`AHh@Ct@Ht@DlBLz@?^A\\CDA`@A^@N?l@Gj@EJAp@MPDLC@?RGB@D@@D??BL@NDPBNDLBXBX?B@LDh@?DD`@@HBT@H@HBHDLHNLTHNHJGDG?A?G?GAECA?[Ca@ESAQCuEYgAKkAE_@EUAwDAmAAKAq@G_AKw@GOAM@KBIDEDQB?VYfFSfFKNMFeHi@kAMsAMeHo@q@E?b@?pA@hCATCrC?RAHAJAFAHERCJMf@G`@I\\CTCVAZAv@AD?PE`BCn@Cd@Ed@IhAE^CXCPQdAGb@Gv@KlAQnBM|AGt@QnAAHCJEHEFWLa@PEFCDAJCZ?H?H?D?DAF?HAN{@o@GEGG_@]??MKOKa@YCAGIa@YIGCCECECQMOGKCQEUCSAaAE[CKAa@CE?CAcAQICSIOEECw@[MEQGCCICUGWKKEWMy@a@e@WOGIGSMA?EEECSQOKGDCCKIAMEEGCEEAAGE_@[USgA{@i@c@mA}@_@YEEGEGE_@]SQGGe@m@EGSUKOW[ACEEQU]c@IKa@i@mAaBQWe@g@QQYWoAcAy@q@KKUQKICCGEIGECQKKGMKcAm@]S_@Ou@]g@UKEKCWEmBUK?a@AQAG?I?O?EF[BE?E?I@S?BUD]@EDc@Nu@Jk@ZcCTgBHcAFo@Dw@?ED_A@y@@wB@WBW@sH@gB?}B@{BBwL@sB@qAA_@?k@A}@AcAEeAEqAG_AA[?WA{A?MCWOKGII[Aa@F]JSLKNARFJPBHDPPd@Tj@^h@NTHJf@b@LDTHJBJDp@Fr@DpBLN@l@Df@B",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.676554,
+   "longitude": -0.020928,
+   "heading": 185.0
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.669549,
+   "longitude": -0.01972,
+   "heading": 206.5
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.662761,
+   "longitude": -0.027973,
+   "heading": 229.4
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.656297,
+   "longitude": -0.031349,
+   "heading": 5.7
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.663703,
+   "longitude": -0.033209,
+   "heading": 5.9
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.667555,
+   "longitude": -0.042051,
+   "heading": 29.4
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.675427,
+   "longitude": -0.036496,
+   "heading": 38.5
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.679299,
+   "longitude": -0.028075,
+   "heading": 90.9
+  },
+  {
+   "name": "Enfield (Innova Business Park) test centre",
+   "latitude": 51.676554,
+   "longitude": -0.020928,
+   "heading": 183.7
+  }
+ ],
+ "contentHash": "bb68d89c1715d350",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 8,
+  "stopSigns": 0,
+  "giveWaySigns": 2,
+  "railwayCrossings": 2,
+  "leftTurns": 3,
+  "rightTurns": 5,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 5284,
+   "tertiary": 1315,
+   "street": 1018,
+   "tertiary_link": 184,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1268,
+   "30 mph": 3195,
+   "40 mph": 3338
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Mollison Avenue",
+   "Hertford Road",
+   "Bell Lane",
+   "Brimsdown Avenue",
+   "Solar Way",
+   "Redlands Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Solar Way.",
+   "name": "Solar Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 171,
+   "duration": 22,
+   "location": [
+    51.676554,
+    -0.020928
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Innova Way.",
+   "name": "Innova Way",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 214,
+   "duration": 77,
+   "location": [
+    51.675032,
+    -0.021245
+   ]
+  },
+  {
+   "instruction": "Turn right onto Mollison Avenue/A1055. Continue on Mollison Avenue.",
+   "name": "Mollison Avenue",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 590,
+   "duration": 90,
+   "location": [
+    51.674753,
+    -0.018264
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mollison Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.669549,
+    -0.01972
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Mollison Avenue/A1055.",
+   "name": "Mollison Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 975,
+   "duration": 91,
+   "location": [
+    51.669549,
+    -0.01972
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mollison Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.662761,
+    -0.027973
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Mollison Avenue/A1055.",
+   "name": "Mollison Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 721,
+   "duration": 82,
+   "location": [
+    51.662761,
+    -0.027973
+   ]
+  },
+  {
+   "instruction": "Turn right onto Green Street.",
+   "name": "Green Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 184,
+   "duration": 74,
+   "location": [
+    51.656554,
+    -0.02953
+   ]
+  },
+  {
+   "instruction": "Turn right onto Brimsdown Avenue.",
+   "name": "Brimsdown Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 70,
+   "duration": 21,
+   "location": [
+    51.655681,
+    -0.031405
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Brimsdown Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.656297,
+    -0.031349
+   ]
+  },
+  {
+   "instruction": "Drive north on Brimsdown Avenue.",
+   "name": "Brimsdown Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 534,
+   "duration": 78,
+   "location": [
+    51.656297,
+    -0.031349
+   ]
+  },
+  {
+   "instruction": "Turn left onto Croft Road.",
+   "name": "Croft Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 178,
+   "duration": 22,
+   "location": [
+    51.661068,
+    -0.031005
+   ]
+  },
+  {
+   "instruction": "Turn right onto Redlands Road.",
+   "name": "Redlands Road",
+   "type": "new name",
+   "modifier": "right",
+   "distance": 263,
+   "duration": 44,
+   "location": [
+    51.661355,
+    -0.033524
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Redlands Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.663703,
+    -0.033209
+   ]
+  },
+  {
+   "instruction": "Drive north on Redlands Road.",
+   "name": "Redlands Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 192,
+   "duration": 29,
+   "location": [
+    51.663703,
+    -0.033209
+   ]
+  },
+  {
+   "instruction": "Turn left onto Bell Lane.",
+   "name": "Bell Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 670,
+   "duration": 88,
+   "location": [
+    51.66542,
+    -0.032943
+   ]
+  },
+  {
+   "instruction": "Turn left onto Eastfield Road.",
+   "name": "Eastfield Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 41,
+   "duration": 24,
+   "location": [
+    51.666911,
+    -0.041975
+   ]
+  },
+  {
+   "instruction": "Turn right onto Hertford Road/A1010.",
+   "name": "Hertford Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 67,
+   "duration": 21,
+   "location": [
+    51.666985,
+    -0.042542
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hertford Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.66752,
+    -0.042083
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Hertford Road/A1010.",
+   "name": "Hertford Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 980,
+   "duration": 202,
+   "location": [
+    51.66752,
+    -0.042083
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hertford Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.675427,
+    -0.036496
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Hertford Road/A1010.",
+   "name": "Hertford Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 547,
+   "duration": 155,
+   "location": [
+    51.675427,
+    -0.036496
+   ]
+  },
+  {
+   "instruction": "Turn right onto Mollison Avenue/A1055.",
+   "name": "Mollison Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 428,
+   "duration": 44,
+   "location": [
+    51.679992,
+    -0.034102
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mollison Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.679299,
+    -0.028075
+   ]
+  },
+  {
+   "instruction": "Drive east on Mollison Avenue/A1055.",
+   "name": "Mollison Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 552,
+   "duration": 43,
+   "location": [
+    51.679299,
+    -0.028075
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Solar Way.",
+   "name": "Solar Way",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 424,
+   "duration": 61,
+   "location": [
+    51.679408,
+    -0.020101
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Solar Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.676554,
+    -0.020928
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "420 geometry points over 8 connected sections; largest checkpoint snap 4.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T14:11:23Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T14:11:23Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "warn",
+   "detail": "21 min, 4.8 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T14:11:23Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 8 signal-controlled junctions, 8 turns, 3 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T14:11:23Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T14:11:23Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "9 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T14:11:23Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T14:11:23Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 63% with enfield-innova-business-park-motorcycle-g10",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T14:11:32Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.655681,
+    -0.031405
+   ],
+   "missedInstruction": "Turn right onto Brimsdown Avenue.",
+   "wrongExitBearing": 220,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 274,
+   "connectorMetres": 1686,
+   "connector": "g|gzHhfEb@`@BBb@b@HRNz@BTBX@J?V?H?`@G~@M~@SpAUIUByAjAyEtDEAAI?O@i@f@kQNaE@CuEYgAKkAE_@EUAwDAmAAKAq@G_AKw@GOAM@KBIDEDQB?VYfFSfFKNMFeHi@kAMsAM"
+  },
+  {
+   "at": [
+    51.661068,
+    -0.031005
+   ],
+   "missedInstruction": "Turn left onto Croft Road.",
+   "wrongExitBearing": 14,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 77,
+   "connectorMetres": 465,
+   "connector": "_dizH|_EcGe@UCG?EBEBK??P@JEtBJ@RHNJLNHPDHBL@N?PCRERGHGHIFIFOBSBI@IdDsAM"
+  },
+  {
+   "at": [
+    51.666911,
+    -0.041975
+   ],
+   "missedInstruction": "Turn left onto Eastfield Road.",
+   "wrongExitBearing": 62,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 54,
+   "connectorMetres": 211,
+   "connector": "agjzH``G]b@Gj@pAl@HLD\\CDAJCZ?H?H?D?DAF?HAN{@o@GEGG_@]"
+  },
+  {
+   "at": [
+    51.666985,
+    -0.042542
+   ],
+   "missedInstruction": "Turn right onto Hertford Road/A1010.",
+   "wrongExitBearing": 207,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 225,
+   "connectorMetres": 1163,
+   "connector": "sbjzHhkGHHJFBBEPCLg@]AEAE@GDSUOOMe@_@{@o@GEGG_@]MKOKa@YCAGIa@YIGCCECECQMOGKCQEUCSAaAE[CKAa@CE?CAcAQICSIOEECw@[MEQGCCICUGWKKEWMy@a@e@WOGIGSMA?EEECSQOKGDCCKIAMEEGCEEAAGE_@[USgA{@i@c@mA}@_@YEEGEGE_@]SQGGe@m@EGSUKOW[ACEEQU]c@IKa@i@mAaB"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 192,
+  "loopRadiusMetres": 1478,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    51.665533,
+    -0.023091
+   ],
+   [
+    51.66542,
+    -0.034423
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "enfield-innova-business-park-motorcycle-g01": 0.04,
+  "enfield-innova-business-park-motorcycle-g02": 0.04,
+  "enfield-innova-business-park-motorcycle-g03": 0.04,
+  "enfield-innova-business-park-motorcycle-g04": 0.04,
+  "enfield-innova-business-park-motorcycle-g05": 0.04,
+  "enfield-innova-business-park-motorcycle-g06": 0.353,
+  "enfield-innova-business-park-motorcycle-g07": 0.353,
+  "enfield-innova-business-park-motorcycle-g08": 0.353,
+  "enfield-innova-business-park-motorcycle-g10": 0.634,
+  "enfield-innova-business-park-motorcycle-g11": 0.42,
+  "enfield-innova-business-park-motorcycle-g12": 0.321,
+  "enfield-innova-business-park-motorcycle-g13": 0.295,
+  "enfield-innova-business-park-motorcycle-g14": 0.321,
+  "enfield-innova-business-park-motorcycle-g15": 0.04
+ },
+ "classification": "ready_for_review",
+ "reasons": [
+  "Advisory \u00b7 Estimated duration and distance: 21 min, 4.8 miles (target about 30 min; free-flow estimate, real traffic varies)"
+ ],
+ "score": 59.2,
+ "version": 1,
+ "generatedAt": "2026-12-22T14:11:32Z"
+}

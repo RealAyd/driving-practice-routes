@@ -1,0 +1,971 @@
+{
+ "id": "belvedere-london-g08",
+ "centreId": "belvedere-london",
+ "vehicle": "car",
+ "sector": 168,
+ "title": "Bedonwell Road and Brampton Road",
+ "distanceMetres": 11612,
+ "durationSeconds": 1803,
+ "geometry": "{lfyH}wZKlCHrB@pBb@?xF?V?~B?dCE\\gGf@}HJcBf@JD@PBLBHBF@B@@?B?FBD@D@NHDBB@HBFDd@RTJPJ@@V?LA@CFEFAHDHEHKTe@NwAH_@H]J[JW^s@V[`@U^Od@Ih@GBAX?f@?r@Fb@Ll@T`CfAp@Nd@AdE}@nCm@HC?G@GBGDAAA?KEk@McDK{BM}BA]B]D]FSJWVa@hAeBf@_A`AqBr@yA`AuBDKZw@^kAV_Ah@cCHu@Dw@AcAI_AU}AScAdDWhDSn@ADe@?eA?GCo@C_A@_AHo@Rw@Zm@^a@??`DkCZYBEH[@MRHJDJDp@Tv@Xp@XJDVFZBH?rA@L?T?RBPQNMtB}@LEJGRKRINENGpCkArAm@b@QZOEQGOcDoEIQGSCMAOGkCn@qRDwANwEf@wBq@wBIOSSMMSOOCS?MBK@KFMLIJQXWn@Kf@KvBGlAk@zKI`BcApS_@jHEv@GfA@TFR??HNNXR\\LNHLNTPV\\f@p@fAr@bABDJLn@`Ax@jAr@z@@A@??A@?FFBB?HpApAvAjAPCJT~@n@\\V~@d@f@HLDNBxATj@LTHI\\OR_@ZmCzBsBhBeB|Ai@b@y@p@SRINIVwAzD]dA]|@KTy@tBaBxDMZt@lARZHRZxG\\pHm@vC]hBcArF]nB\\DxAPa@jCg@bD[pBjC|@FBhC~@KzAAN@n@HfEEdBIjFAn@An@Cp@?NEvA?Hn@NXDNDRD|@PVFRD\\HD?p@P^HnAXjA^hBl@O`CIlAWdEi@dKEv@EL][eCkBi@a@_BiAy@q@y@e@[Ka@?w@DyADuCYmEm@uCa@MCwAS{@MqCa@sBUaBS{B[PiPZmCn@uEk@]q@eAqAsAc@MYIMCAHEFEDE?ECCECI?Ik@Me@kEEa@OqAuBwSE_@Gg@}AyOe@oECOC?CACECGIBoCl@eE|@e@@q@OaCgAm@Uc@M??s@Gg@?Y?m@He@H_@Na@TWZ_@r@KVKZI\\I^OvAGf@IPQVCLCFKBGCGKKGGCOOAAQKUKe@SGEICCAECOIEAEAGCC?A?CAGAICMCQCEAg@KSGWQ_@[]_@GKEGYc@OBKBM?OAG@i@@I@A?OB??OBC@a@Je@Zk@Va@To@\\eAj@QHm@ZEBMhF",
+ "selfOverlap": 0.045,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.483815,
+   "longitude": 0.142229,
+   "heading": 278.0
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.477447,
+   "longitude": 0.145275,
+   "heading": 173.3
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.472599,
+   "longitude": 0.149925,
+   "heading": 133.1
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.467669,
+   "longitude": 0.158138,
+   "heading": 196.3
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.464126,
+   "longitude": 0.165075,
+   "heading": 96.8
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.466084,
+   "longitude": 0.157791,
+   "heading": 241.1
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.463314,
+   "longitude": 0.150967,
+   "heading": 331.6
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.465179,
+   "longitude": 0.139591,
+   "heading": 291.5
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.46135,
+   "longitude": 0.131089,
+   "heading": 281.5
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.467516,
+   "longitude": 0.12962,
+   "heading": 8.1
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 51.47205,
+   "longitude": 0.137041,
+   "heading": 73.1
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 51.476843,
+   "longitude": 0.145235,
+   "heading": 6.4
+  },
+  {
+   "name": "Belvedere (London) test centre",
+   "latitude": 51.483815,
+   "longitude": 0.142229,
+   "heading": 275.2
+  }
+ ],
+ "contentHash": "600b7ce2c4093636",
+ "situations": {
+  "roundabouts": 5,
+  "trafficSignals": 0,
+  "stopSigns": 0,
+  "giveWaySigns": 2,
+  "railwayCrossings": 0,
+  "leftTurns": 13,
+  "rightTurns": 12,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 6601,
+   "street": 4110,
+   "primary": 901,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "30 mph": 11612
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Bedonwell Road",
+   "Brampton Road",
+   "Erith Road",
+   "Old Manor Way",
+   "Belmont Road",
+   "Nuxley Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive west on Woolwich Road.",
+   "name": "Woolwich Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 130,
+   "duration": 27,
+   "location": [
+    51.483815,
+    0.142229
+   ]
+  },
+  {
+   "instruction": "Turn left onto Harold Avenue.",
+   "name": "Harold Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 319,
+   "duration": 47,
+   "location": [
+    51.48382,
+    0.140368
+   ]
+  },
+  {
+   "instruction": "Turn left onto Barnfield Road.",
+   "name": "Barnfield Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 241,
+   "duration": 55,
+   "location": [
+    51.480959,
+    0.1404
+   ]
+  },
+  {
+   "instruction": "Turn right onto Nuxley Road.",
+   "name": "Nuxley Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 166,
+   "duration": 35,
+   "location": [
+    51.480546,
+    0.143808
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Bedonwell Road.",
+   "name": "Bedonwell Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 253,
+   "duration": 39,
+   "location": [
+    51.479109,
+    0.143268
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bedonwell Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.477447,
+    0.145275
+   ]
+  },
+  {
+   "instruction": "Drive south on Bedonwell Road.",
+   "name": "Bedonwell Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 441,
+   "duration": 52,
+   "location": [
+    51.477447,
+    0.145275
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Belmont Road.",
+   "name": "Belmont Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 386,
+   "duration": 51,
+   "location": [
+    51.473576,
+    0.145191
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Belmont Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.472599,
+    0.149925
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Belmont Road.",
+   "name": "Belmont Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 383,
+   "duration": 41,
+   "location": [
+    51.472599,
+    0.149925
+   ]
+  },
+  {
+   "instruction": "Turn right onto Dalmeny Road.",
+   "name": "Dalmeny Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 215,
+   "duration": 37,
+   "location": [
+    51.471542,
+    0.154684
+   ]
+  },
+  {
+   "instruction": "Turn left onto Rydal Drive.",
+   "name": "Rydal Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 325,
+   "duration": 74,
+   "location": [
+    51.469618,
+    0.154911
+   ]
+  },
+  {
+   "instruction": "Turn right onto Erith Road/A220.",
+   "name": "Erith Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 54,
+   "duration": 15,
+   "location": [
+    51.468138,
+    0.15836
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Erith Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.467669,
+    0.158138
+   ]
+  },
+  {
+   "instruction": "Drive south on Erith Road/A220.",
+   "name": "Erith Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 181,
+   "duration": 37,
+   "location": [
+    51.467669,
+    0.158138
+   ]
+  },
+  {
+   "instruction": "Move left onto Barnehurst Road.",
+   "name": "Barnehurst Road",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 321,
+   "duration": 46,
+   "location": [
+    51.466074,
+    0.157762
+   ]
+  },
+  {
+   "instruction": "Turn left onto Northall Road.",
+   "name": "Northall Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 456,
+   "duration": 64,
+   "location": [
+    51.463352,
+    0.159262
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Northall Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.464126,
+    0.165075
+   ]
+  },
+  {
+   "instruction": "Drive east on Northall Road.",
+   "name": "Northall Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 123,
+   "duration": 15,
+   "location": [
+    51.464126,
+    0.165075
+   ]
+  },
+  {
+   "instruction": "Turn left onto Manor Way.",
+   "name": "Manor Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 51,
+   "duration": 8,
+   "location": [
+    51.463847,
+    0.166755
+   ]
+  },
+  {
+   "instruction": "Move left onto Old Manor Way.",
+   "name": "Old Manor Way",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 797,
+   "duration": 111,
+   "location": [
+    51.464103,
+    0.16736
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Old Manor Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.466074,
+    0.157762
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Erith Road/A220.",
+   "name": "Erith Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 307,
+   "duration": 35,
+   "location": [
+    51.466074,
+    0.157762
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Erith Road/A220.",
+   "name": "Erith Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 125,
+   "duration": 17,
+   "location": [
+    51.463948,
+    0.154991
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Erith Road/A220.",
+   "name": "Erith Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 234,
+   "duration": 54,
+   "location": [
+    51.462993,
+    0.154151
+   ]
+  },
+  {
+   "instruction": "Turn right onto Long Lane.",
+   "name": "Long Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 300,
+   "duration": 40,
+   "location": [
+    51.461011,
+    0.153158
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Long Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.463314,
+    0.150967
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Long Lane.",
+   "name": "Long Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 364,
+   "duration": 52,
+   "location": [
+    51.463314,
+    0.150967
+   ]
+  },
+  {
+   "instruction": "Turn left onto Haslemere Road.",
+   "name": "Haslemere Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 504,
+   "duration": 85,
+   "location": [
+    51.465446,
+    0.147048
+   ]
+  },
+  {
+   "instruction": "Turn left onto Belvedere Road.",
+   "name": "Belvedere Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 68,
+   "duration": 9,
+   "location": [
+    51.465609,
+    0.14041
+   ]
+  },
+  {
+   "instruction": "Turn right onto Fairfield Road.",
+   "name": "Fairfield Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 52,
+   "duration": 16,
+   "location": [
+    51.465007,
+    0.140293
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Fairfield Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.465179,
+    0.139591
+   ]
+  },
+  {
+   "instruction": "Drive west on Fairfield Road.",
+   "name": "Fairfield Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 104,
+   "duration": 14,
+   "location": [
+    51.465179,
+    0.139591
+   ]
+  },
+  {
+   "instruction": "Turn left onto Church Road.",
+   "name": "Church Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 165,
+   "duration": 26,
+   "location": [
+    51.465518,
+    0.138201
+   ]
+  },
+  {
+   "instruction": "Turn right onto Percy Road.",
+   "name": "Percy Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 333,
+   "duration": 67,
+   "location": [
+    51.46409,
+    0.137554
+   ]
+  },
+  {
+   "instruction": "Turn left onto Pickford Lane.",
+   "name": "Pickford Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 340,
+   "duration": 52,
+   "location": [
+    51.46425,
+    0.132781
+   ]
+  },
+  {
+   "instruction": "Turn right onto Chestnut Drive.",
+   "name": "Chestnut Drive",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 46,
+   "duration": 13,
+   "location": [
+    51.461267,
+    0.131743
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Chestnut Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.46135,
+    0.131089
+   ]
+  },
+  {
+   "instruction": "Drive west on Chestnut Drive.",
+   "name": "Chestnut Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 260,
+   "duration": 44,
+   "location": [
+    51.46135,
+    0.131089
+   ]
+  },
+  {
+   "instruction": "Turn right onto Brampton Road.",
+   "name": "Brampton Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 668,
+   "duration": 87,
+   "location": [
+    51.46179,
+    0.127413
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Brampton Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.467516,
+    0.12962
+   ]
+  },
+  {
+   "instruction": "Drive north on Brampton Road.",
+   "name": "Brampton Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 356,
+   "duration": 43,
+   "location": [
+    51.467516,
+    0.12962
+   ]
+  },
+  {
+   "instruction": "Turn right onto Shakespeare Road.",
+   "name": "Shakespeare Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 323,
+   "duration": 52,
+   "location": [
+    51.470685,
+    0.13031
+   ]
+  },
+  {
+   "instruction": "Turn left onto Pickford Lane.",
+   "name": "Pickford Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 161,
+   "duration": 32,
+   "location": [
+    51.470212,
+    0.134857
+   ]
+  },
+  {
+   "instruction": "Enter Long Lane and take the 2nd exit onto Cumberland Drive.",
+   "name": "Cumberland Drive",
+   "type": "rotary",
+   "modifier": "left",
+   "distance": 54,
+   "duration": 9,
+   "location": [
+    51.471474,
+    0.135919
+   ]
+  },
+  {
+   "instruction": "Turn right onto Little Heath Road.",
+   "name": "Little Heath Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 74,
+   "duration": 16,
+   "location": [
+    51.471857,
+    0.136017
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Little Heath Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.47205,
+    0.137041
+   ]
+  },
+  {
+   "instruction": "Drive east on Little Heath Road.",
+   "name": "Little Heath Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 582,
+   "duration": 67,
+   "location": [
+    51.47205,
+    0.137041
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Bedonwell Road.",
+   "name": "Bedonwell Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 385,
+   "duration": 42,
+   "location": [
+    51.473496,
+    0.145112
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bedonwell Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.476841,
+    0.145235
+   ]
+  },
+  {
+   "instruction": "Drive north on Bedonwell Road.",
+   "name": "Bedonwell Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 308,
+   "duration": 43,
+   "location": [
+    51.476841,
+    0.145235
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Nuxley Road.",
+   "name": "Nuxley Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 578,
+   "duration": 101,
+   "location": [
+    51.478941,
+    0.143169
+   ]
+  },
+  {
+   "instruction": "Turn left onto Woolwich Road.",
+   "name": "Woolwich Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 82,
+   "duration": 35,
+   "location": [
+    51.483749,
+    0.143401
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Woolwich Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.483815,
+    0.142229
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "418 geometry points over 12 connected sections; largest checkpoint snap 2.3 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T14:04:22Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T14:04:22Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "30 min, 7.2 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T14:04:22Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "5 roundabouts, 0 signal-controlled junctions, 25 turns, 1 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T14:04:22Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T14:04:22Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "13 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 2.3 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T14:04:22Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T14:04:22Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 4% of its own roads; shares 41% with belvedere-london-g09",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T14:04:32Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.480959,
+    0.1404
+   ],
+   "missedInstruction": "Turn left onto Barnfield Road.",
+   "wrongExitBearing": 177,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 82,
+   "connectorMetres": 548,
+   "connector": "_weyHqlZB_@LuA\\kDlBNP{AHc@N_@JMBCBCb@[Im@GK?O@M@CFEFAHDHEHKTe@NwAH_@H]J[JW^s@V[`@U^Od@Ih@G"
+  },
+  {
+   "at": [
+    51.466074,
+    0.157762
+   ],
+   "missedInstruction": "Move left onto Barnehurst Road.",
+   "wrongExitBearing": 72,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 128,
+   "connectorMetres": 838,
+   "connector": "c_cyH{|]b@HGfA@TFRPQNMtB}@LEJGRKRINENGpCkArAm@b@QZOEQGOcDoEIQGSCMAOGkCn@qRDwA"
+  },
+  {
+   "at": [
+    51.461011,
+    0.153158
+   ],
+   "missedInstruction": "Turn right onto Long Lane.",
+   "wrongExitBearing": 182,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 291,
+   "connectorMetres": 1482,
+   "connector": "a{ayH{{\\J@j@H`@FH@n@HJ?TBN?`@Bd@FH@ZDF?R@PAREF?~Di@z@Ix@EAgBBoAN}EsLH@HDlA?DBZH~@L`BPhBBX@J@`@SAG?[EIAe@Ga@CO?UCK?o@IIAa@Gk@IKASAi@Gi@AI\\OR_@ZmCzBsBhBeB|Ai@b@"
+  },
+  {
+   "at": [
+    51.46425,
+    0.132781
+   ],
+   "missedInstruction": "Turn left onto Pickford Lane.",
+   "wrongExitBearing": 11,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 149,
+   "connectorMetres": 818,
+   "connector": "{ubyH}}XOEQED{APuJjCNIjFAn@An@Cp@?NEvA?Hn@NXDNDRD|@PVFRD\\HD?p@P^HnAXjA^hBl@O`C"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 168,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    51.464049,
+    0.166113
+   ],
+   [
+    51.461267,
+    0.131743
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "belvedere-london-g01": 0.0,
+  "belvedere-london-g02": 0.0,
+  "belvedere-london-g03": 0.0,
+  "belvedere-london-g04": 0.166,
+  "belvedere-london-g05": 0.393,
+  "belvedere-london-g06": 0.259,
+  "belvedere-london-g07": 0.303,
+  "belvedere-london-g09": 0.409,
+  "belvedere-london-g10": 0.177,
+  "belvedere-london-g11": 0.113,
+  "belvedere-london-g12": 0.0,
+  "belvedere-london-g13": 0.0,
+  "belvedere-london-g14": 0.0,
+  "belvedere-london-g15": 0.0
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 77.4,
+ "version": 1,
+ "generatedAt": "2026-12-22T14:04:32Z"
+}
