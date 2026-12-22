@@ -22,12 +22,14 @@ class MapboxError(Exception):
 
 
 class Mapbox:
-    def __init__(self, token, opener=None, pause=0.15):
+    def __init__(self, token, opener=None, pause=0.15, options=None):
         if not token.startswith("pk.") or len(token) < 40:
             raise MapboxError("A public Mapbox token (pk.) is required")
         self.token = token
         self.opener = opener or urllib.request.urlopen
         self.pause = pause
+        # Vehicle options (exclusions, lorry dimensions) replace the car defaults.
+        self.options = {**APP_OPTIONS, **(options or {})}
         self.log = []  # every request: endpoint, profile, time, outcome (never the token)
 
     def _get(self, path, params, label):
@@ -59,7 +61,7 @@ class Mapbox:
         """waypoints: [(lat, lon)]. bearings: [deg or None]. Returns the first route
         with its waypoints, or raises MapboxError when none exists."""
         coords = ";".join(f"{lon:.6f},{lat:.6f}" for lat, lon in waypoints)
-        params = {**APP_OPTIONS, "alternatives": "false", "geometries": "geojson", "overview": "full",
+        params = {**self.options, "alternatives": "false", "geometries": "geojson", "overview": "full",
                   "steps": "true", "annotations": "distance,duration,maxspeed"}
         if bearings:
             params["bearings"] = ";".join("" if b is None else f"{round(b) % 360},45" for b in bearings)

@@ -447,7 +447,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Selkirk Street",
-   "notes": "road: address gives 'All Saints Road'; OSM spells the same street 'All Saints’ Road' with an apostrophe (Nominatim search, tertiary road GL52 2HF, about 200 m from the pin), OSM spelling used. OSM nearest road at the pin is 'Selkirk Street', a different street; kept the street from the address."
+   "notes": "road: address gives 'All Saints Road'; OSM spells the same street 'All Saints\u2019 Road' with an apostrophe (Nominatim search, tertiary road GL52 2HF, about 200 m from the pin), OSM spelling used. OSM nearest road at the pin is 'Selkirk Street', a different street; kept the street from the address."
   },
   {
    "id": "chippenham",
@@ -643,7 +643,7 @@
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": "Grace Road",
-   "status": "closed",
+   "status": "active",
    "dvsaLastDataMonth": "February-2025",
    "sources": [
     {
@@ -688,7 +688,8 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Grace Road West",
-   "notes": "Closed for car practice by owner decision (2026-12-04): the GOV.UK finder lists no car tests at this centre. Evidence before the decision: The GOV.UK finder still lists 'Exeter LGV' (Grace Road, Marsh Barton, EX2 8PU; searched from TR21 0PZ) but for lorry and bus tests only, no car tests, and DVSA DRT122F car data stops at February-2025 while other centres run to October-2026. Not closed, but apparently no longer a car test centre: decide whether it belongs in the car registry. road: OSM names the street at the pin 'Grace Road West' (EX2 8PU), not 'Grace Road'; unconfirmed. testTypes: removed page text the finder parser appended after 'lorry and bus'."
+   "notes": "Lorry and bus tests only: the GOV.UK finder lists no car tests here, so by the owner's decision (2026-12-04) no car practice routes are generated. Reopened for lorry and bus practice routes (owner request, 2026-12-22).",
+   "previousNotes": "Closed for car practice by owner decision (2026-12-04): the GOV.UK finder lists no car tests at this centre. Evidence before the decision: The GOV.UK finder still lists 'Exeter LGV' (Grace Road, Marsh Barton, EX2 8PU; searched from TR21 0PZ) but for lorry and bus tests only, no car tests, and DVSA DRT122F car data stops at February-2025 while other centres run to October-2026. Not closed, but apparently no longer a car test centre: decide whether it belongs in the car registry. road: OSM names the street at the pin 'Grace Road West' (EX2 8PU), not 'Grace Road'; unconfirmed. testTypes: removed page text the finder parser appended after 'lorry and bus'."
   },
   {
    "id": "gloucester",
@@ -1064,7 +1065,7 @@
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": "Agaton Fort Road",
-   "status": "closed",
+   "status": "active",
    "dvsaLastDataMonth": "November-2024",
    "sources": [
     {
@@ -1109,7 +1110,8 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Budshead Road",
-   "notes": "Closed for car practice by owner decision (2026-12-04): the GOV.UK finder lists no car tests at this centre. Evidence before the decision: The GOV.UK finder still lists 'Plymouth LGV' (Agaton Fort, Agaton Fort Road, PL5 2QZ; searched from TR21 0PZ and PL5 2QZ) but for lorry and bus tests only, no car tests, and DVSA DRT122F car data stops at November-2024 while other centres run to October-2026. Not closed, but apparently no longer a car test centre: decide whether it belongs in the car registry. testTypes read from the finder page by hand (the parser returned none because the list has no closing full stop). road: OSM nearest road at the pin is 'Budshead Road', not 'Agaton Fort Road'; unconfirmed."
+   "notes": "Lorry and bus tests only: the GOV.UK finder lists no car tests here, so by the owner's decision (2026-12-04) no car practice routes are generated. Reopened for lorry and bus practice routes (owner request, 2026-12-22).",
+   "previousNotes": "Closed for car practice by owner decision (2026-12-04): the GOV.UK finder lists no car tests at this centre. Evidence before the decision: The GOV.UK finder still lists 'Plymouth LGV' (Agaton Fort, Agaton Fort Road, PL5 2QZ; searched from TR21 0PZ and PL5 2QZ) but for lorry and bus tests only, no car tests, and DVSA DRT122F car data stops at November-2024 while other centres run to October-2026. Not closed, but apparently no longer a car test centre: decide whether it belongs in the car registry. testTypes read from the finder page by hand (the parser returned none because the list has no closing full stop). road: OSM nearest road at the pin is 'Budshead Road', not 'Agaton Fort Road'; unconfirmed."
   },
   {
    "id": "poole",
@@ -1306,8 +1308,8 @@
     -1.734521
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "closed",
+   "road": "Ladysmith Road",
+   "status": "active",
    "dvsaLastDataMonth": "June-2024",
    "sources": [
     {
@@ -1355,12 +1357,13 @@
      ]
     }
    ],
-   "notes": "Closed for car practice by owner decision (2026-12-04): the GOV.UK finder lists no car tests at this centre. Evidence before the decision: The GOV.UK finder still lists 'Swindon LGV' (Chisledon Camp, Chisledon, SN4 0FH; searched from SN1 1QP) but for lorry and bus tests only, no car tests, and DVSA DRT122F car data stops at June-2024 while other centres run to October-2026. Not closed, but apparently no longer a car test centre: decide whether it belongs in the car registry. road not set: the address names no street and OSM nearest road at the pin is 'Ladysmith Road'. testTypes: removed the disability-arrangements sentence the parser appended.",
+   "notes": "Lorry and bus tests only: the GOV.UK finder lists no car tests here, so by the owner's decision (2026-12-04) no car practice routes are generated. Reopened for lorry and bus practice routes (owner request, 2026-12-22). road set to Ladysmith Road: the address names no street; OpenStreetMap's nearest road at the finder pin inside Chiseldon Camp.",
    "testTypes": [
     "lorry and bus"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Ladysmith Road"
+   "osmNearestRoad": "Ladysmith Road",
+   "previousNotes": "Closed for car practice by owner decision (2026-12-04): the GOV.UK finder lists no car tests at this centre. Evidence before the decision: The GOV.UK finder still lists 'Swindon LGV' (Chisledon Camp, Chisledon, SN4 0FH; searched from SN1 1QP) but for lorry and bus tests only, no car tests, and DVSA DRT122F car data stops at June-2024 while other centres run to October-2026. Not closed, but apparently no longer a car test centre: decide whether it belongs in the car registry. road not set: the address names no street and OSM nearest road at the pin is 'Ladysmith Road'. testTypes: removed the disability-arrangements sentence the parser appended."
   },
   {
    "id": "taunton",

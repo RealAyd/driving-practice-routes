@@ -160,7 +160,7 @@
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": "Old Beck Road",
-   "status": "closed",
+   "status": "active",
    "dvsaLastDataMonth": "March-2026",
    "sources": [
     {
@@ -198,7 +198,8 @@
    ],
    "wheelchairAccess": true,
    "osmNearestRoad": "Meadley Court",
-   "notes": "Closed for car practice by owner decision (2026-12-04): the GOV.UK finder lists no car tests at this centre. Evidence before the decision: The GOV.UK finder lists 'Beverley LGV' (Old Beck Road, Off Groveshill Road, HU17 0JG; searched from HU17 8AP) but for lorry and bus tests only, no car tests, and DVSA DRT122F car data stops at March-2026 while other centres run to October-2026. Not closed, but apparently no longer a car test centre: decide whether it belongs in the car registry. Also OSM nearest road at the pin is 'Meadley Court' and Nominatim finds no Old Beck Road in Beverley, so `road` is unconfirmed. testTypes: removed the finder parser's stray 'You can access this test centre if you use a wheelchair' entry."
+   "notes": "Lorry and bus tests only: the GOV.UK finder lists no car tests here, so by the owner's decision (2026-12-04) no car practice routes are generated. Reopened for lorry and bus practice routes (owner request, 2026-12-22).",
+   "previousNotes": "Closed for car practice by owner decision (2026-12-04): the GOV.UK finder lists no car tests at this centre. Evidence before the decision: The GOV.UK finder lists 'Beverley LGV' (Old Beck Road, Off Groveshill Road, HU17 0JG; searched from HU17 8AP) but for lorry and bus tests only, no car tests, and DVSA DRT122F car data stops at March-2026 while other centres run to October-2026. Not closed, but apparently no longer a car test centre: decide whether it belongs in the car registry. Also OSM nearest road at the pin is 'Meadley Court' and Nominatim finds no Old Beck Road in Beverley, so `road` is unconfirmed. testTypes: removed the finder parser's stray 'You can access this test centre if you use a wheelchair' entry."
   },
   {
    "id": "bradford-heaton",

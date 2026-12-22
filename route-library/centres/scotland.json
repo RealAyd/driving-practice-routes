@@ -1951,7 +1951,7 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Camanachd Crescent",
-   "notes": "road: address 'Lochaber College, An Aird' names no street: OSM has An Àird only as a district (place=suburb) and a stadium. OSM nearest road at the pin is 'Camanachd Crescent' (zoom 17 and 18, postcode PH33 6AN, same as the finder), so road set from OSM. Nominatim finds no 'Lochaber College'; the nearest college in OSM is 'UHI West Highland - Fort William Centre' on Carmichael Way (PH33 6FF), about 180 m west of the pin. If that is the same college, Carmichael Way may be the better start road."
+   "notes": "road: address 'Lochaber College, An Aird' names no street: OSM has An \u00c0ird only as a district (place=suburb) and a stadium. OSM nearest road at the pin is 'Camanachd Crescent' (zoom 17 and 18, postcode PH33 6AN, same as the finder), so road set from OSM. Nominatim finds no 'Lochaber College'; the nearest college in OSM is 'UHI West Highland - Fort William Centre' on Carmichael Way (PH33 6FF), about 180 m west of the pin. If that is the same college, Carmichael Way may be the better start road."
   },
   {
    "id": "fraserburgh",
@@ -2940,7 +2940,7 @@
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": "Seafield Road",
-   "status": "closed",
+   "status": "active",
    "dvsaLastDataMonth": "October-2023",
    "sources": [
     {
@@ -2980,14 +2980,15 @@
      ]
     }
    ],
-   "notes": "Closed for car practice by owner decision (2026-12-04): the GOV.UK finder lists no car tests at this centre. Evidence before the decision: The GOV.UK finder (retrieved 2026-12-04, searched from IV1 1DA, Inverness) still lists 'Inverness (Seafield Road)' at 'Longman Industrial Estate, Seafield Road', IV1 1SG, for lorry and bus, ADI part 2 and ADI part 3 tests only: no car tests. DVSA DRT122F car data stops at October-2023 while other Scottish centres run to October-2026. Not closed, but apparently no longer a car test centre: the owner to decide whether lorry/bus-only centres belong in the car registry. Address, position and road (Seafield Road, also the OSM nearest road at the pin) are from that entry.",
+   "notes": "Lorry and bus tests only: the GOV.UK finder lists no car tests here, so by the owner's decision (2026-12-04) no car practice routes are generated. Reopened for lorry and bus practice routes (owner request, 2026-12-22).",
    "osmNearestRoad": "Seafield Road",
    "testTypes": [
     "lorry and bus",
     "ADI part 2",
     "ADI part 3"
    ],
-   "wheelchairAccess": false
+   "wheelchairAccess": false,
+   "previousNotes": "Closed for car practice by owner decision (2026-12-04): the GOV.UK finder lists no car tests at this centre. Evidence before the decision: The GOV.UK finder (retrieved 2026-12-04, searched from IV1 1DA, Inverness) still lists 'Inverness (Seafield Road)' at 'Longman Industrial Estate, Seafield Road', IV1 1SG, for lorry and bus, ADI part 2 and ADI part 3 tests only: no car tests. DVSA DRT122F car data stops at October-2023 while other Scottish centres run to October-2026. Not closed, but apparently no longer a car test centre: the owner to decide whether lorry/bus-only centres belong in the car registry. Address, position and road (Seafield Road, also the OSM nearest road at the pin) are from that entry."
   },
   {
    "id": "inverurie",
@@ -4540,7 +4541,7 @@
     -6.391121
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Sràid a' Chidhe",
+   "road": "Sr\u00e0id a' Chidhe",
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -4587,8 +4588,8 @@
     "motorcycle module 2 (on-road)"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Sràid a' Chidhe",
-   "notes": "road: address '1 Quay Street' names Quay Street; OSM names the same street in Gaelic, \"Sràid a' Chidhe\" (Nominatim search for Quay Street, Stornoway returns it, HS1 2XX, the finder's postcode, at the pin); OSM name used."
+   "osmNearestRoad": "Sr\u00e0id a' Chidhe",
+   "notes": "road: address '1 Quay Street' names Quay Street; OSM names the same street in Gaelic, \"Sr\u00e0id a' Chidhe\" (Nominatim search for Quay Street, Stornoway returns it, HS1 2XX, the finder's postcode, at the pin); OSM name used."
   },
   {
    "id": "stranraer",

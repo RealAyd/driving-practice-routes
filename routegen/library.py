@@ -43,6 +43,13 @@ def write(root, generated, routes, request_log):
                      "Automated checks use routing data only; no route has been driven to verify it unless marked field verified.",
     }
     (base / "library.json").write_text(json.dumps(index, indent=1))
+    append_log(root, centre["id"], request_log)
+    return index
+
+
+def append_log(root, library_id, request_log):
+    """Add requests to the library's log, which also feeds the monthly budget."""
+    base = pathlib.Path(root) / library_id
+    base.mkdir(parents=True, exist_ok=True)
     log = _read(base / "requests-log.json") or []
     (base / "requests-log.json").write_text(json.dumps(log + request_log, indent=0))
-    return index

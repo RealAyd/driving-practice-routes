@@ -5,6 +5,7 @@ here is treated as physical road verification.
 """
 from . import geo
 from .mapbox import MapboxError, now
+from .vehicles import CAR
 
 TARGET_SECONDS = 1800
 READY, INVESTIGATE, REJECTED = "ready_for_review", "needs_investigation", "rejected"
@@ -154,12 +155,20 @@ def check_geometry(route, waypoints, at):
     return check("geometry", "Valid driving geometry on connected roads", FAIL if problems else PASS, detail, DIRECTIONS_SOURCE, at)
 
 
-def check_restrictions(analysis, at):
+def forbidden_flags(analysis, vehicle=CAR):
+    """Road flags this vehicle must not use (lorries may use motorways)."""
+    return sorted(set(analysis["restrictedFlags"]) & vehicle.forbidden_flags)
+
+
+def check_restrictions(analysis, at, vehicle=CAR):
     problems, warnings, notes = [], [], []
     if analysis["uTurns"]:
         problems.append(f"{analysis['uTurns']} U-turn manoeuvre(s)")
-    if analysis["restrictedFlags"]:
-        problems.append("passes road flagged " + ", ".join(analysis["restrictedFlags"]))
+    if forbidden_flags(analysis, vehicle):
+        problems.append("passes road flagged " + ", ".join(forbidden_flags(analysis, vehicle)))
+    allowed = sorted(set(analysis["restrictedFlags"]) - vehicle.forbidden_flags)
+    if allowed:
+        notes.append("uses " + ", ".join(allowed) + f" (allowed for {vehicle.label.lower()} learners)")
     unsuitable = unsuitable_metres(analysis)
     if analysis.get("centreAccessMetres"):
         # A note for the reviewer, not a warning: every route has to leave and
@@ -177,16 +186,18 @@ def check_restrictions(analysis, at):
     if notes:
         detail += "; note: " + "; ".join(notes)
     return check("restrictions", "Turn, access and direction restrictions", outcome, detail,
-                 DIRECTIONS_SOURCE + "; restrictions as encoded in Mapbox road data (not a site survey)", at)
+                 vehicle.source() + "; restrictions as encoded in Mapbox road data (not a site survey)", at)
 
 
-def check_duration(route, at):
+def check_duration(route, at, vehicle=CAR):
     seconds, metres = route["duration"], route["distance"]
     minutes = seconds / 60
-    outcome = PASS if 24 <= minutes <= 36 else WARN if 18 <= minutes <= 45 else FAIL
+    (lo, hi), (wlo, whi) = vehicle.duration_pass, vehicle.duration_warn
+    outcome = PASS if lo <= minutes <= hi else WARN if wlo <= minutes <= whi else FAIL
     return check("duration", "Estimated duration and distance", outcome,
-                 f"{minutes:.0f} min, {metres / 1609.344:.1f} miles (target about 30 min; free-flow estimate, real traffic varies)",
-                 DIRECTIONS_SOURCE, at)
+                 f"{minutes:.0f} min, {metres / 1609.344:.1f} miles (target about {vehicle.target_seconds // 60} min; "
+                 "free-flow estimate, real traffic varies)",
+                 vehicle.source(), at)
 
 
 def check_suitability(analysis, at):
@@ -395,9 +406,9 @@ def classify(checks):
     return READY, [f"Advisory · {c['name']}: {c['detail']}" for c in checks if c["outcome"] == WARN]
 
 
-def score(route, analysis, probes, max_overlap, self_share):
+def score(route, analysis, probes, max_overlap, self_share, target_minutes=30):
     minutes = route["duration"] / 60
-    fit = max(0.0, 1 - abs(minutes - 30) / 15)
+    fit = max(0.0, 1 - abs(minutes - target_minutes) / (target_minutes / 2))
     turns = analysis["leftTurns"] + analysis["rightTurns"]
     speeds = len([v for v in analysis["speedLimitMetres"].values() if v > 300])
     classes = len([k for k, v in analysis["roadClassMetres"].items() if k != "unknown" and v > 200])

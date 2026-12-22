@@ -97,3 +97,48 @@ def test_centre_candidates(point, radius=700):
                       "tags": {k: e["tags"][k] for k in ("amenity", "office", "addr:street", "addr:housenumber") if k in e.get("tags", {})},
                       "lat": c.get("lat"), "lon": c.get("lon")})
     return found
+
+
+# Through roads for loop via points, so generation does not spend a Mapbox
+# Tilequery request on every via point. Plain streets are left to Tilequery:
+# fetching every residential street for a city is too large a download.
+VIA_ROADS = {"trunk": "trunk", "primary": "primary", "secondary": "secondary", "tertiary": "tertiary",
+             "unclassified": "street"}
+
+
+class ViaRoads:
+    """Points every 50 m along public through roads near a centre."""
+
+    def __init__(self, points):
+        self.points = points  # [((lat, lon), mapbox_class)]
+        self.index = geo.GridIndex([(p, i) for i, (p, _) in enumerate(points)], cell=150.0)
+
+    def nearest(self, point, classes, radius=600.0):
+        """Best (lat, lon) within radius: through roads before streets, then nearest."""
+        best = None
+        for q, i, _ in self.index.near(point, radius):
+            cls = self.points[int(i)][1]
+            if cls not in classes:
+                continue
+            rank = (classes.index(cls) > 3, geo.distance(point, q))
+            if best is None or rank < best[0]:
+                best = (rank, q)
+        return best[1] if best else None
+
+
+def via_roads(centre, radius, overpass_fn=None):
+    """ViaRoads within `radius` metres of the centre, or None when Overpass fails."""
+    lat, lon = centre
+    query = (f"[out:json][timeout:120];way(around:{int(radius)},{lat},{lon})"
+             f"[highway~\"^({'|'.join(VIA_ROADS)})$\"][access!~\"^(private|no)$\"][area!=yes];out tags geom;")
+    try:
+        body = (overpass_fn or overpass)(query)
+    except RuntimeError:
+        return None
+    points = []
+    for way in body.get("elements", []):
+        cls = VIA_ROADS.get(way.get("tags", {}).get("highway"))
+        if cls and way.get("geometry"):
+            line = [(g["lat"], g["lon"]) for g in way["geometry"]]
+            points += [(p, cls) for p, _ in geo.densify(line, 50.0)]
+    return ViaRoads(points) if points else None

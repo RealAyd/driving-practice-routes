@@ -5,7 +5,7 @@ import os
 import pathlib
 import sys
 
-from . import centres, generate as g, geo, library, osm, publish
+from . import centres, generate as g, geo, hgv, library, osm, publish
 
 
 def main(argv=None):
@@ -17,12 +17,20 @@ def main(argv=None):
     gen.add_argument("--only", nargs="*", help="regenerate these route ids only")
     gen.add_argument("--attempt", type=int, default=0, help="variation number for regeneration")
     gen.add_argument("--library", default="route-library")
+    gen.add_argument("--vehicle", default="car", choices=["car", "motorcycle", "lorry"])
     rev = sub.add_parser("revalidate", help="re-run every check on existing routes without changing them")
     rev.add_argument("--centre", default="brentwood")
     rev.add_argument("--library", default="route-library")
     base = sub.add_parser("basemap", help="fetch OpenStreetMap roads covering the library")
     base.add_argument("--centre", default="brentwood")
     base.add_argument("--library", default="route-library")
+    bud = sub.add_parser("budget", help="Mapbox requests used this month against the cap")
+    bud.add_argument("--library", default="route-library")
+    bat = sub.add_parser("batch", help="generate a list of centre/vehicle pairs in parallel, within the budget")
+    bat.add_argument("--file", required=True, help="lines of 'centre-id vehicle'")
+    bat.add_argument("--jobs", type=int, default=5)
+    bat.add_argument("--library", default="route-library")
+    bat.add_argument("--out", default="batch-summary.json")
     dash = sub.add_parser("dashboard-data", help="bundle the library for the review dashboard")
     dash.add_argument("--centre", default="brentwood")
     dash.add_argument("--library", default="route-library")
@@ -42,19 +50,35 @@ def main(argv=None):
 
     if args.cmd == "generate":
         from .mapbox import Mapbox
-        mapbox = Mapbox(os.environ.get("MAPBOX_PUBLIC_TOKEN", ""))
-        generated = g.generate(mapbox, args.centre, count=args.count, only=set(args.only or []), attempt=args.attempt)
-        existing = [r for r in library.load_routes(args.library, args.centre) if r["id"] not in {d["id"] for d in generated["drafts"]}]
+        from .vehicles import get as vehicle_of
+        vehicle = vehicle_of(args.vehicle)
+        mapbox = Mapbox(os.environ.get("MAPBOX_PUBLIC_TOKEN", ""), options=vehicle.mapbox_options())
+        centre = g.centre_for_generation(args.centre, vehicle)
+        # Free OpenStreetMap through roads for via points; Tilequery only where none is near.
+        roads = osm.via_roads(tuple(centre["approximate"]), vehicle.max_radius + 1500)
+        try:
+            generated = g.generate(mapbox, args.centre, count=args.count, only=set(args.only or []), attempt=args.attempt,
+                                   vehicle=vehicle, roads=roads)
+        except Exception:
+            # Requests spent on a failed run still count against the monthly budget.
+            library.append_log(args.library, vehicle.library_id(args.centre), mapbox.log)
+            raise
+        library_id = generated["centre"]["id"]
+        hgv.attach(generated, vehicle)
+        existing = [r for r in library.load_routes(args.library, library_id) if r["id"] not in {d["id"] for d in generated["drafts"]}]
         routes = g.validate_all(mapbox, generated, existing=[r for r in existing if "geometry" in r])
         index = library.write(args.library, generated, routes, mapbox.log)
         summary = {k: sum(1 for r in index["routes"] if r["classification"] == k)
                    for k in ("ready_for_review", "needs_investigation", "rejected")}
-        print(json.dumps({"centre": args.centre, "routes": len(index["routes"]), **summary, "mapboxRequests": len(mapbox.log)}))
+        print(json.dumps({"centre": args.centre, "library": library_id, "vehicle": vehicle.key, "routes": len(index["routes"]),
+                          **summary, "mapboxRequests": len(mapbox.log), "osmViaRoads": roads is not None}))
     elif args.cmd == "revalidate":
         from .mapbox import Mapbox
-        mapbox = Mapbox(os.environ.get("MAPBOX_PUBLIC_TOKEN", ""))
+        from .vehicles import get as vehicle_of
         index = json.loads((pathlib.Path(args.library) / args.centre / "library.json").read_text())
-        generated = g.revalidation(mapbox, index, library.load_routes(args.library, args.centre))
+        vehicle = vehicle_of(index["centre"].get("vehicle", "car"))
+        mapbox = Mapbox(os.environ.get("MAPBOX_PUBLIC_TOKEN", ""), options=vehicle.mapbox_options())
+        generated = hgv.attach(g.revalidation(mapbox, index, library.load_routes(args.library, args.centre)), vehicle)
         routes = g.validate_all(mapbox, generated)
         index = library.write(args.library, generated, routes, mapbox.log)
         summary = {k: sum(1 for r in index["routes"] if r["classification"] == k)
@@ -71,6 +95,25 @@ def main(argv=None):
             data["testCentreCandidates"] = {"error": str(error)}
         (pathlib.Path(args.library) / args.centre / "basemap.json").write_text(json.dumps(data, separators=(",", ":")))
         print(json.dumps({"roads": len(data["roads"]), "bbox": data["bbox"]}))
+    elif args.cmd == "budget":
+        from . import batch
+        month, used = batch.month_usage(args.library)
+        print(json.dumps({"month": month, "used": used, "cap": batch.cap(), "freeMonthly": batch.FREE_MONTHLY}))
+    elif args.cmd == "batch":
+        from . import batch
+        results = batch.run_batch(args.file, jobs=args.jobs, library=args.library)
+        for r in results:  # OpenStreetMap review maps, one at a time to be polite to Overpass
+            if r["status"] == "generated":
+                try:
+                    main(["basemap", "--centre", r["library"], "--library", args.library])
+                    r["basemap"] = True
+                except Exception as error:  # the routes stand without a review map
+                    r["basemap"] = f"failed: {error}"[:200]
+        month, used = batch.month_usage(args.library)
+        out = {"results": results, "month": month, "used": used, "cap": batch.cap()}
+        pathlib.Path(args.out).write_text(json.dumps(out, indent=1))
+        print(json.dumps({k: sum(1 for r in results if r["status"] == k) for k in ("generated", "failed", "skipped_budget")}
+                         | {"used": used}))
     elif args.cmd == "dashboard-data":
         base = pathlib.Path(args.library) / args.centre
         index = json.loads((base / "library.json").read_text())

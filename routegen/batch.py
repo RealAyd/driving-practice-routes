@@ -1,0 +1,86 @@
+"""Monthly Mapbox budget and batch generation.
+
+Mapbox lists Directions and Tilequery separately, each free up to 100,000
+requests a month (https://www.mapbox.com/pricing). Above that an account with a
+card is invoiced, and an account without one loses access to every Mapbox API,
+including the app's maps. Generation therefore stops well short of the free
+allowance. The count comes from the request logs committed with every library
+(route-library/*/requests-log.json), which record each request this pipeline
+makes, so usage outside the pipeline (the app itself) is covered by the margin.
+"""
+import concurrent.futures
+import datetime
+import json
+import os
+import pathlib
+import subprocess
+import sys
+
+FREE_MONTHLY = 100_000
+DEFAULT_CAP = 80_000  # per API family, leaving 20% for the app and uncounted requests
+# Typical requests for one library (December 2026 runs): Directions about 250,
+# Tilequery about 290 before OpenStreetMap via points. Lorry routes are longer.
+ESTIMATE = {"car": {"directions": 350, "tilequery": 300}, "motorcycle": {"directions": 350, "tilequery": 300},
+            "lorry": {"directions": 500, "tilequery": 300}}
+
+
+def family(api):
+    return "directions" if api.startswith("directions") else api
+
+
+def month_usage(library="route-library", month=None):
+    """Requests per API family logged this month (UTC) across every library."""
+    month = month or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m")
+    used = {"directions": 0, "tilequery": 0}
+    for path in pathlib.Path(library).glob("*/requests-log.json"):
+        try:
+            entries = json.loads(path.read_text())
+        except ValueError:
+            continue
+        for e in entries:
+            if str(e.get("at", "")).startswith(month):
+                used[family(e.get("api", ""))] = used.get(family(e.get("api", "")), 0) + 1
+    return month, used
+
+
+def cap():
+    return int(os.environ.get("MAPBOX_MONTHLY_CAP", DEFAULT_CAP))
+
+
+def room_for(vehicle, library="route-library"):
+    """(ok, detail): whether one more library fits under the cap this month."""
+    month, used = month_usage(library)
+    need = ESTIMATE[vehicle]
+    over = [k for k in need if used.get(k, 0) + need[k] > cap()]
+    detail = (f"{month}: " + ", ".join(f"{k} {used.get(k, 0):,} used + {need[k]} needed of {cap():,} cap "
+                                        f"({FREE_MONTHLY:,} free)" for k in need))
+    return not over, detail
+
+
+def read_batch(path):
+    """Lines of 'centre-id vehicle'; blank lines and # comments ignored."""
+    items = []
+    for line in pathlib.Path(path).read_text().splitlines():
+        line = line.split("#", 1)[0].strip()
+        if line:
+            centre, _, vehicle = line.partition(" ")
+            items.append((centre, vehicle.strip() or "car"))
+    return items
+
+
+def run_batch(path, jobs=5, library="route-library", runner=None):
+    """Generate every item, `jobs` at a time, each checked against the budget
+    first. One failure does not stop the others. Returns one result per item."""
+    def generate(item):
+        centre, vehicle = item
+        ok, detail = room_for(vehicle, library)
+        if not ok:
+            return {"centre": centre, "vehicle": vehicle, "status": "skipped_budget", "detail": detail}
+        cmd = [sys.executable, "-m", "routegen", "generate", "--centre", centre, "--vehicle", vehicle, "--library", library]
+        done = (runner or subprocess.run)(cmd, capture_output=True, text=True, timeout=3600)
+        if done.returncode != 0:
+            return {"centre": centre, "vehicle": vehicle, "status": "failed", "detail": (done.stderr or "")[-600:]}
+        result = json.loads(done.stdout.strip().splitlines()[-1])
+        return {**result, "status": "generated"}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=jobs) as pool:
+        return list(pool.map(generate, read_batch(path)))

@@ -6,18 +6,21 @@ import re
 
 from . import geo, validate as v
 from .mapbox import MapboxError, now
+from .vehicles import CAR, VEHICLES
 
-GENERATOR_VERSION = "1.2"
+GENERATOR_VERSION = "1.3"
 # Every loop leaves and returns past the centre; that shared stretch does not
 # count as repetition or as similarity between routes.
 CENTRE_ZONE = 800.0
-def centre_for_generation(centre_id):
-    """The centre's record from the registry; only complete, active centres."""
+def centre_for_generation(centre_id, vehicle=CAR):
+    """The centre's record from the registry; only complete, active centres
+    with on-road tests for this vehicle."""
     from . import centres
     for record in centres.load():
         if record["id"] == centre_id:
-            if not centres.generation_ready(record):
-                raise ValueError(f"{centre_id} is not ready for route generation (status {record['status']})")
+            if not centres.generation_ready(record, vehicle.key):
+                raise ValueError(f"{centre_id} is not ready for {vehicle.key} route generation "
+                                 f"(status {record['status']}, test types {record.get('testTypes')})")
             return centres.as_generator_centre(record)
     raise KeyError(f"{centre_id} is not in the test centre registry")
 
@@ -89,9 +92,14 @@ def snap(mapbox, point, road=None):
     return (w["location"][1], w["location"][0]), w.get("name", ""), round(w.get("distance", 0), 1)
 
 
-def via_point(mapbox, point):
-    """A point on a through road near `point`, via Mapbox Tilequery, or None
-    when there is no road within 600 m (open water, moorland)."""
+def via_point(mapbox, point, roads=None):
+    """A point on a through road near `point`, or None when there is no road
+    within 600 m (open water, moorland). OpenStreetMap through roads are used
+    when available; Mapbox Tilequery covers plain streets."""
+    if roads is not None:
+        found = roads.nearest(point, VIA_CLASSES)
+        if found is not None:
+            return found
     try:
         body = mapbox.tilequery(point, radius=600, limit=30)
     except MapboxError:
@@ -109,45 +117,46 @@ def via_point(mapbox, point):
     return best[1] if best else None
 
 
-def via_towards(mapbox, start, bearing, radius):
+def via_towards(mapbox, start, bearing, radius, roads=None):
     """A via point on this bearing, pulled back towards the start until it
     reaches a road. Near a coast or estuary the full radius can be water, and
     Mapbox rejects the whole loop if one via point has no road (NoSegment)."""
     for fraction in (1.0, 0.7, 0.45):
-        via = via_point(mapbox, geo.destination(start, bearing, radius * fraction))
+        via = via_point(mapbox, geo.destination(start, bearing, radius * fraction), roads)
         if via is not None:
             return via
     # Still water: turn towards land. Duplicate loops this produces are caught
     # by the similarity check like any other.
     for turn in (35, -35, 70, -70):
-        via = via_point(mapbox, geo.destination(start, bearing + turn, radius * 0.7))
+        via = via_point(mapbox, geo.destination(start, bearing + turn, radius * 0.7), roads)
         if via is not None:
             return via
     raise MapboxError(f"NoRoad: no road within 600 m on bearing {round(bearing) % 360}")
 
 
-def build_loop(mapbox, start, theta, radius, spread):
+def build_loop(mapbox, start, theta, radius, spread, roads=None):
     """spread > 0: two via points either side of the bearing; spread < 0: three
     via points (a rounder loop that tends to repeat less)."""
     if spread > 0:
         bearings = [theta - spread, theta + spread]
     else:
         bearings = [theta + spread, theta, theta - spread]
-    vias = [via_towards(mapbox, start, b, radius) for b in bearings]
+    vias = [via_towards(mapbox, start, b, radius, roads) for b in bearings]
     body = mapbox.directions([start, *vias, start], radiuses=[25] + [60] * len(vias) + [25])
     return body["routes"][0], vias
 
 
-def loop_near_target(mapbox, start, theta, spread, target=v.TARGET_SECONDS):
-    radius, best = 2600.0, None
+def loop_near_target(mapbox, start, theta, spread, target=v.TARGET_SECONDS, start_radius=2600.0, max_radius=7000.0,
+                     roads=None):
+    radius, best = start_radius, None
     for _ in range(4):
-        route, vias = build_loop(mapbox, start, theta, radius, spread)
+        route, vias = build_loop(mapbox, start, theta, radius, spread, roads)
         fit = abs(route["duration"] - target) / target
         if best is None or fit < best[0]:
             best = (fit, route, vias, radius)
         if fit <= 0.12:
             break
-        radius = min(7000.0, max(900.0, radius * (target / route["duration"]) ** 0.9))
+        radius = min(max_radius, max(900.0, radius * (target / route["duration"]) ** 0.9))
     return best
 
 
@@ -229,13 +238,17 @@ def content_hash(checkpoints, headings):
     return hashlib.sha256(data.encode()).hexdigest()[:16]
 
 
-def generate(mapbox, centre_id, count=15, only=None, attempt=0):
-    centre = centre_for_generation(centre_id)
+def generate(mapbox, centre_id, count=15, only=None, attempt=0, vehicle=CAR, roads=None):
+    """roads: osm.ViaRoads near the centre (saves Mapbox Tilequery requests), or None."""
+    centre = centre_for_generation(centre_id, vehicle)
+    # Car libraries keep the centre id; other vehicles get their own library.
+    library_id = vehicle.library_id(centre_id)
+    centre = {**centre, "id": library_id, "registryId": centre_id, "vehicle": vehicle.key}
     start, start_road, snapped = snap(mapbox, tuple(centre["approximate"]), centre.get("road"))
     sectors = [round(360 * i / count) for i in range(count)]
     drafts = []
     for n, theta in enumerate(sectors, start=1):
-        route_id = f"{centre_id}-g{n:02d}"
+        route_id = f"{library_id}-g{n:02d}"
         if only and route_id not in only:
             continue
         # A regeneration rotates the loop so it explores a different variant.
@@ -243,13 +256,14 @@ def generate(mapbox, centre_id, count=15, only=None, attempt=0):
         options = []
         for spread in (40, -50, 28, 55):
             try:
-                fit, route, vias, radius = loop_near_target(mapbox, start, theta, spread)
+                fit, route, vias, radius = loop_near_target(mapbox, start, theta, spread, vehicle.target_seconds,
+                                                            vehicle.start_radius, vehicle.max_radius, roads)
             except MapboxError as error:
                 options.append((9.0, None, str(error)))
                 continue
             repeat = geo.self_overlap(v.geometry_of(route), exclude=(start, CENTRE_ZONE))
             a = v.analyse(route)
-            unsafe = a["uTurns"] or a["restrictedFlags"] or sum(v.unsuitable_metres(a).values()) > 0
+            unsafe = a["uTurns"] or v.forbidden_flags(a, vehicle) or sum(v.unsuitable_metres(a).values()) > 0
             options.append((fit + repeat * 2 + (5 if unsafe else 0), (route, vias, radius, spread, repeat), None))
             if repeat <= 0.08 and fit <= 0.15 and not unsafe:
                 break
@@ -287,7 +301,7 @@ def revalidation(mapbox, index, stored):
         drafts.append({"id": r["id"], "sector": r.get("sector"), "loop": reviewed, "vias": [tuple(p) for p in gen.get("vias", [])],
                        "radius": gen.get("loopRadiusMetres", 0), "spread": gen.get("viaSpreadDegrees", 0),
                        "checkpoints": cps, "headings": hs, "app": body, "contentHash": r["contentHash"]})
-    return {"centre": {k: centre[k] for k in ("id", "name", "address", "postcode", "approximate", "positionSource") if k in centre} | ({"road": centre["road"]} if "road" in centre else {}),
+    return {"centre": {k: centre[k] for k in ("id", "registryId", "vehicle", "name", "address", "postcode", "approximate", "positionSource") if k in centre} | ({"road": centre["road"]} if "road" in centre else {}),
             "start": tuple(centre["start"]), "startRoad": centre.get("startRoad", ""),
             "startSnapMetres": centre.get("startSnapMetres", 0), "drafts": drafts}
 
@@ -296,6 +310,7 @@ def validate_all(mapbox, generated, existing=None):
     """Run every check and the cross-route comparison. `existing` routes from an
     earlier batch take part in the similarity comparison."""
     centre, routes = generated["centre"], []
+    vehicle = VEHICLES[centre.get("vehicle", "car")]
     for d in generated["drafts"]:
         at = now()
         if "error" in d:
@@ -311,17 +326,22 @@ def validate_all(mapbox, generated, existing=None):
             total += leg["distance"]
         checks = [
             v.check_geometry(app_route, d["app"]["waypoints"], at),
-            v.check_restrictions(analysis, at),
-            v.check_duration(app_route, at),
+            v.check_restrictions(analysis, at, vehicle),
+            v.check_duration(app_route, at, vehicle),
             v.check_suitability(analysis, at),
             v.check_closures(mapbox, d["checkpoints"], d["headings"], at),
             v.check_app(d["loop"], app_route, d["app"]["waypoints"], d["checkpoints"], at),
         ]
         probes = v.probe_missed_turns(mapbox, app_route, d["checkpoints"], d["headings"], offsets, at)
         checks.append(v.check_recovery(probes, offsets, total, at))
+        extra_checks = generated.get("extraChecks")
+        if extra_checks:
+            checks.extend(extra_checks(app_route, line, at))
+        for c in checks:  # every check names the options this vehicle was routed with
+            c["source"] = c["source"].replace(v.DIRECTIONS_SOURCE, vehicle.source())
         names = ["Test centre (start)"] + [f"Checkpoint {i}" for i in range(1, len(d["checkpoints"]) - 1)] + [f"{centre['name']} test centre"]
         routes.append({
-            "id": d["id"], "centreId": centre["id"], "sector": d["sector"],
+            "id": d["id"], "centreId": centre.get("registryId", centre["id"]), "vehicle": vehicle.key, "sector": d["sector"],
             "title": route_title(analysis, generated["startRoad"]),
             "distanceMetres": round(app_route["distance"]), "durationSeconds": round(app_route["duration"]),
             "geometry": geo.encode_polyline(line), "selfOverlap": round(geo.self_overlap(line, exclude=(generated["start"], CENTRE_ZONE)), 3),
@@ -347,7 +367,8 @@ def compare(routes, existing, start):
     provisional = {}
     for r in routes:
         worst = max(r["overlaps"].values(), default=0.0)
-        provisional[r["id"]] = v.score({"duration": r["durationSeconds"]}, r["situations"], r["recoveryProbes"], worst, r["selfOverlap"])
+        provisional[r["id"]] = v.score({"duration": r["durationSeconds"]}, r["situations"], r["recoveryProbes"], worst, r["selfOverlap"],
+                                     VEHICLES[r.get("vehicle", "car")].target_seconds / 60)
     for r in routes:
         duplicate = next((o for o, share in r["overlaps"].items()
                           if share > 0.85 and lines.get(o) and provisional.get(o, 101) > provisional[r["id"]]), None)

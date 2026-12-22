@@ -26,6 +26,8 @@ import time
 import urllib.parse
 import urllib.request
 
+from .vehicles import classes_of
+
 REGISTRY = pathlib.Path(__file__).resolve().parents[1] / "route-library" / "centres"
 COUNTRIES = {"England", "Scotland", "Wales", "Northern Ireland"}
 OPERATORS = {"England": "DVSA", "Scotland": "DVSA", "Wales": "DVSA", "Northern Ireland": "DVA"}
@@ -104,9 +106,11 @@ def check(records):
     return problems
 
 
-def generation_ready(record):
-    """Complete, active and verified enough to generate practice routes from."""
-    return record.get("status") == "active" and all(record.get(f) for f in REQUIRED_ACTIVE)
+def generation_ready(record, vehicle="car"):
+    """Complete, active and verified enough to generate practice routes from,
+    for a vehicle class that has on-road tests at this centre."""
+    return (record.get("status") == "active" and all(record.get(f) for f in REQUIRED_ACTIVE)
+            and vehicle in classes_of(record))
 
 
 def as_generator_centre(record):
@@ -358,9 +362,9 @@ def complete(path, ids=None, hints=None, lookup=None, today=None, log=print, nea
                                                "fields": ["osmNearestRoad"]})
             if not found["postcode"] or not found["position"]:
                 updated.update(status="needs_review", notes="Finder entry has no postcode or map position.")
-            elif not any(t.lower() == "car" for t in found["testTypes"]):
+            elif not classes_of(updated):
                 updated.update(status="needs_review",
-                               notes=f"The GOV.UK finder lists no car tests here ({found['testTypes'] or 'none listed'}).")
+                               notes=f"The GOV.UK finder lists no on-road car, motorcycle or lorry tests here ({found['testTypes'] or 'none listed'}).")
             elif not updated.get("road"):
                 updated.update(status="needs_review", notes=f"Set `road`: the street the centre is on could not be read from {found['addressLines']}.")
             else:

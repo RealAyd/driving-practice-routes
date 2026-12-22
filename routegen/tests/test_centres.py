@@ -110,18 +110,18 @@ class RegistryTests(unittest.TestCase):
             self.assertIn("Not listed", nowhere["notes"])
             self.assertEqual(centres.check([dict(r, _file="t") for r in data["centres"]]), [])
 
-    def test_complete_requires_car_tests(self):
+    def test_complete_requires_on_road_tests(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = pathlib.Path(tmp) / "east-of-england.json"
             path.write_text(json.dumps({"centres": [
                 seed(id="hornchurch-london", dvsaName="Hornchurch (London)", name="Hornchurch (London)")]}))
             def lookup(postcode):
-                return [dict(f, testTypes=["lorry", "bus"]) for f in centres.parse_finder(FIXTURE)]
+                return [dict(f, testTypes=["ADI part 3", "motorcycle module 1 (off-road)"]) for f in centres.parse_finder(FIXTURE)]
             data = centres.complete(path, hints={"hornchurch-london": "RM12 6JX"}, lookup=lookup,
                                     today="2026-12-04", log=lambda *_: None, nearest_road=lambda _: "Station Lane")
             record = data["centres"][0]
             self.assertEqual(record["status"], "needs_review")
-            self.assertIn("no car tests", record["notes"])
+            self.assertIn("no on-road car, motorcycle or lorry tests", record["notes"])
             # Rerunning does not duplicate the Nominatim source.
             path.write_text(json.dumps(data))
             again = centres.complete(path, ids={"hornchurch-london"}, hints={"hornchurch-london": "RM12 6JX"},

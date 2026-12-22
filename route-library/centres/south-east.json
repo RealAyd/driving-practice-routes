@@ -987,7 +987,7 @@
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": "Buckner-Croke Way",
-   "status": "closed",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -1027,7 +1027,8 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": null,
-   "notes": "Closed for car practice by owner decision (2026-12-04): the GOV.UK finder lists no car tests at this centre. Evidence before the decision: Sources disagree: the GOV.UK finder (retrieved 2026-12-04) lists Greenham for motorcycle module 1, motorcycle module 2 and lorry and bus tests, not car, but DVSA DRT122F car availability has data to October-2026. Confirm it offers car tests before making it active. Address names the access road ('Off Buckner Croke Way'); `road` uses the OpenStreetMap spelling Buckner-Croke Way (Nominatim search). The nearest way at the pin is unnamed. testTypes re-read from the finder page (the parser missed a list without a full stop)."
+   "notes": "Lorry and bus tests only: the GOV.UK finder lists no car tests here, so by the owner's decision (2026-12-04) no car practice routes are generated. Reopened for lorry and bus practice routes (owner request, 2026-12-22). Motorcycle tests are also listed.",
+   "previousNotes": "Closed for car practice by owner decision (2026-12-04): the GOV.UK finder lists no car tests at this centre. Evidence before the decision: Sources disagree: the GOV.UK finder (retrieved 2026-12-04) lists Greenham for motorcycle module 1, motorcycle module 2 and lorry and bus tests, not car, but DVSA DRT122F car availability has data to October-2026. Confirm it offers car tests before making it active. Address names the access road ('Off Buckner Croke Way'); `road` uses the OpenStreetMap spelling Buckner-Croke Way (Nominatim search). The nearest way at the pin is unnamed. testTypes re-read from the finder page (the parser missed a list without a full stop)."
   },
   {
    "id": "guildford",
@@ -1378,7 +1379,7 @@
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
    "road": "Ambley Road",
-   "status": "closed",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -1410,12 +1411,13 @@
      ]
     }
    ],
-   "notes": "Closed for car practice under the owner's rule (2026-12-04): the GOV.UK finder lists lorry and bus tests only, though a notice says car tests will begin; reopen when the finder lists car tests. Evidence: Name mismatch: the GOV.UK finder (retrieved 2026-12-04, searched from TN23 1DE) lists 'Medway Ambely Road (Formally Gillingham LGV)' at Ambley Road, ME8 0SJ, test types 'lorry and bus' with the notice 'From Monday 6 July, Gillingham LGV test centre will be renamed to Medway Ambley Road and will begin to conduct some car driving tests'. DVSA DRT122F has car data to October-2026. Address, position and road (Ambley Road, also OpenStreetMap's road at the pin) are from that entry. Confirm the finder name refers to this centre, then set active.",
+   "notes": "Lorry and bus tests only: the GOV.UK finder lists no car tests here, so by the owner's decision (2026-12-04) no car practice routes are generated. Reopened for lorry and bus practice routes (owner request, 2026-12-22).",
    "testTypes": [
     "lorry and bus"
    ],
    "wheelchairAccess": false,
-   "osmNearestRoad": "Ambley Road"
+   "osmNearestRoad": "Ambley Road",
+   "previousNotes": "Closed for car practice under the owner's rule (2026-12-04): the GOV.UK finder lists lorry and bus tests only, though a notice says car tests will begin; reopen when the finder lists car tests. Evidence: Name mismatch: the GOV.UK finder (retrieved 2026-12-04, searched from TN23 1DE) lists 'Medway Ambely Road (Formally Gillingham LGV)' at Ambley Road, ME8 0SJ, test types 'lorry and bus' with the notice 'From Monday 6 July, Gillingham LGV test centre will be renamed to Medway Ambley Road and will begin to conduct some car driving tests'. DVSA DRT122F has car data to October-2026. Address, position and road (Ambley Road, also OpenStreetMap's road at the pin) are from that entry. Confirm the finder name refers to this centre, then set active."
   },
   {
    "id": "newport-isle-of-wight",
