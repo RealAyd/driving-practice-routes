@@ -1,0 +1,739 @@
+{
+ "id": "hexham-g11",
+ "centreId": "hexham",
+ "vehicle": "car",
+ "sector": 240,
+ "title": "Causey Hill Road and Allendale Road",
+ "distanceMetres": 12555,
+ "durationSeconds": 1204,
+ "geometry": "ydpnIrhzKG`@G`@K~@G|@A~@AtAAp@AZIfAGt@ObBArA@p@Fh@Lf@Nb@j@jARtE\\tFJnBD|@P]R]TUPIRG|Aa@fA[XMjEgCPMJGHGf@]VU`@_@RSv@s@??TSNUN]J[DObAqDFQDQDYF`@F\\R|@DLTv@FT`AxBTt@L`ADj@L~ADlBAxDG|CXXPLPFJBD?R?j@Ed@CnC@L?@?r@B`@@`@AB?NAhCSv@@rAJL@PB??R@XJ`@PXJb@DZDfAKXCVCJA\\Cd@BRh@Tb@FHtB|@xBhApCxA~@f@p@`@t@^fDdBz@VzH`@p@F`BJpCR@`DHtNa@lXOtKS~E@hIEhBOtECd@KpC_AvWmAd^I`JS`Ts@zz@IpH?\\B\\~ChTt@~EFd@hItk@BT?TCRyAbKmEkGuBgDqCsEuHsLiE}GiO{UeDoFm@aA{F}IoAmBkJcOyEoH_HqKw@qA[q@K[Ma@Kw@Gm@GcACuAC{B?aC?}B@wD@}W?gFAoC?iABqCJ}EBoAJmEXsFFwA\\oGN}CX}FVuEJaBV{DNmCVeEFg@Fw@Fi@B_@d@mEJmADcA@cA?_BAuF?q@EcBCo@MuBQgB]eDKmAEkACuBCeDG{DBy@Bu@Jw@Jq@TuAPmAFi@P_BBi@F}C@yDEmBM_BEk@MaAUu@aAyBGUUw@EMS}@G]Ga@EXEPGPcApDENKZO\\OTUR??w@r@SRa@^WTg@\\IFKFQLkEfCYLgAZ}A`@SFQHUTS\\Q\\E}@KoB]uFSuEk@kAOc@Mg@Gi@Aq@@sANcBFu@HgA@[@q@@uA@_AF}@J_AFa@Fa@",
+ "selfOverlap": 0.008,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 54.974368,
+   "longitude": -2.105856,
+   "heading": 292.5
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 54.970498,
+   "longitude": -2.111446,
+   "heading": 151.5
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 54.964742,
+   "longitude": -2.115138,
+   "heading": 185.2
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 54.956421,
+   "longitude": -2.118311,
+   "heading": 184.4
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 54.956082,
+   "longitude": -2.132203,
+   "heading": 277.6
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 54.957015,
+   "longitude": -2.14721,
+   "heading": 272.8
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 54.956508,
+   "longitude": -2.162029,
+   "heading": 247.8
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 54.956616,
+   "longitude": -2.170575,
+   "heading": 39.6
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 54.963348,
+   "longitude": -2.161045,
+   "heading": 39.7
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 54.970069,
+   "longitude": -2.1515,
+   "heading": 54.4
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 54.970023,
+   "longitude": -2.136498,
+   "heading": 100.4
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 54.968911,
+   "longitude": -2.121681,
+   "heading": 72.7
+  },
+  {
+   "name": "Checkpoint 12",
+   "latitude": 54.970498,
+   "longitude": -2.111446,
+   "heading": 331.5
+  },
+  {
+   "name": "Hexham test centre",
+   "latitude": 54.974368,
+   "longitude": -2.105856,
+   "heading": 112.7
+  }
+ ],
+ "contentHash": "30fb14b84ef23d69",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 2,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 3,
+  "rightTurns": 5,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "secondary": 6426,
+   "street": 5048,
+   "tertiary": 1081,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "30 mph": 2232
+  },
+  "unknownSpeedLimitMetres": 10323,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Causey Hill Road",
+   "Allendale Road",
+   "Eilansgate",
+   "Shaws Lane",
+   "Burnland Terrace",
+   "Leazes Crescent"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive west on Eilansgate.",
+   "name": "Eilansgate",
+   "type": "depart",
+   "modifier": "",
+   "distance": 541,
+   "duration": 70,
+   "location": [
+    54.974368,
+    -2.105856
+   ]
+  },
+  {
+   "instruction": "Turn left onto Leazes Crescent/B6531. Continue on B6531.",
+   "name": "Leazes Crescent",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 429,
+   "duration": 50,
+   "location": [
+    54.974008,
+    -2.113908
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Leazes Crescent",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.970468,
+    -2.111417
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Burnland Terrace/B6531.",
+   "name": "Burnland Terrace",
+   "type": "depart",
+   "modifier": "",
+   "distance": 146,
+   "duration": 28,
+   "location": [
+    54.970468,
+    -2.111417
+   ]
+  },
+  {
+   "instruction": "Turn right onto Allendale Road/B6305.",
+   "name": "Allendale Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 369,
+   "duration": 42,
+   "location": [
+    54.969669,
+    -2.109643
+   ]
+  },
+  {
+   "instruction": "Turn left onto Causey Hill Road.",
+   "name": "Causey Hill Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 445,
+   "duration": 49,
+   "location": [
+    54.968715,
+    -2.114908
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Causey Hill Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.964758,
+    -2.115135
+   ]
+  },
+  {
+   "instruction": "Drive south on Causey Hill Road.",
+   "name": "Causey Hill Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 210,
+   "duration": 25,
+   "location": [
+    54.964758,
+    -2.115135
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Causey Hill Road.",
+   "name": "Causey Hill Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 758,
+   "duration": 80,
+   "location": [
+    54.962895,
+    -2.115305
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Causey Hill Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.956421,
+    -2.118311
+   ]
+  },
+  {
+   "instruction": "Drive south on Causey Hill Road.",
+   "name": "Causey Hill Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 81,
+   "duration": 12,
+   "location": [
+    54.956421,
+    -2.118311
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 885,
+   "duration": 144,
+   "location": [
+    54.955694,
+    -2.118407
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.956082,
+    -2.132203
+   ]
+  },
+  {
+   "instruction": "Drive west.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 966,
+   "duration": 68,
+   "location": [
+    54.956082,
+    -2.132203
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.957015,
+    -2.14721
+   ]
+  },
+  {
+   "instruction": "Drive west.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 966,
+   "duration": 67,
+   "location": [
+    54.957015,
+    -2.14721
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.956508,
+    -2.162029
+   ]
+  },
+  {
+   "instruction": "Drive west.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 738,
+   "duration": 67,
+   "location": [
+    54.956508,
+    -2.162029
+   ]
+  },
+  {
+   "instruction": "Turn right onto B6305.",
+   "name": "",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 228,
+   "duration": 19,
+   "location": [
+    54.954996,
+    -2.172754
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.956616,
+    -2.170574
+   ]
+  },
+  {
+   "instruction": "Drive northeast on B6305.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 966,
+   "duration": 53,
+   "location": [
+    54.956616,
+    -2.170574
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.963348,
+    -2.161045
+   ]
+  },
+  {
+   "instruction": "Drive northeast on B6305.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 966,
+   "duration": 55,
+   "location": [
+    54.963348,
+    -2.161045
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.970069,
+    -2.1515
+   ]
+  },
+  {
+   "instruction": "Drive northeast on B6305.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 966,
+   "duration": 63,
+   "location": [
+    54.970069,
+    -2.1515
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.970023,
+    -2.136498
+   ]
+  },
+  {
+   "instruction": "Drive east on Shaws Lane/B6305. Continue on B6305.",
+   "name": "Shaws Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 966,
+   "duration": 79,
+   "location": [
+    54.970023,
+    -2.136498
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Shaws Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.968911,
+    -2.121681
+   ]
+  },
+  {
+   "instruction": "Drive east on Allendale Road/B6305.",
+   "name": "Allendale Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 816,
+   "duration": 103,
+   "location": [
+    54.968911,
+    -2.121681
+   ]
+  },
+  {
+   "instruction": "Turn left onto Burnland Terrace/B6531.",
+   "name": "Burnland Terrace",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 146,
+   "duration": 16,
+   "location": [
+    54.969669,
+    -2.109643
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Burnland Terrace",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.970468,
+    -2.111417
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Burnland Terrace/B6531. Continue on B6531.",
+   "name": "Burnland Terrace",
+   "type": "depart",
+   "modifier": "",
+   "distance": 429,
+   "duration": 53,
+   "location": [
+    54.970468,
+    -2.111417
+   ]
+  },
+  {
+   "instruction": "Turn right onto Eilansgate.",
+   "name": "Eilansgate",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 541,
+   "duration": 64,
+   "location": [
+    54.974008,
+    -2.113908
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Eilansgate",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.974368,
+    -2.105856
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "273 geometry points over 13 connected sections; largest checkpoint snap 3.8 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T21:19:21Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T21:19:21Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "warn",
+   "detail": "20 min, 7.8 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T21:19:21Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 2 signal-controlled junctions, 8 turns, 1 speed-limit bands, 3 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T21:19:21Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T21:19:21Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "14 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 3.8 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T21:19:21Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T21:19:21Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 1% of its own roads; shares 100% with hexham-g12; near-duplicate of higher-scoring hexham-g09",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T21:19:27Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    54.974008,
+    -2.113908
+   ],
+   "missedInstruction": "Turn left onto Leazes Crescent/B6531. Continue on B6531.",
+   "wrongExitBearing": 307,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 270,
+   "connectorMetres": 1601,
+   "connector": "sdpnIr_|Ko@pAOZoAlCwBrE}@|B\\x@aCtGSz@Gh@Bh@Pp@z@j@`Aj@\\KXWRq@TsANiCNq@JMtBTJ@j@Hz@JLwFBwA@q@?[GaCAQM}DCiAAqAG_@GKGK\\cAP]R]TUPIRG|Aa@fA[XMjEgCPMJGHGf@]VU`@_@RSv@s@"
+  },
+  {
+   "at": [
+    54.968715,
+    -2.114908
+   ],
+   "missedInstruction": "Turn left onto Causey Hill Road.",
+   "wrongExitBearing": 283,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 276,
+   "connectorMetres": 1683,
+   "connector": "mbonIxf|KQlAUtAKGa@MUDURqEs@c@C{@EMAq@DUDXuBJy@Dq@?y@?aBC}AAo@@m@BM@K@MAOAOe@sDJGHGf@]VU`@_@RSv@s@TSNUN]J[DObAqDFQDQDYF`@F\\R|@DLTv@FT`AxBTt@L`ADj@L~ADlBAxDG|CXXPLPFJBD?R?j@Ed@CnC@L?@?r@B`@@`@AB?NAhCSv@@rAJL@PB"
+  },
+  {
+   "at": [
+    54.955694,
+    -2.118407
+   ],
+   "missedInstruction": "Turn right.",
+   "wrongExitBearing": 89,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 321,
+   "connectorMetres": 2419,
+   "connector": "eplnIdq|K?cAUal@AoEEqKeBo@A`@ExB@RBLDBL?F?BH@R@|CPd@LTPJJAJA@nET`l@B~F@`DHtNa@lXOtKS~E@hIEhBOtE"
+  },
+  {
+   "at": [
+    54.969669,
+    -2.109643
+   ],
+   "missedInstruction": "Turn left onto Burnland Terrace/B6531.",
+   "wrongExitBearing": 100,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 165,
+   "connectorMetres": 940,
+   "connector": "igonInzzK?w@@kAh@RxBz@VBl@?tAA^?XHHFZVHJpBjBNL`AIh@GJAD`AFbAVjBH\\l@|@Mb@ShAC`@t@`@LHNNb@t@Nf@Df@@h@?h@IjFAbACbBrAJL@PB"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 240,
+  "loopRadiusMetres": 2808,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    54.955948,
+    -2.128562
+   ],
+   [
+    54.970311,
+    -2.149805
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "hexham-g01": 0.0,
+  "hexham-g02": 0.0,
+  "hexham-g03": 0.0,
+  "hexham-g04": 0.0,
+  "hexham-g05": 0.0,
+  "hexham-g06": 0.0,
+  "hexham-g07": 0.223,
+  "hexham-g08": 0.0,
+  "hexham-g09": 0.851,
+  "hexham-g10": 0.851,
+  "hexham-g12": 1.0,
+  "hexham-g13": 0.028,
+  "hexham-g14": 0.197,
+  "hexham-g15": 0.0
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Similarity to other routes and self-repetition: repeats 1% of its own roads; shares 100% with hexham-g12; near-duplicate of higher-scoring hexham-g09"
+ ],
+ "score": 36.4,
+ "version": 1,
+ "generatedAt": "2026-12-22T21:19:27Z"
+}

@@ -1,0 +1,776 @@
+{
+ "id": "middlesbrough-g01",
+ "centreId": "middlesbrough",
+ "vehicle": "car",
+ "sector": 0,
+ "title": "Dockside Road and Middlesbrough Road",
+ "distanceMetres": 9934,
+ "durationSeconds": 1051,
+ "geometry": "iqalIpjgFcA~BcAz@hA`GdBzImBvBWXm@p@UXoD|Di@h@QPr@~IF~@DjB@x@ExBKlCE~@OhEGjAARGjAEz@Ej@]HMDc@Lm@VQNQRINGNMb@ADCTEPGPKLCBEDE@KBK@A?ICIEGGGIGKCGWk@M[Ww@e@m@[YYMUCQAWB{ARcDf@KBQ?OCOKIMKWEUC[?a@F]HWJWCO?YBKFIJEHBFLBL?NCRJPP`@L^Fl@FnCBr@BtBTnHFnC??FfCB`ARjL@p@NvI?HFvCBbBQQMWG[BMHGTGGwC?IOwIAq@SkLCaAGgCGoCIcCKkDCuBCs@GoCGm@M_@Qa@KQEHGBI?GCEGCO?YBKFIJEDa@Bo@?}@?c@EcAGm@G]OcAo@{DaAaFs@gD[qAW{@]gA_@iAi@oAq@uAcAgBkAcBgAsAcAoACGY_@q@mAq@sAi@mAe@iAe@wA{AoEgA_Du@yBGGUWGAGCCICIAK?G@MBIDGDCFA@@TGJALAb@]~@m@nAu@xBaAp@]j@Wd@WPOr@i@l@q@j@s@vCqD~@gA??^e@JMBQDU@M@M@OAUCa@@a@C{@Ce@Im@WeAc@aCeCeQm@gFaAsJG}AAsB@wALkDHoBPiCb@wEZeCPkATuAl@_D|@qDdAgDzBiGx@kCj@}Bh@qC\\gCV}BRoCJyBFwBBiCAaBAw@Ec@Co@G{@CSG]TOF^DVHfABdCBbB??CpBIrCInBOvBQdBQ|A]|B[bBg@xBi@lBm@hBuArDq@nBk@jBg@pBs@dDc@dCWdB[hCSxBSvCMxBGfBATEhC@xBBl@Fx@TtCb@tE\\zCr@hFn@rEh@vDXdBd@tBJ\\JRJNFHNFNALBNFLPJTHLFHFDNFNHJPLFdArApCvDp@~@nAzBbBvCf@~@f@|BN|@dAjGTtAJh@T|AhA|Gf@jFHdARIrBgAJId@UP?`ABl@Bt@i@~@k@iAaGbA{@bA_C",
+ "selfOverlap": 0.29,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 54.571892,
+   "longitude": -1.189686,
+   "heading": 312.5
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 54.573778,
+   "longitude": -1.201956,
+   "heading": 278.8
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 54.577476,
+   "longitude": -1.206635,
+   "heading": 263.8
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 54.577567,
+   "longitude": -1.205223,
+   "heading": 83.2
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 54.581502,
+   "longitude": -1.192785,
+   "heading": 37.7
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 54.579655,
+   "longitude": -1.184099,
+   "heading": 146.7
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 54.58042,
+   "longitude": -1.169604,
+   "heading": 113.3
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 54.577495,
+   "longitude": -1.159266,
+   "heading": 267.6
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 54.580913,
+   "longitude": -1.17335,
+   "heading": 278.2
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 54.576599,
+   "longitude": -1.185453,
+   "heading": 221.5
+  },
+  {
+   "name": "Middlesbrough test centre",
+   "latitude": 54.571892,
+   "longitude": -1.189686,
+   "heading": 132.5
+  }
+ ],
+ "contentHash": "5265bcb6144c9bd0",
+ "situations": {
+  "roundabouts": 6,
+  "trafficSignals": 7,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 5,
+  "rightTurns": 5,
+  "uTurns": 1,
+  "roadClassMetres": {
+   "trunk": 3776,
+   "secondary": 2200,
+   "street": 2186,
+   "tertiary": 1100,
+   "primary": 615,
+   "service": 56,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "30 mph": 4226,
+   "40 mph": 808,
+   "50 mph": 4829
+  },
+  "unknownSpeedLimitMetres": 71,
+  "highSpeedMetres": 4829,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Dockside Road",
+   "Middlesbrough Road",
+   "Old Station Road",
+   "Works Road",
+   "The Leeway",
+   "South Bank Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northwest on Maxwell Road.",
+   "name": "Maxwell Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 98,
+   "duration": 40,
+   "location": [
+    54.571892,
+    -1.189686
+   ]
+  },
+  {
+   "instruction": "Turn left onto Sotherby Road.",
+   "name": "Sotherby Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 218,
+   "duration": 27,
+   "location": [
+    54.572568,
+    -1.190632
+   ]
+  },
+  {
+   "instruction": "Turn right onto Queensway.",
+   "name": "Queensway",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 288,
+   "duration": 41,
+   "location": [
+    54.571693,
+    -1.193659
+   ]
+  },
+  {
+   "instruction": "Turn left onto South Bank Road.",
+   "name": "South Bank Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 389,
+   "duration": 45,
+   "location": [
+    54.573884,
+    -1.196021
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "South Bank Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.573778,
+    -1.201956
+   ]
+  },
+  {
+   "instruction": "Drive west on South Bank Road.",
+   "name": "South Bank Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 66,
+   "duration": 28,
+   "location": [
+    54.573778,
+    -1.201956
+   ]
+  },
+  {
+   "instruction": "Turn right onto Cargo Fleet Lane/A171.",
+   "name": "Cargo Fleet Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 124,
+   "duration": 24,
+   "location": [
+    54.573893,
+    -1.20296
+   ]
+  },
+  {
+   "instruction": "Enter Cargo Fleet Lane Roundabout and take the 4th exit onto Works Road/B1513.",
+   "name": "Works Road",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 492,
+   "duration": 64,
+   "location": [
+    54.574865,
+    -1.203748
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Dockside Road.",
+   "name": "Dockside Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 359,
+   "duration": 49,
+   "location": [
+    54.578157,
+    -1.202149
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Dockside Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.577478,
+    -1.206596
+   ]
+  },
+  {
+   "instruction": "Drive west on Dockside Road.",
+   "name": "Dockside Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 417,
+   "duration": 78,
+   "location": [
+    54.577478,
+    -1.206596
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 33,
+   "duration": 14,
+   "location": [
+    54.577172,
+    -1.213032
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 23,
+   "duration": 12,
+   "location": [
+    54.577367,
+    -1.212676
+   ]
+  },
+  {
+   "instruction": "Turn left onto The Leeway.",
+   "name": "The Leeway",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 473,
+   "duration": 31,
+   "location": [
+    54.577192,
+    -1.21253
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "The Leeway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.577567,
+    -1.205223
+   ]
+  },
+  {
+   "instruction": "Drive east on Dockside Road.",
+   "name": "Dockside Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 210,
+   "duration": 14,
+   "location": [
+    54.577567,
+    -1.205223
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Dockside Road/B1513.",
+   "name": "Dockside Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 783,
+   "duration": 55,
+   "location": [
+    54.577971,
+    -1.202136
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Dockside Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.581502,
+    -1.192785
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Dockside Road/B1513.",
+   "name": "Dockside Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 415,
+   "duration": 24,
+   "location": [
+    54.581502,
+    -1.192785
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Old Station Road/B1513.",
+   "name": "Old Station Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 577,
+   "duration": 50,
+   "location": [
+    54.583965,
+    -1.187998
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Old Station Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.579661,
+    -1.184106
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Old Station Road/B1513.",
+   "name": "Old Station Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 65,
+   "duration": 13,
+   "location": [
+    54.579661,
+    -1.184106
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto A66.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "straight",
+   "distance": 929,
+   "duration": 74,
+   "location": [
+    54.57937,
+    -1.183321
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.58042,
+    -1.169604
+   ]
+  },
+  {
+   "instruction": "Drive east on A66.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 863,
+   "duration": 53,
+   "location": [
+    54.58042,
+    -1.169604
+   ]
+  },
+  {
+   "instruction": "Make a right U-turn at Eston Road to stay on A66.",
+   "name": "Bolckow Road",
+   "type": "continue",
+   "modifier": "uturn",
+   "distance": 133,
+   "duration": 16,
+   "location": [
+    54.57776,
+    -1.15758
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bolckow Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.577494,
+    -1.159311
+   ]
+  },
+  {
+   "instruction": "Drive west on A66.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1000,
+   "duration": 63,
+   "location": [
+    54.577494,
+    -1.159311
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.580913,
+    -1.17335
+   ]
+  },
+  {
+   "instruction": "Drive west on A66.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 642,
+   "duration": 41,
+   "location": [
+    54.580913,
+    -1.17335
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Middlesbrough Road.",
+   "name": "Middlesbrough Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 341,
+   "duration": 35,
+   "location": [
+    54.579107,
+    -1.18255
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Middlesbrough Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.576599,
+    -1.185453
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Middlesbrough Road.",
+   "name": "Middlesbrough Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 549,
+   "duration": 52,
+   "location": [
+    54.576599,
+    -1.185453
+   ]
+  },
+  {
+   "instruction": "Turn left onto Telford Road.",
+   "name": "Telford Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 254,
+   "duration": 50,
+   "location": [
+    54.57437,
+    -1.192877
+   ]
+  },
+  {
+   "instruction": "Turn left onto Sotherby Road.",
+   "name": "Sotherby Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 92,
+   "duration": 15,
+   "location": [
+    54.5722,
+    -1.191915
+   ]
+  },
+  {
+   "instruction": "Turn right onto Maxwell Road.",
+   "name": "Maxwell Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 98,
+   "duration": 43,
+   "location": [
+    54.572568,
+    -1.190632
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Maxwell Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.571892,
+    -1.189686
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "332 geometry points over 10 connected sections; largest checkpoint snap 2.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T21:18:08Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "fail",
+   "detail": "1 U-turn manoeuvre(s); short unsuitable section: service 56 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T21:18:08Z",
+   "blocking": true
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "18 min, 6.2 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T21:18:08Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "6 roundabouts, 7 signal-controlled junctions, 10 turns, 3 speed-limit bands, 5 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T21:18:08Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T21:18:08Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "11 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 2.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T21:18:08Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "warn",
+   "detail": "2/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T21:18:08Z",
+   "blocking": true
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 29% of its own roads; shares 55% with middlesbrough-g15",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T21:18:31Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    54.571693,
+    -1.193659
+   ],
+   "missedInstruction": "Turn right onto Queensway.",
+   "wrongExitBearing": 146,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 2,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 3,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    54.573884,
+    -1.196021
+   ],
+   "missedInstruction": "Turn left onto South Bank Road.",
+   "wrongExitBearing": 75,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 169,
+   "connectorMetres": 1206,
+   "connector": "s~alInlhFa@cFIs@YgDRIrBgAJId@UP?`ABl@Bt@i@~@k@dBzImBvBWXm@p@UXoD|Di@h@QPr@~IF~@DjB@x@ExBKlCE~@OhEGjA"
+  },
+  {
+   "at": [
+    54.577172,
+    -1.213032
+   ],
+   "missedInstruction": "Turn right.",
+   "wrongExitBearing": 265,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 148,
+   "connectorMetres": 1383,
+   "connector": "crblIfblF@FI~AExA@`AV|LFtBBpABbA?j@A|@@HBRDXDDBL@N?NCLABCDIFE@GCGEEICI?M?OBMDKF[DSBG@}@?k@CcACqAGuBW}LAaADyAH_BAcAE}BCcBGwC?IOwIAq@SkLCaAGgCGoCIcC"
+  },
+  {
+   "at": [
+    54.577367,
+    -1.212676
+   ],
+   "missedInstruction": "Turn right.",
+   "wrongExitBearing": 44,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 0,
+  "loopRadiusMetres": 1437,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    54.577521,
+    -1.205886
+   ],
+   [
+    54.583965,
+    -1.187998
+   ],
+   [
+    54.580843,
+    -1.172595
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "middlesbrough-g02": 0.484,
+  "middlesbrough-g03": 0.481,
+  "middlesbrough-g04": 0.471,
+  "middlesbrough-g05": 0.481,
+  "middlesbrough-g06": 0.471,
+  "middlesbrough-g07": 0.0,
+  "middlesbrough-g08": 0.0,
+  "middlesbrough-g09": 0.0,
+  "middlesbrough-g10": 0.0,
+  "middlesbrough-g11": 0.274,
+  "middlesbrough-g12": 0.274,
+  "middlesbrough-g13": 0.465,
+  "middlesbrough-g14": 0.345,
+  "middlesbrough-g15": 0.552
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Turn, access and direction restrictions: 1 U-turn manoeuvre(s); short unsuitable section: service 56 m",
+  "Estimated duration and distance: 18 min, 6.2 miles (target about 30 min; free-flow estimate, real traffic varies)",
+  "Similarity to other routes and self-repetition: repeats 29% of its own roads; shares 55% with middlesbrough-g15"
+ ],
+ "score": 43.6,
+ "version": 1,
+ "generatedAt": "2026-12-22T21:18:31Z"
+}

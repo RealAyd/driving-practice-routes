@@ -1,0 +1,652 @@
+{
+ "id": "hartlepool-g08",
+ "centreId": "hartlepool",
+ "vehicle": "car",
+ "sector": 168,
+ "title": "Coronation Drive and Brenda Road",
+ "distanceMetres": 11759,
+ "durationSeconds": 991,
+ "geometry": "o`vlIltiF{@@eB@}@Am@A{CC{@ISGGEGCUA_@Bi@DI?OEKIGOGWK]^q@~@oDPs@JYRa@TWZY`@Sp@[d@Kr@GFAZEd@M~@[bAa@z@_@PKn@e@fBoA~AkAj@a@~DuCzK{IbEgDh@a@~AuAHGXU`@[LIbAy@z@s@d@k@LOd@{@Vs@L[L[Xg@NSVWNORMdAs@f@[??ZSRIbAs@r@s@TWb@c@RQp@c@|@i@`@Sb@K\\GfBA`AKhBS|A_@d@Ih@IXCd@InBe@LELCXIVC`@@d@Bb@?R?R?F??b@Bz@@ZB~@Al@AtAGbCAX?HRnD??R~BTrBVzBPrANnAXzBTv@l@fBRf@\\p@x@jBr@|APh@Pz@Jv@J|@F`BZrGFtA@`@?j@@`AFjBJdAHv@NpAPxBPrC@T@b@CfAKrCe@pNWbHCj@FBFFDJBLfAe@RI^QfCkA`@OrCoARIl@YtB_Ab@Sj@WFC\\O`EgB~BcA~@c@j@U??VM`CcAnB{@xAcAb@]lAmAjAqAjE{EtFeG^c@VWnC{CTUCQ@WDOPGHDFJrCyCRUdAiAlAqAl@q@dGwGrDcE|BeCzFiGNYLU^e@HSDU?IAe@Cc@Gc@Ky@_@gA[cAcAkCaBaEa@aA[q@ACWc@W]WU[UYQUIUEUAWAg@@kBJ_CNuCRcDT_EXw@DsAD}B@kBCgBGGA]A}AKm@GeAMGAs@Ia@Ga@I[GeAUcAUsCy@aAa@w@]sB}@MGaBy@qC_Bc@Sk@Um@Qa@IQC{@Km@Ei@Ag@@w@LE@o@NaAVWF{A^EBWF[NGDOHc@FM@[D[BU@[@uANcAR_@HYDq@HQ@U@W@G?S?S?c@?e@Ca@AWBYHMBMDoBd@e@HYBi@He@H}A^iBRaAJgB@]Fc@Ja@R}@h@q@b@SPc@b@UVs@r@cAr@??SH[Rg@ZeAr@SLONWVORYf@MZMZWr@e@z@MNe@j@{@r@cAx@MHa@ZYTIF_BtAi@`@cEfD{KzIoDhCOJkClBgBnAo@d@QJ{@^cA`@_AZe@L[Dw@Zc@FSHc@VUPUTa@r@O^ELO\\Qt@K`@a@tAWr@MVFVFNJHNDH?h@E^CT@FBFDRFz@HzCBl@@|@@dBAz@A",
+ "selfOverlap": 0.138,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 54.676719,
+   "longitude": -1.201513,
+   "heading": 359.4
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 54.675633,
+   "longitude": -1.197075,
+   "heading": 155.7
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 54.667921,
+   "longitude": -1.189997,
+   "heading": 157.9
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 54.661223,
+   "longitude": -1.190828,
+   "heading": 259.1
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 54.658558,
+   "longitude": -1.204835,
+   "heading": 277.7
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 54.652867,
+   "longitude": -1.206026,
+   "heading": 162.9
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 54.645021,
+   "longitude": -1.19854,
+   "heading": 148.5
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 54.641882,
+   "longitude": -1.189408,
+   "heading": 41.3
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 54.650538,
+   "longitude": -1.188971,
+   "heading": 6.4
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 54.659071,
+   "longitude": -1.18712,
+   "heading": 353.3
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 54.667614,
+   "longitude": -1.189792,
+   "heading": 335.7
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 54.675334,
+   "longitude": -1.196841,
+   "heading": 335.8
+  },
+  {
+   "name": "Hartlepool test centre",
+   "latitude": 54.676719,
+   "longitude": -1.201513,
+   "heading": 179.4
+  }
+ ],
+ "contentHash": "92cf0fe0a5d3ba8c",
+ "situations": {
+  "roundabouts": 3,
+  "trafficSignals": 0,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 1,
+  "rightTurns": 2,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 7165,
+   "secondary": 3816,
+   "street": 778,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 449,
+   "30 mph": 5433,
+   "40 mph": 3472,
+   "50 mph": 2405
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 2405,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Coronation Drive",
+   "Brenda Road",
+   "Tees Road",
+   "Station Lane",
+   "The Front",
+   "Mainsforth Terrace"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive north on Mainsforth Terrace.",
+   "name": "Mainsforth Terrace",
+   "type": "depart",
+   "modifier": "",
+   "distance": 395,
+   "duration": 69,
+   "location": [
+    54.676719,
+    -1.201513
+   ]
+  },
+  {
+   "instruction": "Turn right onto A178.",
+   "name": "",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 583,
+   "duration": 50,
+   "location": [
+    54.680136,
+    -1.200963
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.675633,
+    -1.197075
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Coronation Drive/A178.",
+   "name": "Coronation Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 982,
+   "duration": 75,
+   "location": [
+    54.675633,
+    -1.197075
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Coronation Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.667886,
+    -1.189972
+   ]
+  },
+  {
+   "instruction": "Drive south on Coronation Drive/A178. Continue on A178.",
+   "name": "Coronation Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 760,
+   "duration": 70,
+   "location": [
+    54.667886,
+    -1.189972
+   ]
+  },
+  {
+   "instruction": "Turn right onto Station Lane/B1276.",
+   "name": "Station Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 216,
+   "duration": 22,
+   "location": [
+    54.661305,
+    -1.187535
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Station Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.66122,
+    -1.190858
+   ]
+  },
+  {
+   "instruction": "Drive west on Station Lane/B1276. Continue on B1276.",
+   "name": "Station Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 976,
+   "duration": 95,
+   "location": [
+    54.66122,
+    -1.190858
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Station Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.658558,
+    -1.204835
+   ]
+  },
+  {
+   "instruction": "Drive west on Seaton Lane/B1276.",
+   "name": "Seaton Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 271,
+   "duration": 26,
+   "location": [
+    54.658558,
+    -1.204835
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Brenda Road/B1277.",
+   "name": "Brenda Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 704,
+   "duration": 47,
+   "location": [
+    54.658889,
+    -1.209008
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Brenda Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.652892,
+    -1.206039
+   ]
+  },
+  {
+   "instruction": "Drive south on Brenda Road/B1277.",
+   "name": "Brenda Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 773,
+   "duration": 45,
+   "location": [
+    54.652892,
+    -1.206039
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Brenda Road/B1277.",
+   "name": "Brenda Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 248,
+   "duration": 23,
+   "location": [
+    54.646796,
+    -1.200436
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Brenda Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.645021,
+    -1.19854
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Brenda Road/B1277.",
+   "name": "Brenda Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 628,
+   "duration": 36,
+   "location": [
+    54.645021,
+    -1.19854
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Tees Road/A178.",
+   "name": "Tees Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 310,
+   "duration": 26,
+   "location": [
+    54.640297,
+    -1.193271
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Tees Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.641882,
+    -1.189408
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Tees Road/A178.",
+   "name": "Tees Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 978,
+   "duration": 57,
+   "location": [
+    54.641882,
+    -1.189408
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Tees Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.650538,
+    -1.188971
+   ]
+  },
+  {
+   "instruction": "Drive north on Tees Road/A178. Continue on A178.",
+   "name": "Tees Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 978,
+   "duration": 82,
+   "location": [
+    54.650538,
+    -1.188971
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Tees Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.659071,
+    -1.18712
+   ]
+  },
+  {
+   "instruction": "Drive north on The Front/A178. Continue on A178.",
+   "name": "The Front",
+   "type": "depart",
+   "modifier": "",
+   "distance": 983,
+   "duration": 101,
+   "location": [
+    54.659071,
+    -1.18712
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "The Front",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.667654,
+    -1.189823
+   ]
+  },
+  {
+   "instruction": "Drive north on Coronation Drive/A178.",
+   "name": "Coronation Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 973,
+   "duration": 73,
+   "location": [
+    54.667654,
+    -1.189823
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Coronation Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.675334,
+    -1.196841
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Coronation Drive/A178.",
+   "name": "Coronation Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 617,
+   "duration": 43,
+   "location": [
+    54.675334,
+    -1.196841
+   ]
+  },
+  {
+   "instruction": "Turn left onto Mainsforth Terrace.",
+   "name": "Mainsforth Terrace",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 384,
+   "duration": 51,
+   "location": [
+    54.680083,
+    -1.201112
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mainsforth Terrace",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    54.676719,
+    -1.201513
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "381 geometry points over 12 connected sections; largest checkpoint snap 4.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T21:19:22Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T21:19:22Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "17 min, 7.3 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T21:19:22Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "3 roundabouts, 0 signal-controlled junctions, 3 turns, 4 speed-limit bands, 3 road classes; few turns",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T21:19:22Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T21:19:22Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "13 checkpoints with headings reproduce 100% of the route (0.2% length change); every snap within 4.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T21:19:22Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "warn",
+   "detail": "1/2 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T21:19:22Z",
+   "blocking": true
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 14% of its own roads; shares 84% with hartlepool-g06",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T21:19:32Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    54.661305,
+    -1.187535
+   ],
+   "missedInstruction": "Turn right onto Station Lane/B1276.",
+   "wrongExitBearing": 177,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 192,
+   "connectorMetres": 1547,
+   "connector": "y|rlIt|fFFAXE^IbAStAOZATAZCZEp@INIFEZOVGDCzA_@VG`AWn@ODAv@Mf@Ah@@l@Dz@JPB`@Hl@Pj@Tq@jBEYa@i@Ee@@SBUa@IQC{@Km@Ei@Ag@@w@LE@o@NaAVWF{A^EBWF[NGDOHq@H[D[BU@[@uANcAR_@HYDq@HQ@U@W@?b@Bz@@ZB~@Al@AtAGbCAX?HRnD"
+  },
+  {
+   "at": [
+    54.680083,
+    -1.201112
+   ],
+   "missedInstruction": "Turn left onto Mainsforth Terrace.",
+   "wrongExitBearing": 58,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    },
+    {
+     "targetCheckpoint": 2,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    },
+    {
+     "targetCheckpoint": 3,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    }
+   ],
+   "reason": "no acceptable connector: directions:driving returned NoSegment: Could not find a matching segment for input coordinates | directions:driving returned NoSegment: Could not find a matching segment for input coordinates | directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 168,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    54.663862,
+    -1.188031
+   ],
+   [
+    54.655229,
+    -1.207293
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "hartlepool-g01": 0.0,
+  "hartlepool-g02": 0.0,
+  "hartlepool-g03": 0.567,
+  "hartlepool-g04": 0.355,
+  "hartlepool-g05": 0.252,
+  "hartlepool-g06": 0.837,
+  "hartlepool-g07": 0.567,
+  "hartlepool-g09": 0.453,
+  "hartlepool-g10": 0.828,
+  "hartlepool-g11": 0.178,
+  "hartlepool-g12": 0.0,
+  "hartlepool-g13": 0.0,
+  "hartlepool-g14": 0.0,
+  "hartlepool-g15": 0.0
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Estimated duration and distance: 17 min, 7.3 miles (target about 30 min; free-flow estimate, real traffic varies)"
+ ],
+ "score": 28.2,
+ "version": 1,
+ "generatedAt": "2026-12-22T21:19:32Z"
+}

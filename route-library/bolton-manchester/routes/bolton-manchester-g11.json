@@ -1,0 +1,706 @@
+{
+ "id": "bolton-manchester-g11",
+ "centreId": "bolton-manchester",
+ "vehicle": "car",
+ "sector": 240,
+ "title": "Slack Fold Lane and Bradford Road",
+ "distanceMetres": 10210,
+ "durationSeconds": 1628,
+ "geometry": "w~|eIfhxMOkAEc@YsBS{AEQIg@[qA[gAUw@ZW`@]RMDCTKNCPAPBR@jAPjDd@zAPH@|APpANLBfANvARNBjANbBTJBx@JD@hBRTD~@L^D\\DVBdGp@B@z@Hv@D~AEdGs@z@KZC`@Gj@GJAvD_@l@G|@IvC]ZAr@A`C@~A?|C?p@?P?PA|@?F?R?@l@?HLjHBhB@d@J`F@`@?R?VFpGAbH?V?Bz@E~@CB?P?bAEX?XBhAVn@PG~@QdCC`@M~AQrCCz@?|@DjB@LFlDDfCD~B?dA?^?VCt@E\\AXETKl@GXSr@Ql@Ql@M`@[fAc@xACHM^g@dBW|@Of@Ux@GLGRKPKJODS?OCC^GlAAb@?Z?`@@n@HfB@Z?^A`@KtAO~Ba@tFI`AGxACpAAhB?jA@nE?^?DI?w@A_BG_AGkAMa@EyAOq@EuAKUEUIYMqAw@[OMCKAM?MBMFKJKJILINIf@I~@A\\?^P~IAXAVEb@I~@UfBCNGLCDEBE@G?GEaEmCcAk@OG_B{@GCK?G@GBs@|@KJQJm@\\g@XeB~@i@X]PwAx@WLMJEBCBWZEFgA~AiA~AkA`B}@lAOPmAlAKHQLy@j@w@j@OJSVU\\W\\q@t@MLaBrB]^SVMPUZeAxA??}@`B{@xA{@|ACDw@vA_AbB_A`BABaAfB{@zA{@`BGHs@tA_AfBqAbCEHEFCBGDC@u@Jg@Ha@HC@KJ]gAs@aCa@uAa@_BKa@Ka@CKAKQaAK}@QqBCO]uDO{AC[CUE]QuASeAOw@I[m@gCAGk@_CMi@a@oBCGUoAQ{@WyAIa@g@kC]eBQ{@QcAIa@EWMw@ESIk@Mq@Mq@o@_DG[Ki@a@yBKk@YaBKw@G]KgAAOCYC]AO?GAIGmAAUASCaBEmB??Ac@Au@AME}@AKAGCWC_@COCOKs@k@{DCSEWEWOaAQmAW{AOs@I_@G[JQR]rC}EFGf@aA^}@Pg@JYZy@@CJ[R_@??JMLMR_@N]DQBO@Q?O?QCQGQCGGOEI_@_AEOAUBWDSr@cBDIdBuBf@m@d@k@vBgCnA}Ab@g@HJFIRUTYTWv@_ADEf@k@h@m@b@g@X[r@w@x@aAJKzAmBZ_@LOTOJEDCPERAP?PBNBRDn@Tx@VD?FAxAs@TMn@YJEAQAQ@K?E@QDYHs@Hk@?E@S?E?IKs@AKw@_Ec@}BIs@_@yCQwA",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.565398,
+   "longitude": -2.423237,
+   "heading": 70.9
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.559071,
+   "longitude": -2.421213,
+   "heading": 186.5
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.549938,
+   "longitude": -2.420676,
+   "heading": 179.9
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.547205,
+   "longitude": -2.431413,
+   "heading": 265.3
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.549456,
+   "longitude": -2.445468,
+   "heading": 269.2
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.55548,
+   "longitude": -2.449244,
+   "heading": 20.6
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.563383,
+   "longitude": -2.456069,
+   "heading": 317.4
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.569362,
+   "longitude": -2.457855,
+   "heading": 74.2
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.572855,
+   "longitude": -2.443693,
+   "heading": 85.5
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.570224,
+   "longitude": -2.431787,
+   "heading": 145.7
+  },
+  {
+   "name": "Bolton (Manchester) test centre",
+   "latitude": 53.565398,
+   "longitude": -2.423237,
+   "heading": 70.9
+  }
+ ],
+ "contentHash": "c453049d421ecd19",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 12,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 3,
+  "rightTurns": 8,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 4928,
+   "street": 2176,
+   "primary": 1693,
+   "secondary": 1414,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1134,
+   "30 mph": 9076
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Slack Fold Lane",
+   "Bradford Road",
+   "Wigan Road",
+   "Plodder Lane",
+   "Fletcher Street",
+   "Highfield Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive east on Weston Street.",
+   "name": "Weston Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 215,
+   "duration": 50,
+   "location": [
+    53.565398,
+    -2.423237
+   ]
+  },
+  {
+   "instruction": "Turn right onto Bradford Road.",
+   "name": "Bradford Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 806,
+   "duration": 129,
+   "location": [
+    53.566206,
+    -2.420305
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bradford Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.559071,
+    -2.421213
+   ]
+  },
+  {
+   "instruction": "Drive south on Bradford Road.",
+   "name": "Bradford Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1021,
+   "duration": 140,
+   "location": [
+    53.559071,
+    -2.421213
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bradford Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.549938,
+    -2.420676
+   ]
+  },
+  {
+   "instruction": "Drive south on Bradford Road.",
+   "name": "Bradford Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 98,
+   "duration": 31,
+   "location": [
+    53.549938,
+    -2.420676
+   ]
+  },
+  {
+   "instruction": "Turn right onto Plodder Lane/B6199.",
+   "name": "Plodder Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 463,
+   "duration": 48,
+   "location": [
+    53.549058,
+    -2.420671
+   ]
+  },
+  {
+   "instruction": "Turn left onto Wild Man Lane.",
+   "name": "Wild Man Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 217,
+   "duration": 37,
+   "location": [
+    53.548851,
+    -2.42766
+   ]
+  },
+  {
+   "instruction": "Turn right onto Highfield Road.",
+   "name": "Highfield Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 243,
+   "duration": 33,
+   "location": [
+    53.546911,
+    -2.427807
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Highfield Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.547205,
+    -2.431413
+   ]
+  },
+  {
+   "instruction": "Drive west on Highfield Road.",
+   "name": "Highfield Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 574,
+   "duration": 73,
+   "location": [
+    53.547205,
+    -2.431413
+   ]
+  },
+  {
+   "instruction": "Turn left onto Plodder Lane/B6199.",
+   "name": "Plodder Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 447,
+   "duration": 85,
+   "location": [
+    53.54902,
+    -2.438805
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Plodder Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.549456,
+    -2.445468
+   ]
+  },
+  {
+   "instruction": "Drive west on Plodder Lane/B6199.",
+   "name": "Plodder Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 81,
+   "duration": 21,
+   "location": [
+    53.549456,
+    -2.445468
+   ]
+  },
+  {
+   "instruction": "Turn right onto Slack Fold Lane.",
+   "name": "Slack Fold Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 940,
+   "duration": 131,
+   "location": [
+    53.549446,
+    -2.446696
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Slack Fold Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.55548,
+    -2.449244
+   ]
+  },
+  {
+   "instruction": "Drive north on Slack Fold Lane.",
+   "name": "Slack Fold Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1019,
+   "duration": 162,
+   "location": [
+    53.55548,
+    -2.449244
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Slack Fold Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.563367,
+    -2.456044
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Deane Church Lane.",
+   "name": "Deane Church Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 684,
+   "duration": 123,
+   "location": [
+    53.563367,
+    -2.456044
+   ]
+  },
+  {
+   "instruction": "Turn right onto Wigan Road/A676.",
+   "name": "Wigan Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 340,
+   "duration": 41,
+   "location": [
+    53.56805,
+    -2.462442
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Wigan Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.569362,
+    -2.457855
+   ]
+  },
+  {
+   "instruction": "Drive east on Wigan Road/A676. Continue on A676.",
+   "name": "Wigan Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1024,
+   "duration": 134,
+   "location": [
+    53.569362,
+    -2.457855
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Wigan Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.572857,
+    -2.443642
+   ]
+  },
+  {
+   "instruction": "Drive east on Deane Road/A676.",
+   "name": "Deane Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 328,
+   "duration": 81,
+   "location": [
+    53.572857,
+    -2.443642
+   ]
+  },
+  {
+   "instruction": "Turn right onto University Way/B6202.",
+   "name": "University Way",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 423,
+   "duration": 95,
+   "location": [
+    53.573835,
+    -2.438988
+   ]
+  },
+  {
+   "instruction": "Turn right onto Fletcher Street.",
+   "name": "Fletcher Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 266,
+   "duration": 53,
+   "location": [
+    53.572056,
+    -2.434282
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Fletcher Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.570224,
+    -2.431787
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Fletcher Street.",
+   "name": "Fletcher Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 78,
+   "duration": 20,
+   "location": [
+    53.570224,
+    -2.431787
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Fletcher Street.",
+   "name": "Fletcher Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 7,
+   "duration": 1,
+   "location": [
+    53.569645,
+    -2.43112
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Fletcher Street.",
+   "name": "Fletcher Street",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 613,
+   "duration": 89,
+   "location": [
+    53.569592,
+    -2.431176
+   ]
+  },
+  {
+   "instruction": "Turn left onto Weston Street.",
+   "name": "Weston Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 323,
+   "duration": 52,
+   "location": [
+    53.564714,
+    -2.427796
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Weston Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.565398,
+    -2.423237
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "437 geometry points over 10 connected sections; largest checkpoint snap 3.4 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T21:21:12Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T21:21:12Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "27 min, 6.3 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T21:21:12Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 12 signal-controlled junctions, 11 turns, 2 speed-limit bands, 4 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T21:21:12Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "warn",
+   "detail": "0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T21:21:12Z",
+   "blocking": true,
+   "incidents": [
+    {
+     "type": "construction",
+     "description": "Eustace Street: give take traffic at Bradford Road",
+     "start": "2026-12-08T08:00:00Z",
+     "end": "2027-01-14T17:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "11 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 3.4 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T21:21:12Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T21:21:12Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 39% with bolton-manchester-g13",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T21:21:18Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.549058,
+    -2.420671
+   ],
+   "missedInstruction": "Turn right onto Plodder Lane/B6199.",
+   "wrongExitBearing": 99,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 216,
+   "connectorMetres": 1291,
+   "connector": "exyeIprwMPmGNAnAUp@MtDo@NvD@fACfAEj@Ib@U~@CHAHAVnDe@?hA@nF@dA@`C@bD@xA?t@E|@ALa@|FCh@ADEr@]hFG~@QdCC`@M~AQrCCz@?|@DjB@L"
+  },
+  {
+   "at": [
+    53.546911,
+    -2.427807
+   ],
+   "missedInstruction": "Turn right onto Highfield Road.",
+   "wrongExitBearing": 101,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 103,
+   "connectorMetres": 637,
+   "connector": "ojyeIf_yMFw@Ds@iAYOEOIKpACDG?i@OCGAKLiBBBVX\\VNHNDhAXEr@]hFG~@QdCC`@M~AQrCCz@?|@DjB@L"
+  },
+  {
+   "at": [
+    53.549446,
+    -2.446696
+   ],
+   "missedInstruction": "Turn right onto Slack Fold Lane.",
+   "wrongExitBearing": 269,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 494,
+   "connectorMetres": 3141,
+   "connector": "_{yeIn`}MB|J?hB@~E?v@?TA~@ADCv@n@?`@?h@?`@BL?N@RCNENILKNONSN[J_@XkADULc@x@sDb@kBJa@L_@Vk@JQLMLKLGHCJAR?T@VFn@Vb@DH?J?HCNILKPSNQNIBAFCLAL?J?NDr@ZTNHFJHFJJNBJBDDPBPBV?B@R?\\AXCRCRENGRCDKRMNKHIBC@KDM?I?KCUIa@QUKMIMMIIIOAEM[EUMs@I_@K]KOIMUWo@WWGUAS?K@IBMFMJMLKPWj@M^K`@c@jBy@rDMb@ETYjAK^OZORONMJOHODSBOAM?a@Ci@?a@?o@?Bw@@E@_A?U?w@A_F?iBCiMAgBI?w@A_BG_AGkAMa@EyAOq@EuAKUEUIYMqAw@[OMCKAM?MBMFKJKJILINIf@I~@A\\?^P~IAXAVEb@I~@UfBCNGLCDEBE@G?GEaEmCcAk@"
+  },
+  {
+   "at": [
+    53.573835,
+    -2.438988
+   ],
+   "missedInstruction": "Turn right onto University Way/B6202.",
+   "wrongExitBearing": 75,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 9,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 9,
+   "reason": "legal forward connector to checkpoint 9",
+   "connectorSeconds": 248,
+   "connectorMetres": 1050,
+   "connector": "ot~eIhe{ME[Km@M_AUwAe@aDEY?AE[[oBEOEMK[EKIUt@y@pByBVUDCNMNOHVH\\ZhAPXLRDH@@^b@LRfAdBR\\RXRh@FHPT@BJNR_@??JMLMR_@N]DQBO@Q?O?QCQGQCGGOEI_@_AEOAUBWDSr@cBDIdBuBf@m@d@k@vBgC"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 240,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    53.547155,
+    -2.434715
+   ],
+   [
+    53.568675,
+    -2.460869
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "bolton-manchester-g01": 0.0,
+  "bolton-manchester-g02": 0.0,
+  "bolton-manchester-g03": 0.0,
+  "bolton-manchester-g04": 0.0,
+  "bolton-manchester-g05": 0.0,
+  "bolton-manchester-g06": 0.13,
+  "bolton-manchester-g07": 0.295,
+  "bolton-manchester-g08": 0.258,
+  "bolton-manchester-g09": 0.276,
+  "bolton-manchester-g10": 0.202,
+  "bolton-manchester-g12": 0.314,
+  "bolton-manchester-g13": 0.394,
+  "bolton-manchester-g14": 0.394,
+  "bolton-manchester-g15": 0.087
+ },
+ "classification": "needs_investigation",
+ "reasons": [
+  "Closures and roadworks: 0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving"
+ ],
+ "score": 71.2,
+ "version": 1,
+ "generatedAt": "2026-12-22T21:21:18Z"
+}

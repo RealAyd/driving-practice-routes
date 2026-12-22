@@ -1,0 +1,785 @@
+{
+ "id": "bolton-manchester-g01",
+ "centreId": "bolton-manchester",
+ "vehicle": "car",
+ "sector": 0,
+ "title": "Crompton Way and Bradford Street",
+ "distanceMetres": 10320,
+ "durationSeconds": 1661,
+ "geometry": "w~|eIfhxMOkAEc@YsBS{AEQIg@[qA[gAUw@c@f@ABmCbCMJc@^u@n@cA|@mAdA_@\\u@h@kDhC_@h@_@p@sE|EM^CJ?LALCHEHGDG@OJMNIJw@bAQNuB~BYXIHMVAF?DCBCBC?A?CA}@p@YLYJSFYFI@IBQBQHEBIFE@GBAl@A\\?D?|@?nAC`A@jE?J?L?h@Bd@?PAt@C|B@xAHdBRdBT`A@DH^HVQLWRGDA@WR_AdAY^ML]`@STIUEIWa@mAoASKCAICMCS?UB}ARWDE?E?SBO@G@E@oAL??s@HE?E@I?SBc@HM@q@J{@VGASCOCMEM?{@@GBiBj@YJw@VaBn@u@Vg@h@KHSVg@dBa@`CCJCPKh@If@]hBUjASlAYvAATE^CJE\\Kb@CLABAD[jBKLABAJGZKd@a@dCEh@CNEJA@C@C?IECAEEeA{@CA]c@YYOQWUQSk@o@yA_Bk@o@W[U]O[AC]q@w@cBWi@GOCIIYVq@Pi@VaBL{@L}@Fs@@K?O@]@Y@_@@e@@s@?EBcAFiCBg@Bc@Be@JkABUDe@b@gFBm@@WMoGAg@MgD`@Iv@OXGTETENC??|@O??DATGIk@Ga@QeAIa@WuAMq@CIOi@EMIWK]M]I]Iw@I_@Ke@G_@Gw@SkBGk@OaBUcCCW]sEG{A@s@Be@@GFu@Hq@BaAASEe@O[MWIUCKEQAME]CUAS?[?I@q@?YDgD?GB_ABi@Dk@NeBBg@C[CYEWGUIQGMIIIGy@c@OK]UQOkAqAW_@e@o@sAwB]k@uBcDAAIMUWECWGC?QE@U@_@AUOg@GSg@qB}@iEOo@WiAMsAWgEEy@As@GaGAOASAKCKIg@I[NODELKLBBAVUb@c@NMZ[n@m@n@k@l@k@LM~AyAJGZMj@WZKNIFCRKZKVK|Am@`CgAPIlGmCtAs@XMzA}@VOPKrEeCh@g@VU\\e@b@u@T]Li@?AJQHEFADANA?\\@d@?JB~F?P?V?R@l@BjFDvH@dB@p@@~B@b@B`@D`ATnDBj@Bf@ZjF\\rFZjD@L@JDf@Hr@@L\\xAJ`@@FBJNj@F^HRvAhDXp@N^HPh@nA|@vBl@xAlAtCn@xAb@bABH`B~DJVDFP\\h@pAHPj@z@BD@@BDJNDHXr@BJBHTt@Nb@Pn@Nx@Jh@Jp@Ld@Tv@HTBFbAbDJ\\Nh@Ph@NVDJBFBBDDFDf@SXUz@o@BEZWTUDEJItAiARMPOTODEbAu@nAaAXUn@e@??DE\\a@h@k@NQLOzBmCX_@b@k@V]j@s@b@m@PUv@eADIZo@LQLMFIZ_@VOFGjAoAX_@PODIDEX]VYHKJl@?RJl@@Db@|B@JJj@b@dCFf@Jd@H\\p@bCBDTz@Tv@ZfAZpAHf@DPRzAXrBDb@NjA",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.565398,
+   "longitude": -2.423237,
+   "heading": 70.9
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.574017,
+   "longitude": -2.42811,
+   "heading": 273.4
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.577115,
+   "longitude": -2.43442,
+   "heading": 353.9
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.583751,
+   "longitude": -2.44145,
+   "heading": 31.4
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.584162,
+   "longitude": -2.429195,
+   "heading": 171.4
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.585868,
+   "longitude": -2.415535,
+   "heading": 20.2
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.588141,
+   "longitude": -2.404381,
+   "heading": 150.6
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.58064,
+   "longitude": -2.401189,
+   "heading": 268.7
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.577939,
+   "longitude": -2.41556,
+   "heading": 229.0
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.571301,
+   "longitude": -2.421239,
+   "heading": 154.5
+  },
+  {
+   "name": "Bolton (Manchester) test centre",
+   "latitude": 53.565398,
+   "longitude": -2.423237,
+   "heading": 250.9
+  }
+ ],
+ "contentHash": "ff57c0334bedb8c5",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 28,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 7,
+  "rightTurns": 8,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 4252,
+   "tertiary": 2620,
+   "trunk": 1231,
+   "secondary": 1167,
+   "primary_link": 504,
+   "secondary_link": 386,
+   "tertiary_link": 160,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 620,
+   "30 mph": 8673,
+   "40 mph": 1027
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Crompton Way",
+   "Bradford Street",
+   "Manchester Road",
+   "Moor Lane",
+   "Bury Road",
+   "Weston Street"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive east on Weston Street.",
+   "name": "Weston Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 215,
+   "duration": 49,
+   "location": [
+    53.565398,
+    -2.423237
+   ]
+  },
+  {
+   "instruction": "Turn left onto Nelson Street.",
+   "name": "Nelson Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 637,
+   "duration": 75,
+   "location": [
+    53.566206,
+    -2.420305
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Thynne Street.",
+   "name": "Thynne Street",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 216,
+   "duration": 33,
+   "location": [
+    53.571122,
+    -2.425143
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Thynne Street.",
+   "name": "Thynne Street",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 131,
+   "duration": 36,
+   "location": [
+    53.57267,
+    -2.426984
+   ]
+  },
+  {
+   "instruction": "Turn left onto Trinity Street/A579.",
+   "name": "Trinity Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 54,
+   "duration": 17,
+   "location": [
+    53.573765,
+    -2.427589
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Trinity Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.574017,
+    -2.42811
+   ]
+  },
+  {
+   "instruction": "Drive west on Trinity Street/A579.",
+   "name": "Trinity Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 387,
+   "duration": 83,
+   "location": [
+    53.574017,
+    -2.42811
+   ]
+  },
+  {
+   "instruction": "Turn right onto Moor Lane/A676.",
+   "name": "Moor Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 149,
+   "duration": 51,
+   "location": [
+    53.573662,
+    -2.433834
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Moor Lane/A676.",
+   "name": "Moor Lane",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 279,
+   "duration": 37,
+   "location": [
+    53.574807,
+    -2.434997
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Moor Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.577146,
+    -2.434426
+   ]
+  },
+  {
+   "instruction": "Drive north on Moor Lane/A676.",
+   "name": "Moor Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 418,
+   "duration": 57,
+   "location": [
+    53.577146,
+    -2.434426
+   ]
+  },
+  {
+   "instruction": "Move left onto St Georges Road/A673.",
+   "name": "St Georges Road",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 504,
+   "duration": 95,
+   "location": [
+    53.580822,
+    -2.435463
+   ]
+  },
+  {
+   "instruction": "Turn right onto Gaskell Street.",
+   "name": "Gaskell Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 106,
+   "duration": 24,
+   "location": [
+    53.582916,
+    -2.442064
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Gaskell Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.583751,
+    -2.44145
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Gaskell Street.",
+   "name": "Gaskell Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 311,
+   "duration": 36,
+   "location": [
+    53.583751,
+    -2.44145
+   ]
+  },
+  {
+   "instruction": "Turn right onto Merehall Drive.",
+   "name": "Merehall Drive",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 620,
+   "duration": 92,
+   "location": [
+    53.585909,
+    -2.438518
+   ]
+  },
+  {
+   "instruction": "Turn right onto Higher Bridge Street/B6206.",
+   "name": "Higher Bridge Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 99,
+   "duration": 51,
+   "location": [
+    53.585049,
+    -2.429448
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Higher Bridge Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.584174,
+    -2.429198
+   ]
+  },
+  {
+   "instruction": "Drive south on Higher Bridge Street/B6206.",
+   "name": "Higher Bridge Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 52,
+   "duration": 16,
+   "location": [
+    53.584174,
+    -2.429198
+   ]
+  },
+  {
+   "instruction": "Turn left onto Topp Way/A673. Continue on A673.",
+   "name": "Topp Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 574,
+   "duration": 93,
+   "location": [
+    53.583715,
+    -2.429069
+   ]
+  },
+  {
+   "instruction": "Keep left to take A676.",
+   "name": "",
+   "type": "fork",
+   "modifier": "slight left",
+   "distance": 408,
+   "duration": 64,
+   "location": [
+    53.585147,
+    -2.420953
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.585868,
+    -2.415535
+   ]
+  },
+  {
+   "instruction": "Drive north on Tonge Moor Road/A676.",
+   "name": "Tonge Moor Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 355,
+   "duration": 64,
+   "location": [
+    53.585868,
+    -2.415535
+   ]
+  },
+  {
+   "instruction": "Turn right onto Thicketford Road/B6208. Continue on Thicketford Road.",
+   "name": "Thicketford Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 478,
+   "duration": 81,
+   "location": [
+    53.588474,
+    -2.412549
+   ]
+  },
+  {
+   "instruction": "Turn right onto A58/Crompton Way.",
+   "name": "Crompton Way",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 199,
+   "duration": 25,
+   "location": [
+    53.589709,
+    -2.405776
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Crompton Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.588141,
+    -2.404381
+   ]
+  },
+  {
+   "instruction": "Drive southeast on A58/Crompton Way.",
+   "name": "Crompton Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 884,
+   "duration": 78,
+   "location": [
+    53.588141,
+    -2.404381
+   ]
+  },
+  {
+   "instruction": "Move right to stay on A58.",
+   "name": "",
+   "type": "continue",
+   "modifier": "slight right",
+   "distance": 23,
+   "duration": 12,
+   "location": [
+    53.580874,
+    -2.399363
+   ]
+  },
+  {
+   "instruction": "Turn right onto Bury Road/A579.",
+   "name": "Bury Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 125,
+   "duration": 19,
+   "location": [
+    53.58067,
+    -2.3993
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bury Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.58064,
+    -2.401189
+   ]
+  },
+  {
+   "instruction": "Drive west on Bury Road/A579. Continue on A579.",
+   "name": "Bury Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 695,
+   "duration": 67,
+   "location": [
+    53.58064,
+    -2.401189
+   ]
+  },
+  {
+   "instruction": "Keep left to take Bradford Street/A579.",
+   "name": "Bradford Street",
+   "type": "fork",
+   "modifier": "slight left",
+   "distance": 337,
+   "duration": 51,
+   "location": [
+    53.579797,
+    -2.411558
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bradford Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.577939,
+    -2.41556
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Bradford Street/A579. Continue on A579.",
+   "name": "Bradford Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 650,
+   "duration": 121,
+   "location": [
+    53.577939,
+    -2.41556
+   ]
+  },
+  {
+   "instruction": "Turn left onto Manchester Road/B6536.",
+   "name": "Manchester Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 386,
+   "duration": 57,
+   "location": [
+    53.574352,
+    -2.423239
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Manchester Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.571272,
+    -2.421216
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Manchester Road/B6536.",
+   "name": "Manchester Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 539,
+   "duration": 87,
+   "location": [
+    53.571272,
+    -2.421216
+   ]
+  },
+  {
+   "instruction": "Turn right onto Weston Street.",
+   "name": "Weston Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 490,
+   "duration": 93,
+   "location": [
+    53.567297,
+    -2.416596
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Weston Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.565398,
+    -2.423237
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "522 geometry points over 10 connected sections; largest checkpoint snap 3.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T21:20:58Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T21:20:58Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "28 min, 6.4 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T21:20:58Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 28 signal-controlled junctions, 15 turns, 3 speed-limit bands, 6 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T21:20:58Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T21:20:58Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "11 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 3.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T21:20:58Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.3 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T21:20:58Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 42% with bolton-manchester-g02",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T21:21:18Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.573662,
+    -2.433834
+   ],
+   "missedInstruction": "Turn right onto Moor Lane/A676.",
+   "wrongExitBearing": 239,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 120,
+   "connectorMetres": 491,
+   "connector": "mp~eIrozMFOMSQYg@u@ACM_@WRGDA@WR_AdAY^ML]`@STIUEIWa@mAoASKCAICMCS?UB}ARWDE?E?SBO@G@E@oAL"
+  },
+  {
+   "at": [
+    53.585909,
+    -2.438518
+   ],
+   "missedInstruction": "Turn right onto Merehall Drive.",
+   "wrongExitBearing": 38,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 299,
+   "connectorMetres": 1647,
+   "connector": "saafIld{MIIUKOI{AYiEs@KCs@Kk@Ee@CEAG?O?K?O?w@DO@QBS@s@H_AFEGIKGCe@Ug@]{DiFMQVgAJ_@d@uA^cAPc@d@}@HQDIBEZi@Zi@^o@Zi@\\o@t@qAt@qAVc@Xe@t@oANWJUVe@Ta@BC@CBEFWFWJg@\\An@ChCEt@E`@A`@INCPEXANEj@Kl@Mr@O|Ba@`@Iv@OXGTETENC"
+  },
+  {
+   "at": [
+    53.583715,
+    -2.429069
+   ],
+   "missedInstruction": "Turn left onto Topp Way/A673. Continue on A673.",
+   "wrongExitBearing": 169,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 210,
+   "connectorMetres": 1305,
+   "connector": "{m`fIxkyMpAKHAb@CXCd@C_@mE[mDAK?I?E@GBCFEl@]NEd@[ZSj@]DQ@i@UeAS}@Mg@Su@CM[mAOu@CMMg@K]y@yBe@aAc@s@qAiB[[GGcAcAy@s@}@k@{@c@]SKG[[O[MWIUCKEQAME]CUAS?[?I@q@?YDgD?GB_ABi@Dk@NeBBg@C[CYEWGUIQGMIIIGy@c@"
+  },
+  {
+   "at": [
+    53.589709,
+    -2.405776
+   ],
+   "missedInstruction": "Turn right onto A58/Crompton Way.",
+   "wrongExitBearing": 61,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 39,
+   "connectorMetres": 260,
+   "connector": "gxafIvutM??r@]NbAb@dBVUb@c@NMZ[n@m@n@k@l@k@LM"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 0,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    53.585271,
+    -2.439711
+   ],
+   [
+    53.586113,
+    -2.403143
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "bolton-manchester-g02": 0.42,
+  "bolton-manchester-g03": 0.312,
+  "bolton-manchester-g04": 0.244,
+  "bolton-manchester-g05": 0.235,
+  "bolton-manchester-g06": 0.0,
+  "bolton-manchester-g07": 0.0,
+  "bolton-manchester-g08": 0.0,
+  "bolton-manchester-g09": 0.0,
+  "bolton-manchester-g10": 0.0,
+  "bolton-manchester-g11": 0.0,
+  "bolton-manchester-g12": 0.0,
+  "bolton-manchester-g13": 0.216,
+  "bolton-manchester-g14": 0.151,
+  "bolton-manchester-g15": 0.216
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 80.6,
+ "version": 1,
+ "generatedAt": "2026-12-22T21:21:18Z"
+}

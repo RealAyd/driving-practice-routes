@@ -1,0 +1,680 @@
+{
+ "id": "bolton-manchester-g13",
+ "centreId": "bolton-manchester",
+ "vehicle": "car",
+ "sector": 288,
+ "title": "Lever Edge Lane and Wigan Road",
+ "distanceMetres": 10306,
+ "durationSeconds": 1789,
+ "geometry": "w~|eIfhxMPvA^xCHr@b@|Bv@~D@JJr@?H?DAR?DIj@Ir@EXAP?DAJ@P@PlAHF@bANn@Jx@NXFJBJHrB^hARF@t@Nd@JNBb@A|BO`BK`@CVCL`C@RFxA@NNtDHhBFlAHhBFlAXhFPxCx@~MNxBVhEFz@^lGL|BB^PzCBX?BJ~AB\\Fv@LpBB\\Dr@HjADx@n@`KB^^xGPxCN|CJhBi@X]PwAx@WLMJEBCBWZEFgA~AiA~AkA`B}@lAOPmAlAKHQLy@j@w@j@OJSVU\\W\\q@t@MLaBrB]^SVMPUZeAxAe@z@Wd@{@xA{@|ACDw@vA_AbB_A`BABaAfB{@zA{@`BGHs@tA_AfBqAbCEHEFCBGDC@u@Jg@Ha@HC@KJ]gAs@aCa@uAa@_BKa@Ka@CKAKQaAK}@QqBCOm@qGAOAKCUE]QuASeAOw@I[m@gCAGk@_CMi@a@oBCGUoAQ{@WyAIa@g@kC]eBQ{@QcAIa@EWMw@ESIk@Mq@Mq@o@_DG[Ki@a@yBKk@YaBKw@G]KgAAOCYC]AO?GAIGmAAUASCaBEmBAc@Au@AMAWCe@AKAGCWC_@COCOKs@k@{DCSEWEWOaAQmAW{AOs@I_@G[MyAKy@Ks@Km@M_AUwAe@aDEY?AE[[oBEOEMK[EKIUEIWa@mAoASKCAICMCS?UB}ARWDE?E?SBO@G@E@oALs@HE?E@I?SBc@HM@q@J{@VGASCOCMEG?E?{@@GBiBj@YJw@VaBn@u@Vg@h@KHSVg@dBa@`CCJCPKh@g@c@MIu@{@a@_@UQWEgAG_AEk@C_AGM?c@Cq@Ee@Am@Eq@EO?}@C@_@@e@@s@?EBcAFiCBg@Bc@Be@JkABUDe@BY^mEBm@@WMoGAg@MgD`@Iv@OXGTETENC|@O??DATGVGREFAFCDAJARAzAMHAb@CXCd@C_@mE[mDAK?I?E@GBCFEl@]NEd@[ZSj@]H?HCBCN?N@DBLFNDFBLBz@^XFZ@l@NvAt@??LFRJJ?RAFAlAEZCZC\\I~@U\\Of@Uh@UXOXMx@c@DEPIDCZOBA\\SJKNMXOj@_@x@i@l@a@r@k@RO`@WZU@ABCL[LKHGBCBCb@_@ROb@_@ROBCJKf@SXUz@o@BEZWTUDEJItAiARMPOTODEbAu@nAaAXUn@e@??DE\\a@h@k@NQLOzBmCX_@b@k@V]j@s@b@m@PUv@eADIZo@LQLMFIZ_@VOFGjAoAX_@PODIDEX]VYHKJl@?RJl@@Db@|B@JJj@b@dCFf@Jd@H\\p@bCBDTz@Tv@ZfAZpAHf@DPRzAXrBDb@NjA",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.565398,
+   "longitude": -2.423237,
+   "heading": 250.9
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.559777,
+   "longitude": -2.431152,
+   "heading": 260.9
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.557965,
+   "longitude": -2.446435,
+   "heading": 258.6
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.563562,
+   "longitude": -2.456345,
+   "heading": 317.4
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.569452,
+   "longitude": -2.457323,
+   "heading": 72.8
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.572903,
+   "longitude": -2.443,
+   "heading": 79.7
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.578746,
+   "longitude": -2.434668,
+   "heading": 1.8
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.585093,
+   "longitude": -2.433234,
+   "heading": 104.9
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.579805,
+   "longitude": -2.426747,
+   "heading": 199.3
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.57129,
+   "longitude": -2.42123,
+   "heading": 154.5
+  },
+  {
+   "name": "Bolton (Manchester) test centre",
+   "latitude": 53.565398,
+   "longitude": -2.423237,
+   "heading": 250.9
+  }
+ ],
+ "contentHash": "5b51091d8b684b13",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 26,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 3,
+  "rightTurns": 7,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 5122,
+   "primary": 3706,
+   "secondary": 1318,
+   "primary_link": 161,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 2983,
+   "30 mph": 7323
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Lever Edge Lane",
+   "Wigan Road",
+   "Bank Street",
+   "Deane Road",
+   "Weston Street",
+   "Morris Green Lane"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive west on Weston Street.",
+   "name": "Weston Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 323,
+   "duration": 63,
+   "location": [
+    53.565398,
+    -2.423237
+   ]
+  },
+  {
+   "instruction": "Turn left onto Rishton Lane.",
+   "name": "Rishton Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 525,
+   "duration": 93,
+   "location": [
+    53.564714,
+    -2.427796
+   ]
+  },
+  {
+   "instruction": "Turn right onto Lever Edge Lane.",
+   "name": "Lever Edge Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 183,
+   "duration": 31,
+   "location": [
+    53.560044,
+    -2.428427
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lever Edge Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.559777,
+    -2.431152
+   ]
+  },
+  {
+   "instruction": "Drive west on Lever Edge Lane.",
+   "name": "Lever Edge Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1031,
+   "duration": 140,
+   "location": [
+    53.559777,
+    -2.431152
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lever Edge Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.557965,
+    -2.446435
+   ]
+  },
+  {
+   "instruction": "Drive west on Lever Edge Lane.",
+   "name": "Lever Edge Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 236,
+   "duration": 50,
+   "location": [
+    53.557965,
+    -2.446435
+   ]
+  },
+  {
+   "instruction": "Turn right onto Morris Green Lane.",
+   "name": "Morris Green Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 795,
+   "duration": 140,
+   "location": [
+    53.557573,
+    -2.449937
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Morris Green Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.563562,
+    -2.456345
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Deane Church Lane.",
+   "name": "Deane Church Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 654,
+   "duration": 120,
+   "location": [
+    53.563562,
+    -2.456345
+   ]
+  },
+  {
+   "instruction": "Turn right onto Wigan Road/A676.",
+   "name": "Wigan Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 376,
+   "duration": 45,
+   "location": [
+    53.56805,
+    -2.462442
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Wigan Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.569452,
+    -2.457323
+   ]
+  },
+  {
+   "instruction": "Drive east on Wigan Road/A676. Continue on A676.",
+   "name": "Wigan Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1031,
+   "duration": 139,
+   "location": [
+    53.569452,
+    -2.457323
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Wigan Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.572903,
+    -2.443
+   ]
+  },
+  {
+   "instruction": "Drive east on Deane Road/A676. Continue on A676.",
+   "name": "Deane Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1031,
+   "duration": 187,
+   "location": [
+    53.572903,
+    -2.443
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Deane Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.578746,
+    -2.434668
+   ]
+  },
+  {
+   "instruction": "Drive north on Marsden Road/A676. Continue on Marsden Road.",
+   "name": "Marsden Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 238,
+   "duration": 26,
+   "location": [
+    53.578746,
+    -2.434668
+   ]
+  },
+  {
+   "instruction": "Move left onto St Georges Road/A673.",
+   "name": "St Georges Road",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 161,
+   "duration": 41,
+   "location": [
+    53.580822,
+    -2.435463
+   ]
+  },
+  {
+   "instruction": "Turn right onto Vernon Street.",
+   "name": "Vernon Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 428,
+   "duration": 50,
+   "location": [
+    53.58165,
+    -2.437363
+   ]
+  },
+  {
+   "instruction": "Turn right onto Prince Street.",
+   "name": "Prince Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 204,
+   "duration": 32,
+   "location": [
+    53.585367,
+    -2.436275
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Prince Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.585093,
+    -2.433234
+   ]
+  },
+  {
+   "instruction": "Drive east on Prince Street.",
+   "name": "Prince Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 254,
+   "duration": 41,
+   "location": [
+    53.585093,
+    -2.433234
+   ]
+  },
+  {
+   "instruction": "Turn right onto Higher Bridge Street/B6206.",
+   "name": "Higher Bridge Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 318,
+   "duration": 87,
+   "location": [
+    53.585049,
+    -2.429448
+   ]
+  },
+  {
+   "instruction": "Turn left onto St. Georges Street/B6206.",
+   "name": "St. Georges Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 461,
+   "duration": 122,
+   "location": [
+    53.582224,
+    -2.428801
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "St. Georges Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.579788,
+    -2.426757
+   ]
+  },
+  {
+   "instruction": "Drive south on Bank Street/A575.",
+   "name": "Bank Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1031,
+   "duration": 202,
+   "location": [
+    53.579788,
+    -2.426757
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bank Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.571272,
+    -2.421216
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Manchester Road/B6536.",
+   "name": "Manchester Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 539,
+   "duration": 87,
+   "location": [
+    53.571272,
+    -2.421216
+   ]
+  },
+  {
+   "instruction": "Turn right onto Weston Street.",
+   "name": "Weston Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 490,
+   "duration": 93,
+   "location": [
+    53.567297,
+    -2.416596
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Weston Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.565398,
+    -2.423237
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "482 geometry points over 10 connected sections; largest checkpoint snap 2.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T21:21:14Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T21:21:14Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "30 min, 6.4 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T21:21:14Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 26 signal-controlled junctions, 10 turns, 2 speed-limit bands, 3 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T21:21:14Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T21:21:14Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "11 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 2.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T21:21:14Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T21:21:14Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 0% of its own roads; shares 83% with bolton-manchester-g14",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T21:21:18Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.564714,
+    -2.427796
+   ],
+   "missedInstruction": "Turn left onto Rishton Lane.",
+   "wrongExitBearing": 342,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 270,
+   "connectorMetres": 1696,
+   "connector": "s}|eIpfyMeAf@G@E?y@Wo@USEOCQCQ?S@QDEBKDUNMN[^{AlBKJVz@DJJ^p@zBDLV|@^jADNp@zBJ^Nb@TUJEJA^EbAKb@GrAQ|AQ~@KzBYp@IVCBA@CBC?E?E@EAESeDU{CQcCCg@OwBx@NXFJBJHrB^hARF@t@Nd@JNBb@A|BO`BK`@CVCL`C@RFxA@NNtDHhB"
+  },
+  {
+   "at": [
+    53.557573,
+    -2.449937
+   ],
+   "missedInstruction": "Turn right onto Morris Green Lane.",
+   "wrongExitBearing": 160,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 187,
+   "connectorMetres": 1007,
+   "connector": "sj{eIbm}M??VbBNjAk@ZsAr@u@`@Ae@Ak@@uB]PwAx@WLMJEBCBWZEFgA~AiA~AkA`B}@lAOPmAlAKHQLy@j@w@j@OJSVU\\W\\q@t@MLaBrB]^SVMPUZeAxAe@z@"
+  },
+  {
+   "at": [
+    53.58165,
+    -2.437363
+   ],
+   "missedInstruction": "Turn right onto Vernon Street.",
+   "wrongExitBearing": 296,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 155,
+   "connectorMetres": 1067,
+   "connector": "we`fIte{MOv@SlAYvAATE^CJE\\Kb@CLABAD[jBKLABAJGZKd@a@dCEh@CNEJA@C@C?IECAEEeA{@CA]c@i@k@WUQSk@o@yA_Bk@o@W[U]O[AC]q@w@cBWi@GOCIIYVq@Pi@VaBL{@L}@Fs@@K?O@]@Y@_@@e@@s@?EBcAFiCBg@Bc@Be@JkABUDe@BY"
+  },
+  {
+   "at": [
+    53.585049,
+    -2.429448
+   ],
+   "missedInstruction": "Turn right onto Higher Bridge Street/B6206.",
+   "wrongExitBearing": 351,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 292,
+   "connectorMetres": 1878,
+   "connector": "{|`fI~oyMSBs@Nm@Lk@JODWLQFKBE@SF]JSBmAFSBgAG_ABE?G?IACCEKFUTcALi@n@iD`@wB\\gBDSnE{T|A{HbAcFDOFKFGFCH?JBbAr@Hq@N{@Fc@DUJFl@Xf@VzA~@~AxAPPh@n@FH|@lAf@~@`@v@j@|ADLLb@Rt@Tx@XlADNRbAH\\H^R|@Nn@DRBJBFHLBDBDDBLFNDFBLBz@^XFZ@l@NvAt@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 288,
+  "loopRadiusMetres": 2164,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    53.557573,
+    -2.449937
+   ],
+   [
+    53.570497,
+    -2.453791
+   ],
+   [
+    53.583572,
+    -2.43645
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "bolton-manchester-g01": 0.219,
+  "bolton-manchester-g02": 0.111,
+  "bolton-manchester-g03": 0.133,
+  "bolton-manchester-g04": 0.006,
+  "bolton-manchester-g05": 0.04,
+  "bolton-manchester-g06": 0.0,
+  "bolton-manchester-g07": 0.0,
+  "bolton-manchester-g08": 0.0,
+  "bolton-manchester-g09": 0.173,
+  "bolton-manchester-g10": 0.225,
+  "bolton-manchester-g11": 0.395,
+  "bolton-manchester-g12": 0.389,
+  "bolton-manchester-g14": 0.83,
+  "bolton-manchester-g15": 0.157
+ },
+ "classification": "ready_for_review",
+ "reasons": [
+  "Advisory \u00b7 Road types and driving situations: 0 roundabouts, 26 signal-controlled junctions, 10 turns, 2 speed-limit bands, 3 road classes; no roundabouts",
+  "Advisory \u00b7 Similarity to other routes and self-repetition: repeats 0% of its own roads; shares 83% with bolton-manchester-g14"
+ ],
+ "score": 62.8,
+ "version": 1,
+ "generatedAt": "2026-12-22T21:21:18Z"
+}
