@@ -1,0 +1,457 @@
+{
+ "id": "blyth-g12",
+ "centreId": "blyth",
+ "vehicle": "car",
+ "sector": 264,
+ "title": "Hodgsons Road and Cowpen Road",
+ "distanceMetres": 4501,
+ "durationSeconds": 670,
+ "geometry": "a`noItsdHPEpCdAR@FEFPFJJHv@^x@^dAb@lAd@bAd@FFFBJDJLn@d@JHt@v@hAvAf@n@pAbBBBDFdBhCx@nALRVZ?@b@l@|B~CbBxBFLRVt@dAtCzD??JPd@^NPFAFDBJ@HAFAFGFG?GGc@`AYj@kBnDeAnByAdB_BfAQFSH??cC~@GBcAVGDCBIBODG@EBEDEFEJ?BCLCNEJADCFCDEDEFCBEBG@E@E?E?G?EACAGEGCEGCEOOECICCAA?O@WFQHOF_@Nk@VE@]Pc@VUJq@ZoAd@g@RWJSBQLYHSFWFg@Lc@L[NWLMHEDMNOZWj@M\\K^Kd@ETAFAHIx@Ix@EXQ`BI^Qr@IZO`@Sd@GZOHa@PMBKBO?UAw@QQAK?K@q@R}@^c@PkChAu@Xa@DMy@EUAKSqAe@{Cs@{Ek@sDg@gDKi@e@cDk@wCO{@Ie@Ca@Dg@JYNOn@_@h@c@`@c@zBkCNQrA}ATSn@a@tBsAFC\\Un@a@ZSIa@QeACWA]?]?]BYDWPw@J_@DSD]BYCCCEAGAG?G@GBG@EDABAD?Fm@`AqNFw@Jo@Rs@Zu@d@{@Rm@?KBKFED?DDBJ?JLd@f@nCh@e@LKXWXWVSNOB?ASQ}@SeAEOECI@GHWVWRYVEKAk@dAcCLQ",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 55.127213,
+   "longitude": -1.503466,
+   "heading": 181.5
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 55.119218,
+   "longitude": -1.511209,
+   "heading": 215.7
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 55.127486,
+   "longitude": -1.519189,
+   "heading": 289.0
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 55.131225,
+   "longitude": -1.513133,
+   "heading": 147.0
+  },
+  {
+   "name": "Blyth test centre",
+   "latitude": 55.127213,
+   "longitude": -1.503466,
+   "heading": 140.1
+  }
+ ],
+ "contentHash": "736e0ae226280e65",
+ "situations": {
+  "roundabouts": 4,
+  "trafficSignals": 3,
+  "stopSigns": 0,
+  "giveWaySigns": 2,
+  "railwayCrossings": 0,
+  "leftTurns": 4,
+  "rightTurns": 1,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 1621,
+   "secondary": 1541,
+   "tertiary": 1022,
+   "street": 317,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 26,
+   "30 mph": 1690
+  },
+  "unknownSpeedLimitMetres": 2784,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Plessey Road",
+   "Hodgsons Road",
+   "Cowpen Road",
+   "Regent Street",
+   "Maddison Street",
+   "Freehold Street"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Plessey Road.",
+   "name": "Plessey Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 111,
+   "duration": 32,
+   "location": [
+    55.127213,
+    -1.503466
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Plessey Road.",
+   "name": "Plessey Road",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 927,
+   "duration": 119,
+   "location": [
+    55.126252,
+    -1.503768
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Plessey Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.119199,
+    -1.511233
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Plessey Road/B1327.",
+   "name": "Plessey Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 43,
+   "duration": 12,
+   "location": [
+    55.119199,
+    -1.511233
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Broadway/A193.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 523,
+   "duration": 69,
+   "location": [
+    55.118867,
+    -1.51157
+   ]
+  },
+  {
+   "instruction": "Enter Broadway Circle and take the 3rd exit onto Broadway Circle/A193.",
+   "name": "",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 646,
+   "duration": 84,
+   "location": [
+    55.12261,
+    -1.515448
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.127486,
+    -1.519189
+   ]
+  },
+  {
+   "instruction": "Drive west on Cowpen Road/A193.",
+   "name": "Cowpen Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 452,
+   "duration": 62,
+   "location": [
+    55.127486,
+    -1.519189
+   ]
+  },
+  {
+   "instruction": "Turn right onto Hodgsons Road/B1329. Continue on B1329.",
+   "name": "Hodgsons Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 674,
+   "duration": 75,
+   "location": [
+    55.130928,
+    -1.5217
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hodgsons Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.131225,
+    -1.513133
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Regent Street/B1329.",
+   "name": "Regent Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 249,
+   "duration": 30,
+   "location": [
+    55.131225,
+    -1.513133
+   ]
+  },
+  {
+   "instruction": "Turn left onto Maddison Street/B1329.",
+   "name": "Maddison Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 149,
+   "duration": 18,
+   "location": [
+    55.129207,
+    -1.511484
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto B1329.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 334,
+   "duration": 49,
+   "location": [
+    55.129101,
+    -1.509325
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Bridge Street/B1328.",
+   "name": "Bridge Street",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 93,
+   "duration": 14,
+   "location": [
+    55.128039,
+    -1.504724
+   ]
+  },
+  {
+   "instruction": "Turn left onto Percy Street.",
+   "name": "Percy Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 95,
+   "duration": 29,
+   "location": [
+    55.127632,
+    -1.505629
+   ]
+  },
+  {
+   "instruction": "Turn left onto Carlton Street.",
+   "name": "Carlton Street",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 63,
+   "duration": 25,
+   "location": [
+    55.126869,
+    -1.504956
+   ]
+  },
+  {
+   "instruction": "Turn left onto Freehold Street.",
+   "name": "Freehold Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 58,
+   "duration": 19,
+   "location": [
+    55.12713,
+    -1.5041
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Freehold Street.",
+   "name": "Freehold Street",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 86,
+   "duration": 34,
+   "location": [
+    55.127594,
+    -1.504496
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Freehold Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.127213,
+    -1.503466
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "250 geometry points over 4 connected sections; largest checkpoint snap 2.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T19:30:14Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T19:30:14Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "11 min, 2.8 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T19:30:14Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "4 roundabouts, 3 signal-controlled junctions, 5 turns, 1 speed-limit bands, 4 road classes; few turns",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T19:30:14Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T19:30:14Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "5 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 2.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T19:30:14Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "fail",
+   "detail": "0/2 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.2 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T19:30:14Z",
+   "blocking": true
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 0% of its own roads; shares 75% with blyth-g13",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T19:30:20Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    55.130928,
+    -1.5217
+   ],
+   "missedInstruction": "Turn right onto Hodgsons Road/B1329. Continue on B1329.",
+   "wrongExitBearing": 322,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn"
+  },
+  {
+   "at": [
+    55.129207,
+    -1.511484
+   ],
+   "missedInstruction": "Turn left onto Maddison Street/B1329.",
+   "ok": false,
+   "reason": "no forward checkpoint left"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 264,
+  "loopRadiusMetres": 971,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    55.119543,
+    -1.512874
+   ],
+   [
+    55.126346,
+    -1.517053
+   ],
+   [
+    55.132614,
+    -1.514934
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "blyth-g01": 0.257,
+  "blyth-g02": 0.545,
+  "blyth-g03": 0.545,
+  "blyth-g04": 0.297,
+  "blyth-g05": 0.297,
+  "blyth-g06": 0.0,
+  "blyth-g07": 0.0,
+  "blyth-g08": 0.0,
+  "blyth-g09": 0.0,
+  "blyth-g10": 0.168,
+  "blyth-g11": 0.416,
+  "blyth-g13": 0.752,
+  "blyth-g14": 0.297,
+  "blyth-g15": 0.297
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Estimated duration and distance: 11 min, 2.8 miles (target about 30 min; free-flow estimate, real traffic varies)",
+  "Forward reconnection after a missed turn: 0/2 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.2 km"
+ ],
+ "score": 30.6,
+ "version": 1,
+ "generatedAt": "2026-12-22T19:30:20Z"
+}

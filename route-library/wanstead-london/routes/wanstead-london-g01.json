@@ -1,0 +1,727 @@
+{
+ "id": "wanstead-london-g01",
+ "centreId": "wanstead-london",
+ "vehicle": "car",
+ "sector": 0,
+ "title": "North Circular Road and Woodford New Road",
+ "distanceMetres": 9683,
+ "durationSeconds": 1513,
+ "geometry": "uiyyHksCVj@\\n@DHJRKPCHu@tACDg@~@Q\\Ub@]n@CFQ\\u@pAe@x@U\\EJ?H?BAJGXARMCI?MCI?IIe@@w@?W@U@MJC@[?APCVIN?fA?`@?RAfB?z@Af@EvG?HAnA?fAAj@?h@?`@AlAI|JCfC?NErG?HCfB?H?L?X?RE`DAhAIzIAj@Cx@Cd@GZGNGJEJCFITGPGJOQCIKIW[KKYS_@QGMSEQCMAQASAc@@K?W?g@BQ@_@?W@UAm@GWE_Cg@k@Ou@UIAGCYI??MEs@UsAc@i@Qc@O{Ao@qBu@mCcAgEeBk@Ua@QeAe@g@Sq@YWKe@QC?GEq@WEC]MOGECMEMGQ@GDA@CFEDCDCH@ZFh@BZBZFp@DZ@RBVFb@@RFn@^~DNzA@LNzAFh@NjABRBV@J@B?BBLDh@@J@L@LFj@P~AB^Dd@TtCDr@@H@FBb@JrBF|@D`@FnA@D@^Ft@@R@XHjB@L@HD`AQDC?G?C@q@DgAF_AJYBy@Je@DaD@uBDi@BaCDI?u@?iA@y@B[@]BqAD_A@y@L}@RYFWF[FeAd@OFYBUAKCGCOEQOIGIOCDCBC@CACCAEAE?G@EBC@CB?B?FULe@@GLe@ZcAn@sBl@oBVcAPo@Ps@T_AnA}DR_@v@sC`AcD??dBkFp@kBjAsDdBqFZeAd@aB`@cBb@sBXeBJq@Hs@TkBNiBLkBHoBFgB@oBBoBAqBAsBEoBCuAA[IiBOiBKiBOgBOiBSgBGi@mAuKKkAU_CIcAC{BKgC@{BDoB?IDqANqDRuCZaDh@wEJq@Ho@N_AHm@b@eCE]CIKOEGGKAGKQCCs@iA_@k@Ye@Q]MYUg@Sm@Ok@Ic@Kg@Kw@Iy@Em@Ck@A{@Ag@CuA?e@GyECoEAs@z@\\t@ZxBfAv@b@n@`@x@h@nA~@VPJDHHDDHF@?JDVJPHp@QLCJDFFHFHFJZT|@PZFJFHFDFBJDB@HBFNRLFDz@n@~@n@XVr@p@t@v@TXXb@PVP^^v@Tf@Rj@\\|AXnAJf@t@vDLl@DT^hBR|@BJLh@Ld@@@BFBHz@bBHJlAzBh@v@VVXXDD~@v@rBnAHFNFFDNJbAd@NFf@Vh@X`@Z`@`@tAbBDDJLHJl@l@JHlAv@h@Xh@Tt@ZVHbAZjARxAXj@LxA`@bCr@pBl@ZVX`@PXFL",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.580593,
+   "longitude": 0.023739,
+   "heading": 228.6
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.583348,
+   "longitude": 0.013123,
+   "heading": 272.4
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.587739,
+   "longitude": 0.007039,
+   "heading": 14.0
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.593553,
+   "longitude": 0.00664,
+   "heading": 255.3
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.596456,
+   "longitude": -0.001118,
+   "heading": 358.4
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.598215,
+   "longitude": 0.004477,
+   "heading": 123.2
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.595334,
+   "longitude": 0.017215,
+   "heading": 84.4
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.59586,
+   "longitude": 0.030845,
+   "heading": 109.3
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.594636,
+   "longitude": 0.037834,
+   "heading": 202.4
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.588596,
+   "longitude": 0.02878,
+   "heading": 212.0
+  },
+  {
+   "name": "Wanstead (London) test centre",
+   "latitude": 51.580593,
+   "longitude": 0.023739,
+   "heading": 228.1
+  }
+ ],
+ "contentHash": "3bfe2b7ef3d6e01e",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 12,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 4,
+  "rightTurns": 5,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 3218,
+   "trunk": 2415,
+   "tertiary": 2328,
+   "street": 558,
+   "trunk_link": 540,
+   "tertiary_link": 362,
+   "primary_link": 262,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1266,
+   "30 mph": 5915,
+   "40 mph": 127,
+   "50 mph": 2278
+  },
+  "unknownSpeedLimitMetres": 97,
+  "highSpeedMetres": 2278,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "North Circular Road",
+   "Woodford New Road",
+   "Hermon Hill",
+   "Snaresbrook Road",
+   "Hale End Road",
+   "Forest Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southwest on Hermon Hill/A113.",
+   "name": "Hermon Hill",
+   "type": "depart",
+   "modifier": "",
+   "distance": 59,
+   "duration": 37,
+   "location": [
+    51.580593,
+    0.023739
+   ]
+  },
+  {
+   "instruction": "Turn right onto High Street.",
+   "name": "High Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 281,
+   "duration": 68,
+   "location": [
+    51.58023,
+    0.023128
+   ]
+  },
+  {
+   "instruction": "Turn right onto Hollybush Hill/A1199.",
+   "name": "Hollybush Hill",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 139,
+   "duration": 33,
+   "location": [
+    51.581923,
+    0.02018
+   ]
+  },
+  {
+   "instruction": "Turn left onto Snaresbrook Road.",
+   "name": "Snaresbrook Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 490,
+   "duration": 56,
+   "location": [
+    51.583144,
+    0.020169
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Snaresbrook Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.583348,
+    0.013123
+   ]
+  },
+  {
+   "instruction": "Drive west on Snaresbrook Road.",
+   "name": "Snaresbrook Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 505,
+   "duration": 94,
+   "location": [
+    51.583348,
+    0.013123
+   ]
+  },
+  {
+   "instruction": "Stay straight to take the slip road.",
+   "name": "Woodford New Road",
+   "type": "on ramp",
+   "modifier": "straight",
+   "distance": 14,
+   "duration": 8,
+   "location": [
+    51.583782,
+    0.005947
+   ]
+  },
+  {
+   "instruction": "Turn right onto Woodford New Road/A104.",
+   "name": "Woodford New Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 448,
+   "duration": 69,
+   "location": [
+    51.583865,
+    0.005798
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Woodford New Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.587725,
+    0.007034
+   ]
+  },
+  {
+   "instruction": "Drive north on Woodford New Road/A104.",
+   "name": "Woodford New Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 722,
+   "duration": 118,
+   "location": [
+    51.587725,
+    0.007034
+   ]
+  },
+  {
+   "instruction": "Turn left onto Forest Road/A503.",
+   "name": "Forest Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 248,
+   "duration": 59,
+   "location": [
+    51.593934,
+    0.010009
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Forest Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.593553,
+    0.00664
+   ]
+  },
+  {
+   "instruction": "Drive west on Forest Road/A503.",
+   "name": "Forest Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 525,
+   "duration": 97,
+   "location": [
+    51.593553,
+    0.00664
+   ]
+  },
+  {
+   "instruction": "Turn right onto Hale End Road.",
+   "name": "Hale End Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 443,
+   "duration": 68,
+   "location": [
+    51.592488,
+    -0.000751
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hale End Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.596456,
+    -0.001118
+   ]
+  },
+  {
+   "instruction": "Drive north on Hale End Road.",
+   "name": "Hale End Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 458,
+   "duration": 66,
+   "location": [
+    51.596456,
+    -0.001118
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Wadham Road.",
+   "name": "Wadham Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 150,
+   "duration": 15,
+   "location": [
+    51.600492,
+    -0.001482
+   ]
+  },
+  {
+   "instruction": "Stay straight to take the A406 (East) slip road towards Woodford.",
+   "name": "North Circular Road",
+   "type": "on ramp",
+   "modifier": "straight",
+   "distance": 362,
+   "duration": 33,
+   "location": [
+    51.599963,
+    0.000111
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "North Circular Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.598206,
+    0.004499
+   ]
+  },
+  {
+   "instruction": "Drive southeast on A406/North Circular Road.",
+   "name": "North Circular Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 966,
+   "duration": 62,
+   "location": [
+    51.598206,
+    0.004499
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "North Circular Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.595334,
+    0.017215
+   ]
+  },
+  {
+   "instruction": "Drive east on A406/North Circular Road.",
+   "name": "North Circular Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 537,
+   "duration": 37,
+   "location": [
+    51.595334,
+    0.017215
+   ]
+  },
+  {
+   "instruction": "Take the A1400/A113 slip road towards Gants Hill/Chigwell.",
+   "name": "North Circular Road",
+   "type": "on ramp",
+   "modifier": "slight left",
+   "distance": 431,
+   "duration": 56,
+   "location": [
+    51.596461,
+    0.024743
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "North Circular Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.59586,
+    0.030845
+   ]
+  },
+  {
+   "instruction": "Drive east on A406/North Circular Road.",
+   "name": "North Circular Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 108,
+   "duration": 13,
+   "location": [
+    51.59586,
+    0.030845
+   ]
+  },
+  {
+   "instruction": "Turn left onto Maybank Road.",
+   "name": "Maybank Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 558,
+   "duration": 74,
+   "location": [
+    51.595495,
+    0.032296
+   ]
+  },
+  {
+   "instruction": "Turn right onto Chigwell Road/A113.",
+   "name": "Chigwell Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 302,
+   "duration": 122,
+   "location": [
+    51.597149,
+    0.039454
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Chigwell Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.594636,
+    0.037834
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Chigwell Road/A113.",
+   "name": "Chigwell Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 56,
+   "duration": 34,
+   "location": [
+    51.594636,
+    0.037834
+   ]
+  },
+  {
+   "instruction": "Enter Charlie Brown's Roundabout and take the 2nd exit onto Chigwell Road/A113.",
+   "name": "",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 912,
+   "duration": 157,
+   "location": [
+    51.594166,
+    0.03754
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.588596,
+    0.02878
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Hermon Hill/A113.",
+   "name": "Hermon Hill",
+   "type": "depart",
+   "modifier": "",
+   "distance": 968,
+   "duration": 135,
+   "location": [
+    51.588596,
+    0.02878
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hermon Hill",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.580593,
+    0.023739
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "434 geometry points over 10 connected sections; largest checkpoint snap 1.8 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T19:09:10Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T19:09:10Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "25 min, 6.0 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T19:09:10Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 12 signal-controlled junctions, 9 turns, 3 speed-limit bands, 7 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T19:09:10Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "warn",
+   "detail": "0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T19:09:10Z",
+   "blocking": true,
+   "incidents": [
+    {
+     "type": "construction",
+     "description": "Road construction added",
+     "start": "2026-12-03T13:16:07Z",
+     "end": "2026-12-22T23:59:00Z"
+    }
+   ]
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "11 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 1.8 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T19:09:10Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T19:09:10Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 50% with wanstead-london-g03",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T19:09:30Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.583144,
+    0.020169
+   ],
+   "missedInstruction": "Turn left onto Snaresbrook Road.",
+   "wrongExitBearing": 1,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 96,
+   "connectorMetres": 695,
+   "connector": "_}yyHy}BYCQCGA??m@K?L?@DZBJDJDK@CPW@A@M??F@PBp@FJBJGF?R@L?P??TAPCVIN?fA?`@?RAfB?z@Af@EvG?HAnA?fAAj@?h@?`@AlAI|J"
+  },
+  {
+   "at": [
+    51.583865,
+    0.005798
+   ],
+   "missedInstruction": "Turn right onto Woodford New Road/A104.",
+   "wrongExitBearing": 307,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 83,
+   "connectorMetres": 499,
+   "connector": "g_zyH_`@EO^e@AEEK@CDGHSOQCIKIW[KKYS_@QGMSEQCMAQASAc@@K?W?g@BQ@_@?W@UAm@GWE_Cg@k@Ou@UIAGCYI"
+  },
+  {
+   "at": [
+    51.592488,
+    -0.000751
+   ],
+   "missedInstruction": "Turn right onto Hale End Road.",
+   "wrongExitBearing": 260,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 354,
+   "connectorMetres": 2176,
+   "connector": "ms{yH~H@NJlA@LDj@BXFf@D`@@HHj@DXF^Jn@H`@HVHj@DLHj@DRBP@H@DH\\K?E@C@IBE@CBA?A?SFQDy@DU@_@@S@{@@a@@kAFyAJE?I@K@ID{Ax@QJ{FdDQHIBM@[BYDo@JeTbDOEKKIUCM?Q@uB@w@?iAAe@Ak@AQCKE_@CIGMCEGAMC??AD?BADC@C@C?AACAAEAE?E?E@CBC@CB??[AcA?G?SA]Ak@CaBCs@?k@?c@@_@D_AFo@BQB[@IFa@CCAEAE?G@EBC@CB?B?FULe@@GLe@ZcAn@sBl@oBVcAPo@Ps@T_AnA}DR_@v@sC`AcD"
+  },
+  {
+   "at": [
+    51.595495,
+    0.032296
+   ],
+   "missedInstruction": "Turn left onto Maybank Road.",
+   "wrongExitBearing": 115,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 289,
+   "connectorMetres": 1243,
+   "connector": "ke|yHumEhAgEvA_FH_@TmABMBMFq@@m@ESI}@Gw@?MEOAKCWAUGWAMA?IGEEIIc@WoA_Ay@i@o@a@w@c@yBgAu@[{@]@r@BnEFxEvA`@^iEdDxAD?B?@EXqD@Ox@h@nA~@VP"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 0,
+  "loopRadiusMetres": 2070,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    51.596322,
+    0.008939
+   ],
+   [
+    51.596924,
+    0.039341
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "wanstead-london-g02": 0.361,
+  "wanstead-london-g03": 0.497,
+  "wanstead-london-g04": 0.133,
+  "wanstead-london-g05": 0.13,
+  "wanstead-london-g06": 0.37,
+  "wanstead-london-g07": 0.13,
+  "wanstead-london-g08": 0.07,
+  "wanstead-london-g09": 0.0,
+  "wanstead-london-g10": 0.07,
+  "wanstead-london-g11": 0.07,
+  "wanstead-london-g12": 0.07,
+  "wanstead-london-g13": 0.165,
+  "wanstead-london-g14": 0.174,
+  "wanstead-london-g15": 0.44
+ },
+ "classification": "needs_investigation",
+ "reasons": [
+  "Closures and roadworks: 0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving"
+ ],
+ "score": 71.4,
+ "version": 1,
+ "generatedAt": "2026-12-22T19:09:30Z"
+}

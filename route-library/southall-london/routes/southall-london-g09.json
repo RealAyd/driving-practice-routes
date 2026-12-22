@@ -1,0 +1,655 @@
+{
+ "id": "southall-london-g09",
+ "centreId": "southall-london",
+ "vehicle": "car",
+ "sector": 192,
+ "title": "Somerset Road and King's Avenue",
+ "distanceMetres": 4996,
+ "durationSeconds": 1075,
+ "geometry": "spnyHtefA`Cu@h@Ol@Mr@KT@`@Dd@Jb@NhCzAf@ZfDnB~@p@ZkAZmA`@_BRo@XeAj@sBDOPk@DQPu@BINi@BGDMPq@BORo@DOPm@DONm@FQF[H[DWDm@HkABi@B[FmADi@B[FkABw@@i@CyACoBGmFAe@AM?g@E_C@?f@BD?H?v@Bz@?D?zABHIN@F?D?LJL??R?HAHCr@GlACb@I`BCb@M|BGjA?BGdACj@S|DGzAC\\A^Ax@MAS@G?G@IDIBGDIHGHKNEHELENCNCRAP?N?T@PBLBR@B@FDNFNHLHJJJNJTNh@^f@XPLJH`An@lAz@`@VLHPLVRVVDFFHHRL^Pj@HTLTLRRZKRKVEPGX[rAc@dBOn@[lAId@Kh@Mp@Ib@Il@M~@ADEd@g@lDAJAF?F?Pe@HI?E?GAGAECUO]Wy@k@c@nC_@vB[rBKj@Mv@UpACRCPARAZCj@CdAItCClAGlBEdACf@EvAAROAmBQMAoBQaBMq@bFN@c@jEWbCS@O@I?ICICGEGEGICGEIEIEOCOAQAO?Q@M?S@SBQBODOFQHQFOJMJKJIJEHCJCJ?J@XBPmA^uCm@E?W?C?[?[AWA_@Ck@AQEc@I{@K}@Ks@EUCQKg@Ka@IYOg@s@sBKWIWc@mA[_A[eAk@eBgAeDWu@cAoEKk@s@oDOs@Kc@WcAO_@K[mAiCKa@aCt@",
+ "selfOverlap": 0.033,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.525383,
+   "longitude": -0.36459,
+   "heading": 165.7
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.519252,
+   "longitude": -0.359013,
+   "heading": 101.2
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.518719,
+   "longitude": -0.361305,
+   "heading": 241.1
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.518625,
+   "longitude": -0.370456,
+   "heading": 292.1
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.519102,
+   "longitude": -0.374413,
+   "heading": 277.4
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.519865,
+   "longitude": -0.375041,
+   "heading": 5.6
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.521073,
+   "longitude": -0.375626,
+   "heading": 109.3
+  },
+  {
+   "name": "Southall (London) test centre",
+   "latitude": 51.525383,
+   "longitude": -0.36459,
+   "heading": 345.7
+  }
+ ],
+ "contentHash": "8ba7912c38f3ac84",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 2,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 7,
+  "rightTurns": 9,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "street": 3267,
+   "tertiary": 1537,
+   "primary": 192,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 4996
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Somerset Road",
+   "King's Avenue",
+   "Allenby Road",
+   "Darwin Drive",
+   "Dormer's Avenue",
+   "Fleming Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Allenby Road.",
+   "name": "Allenby Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 476,
+   "duration": 91,
+   "location": [
+    51.525383,
+    -0.36459
+   ]
+  },
+  {
+   "instruction": "Turn left onto King's Avenue.",
+   "name": "King's Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 523,
+   "duration": 94,
+   "location": [
+    51.52133,
+    -0.365696
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "King's Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.519252,
+    -0.359013
+   ]
+  },
+  {
+   "instruction": "Drive east on King's Avenue.",
+   "name": "King's Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 300,
+   "duration": 67,
+   "location": [
+    51.519252,
+    -0.359013
+   ]
+  },
+  {
+   "instruction": "Turn right onto Greenford Road/A4127.",
+   "name": "Greenford Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 192,
+   "duration": 33,
+   "location": [
+    51.519291,
+    -0.354704
+   ]
+  },
+  {
+   "instruction": "Turn right onto Fleming Road.",
+   "name": "Fleming Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 372,
+   "duration": 59,
+   "location": [
+    51.517588,
+    -0.354784
+   ]
+  },
+  {
+   "instruction": "Turn right onto Darwin Drive.",
+   "name": "Darwin Drive",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 136,
+   "duration": 31,
+   "location": [
+    51.518102,
+    -0.360089
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Darwin Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.518719,
+    -0.361305
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Darwin Drive.",
+   "name": "Darwin Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 385,
+   "duration": 77,
+   "location": [
+    51.518719,
+    -0.361305
+   ]
+  },
+  {
+   "instruction": "Turn right onto Dormer\u2019s Wells Lane.",
+   "name": "Dormer\u2019s Wells Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 361,
+   "duration": 66,
+   "location": [
+    51.515872,
+    -0.36427
+   ]
+  },
+  {
+   "instruction": "Turn right onto Allenby Road.",
+   "name": "Allenby Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 111,
+   "duration": 18,
+   "location": [
+    51.517208,
+    -0.368972
+   ]
+  },
+  {
+   "instruction": "Turn left onto Dormer's Avenue.",
+   "name": "Dormer's Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 142,
+   "duration": 33,
+   "location": [
+    51.518143,
+    -0.368561
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Dormer's Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.518625,
+    -0.370456
+   ]
+  },
+  {
+   "instruction": "Drive west on Dormer's Avenue.",
+   "name": "Dormer's Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 281,
+   "duration": 59,
+   "location": [
+    51.518625,
+    -0.370456
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Dormer's Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.519102,
+    -0.374413
+   ]
+  },
+  {
+   "instruction": "Drive west on Denbigh Road.",
+   "name": "Denbigh Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 52,
+   "duration": 20,
+   "location": [
+    51.519102,
+    -0.374413
+   ]
+  },
+  {
+   "instruction": "Turn right onto Lady Margaret Road.",
+   "name": "Lady Margaret Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 79,
+   "duration": 16,
+   "location": [
+    51.519163,
+    -0.375151
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lady Margaret Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.519865,
+    -0.375041
+   ]
+  },
+  {
+   "instruction": "Drive north on Lady Margaret Road.",
+   "name": "Lady Margaret Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 117,
+   "duration": 22,
+   "location": [
+    51.519865,
+    -0.375041
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lynwood Gardens.",
+   "name": "Lynwood Gardens",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 83,
+   "duration": 23,
+   "location": [
+    51.520911,
+    -0.374884
+   ]
+  },
+  {
+   "instruction": "Turn left onto Evelyn Grove.",
+   "name": "Evelyn Grove",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 9,
+   "duration": 2,
+   "location": [
+    51.521158,
+    -0.376017
+   ]
+  },
+  {
+   "instruction": "Turn right onto Craven Avenue.",
+   "name": "Craven Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 121,
+   "duration": 39,
+   "location": [
+    51.521075,
+    -0.376029
+   ]
+  },
+  {
+   "instruction": "Turn right onto Kingsbridge Crescent.",
+   "name": "Kingsbridge Crescent",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 228,
+   "duration": 58,
+   "location": [
+    51.52138,
+    -0.37771
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lynwood Gardens.",
+   "name": "Lynwood Gardens",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 29,
+   "duration": 10,
+   "location": [
+    51.521158,
+    -0.376017
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lynwood Gardens",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.521073,
+    -0.375626
+   ]
+  },
+  {
+   "instruction": "Drive east on Lynwood Gardens.",
+   "name": "Lynwood Gardens",
+   "type": "depart",
+   "modifier": "",
+   "distance": 54,
+   "duration": 23,
+   "location": [
+    51.521073,
+    -0.375626
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lady Margaret Road.",
+   "name": "Lady Margaret Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 26,
+   "duration": 5,
+   "location": [
+    51.520911,
+    -0.374884
+   ]
+  },
+  {
+   "instruction": "Turn right onto Somerset Road.",
+   "name": "Somerset Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 844,
+   "duration": 204,
+   "location": [
+    51.52114,
+    -0.374849
+   ]
+  },
+  {
+   "instruction": "Turn left onto Allenby Road.",
+   "name": "Allenby Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 75,
+   "duration": 26,
+   "location": [
+    51.524727,
+    -0.364321
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Allenby Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.525383,
+    -0.36459
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "270 geometry points over 7 connected sections; largest checkpoint snap 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T19:16:06Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T19:16:06Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "18 min, 3.1 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T19:16:06Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 2 signal-controlled junctions, 16 turns, 1 speed-limit bands, 2 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T19:16:06Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T19:16:06Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "8 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T19:16:06Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T19:16:06Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 3% of its own roads; shares 45% with southall-london-g08",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T19:16:15Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.52133,
+    -0.365696
+   ],
+   "missedInstruction": "Turn left onto King's Avenue.",
+   "wrongExitBearing": 208,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 320,
+   "connectorMetres": 1611,
+   "connector": "mtmyHjofANRLNBDx@lAd@h@VTTV|@h@dAp@CH[x@g@dA[j@U`@QXOT[`@o@x@]b@i@p@dAvCh@vAJODIDI@GDOJo@XcBV{ABM?I?IAGAICIQc@Si@PYTa@Zk@f@eAZy@BIeAq@}@i@UWWUe@i@y@mACEMOY_@c@e@m@e@ZkAZmA`@_BRo@XeAj@sBDOPk@DQPu@BINi@BGDMPq@BORo@DOPm@DONm@FQF[H[DWDm@HkABi@B[FmADi@"
+  },
+  {
+   "at": [
+    51.518102,
+    -0.360089
+   ],
+   "missedInstruction": "Turn right onto Darwin Drive.",
+   "wrongExitBearing": 183,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 139,
+   "connectorMetres": 701,
+   "connector": "s_myHxieAZ@Z@zCHB?B@?@@B?H?hBI?G@EBQPqAtAMLKLiAlAONEHCHCFEVKIQMg@Y^iCFYZwB@O@G@U?m@m@AQAM?MAS@G?G@IDIBGDIHGHKNEHELENCNCRAP?N?T@PBLBR@B"
+  },
+  {
+   "at": [
+    51.519163,
+    -0.375151
+   ],
+   "missedInstruction": "Turn right onto Lady Margaret Road.",
+   "wrongExitBearing": 184,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 106,
+   "connectorMetres": 434,
+   "connector": "mfmyHdhhAd@DA`@CbB?DEjBqEi@}@KkAKmAMyAMOAPmA"
+  },
+  {
+   "at": [
+    51.52138,
+    -0.37771
+   ],
+   "missedInstruction": "Turn right onto Kingsbridge Crescent.",
+   "wrongExitBearing": 175,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 121,
+   "connectorMetres": 465,
+   "connector": "gtmyHfwhAN@L@H@JBLFPFh@Xr@b@NHLFZuCDg@NyD}@KkAKmAMyAMOAPmA"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 192,
+  "loopRadiusMetres": 1087,
+  "viaCount": 2,
+  "viaSpreadDegrees": 55,
+  "vias": [
+   [
+    51.518251,
+    -0.354744
+   ],
+   [
+    51.521561,
+    -0.37773
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "southall-london-g01": 0.0,
+  "southall-london-g02": 0.0,
+  "southall-london-g03": 0.0,
+  "southall-london-g04": 0.0,
+  "southall-london-g05": 0.24,
+  "southall-london-g06": 0.165,
+  "southall-london-g07": 0.182,
+  "southall-london-g08": 0.446,
+  "southall-london-g10": 0.331,
+  "southall-london-g11": 0.107,
+  "southall-london-g12": 0.107,
+  "southall-london-g13": 0.107,
+  "southall-london-g14": 0.0,
+  "southall-london-g15": 0.0
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Estimated duration and distance: 18 min, 3.1 miles (target about 30 min; free-flow estimate, real traffic varies)"
+ ],
+ "score": 47.9,
+ "version": 1,
+ "generatedAt": "2026-12-22T19:16:15Z"
+}

@@ -1,0 +1,680 @@
+{
+ "id": "southall-london-g13",
+ "centreId": "southall-london",
+ "vehicle": "car",
+ "sector": 288,
+ "title": "Lady Margaret Road and Kensington Road",
+ "distanceMetres": 7262,
+ "durationSeconds": 1371,
+ "geometry": "spnyHtefA`Cu@J`@lAhCJZN^VbAJb@Nr@r@nDJj@bAnEVt@fAdDj@dBZdAZ~@b@lAHVJVr@rBNf@HXJ`@Jf@BPDTJr@J|@Hz@Db@@PBj@@^@V?Z?Z?B?Vl@D`BLbAJx@FlBPN@fAJfAHbBNb@B|CVb@BV@T?P?XAf@?V@Cb@APMnDM`DEjAK|BK`CGbBGxAAZM?G?EBEBCDCFAHAHKbBEh@SjC?F?H@D?D@D@BBB@BDBD@H@N@n@FTBx@Hf@Fj@DFuCBk@HaEw@GoCU@[FyAFcBJaCJ}BDkALaDLoD@QBc@WAg@?Y@Q?U?WAc@C}CWc@CcBOgAIgAKOAmBQ??}BSaBMm@EmDU}Ea@SCc@Ec@GYE}AYcCg@kCi@iCg@qCm@YEqBa@_B[QCu@Ok@Mc@KUE??mBe@o@QoCo@q@Q}AY]Ic@Qa@IkASYGMCQEUNEBIFEHGBEBI?ICEECEMKGECAACIGIIG?qAMIAMCYCYEOC{@MWCOCy@MIAs@Cw@AmA?S@a@@G@I?[@M?a@C[ESCc@IWIWM[M[WSQy@s@WSa@hCUnAm@vDKn@f@l@Xd@JVl@n@VcAHQXi@j@u@ZY\\UPKHERSJWH_@Ji@Di@@_@ZD`@BL?ZAH?FA`@ARAlA?v@@r@BH@x@LNBVBz@LNBXDXBLBH@pALF?FCJC@ANKJKFGLW@CFMHSDi@NaCDy@?EDs@@UDqA@I?K@UB]?M@K@m@DeA?U@M@a@@QBMFe@BUF]Jc@x@aDRLpAd@b@Pn@TfBZPDlDnARFvBv@f@Bd@Oh@[TMd@]jAgAPSNOt@w@h@g@TUVYnAmARSJMV_@p@gA^]PG",
+ "selfOverlap": 0.302,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.525383,
+   "longitude": -0.36459,
+   "heading": 165.7
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.520082,
+   "longitude": -0.375007,
+   "heading": 185.6
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.515964,
+   "longitude": -0.382239,
+   "heading": 186.2
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.519814,
+   "longitude": -0.375049,
+   "heading": 5.6
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.529026,
+   "longitude": -0.372877,
+   "heading": 12.4
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.538133,
+   "longitude": -0.371165,
+   "heading": 292.4
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.532333,
+   "longitude": -0.368142,
+   "heading": 95.8
+  },
+  {
+   "name": "Southall (London) test centre",
+   "latitude": 51.525383,
+   "longitude": -0.36459,
+   "heading": 162.7
+  }
+ ],
+ "contentHash": "366bae6cff3a6a6a",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 3,
+  "stopSigns": 0,
+  "giveWaySigns": 2,
+  "railwayCrossings": 0,
+  "leftTurns": 7,
+  "rightTurns": 6,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 3714,
+   "street": 2536,
+   "secondary": 1012,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 7262
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Lady Margaret Road",
+   "Kensington Road",
+   "Allenby Road",
+   "Somerset Road",
+   "Carlyle Avenue",
+   "Ruislip Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Allenby Road.",
+   "name": "Allenby Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 75,
+   "duration": 18,
+   "location": [
+    51.525383,
+    -0.36459
+   ]
+  },
+  {
+   "instruction": "Turn right onto Somerset Road.",
+   "name": "Somerset Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 844,
+   "duration": 171,
+   "location": [
+    51.524727,
+    -0.364321
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lady Margaret Road.",
+   "name": "Lady Margaret Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 118,
+   "duration": 28,
+   "location": [
+    51.52114,
+    -0.374849
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lady Margaret Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.520082,
+    -0.375007
+   ]
+  },
+  {
+   "instruction": "Drive south on Lady Margaret Road.",
+   "name": "Lady Margaret Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 454,
+   "duration": 89,
+   "location": [
+    51.520082,
+    -0.375007
+   ]
+  },
+  {
+   "instruction": "Turn right onto Carlyle Avenue.",
+   "name": "Carlyle Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 329,
+   "duration": 52,
+   "location": [
+    51.516021,
+    -0.375513
+   ]
+  },
+  {
+   "instruction": "Turn right onto Northcote Avenue.",
+   "name": "Northcote Avenue",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 19,
+   "duration": 3,
+   "location": [
+    51.516433,
+    -0.380223
+   ]
+  },
+  {
+   "instruction": "Turn left onto Spikes Bridge Road.",
+   "name": "Spikes Bridge Road",
+   "type": "new name",
+   "modifier": "left",
+   "distance": 127,
+   "duration": 21,
+   "location": [
+    51.516595,
+    -0.380258
+   ]
+  },
+  {
+   "instruction": "Turn left onto Dane Road.",
+   "name": "Dane Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 99,
+   "duration": 23,
+   "location": [
+    51.516827,
+    -0.38202
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Dane Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.515964,
+    -0.382239
+   ]
+  },
+  {
+   "instruction": "Drive south on Dane Road.",
+   "name": "Dane Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 47,
+   "duration": 9,
+   "location": [
+    51.515964,
+    -0.382239
+   ]
+  },
+  {
+   "instruction": "Turn left onto Norman Avenue.",
+   "name": "Norman Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 135,
+   "duration": 27,
+   "location": [
+    51.51554,
+    -0.382309
+   ]
+  },
+  {
+   "instruction": "Turn left onto Northcote Avenue.",
+   "name": "Northcote Avenue",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 112,
+   "duration": 28,
+   "location": [
+    51.51543,
+    -0.380374
+   ]
+  },
+  {
+   "instruction": "Turn right onto Carlyle Avenue.",
+   "name": "Carlyle Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 329,
+   "duration": 59,
+   "location": [
+    51.516433,
+    -0.380223
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lady Margaret Road.",
+   "name": "Lady Margaret Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 421,
+   "duration": 70,
+   "location": [
+    51.516021,
+    -0.375513
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lady Margaret Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.519787,
+    -0.375053
+   ]
+  },
+  {
+   "instruction": "Drive north on Lady Margaret Road.",
+   "name": "Lady Margaret Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1039,
+   "duration": 165,
+   "location": [
+    51.519787,
+    -0.375053
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lady Margaret Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.529011,
+    -0.372882
+   ]
+  },
+  {
+   "instruction": "Drive north on Lady Margaret Road.",
+   "name": "Lady Margaret Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 410,
+   "duration": 109,
+   "location": [
+    51.529011,
+    -0.372882
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Kensington Road.",
+   "name": "Kensington Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 617,
+   "duration": 86,
+   "location": [
+    51.532605,
+    -0.371898
+   ]
+  },
+  {
+   "instruction": "Turn left onto Dolphin Road.",
+   "name": "Dolphin Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 52,
+   "duration": 17,
+   "location": [
+    51.537955,
+    -0.370471
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Dolphin Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.538133,
+    -0.371165
+   ]
+  },
+  {
+   "instruction": "Drive west on Dolphin Road.",
+   "name": "Dolphin Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 116,
+   "duration": 20,
+   "location": [
+    51.538133,
+    -0.371165
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Dolphin Road.",
+   "name": "Dolphin Road",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 88,
+   "duration": 15,
+   "location": [
+    51.538531,
+    -0.372716
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hazelmere Road.",
+   "name": "Hazelmere Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 217,
+   "duration": 44,
+   "location": [
+    51.537906,
+    -0.373498
+   ]
+  },
+  {
+   "instruction": "Turn right onto Kensington Road.",
+   "name": "Kensington Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 428,
+   "duration": 110,
+   "location": [
+    51.536649,
+    -0.371304
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Ruislip Road/B455.",
+   "name": "Ruislip Road",
+   "type": "roundabout",
+   "modifier": "straight",
+   "distance": 247,
+   "duration": 45,
+   "location": [
+    51.532844,
+    -0.37153
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ruislip Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.532333,
+    -0.368142
+   ]
+  },
+  {
+   "instruction": "Drive east on Ruislip Road/B455.",
+   "name": "Ruislip Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 148,
+   "duration": 24,
+   "location": [
+    51.532333,
+    -0.368142
+   ]
+  },
+  {
+   "instruction": "Turn right onto Allenby Road.",
+   "name": "Allenby Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 790,
+   "duration": 137,
+   "location": [
+    51.531834,
+    -0.366192
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Allenby Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.525383,
+    -0.36459
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "316 geometry points over 7 connected sections; largest checkpoint snap 3.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T19:16:11Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T19:16:11Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "warn",
+   "detail": "23 min, 4.5 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T19:16:11Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 3 signal-controlled junctions, 13 turns, 1 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T19:16:11Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "warn",
+   "detail": "0 closed segment(s) and 2 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T19:16:11Z",
+   "blocking": true,
+   "incidents": [
+    {
+     "type": "construction",
+     "description": "Lady Margaret Road: construction between B455 Ruislip Road and Lawson Road",
+     "start": "2025-12-01T08:00:00Z",
+     "end": "2026-12-30T17:00:00Z"
+    },
+    {
+     "type": "construction",
+     "description": "Lady Margaret Road: construction between B455 Ruislip Road and Lawson Road",
+     "start": "2025-12-01T08:00:00Z",
+     "end": "2026-12-30T17:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "8 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 3.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T19:16:11Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "warn",
+   "detail": "2/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T19:16:11Z",
+   "blocking": true
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 30% of its own roads; shares 56% with southall-london-g12",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T19:16:15Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.52114,
+    -0.374849
+   ],
+   "missedInstruction": "Turn left onto Lady Margaret Road.",
+   "wrongExitBearing": 6,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 177,
+   "connectorMetres": 728,
+   "connector": "oymyHjehAaAGBgCAk@Gg@]uBYsAGWOg@a@kA|@iAj@u@LSJVr@rBNf@HXJ`@Jf@BPDTJr@J|@Hz@Db@@PBj@@^@V?Z?Z?B?Vl@D`BLbAJ"
+  },
+  {
+   "at": [
+    51.516433,
+    -0.380223
+   ],
+   "missedInstruction": "Turn right onto Northcote Avenue.",
+   "wrongExitBearing": 184,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 80,
+   "connectorMetres": 422,
+   "connector": "kulyHzgiAd@Dv@FI`EgCSg@GmAKSjC?F?H@D?D@D@BBB@BDBD@H@N@n@FTBx@H"
+  },
+  {
+   "at": [
+    51.516433,
+    -0.380223
+   ],
+   "missedInstruction": "Turn right onto Carlyle Avenue.",
+   "wrongExitBearing": 356,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    },
+    {
+     "targetCheckpoint": 3,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    },
+    {
+     "targetCheckpoint": 4,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    }
+   ],
+   "reason": "no acceptable connector: directions:driving returned NoSegment: Could not find a matching segment for input coordinates | directions:driving returned NoSegment: Could not find a matching segment for input coordinates | directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+  },
+  {
+   "at": [
+    51.537906,
+    -0.373498
+   ],
+   "missedInstruction": "Turn left onto Hazelmere Road.",
+   "wrongExitBearing": 289,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 288,
+  "loopRadiusMetres": 1428,
+  "viaCount": 2,
+  "viaSpreadDegrees": 55,
+  "vias": [
+   [
+    51.516785,
+    -0.381381
+   ],
+   [
+    51.537693,
+    -0.370701
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "southall-london-g01": 0.318,
+  "southall-london-g02": 0.251,
+  "southall-london-g03": 0.0,
+  "southall-london-g04": 0.0,
+  "southall-london-g05": 0.0,
+  "southall-london-g06": 0.0,
+  "southall-london-g07": 0.285,
+  "southall-london-g08": 0.285,
+  "southall-london-g09": 0.128,
+  "southall-london-g10": 0.128,
+  "southall-london-g11": 0.363,
+  "southall-london-g12": 0.564,
+  "southall-london-g14": 0.302,
+  "southall-london-g15": 0.067
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Similarity to other routes and self-repetition: repeats 30% of its own roads; shares 56% with southall-london-g12"
+ ],
+ "score": 41.6,
+ "version": 1,
+ "generatedAt": "2026-12-22T19:16:15Z"
+}

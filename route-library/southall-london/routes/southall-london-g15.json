@@ -1,0 +1,684 @@
+{
+ "id": "southall-london-g15",
+ "centreId": "southall-london",
+ "vehicle": "car",
+ "sector": 336,
+ "title": "Ruislip Road and Western Avenue",
+ "distanceMetres": 9438,
+ "durationSeconds": 1919,
+ "geometry": "spnyHtefAQF_@\\q@fAW^KLSRoAlAWXUTi@f@u@v@ONQRkAfAe@\\ULi@Ze@Ng@CwBw@SGmDoAQEgB[o@Uc@QqAe@SMy@`DKb@G\\CTGd@CLAPA`@ALEzAAl@AJ?LC\\AT?JAHEpAAT??Er@?DEx@O`CEh@@V?J?D?R?HBFDN?LAPCNEHCRAD?FAPAHAL?L?t@Al@Ah@Cx@E~AErAA^GxAEpA?FAb@Ad@?TAp@?F?HBdEBjC?x@?Z@ZDn@?L?D?@@L?J@Z@P?J?L@F?NFpB@^A|@AfDGjCA^M|BA`@Eb@MjBEj@QzAEZMdAIr@QnA_@nC[hBOp@Sv@i@pAqA`C[v@CDA@SX]f@cBrBi@l@GPGPENANAN?P@V@JBL@ZAXCTERGPORSLSBOAGCECMKMUK[CYAM?MAQCWEYGQEOGKGKKMQWYc@]k@m@eAq@mAs@mAcCcE[o@Wg@Wm@ACSi@Ui@So@I[U{@[sACKUeAKa@KYK[Wq@uAsDcBsEISa@eA[w@c@cAYk@Sa@CIm@oA[q@i@gAGQO[GSI_@GWEWEWESGMEEAAEEEAE?G?GBOBI@I@GAIAGEGCCEGGEICGCKCIAAAMAI?K?Q@y@@Q@QBMFM?ADIDIFGDEDEHGPOJMFMJUFY|AaGl@_CnDaNh@sCv@kF^eCv@uHVcD\\sFNsBh@}IRmCZkD`@oDLeANkAR{AGw@GMOUWKq@Y]Mg@Ug@UQGYMm@YGC_Aa@iAg@[Oc@S[S[[O]o@aCK_@EUMe@qAgF{@gDDGHUt@oCf@gBn@eCx@{Cv@aDHw@RsAJ{@D]f@wDL{@Jq@He@DMlB}Al@v@`AlAdAlAl@p@PPVNTJTBZ?ZG\\S`Ak@p@_@d@[f@[JGb@KRE^Cf@?LGPMTqC@UFi@?Y?IGo@G]A]?UBUBSFQHOHKJKJENCL@LBLHJJHNHRFb@@\\AZCTADIXKRKHIFOTOXCFAFGf@AHGf@KlAIlAVZNH^\\PJx@f@B@NJp@f@TNd@V\\Hv@Pz@NNFNFNHd@X|@l@dA`A`@\\d@h@j@`AdAhBJNNRfApAz@|@LHDHn@t@bArAZ`@n@t@d@b@l@b@VLtAf@F@ZNZLRHl@R??tAf@Mz@Gh@A^?r@?P?H@~@BbAAr@EnBSjEK~AIj@Ed@Ox@U|AHDt@`@zAv@z@b@p@\\nAn@b@VlDfBv@`@j@\\`@ZV\\V\\R\\N\\Rj@Nj@Nr@LbAaCt@",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.525383,
+   "longitude": -0.36459,
+   "heading": 336.0
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.532464,
+   "longitude": -0.369735,
+   "heading": 278.7
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.533254,
+   "longitude": -0.385094,
+   "heading": 289.1
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.538827,
+   "longitude": -0.386683,
+   "heading": 49.6
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.542011,
+   "longitude": -0.374648,
+   "heading": 120.3
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.539158,
+   "longitude": -0.360932,
+   "heading": 108.6
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.541461,
+   "longitude": -0.350193,
+   "heading": 108.9
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.536262,
+   "longitude": -0.347677,
+   "heading": 287.0
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.528761,
+   "longitude": -0.355132,
+   "heading": 195.7
+  },
+  {
+   "name": "Southall (London) test centre",
+   "latitude": 51.525383,
+   "longitude": -0.36459,
+   "heading": 345.7
+  }
+ ],
+ "contentHash": "7e207a3c87f8757b",
+ "situations": {
+  "roundabouts": 4,
+  "trafficSignals": 17,
+  "stopSigns": 0,
+  "giveWaySigns": 1,
+  "railwayCrossings": 0,
+  "leftTurns": 5,
+  "rightTurns": 5,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "secondary": 2183,
+   "tertiary": 2051,
+   "trunk": 1643,
+   "street": 1441,
+   "trunk_link": 1060,
+   "tertiary_link": 619,
+   "primary": 440,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 7251,
+   "30 mph": 544,
+   "40 mph": 1488
+  },
+  "unknownSpeedLimitMetres": 154,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Ruislip Road",
+   "Western Avenue",
+   "Church Road",
+   "Oldfield Lane South",
+   "Allenby Road",
+   "Long Drive"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive north on Allenby Road.",
+   "name": "Allenby Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 790,
+   "duration": 133,
+   "location": [
+    51.525383,
+    -0.36459
+   ]
+  },
+  {
+   "instruction": "Turn left onto Ruislip Road/B455.",
+   "name": "Ruislip Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 260,
+   "duration": 84,
+   "location": [
+    51.531834,
+    -0.366192
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ruislip Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.532465,
+    -0.369743
+   ]
+  },
+  {
+   "instruction": "Drive west on Ruislip Road/B455.",
+   "name": "Ruislip Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 126,
+   "duration": 62,
+   "location": [
+    51.532465,
+    -0.369743
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Ruislip Road/B455.",
+   "name": "Ruislip Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 952,
+   "duration": 213,
+   "location": [
+    51.532617,
+    -0.371536
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ruislip Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.533254,
+    -0.385094
+   ]
+  },
+  {
+   "instruction": "Drive west on Ruislip Road/B455.",
+   "name": "Ruislip Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 474,
+   "duration": 84,
+   "location": [
+    51.533254,
+    -0.385094
+   ]
+  },
+  {
+   "instruction": "Enter White Hart and take the 4th exit onto A312/Church Road.",
+   "name": "Church Road",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 544,
+   "duration": 144,
+   "location": [
+    51.53569,
+    -0.390423
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Church Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.538827,
+    -0.386683
+   ]
+  },
+  {
+   "instruction": "Drive northeast on A312/Church Road.",
+   "name": "Church Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 728,
+   "duration": 184,
+   "location": [
+    51.538827,
+    -0.386683
+   ]
+  },
+  {
+   "instruction": "Enter Target Roundabout and take the 3rd exit towards Wembley/Harrow/Greenford.",
+   "name": "Western Avenue",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 309,
+   "duration": 56,
+   "location": [
+    51.542772,
+    -0.378477
+   ]
+  },
+  {
+   "instruction": "Keep right to take A40 towards Wembley/Harrow/Greenford.",
+   "name": "Western Avenue",
+   "type": "fork",
+   "modifier": "slight right",
+   "distance": 51,
+   "duration": 11,
+   "location": [
+    51.542244,
+    -0.375289
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Western Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.542011,
+    -0.374648
+   ]
+  },
+  {
+   "instruction": "Drive southeast on A40/Western Avenue.",
+   "name": "Western Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1009,
+   "duration": 72,
+   "location": [
+    51.542011,
+    -0.374648
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Western Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.539158,
+    -0.360932
+   ]
+  },
+  {
+   "instruction": "Drive east on A40/Western Avenue.",
+   "name": "Western Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 62,
+   "duration": 4,
+   "location": [
+    51.539158,
+    -0.360932
+   ]
+  },
+  {
+   "instruction": "Turn left onto Long Drive.",
+   "name": "Long Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 619,
+   "duration": 89,
+   "location": [
+    51.538983,
+    -0.360089
+   ]
+  },
+  {
+   "instruction": "Turn right onto Birkbeck Avenue.",
+   "name": "Birkbeck Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 368,
+   "duration": 66,
+   "location": [
+    51.543032,
+    -0.354841
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Birkbeck Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.541461,
+    -0.350193
+   ]
+  },
+  {
+   "instruction": "Drive east on Birkbeck Avenue.",
+   "name": "Birkbeck Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 209,
+   "duration": 47,
+   "location": [
+    51.541461,
+    -0.350193
+   ]
+  },
+  {
+   "instruction": "Turn right onto Oldfield Lane North.",
+   "name": "Oldfield Lane North",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 474,
+   "duration": 113,
+   "location": [
+    51.540473,
+    -0.347836
+   ]
+  },
+  {
+   "instruction": "Turn left onto Karoline Gardens/A40.",
+   "name": "Karoline Gardens",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 104,
+   "duration": 44,
+   "location": [
+    51.536639,
+    -0.348336
+   ]
+  },
+  {
+   "instruction": "Enter Greenford Roundabout and take the 4th exit onto Western Avenue/A40.",
+   "name": "Western Avenue",
+   "type": "rotary",
+   "modifier": "straight",
+   "distance": 262,
+   "duration": 70,
+   "location": [
+    51.536524,
+    -0.34687
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Western Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.536262,
+    -0.347677
+   ]
+  },
+  {
+   "instruction": "Drive west on Western Avenue/A40.",
+   "name": "Western Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 74,
+   "duration": 11,
+   "location": [
+    51.536262,
+    -0.347677
+   ]
+  },
+  {
+   "instruction": "Turn left onto Oldfield Lane South.",
+   "name": "Oldfield Lane South",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 970,
+   "duration": 208,
+   "location": [
+    51.53642,
+    -0.348708
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Oldfield Lane South",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.528801,
+    -0.355114
+   ]
+  },
+  {
+   "instruction": "Drive south on Oldfield Lane South.",
+   "name": "Oldfield Lane South",
+   "type": "depart",
+   "modifier": "",
+   "distance": 50,
+   "duration": 31,
+   "location": [
+    51.528801,
+    -0.355114
+   ]
+  },
+  {
+   "instruction": "Turn right onto The Broadway/B455. Continue on B455.",
+   "name": "The Broadway",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 371,
+   "duration": 58,
+   "location": [
+    51.528368,
+    -0.35531
+   ]
+  },
+  {
+   "instruction": "Turn left onto Mornington Road.",
+   "name": "Mornington Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 557,
+   "duration": 110,
+   "location": [
+    51.528934,
+    -0.360529
+   ]
+  },
+  {
+   "instruction": "Turn right onto Allenby Road.",
+   "name": "Allenby Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 75,
+   "duration": 24,
+   "location": [
+    51.524727,
+    -0.364321
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Allenby Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.525383,
+    -0.36459
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "456 geometry points over 9 connected sections; largest checkpoint snap 4.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T19:16:14Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T19:16:14Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "32 min, 5.9 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T19:16:14Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "4 roundabouts, 17 signal-controlled junctions, 10 turns, 3 speed-limit bands, 7 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T19:16:14Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T19:16:14Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "10 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T19:16:14Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T19:16:14Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 62% with southall-london-g01",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T19:16:15Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.531834,
+    -0.366192
+   ],
+   "missedInstruction": "Turn left onto Ruislip Road/B455.",
+   "wrongExitBearing": 122,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 203,
+   "connectorMetres": 691,
+   "connector": "ewoyHjkfAFQIGi@Oa@Io@Yu@GwBSmAGC|BElCE~CClB?Hp@BlBHT?l@FF@H?A`@ALEzAAl@AJ?LC\\AT?JAHEpAAT"
+  },
+  {
+   "at": [
+    51.538983,
+    -0.360089
+   ],
+   "missedInstruction": "Turn left onto Long Drive.",
+   "wrongExitBearing": 108,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 275,
+   "connectorMetres": 1803,
+   "connector": "qdqyHjdeAJ}@n@iFfCaR\\cCv@yF\\_CRyCr@yG\\_EHkAEOCGKQg@?_@BSDc@JKFg@Ze@Zq@^aAj@]R[F[?UCUKWOQQm@q@eAmAaAmAm@w@sA{A_@c@g@g@oAqA_AvD[pA_@nBShAWtA[fBb@VdAj@`Af@p@\\J{@"
+  },
+  {
+   "at": [
+    51.540473,
+    -0.347836
+   ],
+   "missedInstruction": "Turn right onto Oldfield Lane North.",
+   "wrongExitBearing": 35,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 271,
+   "connectorMetres": 1085,
+   "connector": "qqqyHbzbA_@c@g@g@oAqA_@_@ZoBh@iD~@gG?ABOFBJDpDpAhDnAZLjBx@vCrATLh@XD?DAD???FDB@RLRLNLr@l@PLLJ@@LDB@L@JEHKJKJENCL@LBLHJJHNHRFb@@\\AZCTADIXKRKHIFOTOXCFAFGf@"
+  },
+  {
+   "at": [
+    51.528368,
+    -0.35531
+   ],
+   "missedInstruction": "Turn right onto The Broadway/B455. Continue on B455.",
+   "ok": false,
+   "reason": "no forward checkpoint left"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 336,
+  "loopRadiusMetres": 1669,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    51.533107,
+    -0.38437
+   ],
+   [
+    51.539561,
+    -0.363197
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "southall-london-g01": 0.622,
+  "southall-london-g02": 0.074,
+  "southall-london-g03": 0.223,
+  "southall-london-g04": 0.03,
+  "southall-london-g05": 0.111,
+  "southall-london-g06": 0.0,
+  "southall-london-g07": 0.0,
+  "southall-london-g08": 0.0,
+  "southall-london-g09": 0.0,
+  "southall-london-g10": 0.108,
+  "southall-london-g11": 0.105,
+  "southall-london-g12": 0.236,
+  "southall-london-g13": 0.044,
+  "southall-london-g14": 0.247
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 74.7,
+ "version": 1,
+ "generatedAt": "2026-12-22T19:16:15Z"
+}

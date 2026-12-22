@@ -1,0 +1,817 @@
+{
+ "id": "wanstead-london-g10",
+ "centreId": "wanstead-london",
+ "vehicle": "car",
+ "sector": 216,
+ "title": "Whipps Cross Road and Bush Road",
+ "distanceMetres": 8685,
+ "durationSeconds": 1838,
+ "geometry": "uiyyHksCVj@\\n@DHJRFLFHDHZf@l@~@p@`AHLLLRPPJTJ`A\\TFj@PHFHFPRhClCTTDDNNfAdAr@p@t@l@d@`@pBfBDMf@iAZu@HUx@wB|@yBL[Ri@N[FIDED@D@DHNb@Vn@HT@@BFP[l@}@Xc@PSTS@AFGMc@Qm@Kc@EOi@oBCGCKCKKc@RQBE@ADEPQHINIFCB?T@H?D?F?Z@R@@?j@@J?B?B?J?b@@D?N?D?J?Z@N@B?dA@B?V@B?T@V?`@@H?B?F@J?B?R?B@@?@?B?Z@@?@?J?V?`A?N?H?D?RAXEJ?\\GVCDATE`B_@BA^MFAzBs@|B{@tAi@LE@Ah@SHCPEBL@FLd@BL@T@ZGnF@VBTJVZb@^\\lDfDLH\\sAL]N[fC}DtB}DDIDISa@MYCCKUYm@GSGWM?cANKAQESDK@K?S?y@Bk@@C?[?Y@??A?]@??U?Y@I?_@@G?I?I@O@QDQDIBi@RA@MDsEdB{Br@G@_@LC@aB^UDE@WB]FK?YD@`@AJ?h@CfBEpCE`GAdCA~@A`@Ep@EZGRIXc@dAIN[n@CHA@OXQd@Qd@KZMl@CHAH??E^Cb@Ap@?d@AR?DBLATCLGLCHONP^@@DHBHBNANHTFP@FRf@HPLXHR?@Pb@DHN\\N^NXd@hABF@BBD@BDJ@F?DEJADELA@EF]n@GH]j@e@r@ABCDEFKPKPMXEFEHOZKRADKRCFENCJAJ?D?J?PDVHZP\\r@jA\\b@LPt@x@\\^^ZTVLRHTHVH^Fh@Fb@BN?@G@C@IDI@EAGEMKs@y@kAuA_@c@SYQW}@mAkAaBOSQUCEEAuBjBsAjA_Ax@aBvAg@b@e@^UTqBbB}@v@w@h@UNe@\\CPjArD^hA\\xAZvA]jAWz@UfAS|@Ye@o@aAS]OYi@cAOYKQKSi@cAeBiDc@{@CGEMISMe@Mk@I_@IWCMOKUOcAo@YS_@WGEGEGEKh@AHCJAHS|@}DjNiAxDe@tA]~@EHELMVEJk@pAMV_@d@MJKFGBIBQBM?G@UCW?]@YDIBIDKHKJQNOc@CI[{@k@yAcAeCu@mBa@eAQe@Og@e@mA[y@AOEKEIEIEOFQHUBGDKFKFOF[Be@By@@k@H{I@iADaD?S?Y?M?IBgB?IDsG?OD}CFgJ@mA?a@?i@@k@?gA@oA?IDwG@g@?{@@gB?S?a@?gA?AAO?E?a@?UP?L?PALHTAVAv@?d@A@AHGFAJ@LBBOBMDKHEDKT]d@y@t@qAP]BG\\o@Tc@P]f@_ABEt@uABIJQKSEI]o@Wk@",
+ "selfOverlap": 0.065,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.580593,
+   "longitude": 0.023739,
+   "heading": 228.6
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.573645,
+   "longitude": 0.021253,
+   "heading": 140.6
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.567173,
+   "longitude": 0.024429,
+   "heading": 163.3
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.56553,
+   "longitude": 0.024905,
+   "heading": 358.2
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.570812,
+   "longitude": 0.016999,
+   "heading": 287.0
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.570626,
+   "longitude": 0.009246,
+   "heading": 37.5
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.575446,
+   "longitude": 0.004103,
+   "heading": 41.5
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.581089,
+   "longitude": 0.002187,
+   "heading": 357.8
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.583345,
+   "longitude": 0.013231,
+   "heading": 92.4
+  },
+  {
+   "name": "Wanstead (London) test centre",
+   "latitude": 51.580593,
+   "longitude": 0.023739,
+   "heading": 48.6
+  }
+ ],
+ "contentHash": "1aa0e82ccd900187",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 17,
+  "stopSigns": 0,
+  "giveWaySigns": 3,
+  "railwayCrossings": 0,
+  "leftTurns": 13,
+  "rightTurns": 11,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 4635,
+   "street": 2172,
+   "tertiary": 1329,
+   "primary_link": 548,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 4076,
+   "30 mph": 4609
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Hermon Hill",
+   "Whipps Cross Road",
+   "Bush Road",
+   "Blake Hall Road",
+   "Woodford New Road",
+   "Snaresbrook Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southwest on Hermon Hill/A113. Continue on A113.",
+   "name": "Hermon Hill",
+   "type": "depart",
+   "modifier": "",
+   "distance": 651,
+   "duration": 103,
+   "location": [
+    51.580593,
+    0.023739
+   ]
+  },
+  {
+   "instruction": "Turn left onto Chestnut Drive.",
+   "name": "Chestnut Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 297,
+   "duration": 60,
+   "location": [
+    51.575671,
+    0.018849
+   ]
+  },
+  {
+   "instruction": "Turn left onto Highstone Avenue.",
+   "name": "Highstone Avenue",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 47,
+   "duration": 23,
+   "location": [
+    51.573957,
+    0.020801
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Highstone Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.573645,
+    0.021253
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Highstone Avenue.",
+   "name": "Highstone Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 52,
+   "duration": 18,
+   "location": [
+    51.573645,
+    0.021253
+   ]
+  },
+  {
+   "instruction": "Turn left onto Cambridge Park.",
+   "name": "Cambridge Park",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 127,
+   "duration": 48,
+   "location": [
+    51.573262,
+    0.021675
+   ]
+  },
+  {
+   "instruction": "Turn right onto A1008.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 757,
+   "duration": 159,
+   "location": [
+    51.573838,
+    0.023251
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.567173,
+    0.024429
+   ]
+  },
+  {
+   "instruction": "Drive south on Blake Hall Road/A114.",
+   "name": "Blake Hall Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 100,
+   "duration": 28,
+   "location": [
+    51.567173,
+    0.024429
+   ]
+  },
+  {
+   "instruction": "Turn right onto Blake Hall Crescent.",
+   "name": "Blake Hall Crescent",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 37,
+   "duration": 10,
+   "location": [
+    51.566312,
+    0.024834
+   ]
+  },
+  {
+   "instruction": "Move right onto Belgrave Road.",
+   "name": "Belgrave Road",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 281,
+   "duration": 50,
+   "location": [
+    51.566178,
+    0.024347
+   ]
+  },
+  {
+   "instruction": "Turn left onto Windsor Road.",
+   "name": "Windsor Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 263,
+   "duration": 72,
+   "location": [
+    51.564884,
+    0.02144
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lake House Road.",
+   "name": "Lake House Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 80,
+   "duration": 22,
+   "location": [
+    51.563246,
+    0.024146
+   ]
+  },
+  {
+   "instruction": "Turn left onto Centre Road/A114. Continue on A114.",
+   "name": "Centre Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 206,
+   "duration": 51,
+   "location": [
+    51.563708,
+    0.025026
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Centre Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.565547,
+    0.024904
+   ]
+  },
+  {
+   "instruction": "Drive north on Blake Hall Road/A114.",
+   "name": "Blake Hall Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 478,
+   "duration": 92,
+   "location": [
+    51.565547,
+    0.024904
+   ]
+  },
+  {
+   "instruction": "Turn left onto Bush Road/A114.",
+   "name": "Bush Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 484,
+   "duration": 63,
+   "location": [
+    51.56973,
+    0.023491
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bush Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.570809,
+    0.017016
+   ]
+  },
+  {
+   "instruction": "Drive west on Bush Road/A114.",
+   "name": "Bush Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 103,
+   "duration": 39,
+   "location": [
+    51.570809,
+    0.017016
+   ]
+  },
+  {
+   "instruction": "Turn left onto High Road Leytonstone/A1199.",
+   "name": "High Road Leytonstone",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 219,
+   "duration": 119,
+   "location": [
+    51.571027,
+    0.015659
+   ]
+  },
+  {
+   "instruction": "Turn right onto Gainsborough Road/A106. Continue on A106.",
+   "name": "Gainsborough Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 487,
+   "duration": 76,
+   "location": [
+    51.569852,
+    0.013183
+   ]
+  },
+  {
+   "instruction": "Turn right onto Kingswood Road.",
+   "name": "Kingswood Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 158,
+   "duration": 38,
+   "location": [
+    51.569426,
+    0.008175
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kingswood Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.570626,
+    0.009246
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Kingswood Road.",
+   "name": "Kingswood Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 142,
+   "duration": 28,
+   "location": [
+    51.570626,
+    0.009246
+   ]
+  },
+  {
+   "instruction": "Turn left onto Colworth Road.",
+   "name": "Colworth Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 486,
+   "duration": 87,
+   "location": [
+    51.571629,
+    0.0105
+   ]
+  },
+  {
+   "instruction": "Turn left onto Forest Road.",
+   "name": "Forest Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 176,
+   "duration": 30,
+   "location": [
+    51.575428,
+    0.007091
+   ]
+  },
+  {
+   "instruction": "Turn right onto Clare Road.",
+   "name": "Clare Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 107,
+   "duration": 30,
+   "location": [
+    51.574604,
+    0.004929
+   ]
+  },
+  {
+   "instruction": "Turn right onto James Lane.",
+   "name": "James Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 54,
+   "duration": 15,
+   "location": [
+    51.57508,
+    0.003582
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "James Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.575446,
+    0.004103
+   ]
+  },
+  {
+   "instruction": "Drive northeast on James Lane.",
+   "name": "James Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 430,
+   "duration": 106,
+   "location": [
+    51.575446,
+    0.004103
+   ]
+  },
+  {
+   "instruction": "Turn left onto Whipps Cross Road/A114.",
+   "name": "Whipps Cross Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 535,
+   "duration": 92,
+   "location": [
+    51.578245,
+    0.008187
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Whipps Cross Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.581089,
+    0.002187
+   ]
+  },
+  {
+   "instruction": "Drive north on Whipps Cross Road/A114.",
+   "name": "Whipps Cross Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 100,
+   "duration": 22,
+   "location": [
+    51.581089,
+    0.002187
+   ]
+  },
+  {
+   "instruction": "Turn right onto Lea Bridge Road/A104.",
+   "name": "Lea Bridge Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 317,
+   "duration": 47,
+   "location": [
+    51.581947,
+    0.001918
+   ]
+  },
+  {
+   "instruction": "Take the slip road on the right.",
+   "name": "Lea Bridge Road",
+   "type": "off ramp",
+   "modifier": "slight right",
+   "distance": 27,
+   "duration": 18,
+   "location": [
+    51.583694,
+    0.005541
+   ]
+  },
+  {
+   "instruction": "Turn right to take the slip road.",
+   "name": "Woodford New Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 521,
+   "duration": 63,
+   "location": [
+    51.583825,
+    0.005858
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Woodford New Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.583345,
+    0.013231
+   ]
+  },
+  {
+   "instruction": "Drive east on Snaresbrook Road.",
+   "name": "Snaresbrook Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 488,
+   "duration": 100,
+   "location": [
+    51.583345,
+    0.013231
+   ]
+  },
+  {
+   "instruction": "Turn right onto Hollybush Hill/A1199.",
+   "name": "Hollybush Hill",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 142,
+   "duration": 43,
+   "location": [
+    51.583231,
+    0.020276
+   ]
+  },
+  {
+   "instruction": "Turn left onto High Street.",
+   "name": "High Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 277,
+   "duration": 72,
+   "location": [
+    51.581976,
+    0.020304
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hermon Hill/A113.",
+   "name": "Hermon Hill",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 59,
+   "duration": 15,
+   "location": [
+    51.58023,
+    0.023128
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hermon Hill",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.580593,
+    0.023739
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "513 geometry points over 9 connected sections; largest checkpoint snap 1.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T19:09:21Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T19:09:21Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "31 min, 5.4 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T19:09:21Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 17 signal-controlled junctions, 24 turns, 2 speed-limit bands, 4 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T19:09:21Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T19:09:21Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "10 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 1.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T19:09:21Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T19:09:21Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 6% of its own roads; shares 42% with wanstead-london-g12",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T19:09:30Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.575671,
+    0.018849
+   ],
+   "missedInstruction": "Turn left onto Chestnut Drive.",
+   "wrongExitBearing": 211,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 344,
+   "connectorMetres": 1408,
+   "connector": "_hxyHarBr@n@h@b@j@f@VNDDRLBDBNP@z@p@v@f@ZXbA|@VLLBR@FIJMVWbA{@XW\\Q\\?FBPJNTHVF^@V?XG\\MZOXMH_@NsBdAWFMAICKCCEKMGSCUCQ?WGSGWEIGGkAeAwAgA]UQSMUIAEAOQEISYk@g@i@c@qBiBMKQQDMf@iAZu@HUx@wB|@yBL[Ri@N[FIDED@D@DHNb@Vn@HT@@BFP[l@}@"
+  },
+  {
+   "at": [
+    51.566312,
+    0.024834
+   ],
+   "missedInstruction": "Turn right onto Blake Hall Crescent.",
+   "wrongExitBearing": 170,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 285,
+   "connectorMetres": 1291,
+   "connector": "cmvyHqzCVAT?\\A@???XAZ?B?j@Ax@CR?J?JAREPDJ@bAOL?FVFRXl@JTBBLXR`@BDTd@HNVh@R^BFFLLVEHGHMRHHTR^l@|A`D^t@?LIPk@dAGJGFMBOAqDA@}B?g@@UBQBe@Hg@Ha@Ja@j@}@LSFIDIMWGMCGS_@Wi@IOUe@CESa@MYCCKUYm@GSGWM?cANKAQESDK@K?S?y@Bk@@C?[?Y@??A?]@"
+  },
+  {
+   "at": [
+    51.563708,
+    0.025026
+   ],
+   "missedInstruction": "Turn left onto Centre Road/A114. Continue on A114.",
+   "wrongExitBearing": 163,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 380,
+   "connectorMetres": 2846,
+   "connector": "{|uyHq|CDANCvBa@HAjCa@b@C`@?T@~Ez@R?f@@vC?~IAZ?F?P?^?D?D?d@@B?~C?NAV?L?P?@?fA?nBAfA@H?B?D?P?N?P?D?B?X@X?N@L?P?VAB?|@E?K?k@AaA?{@?m@AKAEEEG@i@HEACCCE?IAc@?}@_@B[@kAN[FWDE?G@H|AFr@DXD\\Fh@DR@J@H?B?J?B?FAJQ?E?C?I?gAAoB@gA?A?Q?M?W?O@_D?C?e@AE?E?_@?Q?G?[?_J@wC?g@AS?_F{@UAa@?c@BkC`@I@wB`@OBE@kATKDC@MDM?cANKAQESDK@K?S?y@Bk@@C?[?Y@??A?]@"
+  },
+  {
+   "at": [
+    51.571629,
+    0.0105
+   ],
+   "missedInstruction": "Turn left onto Colworth Road.",
+   "wrongExitBearing": 89,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 1114,
+   "connectorMetres": 7496,
+   "connector": "sqwyHefAj@nA|@`Bv@tAbAxA|@dA|AzAJJf@d@x@r@jAz@rA~@rAt@dEpB|Ax@jFhDfBpA~@v@bBxAjAhAz@|@jArAtA`Bt@bA|C|EpD`GdCnEfCnEdCpEnDhHfBfD~AfCLRxApBd@l@d@h@|@|@XTf@`@j@`@f@^h@`@TPVT\\XNNPPVZPTTZNRJNJTLRTb@Vf@Xj@`@dAN`@Nf@Pp@J^J`@H^Jf@DXFZHh@DZF`@Jv@Fj@Jz@H`AH~@?@PlBHtA^hELhCHpA@TDz@JlBFx@H~@TnBTxB@j@NxA@LBV?BANAHAFAJCBA@EBK?OCG?i@LI@I@ODMBUc@EIMSOQIQCEQUq@eASWOSEGGICGs@_AOQIMe@o@EGQWk@m@GE_@e@KIOQ]][YSUc@k@QSEIEEEGGGEGQWOQOOEGQUSSi@s@GKQYIc@CEWYUSOSSSQWMQwAiBSYGEGKEQCEEISc@KQMY?AACG[G_@@MGi@Ec@A[?SAO?e@@W?UB[@YF{@@MBY@GBc@Du@H}@@W@UA_@C[?CCQESCIgAmDMa@IUCMAGGE?ASm@CEAGwAuEK_@W{@CECIAEIKQPCDA@EDSPe@f@OPGHEDUXINEHGL[p@CDGHOXABCFCHEHGR_@x@Qd@c@x@INGFEFKJC@IDULWJ}@\\{Ab@GBG@MDODiBn@SHy@b@a@f@QRSVc@j@_ApA{@jAaAlAKFIBICc@oAUy@UcAAMESCMCIIMOGMEICKEMGOIKGCACCc@WQIEEWM]KSGEAGAGAGCE?AAKAs@M_@[IEEGoAwAMSg@q@QWe@s@CCCECEIIKKBQ@E?E?MC[ACyB{H[oAKm@m@mCWaAAEI_@i@kCEOESKk@]aB_@gBk@iCMe@Si@m@{AcAkCKQGMIKMUaBoCu@}AEIEGWg@Sa@IJ_BzB]d@_@l@]l@U\\u@jAQe@m@kBcA}CaAyCIYk@eBSc@IQc@cA_@y@Wi@Ye@o@aA"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 216,
+  "loopRadiusMetres": 1357,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    51.568039,
+    0.024028
+   ],
+   [
+    51.570608,
+    0.012017
+   ],
+   [
+    51.579643,
+    0.004403
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "wanstead-london-g01": 0.08,
+  "wanstead-london-g02": 0.08,
+  "wanstead-london-g03": 0.08,
+  "wanstead-london-g04": 0.0,
+  "wanstead-london-g05": 0.0,
+  "wanstead-london-g06": 0.24,
+  "wanstead-london-g07": 0.16,
+  "wanstead-london-g08": 0.393,
+  "wanstead-london-g09": 0.191,
+  "wanstead-london-g11": 0.176,
+  "wanstead-london-g12": 0.42,
+  "wanstead-london-g13": 0.344,
+  "wanstead-london-g14": 0.137,
+  "wanstead-london-g15": 0.137
+ },
+ "classification": "ready_for_review",
+ "reasons": [
+  "Advisory \u00b7 Road types and driving situations: 0 roundabouts, 17 signal-controlled junctions, 24 turns, 2 speed-limit bands, 4 road classes; no roundabouts"
+ ],
+ "score": 73.8,
+ "version": 1,
+ "generatedAt": "2026-12-22T19:09:30Z"
+}

@@ -1,0 +1,650 @@
+{
+ "id": "southall-london-g11",
+ "centreId": "southall-london",
+ "vehicle": "car",
+ "sector": 240,
+ "title": "The Broadway and The Parkway",
+ "distanceMetres": 8682,
+ "durationSeconds": 1735,
+ "geometry": "spnyHtefA`Cu@J`@lAhCJZN^VbAJb@Nr@r@nDJj@bAnEVt@fAdDj@dBZdAZ~@b@lAHVJVr@rBNf@HXJ`@Jf@BPDTJr@J|@Hz@Db@@PBj@@^@V?Z?Z?B?Vl@Db@D|@F|BRlBPN@fAJfAHbBNb@B|CVb@BV@T?P?XAf@?V@V@TA|AAZ?zA?fDBP?x@AzA@jC?r@?T?lA@b@?F?F?D?JBE^AFAJKn@E^C`@Ar@?\\Ah@?n@?b@@|@@jF@d@Ad@Ab@AVEj@Gt@CZa@~DMbAEXO~@Gb@e@xCGb@SzAK~@E`@KvAEl@Ed@CZATGn@M~BMhBKxAEb@CXMlAIp@I|@?BOzAEf@Et@IrAMpB?HGv@MfBC^?t@IvAIj@Gh@CREVCJKj@Mr@EVELERKXMf@Qb@a@fAuArDM\\??]hAQx@CJG^Qz@o@dDS|@Oz@EXCRCRA^A\\@l@@^?P@d@@h@Aj@Cl@Gj@?DGb@ALAP?P?P@P@ZBF?HBR?R?RCRANCLCLCJABEJILILIHMFODM@O?OEMGIIIIIKGOEOEOCQCS?ASi@IWEIEIGIOQyBuB_CuBeC}B]]uCqDcBgBa@i@sBqCyBqDc@w@i@cAa@u@w@qA}@sA}@mAuBkCeBaBi@c@yAiAe@YUKYEUBMDC@M@QEOMIKCKAGG[@_@@SFWJQLOPCRWLODELa@Xq@GEAAAAMCK@E?EHIFKFKFEBC@IEGB[BSASAi@SaAa@_Bq@q@YmAa@YOQOKI??U[Qe@Qq@Gg@Ce@?m@Fy@Ls@Ng@Rc@NY~@cBTe@b@}@Rg@Nk@DOD[BQToCDaACAEEEIAM@G]Kk@Qo@]YWSUOWq@iAKQ{@wAS]g@}@Wc@EEuA}BIKo@cAk@s@a@_@SO_@WWMSISKg@QIEuBu@i@Qe@Oq@Wa@CGAg@CA?G?I?WAA[?KAM?A?E?MEo@A[?[?y@CkCCeE?I?G@q@?U@e@@c@?GDqAFyA@_@DsAD_BBy@@i@@m@?u@?MIWEQA?AGAGESCEEMAI?M@S@GDIFGLW@CFMHSDi@NaCDy@?EDs@@UDqA@I?K@UB]?M@K@m@??D{A@M@a@@QBMFe@BUF]Jc@x@aDRLpAd@b@Pn@TfBZPDlDnARFvBv@f@Bd@Oh@[TMd@]jAgAPSNOt@w@h@g@TUVYnAmARSJMV_@p@gA^]PG",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.525383,
+   "longitude": -0.36459,
+   "heading": 165.7
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.520732,
+   "longitude": -0.374909,
+   "heading": 185.1
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.512084,
+   "longitude": -0.375521,
+   "heading": 180.1
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.512823,
+   "longitude": -0.387724,
+   "heading": 286.0
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.515562,
+   "longitude": -0.40018,
+   "heading": 288.8
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.521985,
+   "longitude": -0.394987,
+   "heading": 45.2
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.527945,
+   "longitude": -0.389102,
+   "heading": 32.3
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.530933,
+   "longitude": -0.379681,
+   "heading": 16.0
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.532359,
+   "longitude": -0.368535,
+   "heading": 96.7
+  },
+  {
+   "name": "Southall (London) test centre",
+   "latitude": 51.525383,
+   "longitude": -0.36459,
+   "heading": 162.7
+  }
+ ],
+ "contentHash": "1cd5c1e1d426e0c7",
+ "situations": {
+  "roundabouts": 4,
+  "trafficSignals": 10,
+  "stopSigns": 0,
+  "giveWaySigns": 2,
+  "railwayCrossings": 0,
+  "leftTurns": 2,
+  "rightTurns": 4,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 2799,
+   "street": 2374,
+   "tertiary": 1949,
+   "secondary": 926,
+   "trunk": 634,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 5126,
+   "30 mph": 1424,
+   "40 mph": 1104,
+   "50 mph": 1028
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 1028,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "The Broadway",
+   "The Parkway",
+   "Lady Margaret Road",
+   "Ruislip Road",
+   "Allenby Road",
+   "Somerset Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Allenby Road.",
+   "name": "Allenby Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 75,
+   "duration": 22,
+   "location": [
+    51.525383,
+    -0.36459
+   ]
+  },
+  {
+   "instruction": "Turn right onto Somerset Road.",
+   "name": "Somerset Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 844,
+   "duration": 186,
+   "location": [
+    51.524727,
+    -0.364321
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lady Margaret Road.",
+   "name": "Lady Margaret Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 46,
+   "duration": 16,
+   "location": [
+    51.52114,
+    -0.374849
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lady Margaret Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.520732,
+    -0.374909
+   ]
+  },
+  {
+   "instruction": "Drive south on Lady Margaret Road.",
+   "name": "Lady Margaret Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 965,
+   "duration": 234,
+   "location": [
+    51.520732,
+    -0.374909
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lady Margaret Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.512084,
+    -0.375521
+   ]
+  },
+  {
+   "instruction": "Drive south on Lady Margaret Road.",
+   "name": "Lady Margaret Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 95,
+   "duration": 45,
+   "location": [
+    51.512084,
+    -0.375521
+   ]
+  },
+  {
+   "instruction": "Turn right onto The Broadway/A4020.",
+   "name": "The Broadway",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 869,
+   "duration": 228,
+   "location": [
+    51.511228,
+    -0.375547
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "The Broadway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.512823,
+    -0.387724
+   ]
+  },
+  {
+   "instruction": "Drive west on The Broadway/A4020. Continue on A4020.",
+   "name": "The Broadway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 935,
+   "duration": 185,
+   "location": [
+    51.512823,
+    -0.387724
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "The Broadway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.515562,
+    -0.40018
+   ]
+  },
+  {
+   "instruction": "Drive west on Uxbridge Road/A4020.",
+   "name": "Uxbridge Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 53,
+   "duration": 8,
+   "location": [
+    51.515562,
+    -0.40018
+   ]
+  },
+  {
+   "instruction": "Enter Ossie Garvin Roundabout and take the 3rd exit towards A40/Harrow.",
+   "name": "The Parkway",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 942,
+   "duration": 109,
+   "location": [
+    51.515596,
+    -0.400927
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "The Parkway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.521985,
+    -0.394987
+   ]
+  },
+  {
+   "instruction": "Drive northeast on A312/The Parkway.",
+   "name": "The Parkway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 450,
+   "duration": 31,
+   "location": [
+    51.521985,
+    -0.394987
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Willow Tree Lane.",
+   "name": "Willow Tree Lane",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 184,
+   "duration": 22,
+   "location": [
+    51.525346,
+    -0.391561
+   ]
+  },
+  {
+   "instruction": "Turn left onto Glencoe Road.",
+   "name": "Glencoe Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 333,
+   "duration": 42,
+   "location": [
+    51.525125,
+    -0.389988
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Glencoe Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.52796,
+    -0.389086
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Glencoe Road.",
+   "name": "Glencoe Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 412,
+   "duration": 53,
+   "location": [
+    51.52796,
+    -0.389086
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Broadmead Road.",
+   "name": "Broadmead Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 551,
+   "duration": 134,
+   "location": [
+    51.526934,
+    -0.384054
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Broadmead Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.530933,
+    -0.379681
+   ]
+  },
+  {
+   "instruction": "Drive north on Broadmead Road.",
+   "name": "Broadmead Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 213,
+   "duration": 89,
+   "location": [
+    51.530933,
+    -0.379681
+   ]
+  },
+  {
+   "instruction": "Turn right onto Ruislip Road/B455.",
+   "name": "Ruislip Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 499,
+   "duration": 126,
+   "location": [
+    51.532801,
+    -0.379062
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Ruislip Road/B455.",
+   "name": "Ruislip Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 256,
+   "duration": 41,
+   "location": [
+    51.53283,
+    -0.371942
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ruislip Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.532355,
+    -0.368487
+   ]
+  },
+  {
+   "instruction": "Drive east on Ruislip Road/B455.",
+   "name": "Ruislip Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 172,
+   "duration": 28,
+   "location": [
+    51.532355,
+    -0.368487
+   ]
+  },
+  {
+   "instruction": "Turn right onto Allenby Road.",
+   "name": "Allenby Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 790,
+   "duration": 138,
+   "location": [
+    51.531834,
+    -0.366192
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Allenby Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.525383,
+    -0.36459
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "444 geometry points over 9 connected sections; largest checkpoint snap 3.4 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T19:16:08Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T19:16:08Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "29 min, 5.4 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T19:16:08Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "4 roundabouts, 10 signal-controlled junctions, 6 turns, 4 speed-limit bands, 5 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T19:16:08Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T19:16:08Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "10 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 3.4 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T19:16:08Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T19:16:08Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 43% with southall-london-g12",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T19:16:15Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.52114,
+    -0.374849
+   ],
+   "missedInstruction": "Turn left onto Lady Margaret Road.",
+   "wrongExitBearing": 6,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 380,
+   "connectorMetres": 1620,
+   "connector": "oymyHjehAaAGBgCAk@Gg@]uBYsAGWOg@a@kA|@iAj@u@LSJVr@rBNf@HXJ`@Jf@BPDTJr@J|@Hz@Db@@PBj@@^@V?Z?Z?B?Vl@D`BL|BRlBPN@fAJfAHbBNb@B|CVb@BV@T?P?XAf@?V@V@TA|AAZ?zA?fDBP?x@AzA@jC?r@?"
+  },
+  {
+   "at": [
+    51.511228,
+    -0.375547
+   ],
+   "missedInstruction": "Turn right onto The Broadway/A4020.",
+   "wrongExitBearing": 108,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    51.525125,
+    -0.389988
+   ],
+   "missedInstruction": "Turn left onto Glencoe Road.",
+   "wrongExitBearing": 125,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 101,
+   "connectorMetres": 731,
+   "connector": "gmnyHr_kAHEJDDDDD@B@N?JCLCDGFQHCBOVIRSl@KZGNADADE^A`@AT@BFZ?l@E\\ITOPMDC@M@QEOMIKCKAGG[@_@@SFWJQLOPCRWLODELa@Xq@GEAAAAMCK@E?EHIFKFKFEBC@IEGB[BSASAi@SaAa@_Bq@q@YmAa@YOQOKI"
+  },
+  {
+   "at": [
+    51.532801,
+    -0.379062
+   ],
+   "missedInstruction": "Turn right onto Ruislip Road/B455.",
+   "wrongExitBearing": 263,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 324,
+   "connectorMetres": 1395,
+   "connector": "s~oyHxeiA@^A|@AfDGjCA^NBPJ?XMjA_@hDIbASGDk@LkBDc@@a@L}B@_@FkC@gD@}@A_@GqB?OAG?M?KAQA[?KAM?A?E?MEo@A[?[?y@CkCCeE?I?G@q@?U@e@@c@?GDqAFyA@_@DsAD_BBy@@i@@m@?u@?MIWEQA?AGAGESCEEMAI?M@S@GDIFGLW@CFMHSDi@NaCDy@?EDs@@UDqA@I?K@UB]?M@K@m@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 240,
+  "loopRadiusMetres": 1975,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    51.511401,
+    -0.379467
+   ],
+   [
+    51.524432,
+    -0.392068
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "southall-london-g01": 0.12,
+  "southall-london-g02": 0.047,
+  "southall-london-g03": 0.0,
+  "southall-london-g04": 0.0,
+  "southall-london-g05": 0.0,
+  "southall-london-g06": 0.0,
+  "southall-london-g07": 0.17,
+  "southall-london-g08": 0.094,
+  "southall-london-g09": 0.043,
+  "southall-london-g10": 0.228,
+  "southall-london-g12": 0.428,
+  "southall-london-g13": 0.141,
+  "southall-london-g14": 0.351,
+  "southall-london-g15": 0.116
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 78.9,
+ "version": 1,
+ "generatedAt": "2026-12-22T19:16:15Z"
+}
