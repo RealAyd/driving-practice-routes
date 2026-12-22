@@ -14,6 +14,7 @@ import json
 import os
 import pathlib
 import subprocess
+import tempfile
 import sys
 
 FREE_MONTHLY = 100_000
@@ -71,6 +72,8 @@ def read_batch(path):
 def run_batch(path, jobs=5, library="route-library", runner=None):
     """Generate every item, `jobs` at a time, each checked against the budget
     first. One failure does not stop the others. Returns one result per item."""
+    pace_dir = os.environ.get("ROUTEGEN_MAPBOX_PACE_DIR") or tempfile.mkdtemp(prefix="routegen-pace-")
+
     def generate(item):
         centre, vehicle = item
         try:
@@ -80,7 +83,9 @@ def run_batch(path, jobs=5, library="route-library", runner=None):
             if not ok:
                 return {"centre": centre, "vehicle": vehicle, "status": "skipped_budget", "detail": detail}
             cmd = [sys.executable, "-m", "routegen", "generate", "--centre", centre, "--vehicle", vehicle, "--library", library]
-            done = (runner or subprocess.run)(cmd, capture_output=True, text=True, timeout=3600)
+            # Parallel jobs share Mapbox's per-minute limits: pace them together.
+            env = {**os.environ, "ROUTEGEN_MAPBOX_PACE_DIR": pace_dir}
+            done = (runner or subprocess.run)(cmd, capture_output=True, text=True, timeout=3600, env=env)
             if done.returncode != 0:
                 return {"centre": centre, "vehicle": vehicle, "status": "failed", "detail": (done.stderr or "")[-600:]}
             result = json.loads(done.stdout.strip().splitlines()[-1])

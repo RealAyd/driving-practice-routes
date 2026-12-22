@@ -6,7 +6,9 @@ import tempfile
 import unittest
 from unittest import mock
 
-from routegen import batch
+from routegen import batch, mapbox
+import io
+import urllib.error
 
 
 def log(tmp, library, entries):
@@ -67,6 +69,55 @@ class BatchTests(unittest.TestCase):
             self.assertEqual([r["status"] for r in results], ["failed"] * 3)
             self.assertIn("TimeoutExpired", results[0]["detail"])
             self.assertIn("unknown vehicle", results[2]["detail"])
+
+
+
+class PaceTests(unittest.TestCase):
+    """Batch uk-07: five parallel jobs sent up to 567 Directions requests a
+    minute and Mapbox answered 429 (limit 300 a minute)."""
+
+    def test_jobs_sharing_a_folder_are_spaced_below_the_limit(self):
+        t = [1000.0]
+        waits = []
+        def sleep(s):
+            waits.append(s)
+            t[0] += s
+        with tempfile.TemporaryDirectory() as folder:
+            first = mapbox.SharedPace(folder, clock=lambda: t[0], sleep=sleep)
+            second = mapbox.SharedPace(folder, clock=lambda: t[0], sleep=sleep)  # another process
+            first.wait("directions:driving")
+            second.wait("directions:driving")
+            second.wait("tilequery")  # its own allowance
+        self.assertEqual(len(waits), 1)
+        self.assertAlmostEqual(waits[0], 60 / mapbox.PER_MINUTE["directions"])
+
+    def test_429_waits_for_the_window_then_succeeds(self):
+        calls, slept = [], []
+        def opener(url, timeout):
+            calls.append(url)
+            if len(calls) <= 2:
+                raise urllib.error.HTTPError(url, 429, "Too Many Requests", {"X-Rate-Limit-Reset": "1030"},
+                                             io.BytesIO(b'{"message":"Too Many Requests"}'))
+            return io.BytesIO(b'{"routes": [], "code": "Ok"}')
+        client = mapbox.Mapbox("pk." + "x" * 60, opener=opener, pace=False, sleep=slept.append)
+        with mock.patch.object(mapbox.time, "time", return_value=1000.0):
+            body = client._get("/directions/v5/mapbox/driving/0,0;1,1", {}, "directions:driving")
+        self.assertEqual(body["code"], "Ok")
+        self.assertEqual([e["status"] for e in client.log], [429, 429, 200])
+        self.assertEqual(slept[:2], [31.0, 31.0])
+
+    def test_batch_gives_every_job_the_same_pace_folder(self):
+        seen = []
+        def runner(cmd, **kwargs):
+            seen.append(kwargs["env"]["ROUTEGEN_MAPBOX_PACE_DIR"])
+            return subprocess.CompletedProcess(cmd, 1, "", "boom")
+        with tempfile.TemporaryDirectory() as tmp:
+            path = pathlib.Path(tmp) / "b.txt"
+            path.write_text("a car\nb car\n")
+            with mock.patch.object(batch, "room_for", return_value=(True, "")):
+                batch.run_batch(path, jobs=2, library=tmp, runner=runner)
+        self.assertEqual(len(seen), 2)
+        self.assertEqual(len(set(seen)), 1)
 
 
 if __name__ == "__main__":
