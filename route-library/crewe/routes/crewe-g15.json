@@ -1,0 +1,807 @@
+{
+ "id": "crewe-g15",
+ "centreId": "crewe",
+ "vehicle": "car",
+ "sector": 336,
+ "title": "West Street and Underwood Lane",
+ "distanceMetres": 11379,
+ "durationSeconds": 1692,
+ "geometry": "}a`cIjj|M?RBvB@xABtA{H\\}FReCF[AcAMg@G{@K]EKCGAE?gC_@ArAApAAz@Az@?NApACxACrDMjHAb@Gp@iCvWIl@Kx@e@|D_A~Hq@lFIn@CNALMz@Eb@Ir@oAfKKz@aBlMKt@CNMdAc@dDg@~DK|@OrAe@xDa@~C]tCQnAWrBs@xFCRUrBAJCHCDGBA@GFCBKDSRFh@TlBRfBF`@Lx@\\rATz@|@rBvAbDBFzAbENb@JVZ|@\\|@h@lAh@jAi@|@S^W\\UXY\\eA{CEGCEGAG?E@EB_@\\k@}Cc@yBESEMGMy@gBDIBKBGBMBMBWDc@B]Ba@B_@@O@KDWBODKLW}@sBU{@]sAMy@Ga@SgBUmBGi@E]Gk@CKYcCAI_@mC?EUyAIg@c@qC_@oBCKAIQiAW}AWuAWsBSuAc@_EIaAOsBMqDM{CKoB_@oIGwA@UAcADo@Fi@IMEQ?eA?}@DeDBkC?iA@g@uBg@]Ik@OKC}A]_@AiAHO@kAFK@gBFeACkAMm@Oo@YOI{@q@{@m@y@k@GEs@g@SM[QOIm@_@OG_@Ma@OqAg@wAg@q@mAuBqDoAuAWWYk@_@}@YeAGS[}BG}@GkAEyAEmAE_@ISMSMSoAw@iDyBIG[UR{APkAL_AR_B^kC\\aCXmB\\sBj@wCl@iDZeBVyAFUFWHYNi@BQLe@@IESM}@?S?QDKBEFGBAFIFKHY@]@g@B_ADe@De@B]Hu@Bc@De@DmABw@???o@DiF@aEBsC?i@?O?aA@gFDmBH_ADi@j@eEZsBJi@DUFKT]Vz@HP`B|BLSfA_BfAy@ZUTSfA}@XUNMNKVSpAcAhAw@`@Wd@_@x@q@|AkAb@StAFLBXBx@\\t@ZzCzAb@ZPNn@dA\\p@t@vCVjAb@nAhAlDZ~@p@f@VXtC|CFHh@l@~@d@d@Tj@TbAb@rAl@`Bb@hAXH@RB`@JZCPUDIHIJCH@JDDHDJBL@PANANGLGHOh@Mn@GTOhAg@fDGb@Kv@Gf@CXE^EhAEt@Af@?pA@LDXDNDDN@NAPCPMRQNORUf@k@JMNQNMLKXSVMZKXIVCP?N?HB?I@CBGDCBAD@@@DD@D@F?J`@Nb@V\\XVTT^Vf@Pj@Rr@Nx@Jp@Df@@XF?BBDF@F?@?JADAFED@L?PCh@ATCRCTE`@ATUjBIr@Gb@ALd@Eh@En@AhBEz@Cd@Cd@EdAGbBKfBGNAZC`@ABrA?NDfBHxFx@CFA|DMx@C@fB",
+ "selfOverlap": 0.027,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.089752,
+   "longitude": -2.444064,
+   "heading": 267.6
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.095319,
+   "longitude": -2.450295,
+   "heading": 274.2
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.098189,
+   "longitude": -2.465003,
+   "heading": 289.5
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.098279,
+   "longitude": -2.478679,
+   "heading": 234.4
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.100755,
+   "longitude": -2.471091,
+   "heading": 67.2
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.10308,
+   "longitude": -2.457116,
+   "heading": 11.8
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.11146,
+   "longitude": -2.452061,
+   "heading": 59.0
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.111063,
+   "longitude": -2.437239,
+   "heading": 95.9
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.107809,
+   "longitude": -2.428427,
+   "heading": 153.7
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.100137,
+   "longitude": -2.432875,
+   "heading": 197.3
+  },
+  {
+   "name": "Crewe test centre",
+   "latitude": 53.089752,
+   "longitude": -2.444064,
+   "heading": 267.6
+  }
+ ],
+ "contentHash": "b33594b8eb64ceb0",
+ "situations": {
+  "roundabouts": 5,
+  "trafficSignals": 6,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 7,
+  "rightTurns": 9,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 5675,
+   "primary": 3331,
+   "street": 1568,
+   "secondary": 804,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1076,
+   "30 mph": 6302
+  },
+  "unknownSpeedLimitMetres": 4001,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "West Street",
+   "Underwood Lane",
+   "Wistaston Road",
+   "Lime Tree Avenue",
+   "Remer Street",
+   "Victoria Avenue"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive west on Nile Street.",
+   "name": "Nile Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 105,
+   "duration": 23,
+   "location": [
+    53.089752,
+    -2.444064
+   ]
+  },
+  {
+   "instruction": "Turn right onto Walthall Street.",
+   "name": "Walthall Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 610,
+   "duration": 131,
+   "location": [
+    53.089698,
+    -2.445639
+   ]
+  },
+  {
+   "instruction": "Turn left onto Wistaston Road.",
+   "name": "Wistaston Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 319,
+   "duration": 77,
+   "location": [
+    53.095156,
+    -2.445529
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Wistaston Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.095319,
+    -2.450295
+   ]
+  },
+  {
+   "instruction": "Drive west on Wistaston Road.",
+   "name": "Wistaston Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1034,
+   "duration": 102,
+   "location": [
+    53.095319,
+    -2.450295
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Wistaston Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.098189,
+    -2.465003
+   ]
+  },
+  {
+   "instruction": "Drive west on Victoria Avenue.",
+   "name": "Victoria Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 628,
+   "duration": 67,
+   "location": [
+    53.098189,
+    -2.465003
+   ]
+  },
+  {
+   "instruction": "Turn left onto West Street/A532.",
+   "name": "West Street",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 406,
+   "duration": 44,
+   "location": [
+    53.10021,
+    -2.473619
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "West Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.098279,
+    -2.478679
+   ]
+  },
+  {
+   "instruction": "Drive southwest on West Street/A532.",
+   "name": "West Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 132,
+   "duration": 10,
+   "location": [
+    53.098279,
+    -2.478679
+   ]
+  },
+  {
+   "instruction": "Turn right onto Marshfield Avenue.",
+   "name": "Marshfield Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 95,
+   "duration": 23,
+   "location": [
+    53.097512,
+    -2.480191
+   ]
+  },
+  {
+   "instruction": "Turn right onto Barthomley Crescent.",
+   "name": "Barthomley Crescent",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 108,
+   "duration": 19,
+   "location": [
+    53.098176,
+    -2.481085
+   ]
+  },
+  {
+   "instruction": "Turn right onto Malbank Road.",
+   "name": "Malbank Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 171,
+   "duration": 31,
+   "location": [
+    53.098877,
+    -2.480406
+   ]
+  },
+  {
+   "instruction": "Turn right onto Sunnybank Road.",
+   "name": "Sunnybank Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 117,
+   "duration": 20,
+   "location": [
+    53.099671,
+    -2.47825
+   ]
+  },
+  {
+   "instruction": "Turn left onto West Street/A532.",
+   "name": "West Street",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 411,
+   "duration": 51,
+   "location": [
+    53.099281,
+    -2.476663
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "West Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.100755,
+    -2.471091
+   ]
+  },
+  {
+   "instruction": "Drive east on West Street/A532.",
+   "name": "West Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 950,
+   "duration": 150,
+   "location": [
+    53.100755,
+    -2.471091
+   ]
+  },
+  {
+   "instruction": "Turn left onto Underwood Lane.",
+   "name": "Underwood Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 84,
+   "duration": 18,
+   "location": [
+    53.102339,
+    -2.457367
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Underwood Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.10308,
+    -2.457116
+   ]
+  },
+  {
+   "instruction": "Drive north on Underwood Lane.",
+   "name": "Underwood Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1034,
+   "duration": 155,
+   "location": [
+    53.10308,
+    -2.457116
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Underwood Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.11146,
+    -2.452061
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Underwood Lane.",
+   "name": "Underwood Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 372,
+   "duration": 64,
+   "location": [
+    53.11146,
+    -2.452061
+   ]
+  },
+  {
+   "instruction": "Turn right onto Bradfield Road/B5076. Continue on B5076.",
+   "name": "Bradfield Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 553,
+   "duration": 70,
+   "location": [
+    53.113444,
+    -2.448299
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Remer Street/B5076.",
+   "name": "Remer Street",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 251,
+   "duration": 37,
+   "location": [
+    53.111472,
+    -2.440714
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Remer Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.111062,
+    -2.437221
+   ]
+  },
+  {
+   "instruction": "Drive east on Remer Street.",
+   "name": "Remer Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 559,
+   "duration": 54,
+   "location": [
+    53.111062,
+    -2.437221
+   ]
+  },
+  {
+   "instruction": "Turn right onto Elm Drive.",
+   "name": "Elm Drive",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 101,
+   "duration": 13,
+   "location": [
+    53.110281,
+    -2.429141
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lime Tree Avenue.",
+   "name": "Lime Tree Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 233,
+   "duration": 33,
+   "location": [
+    53.109615,
+    -2.430157
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lime Tree Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.107809,
+    -2.428427
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Lime Tree Avenue.",
+   "name": "Lime Tree Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1034,
+   "duration": 136,
+   "location": [
+    53.107809,
+    -2.428427
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lime Tree Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.100137,
+    -2.432875
+   ]
+  },
+  {
+   "instruction": "Drive south on Queen Street.",
+   "name": "Queen Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 276,
+   "duration": 40,
+   "location": [
+    53.100137,
+    -2.432875
+   ]
+  },
+  {
+   "instruction": "Enter Earle Street Roundabout and take the 3rd exit onto Earle Street/A532.",
+   "name": "Earle Street",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 376,
+   "duration": 84,
+   "location": [
+    53.097751,
+    -2.433673
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Vernon Way/A5019.",
+   "name": "Vernon Way",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 243,
+   "duration": 31,
+   "location": [
+    53.098174,
+    -2.43839
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Vernon Way/A5019.",
+   "name": "Vernon Way",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 243,
+   "duration": 37,
+   "location": [
+    53.096174,
+    -2.437259
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Oak Street/A5078.",
+   "name": "Oak Street",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 168,
+   "duration": 38,
+   "location": [
+    53.094777,
+    -2.43945
+   ]
+  },
+  {
+   "instruction": "Turn left onto Edleston Road/A5078.",
+   "name": "Edleston Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 402,
+   "duration": 56,
+   "location": [
+    53.095036,
+    -2.44174
+   ]
+  },
+  {
+   "instruction": "Turn right onto Stalbridge Road.",
+   "name": "Stalbridge Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 152,
+   "duration": 29,
+   "location": [
+    53.091434,
+    -2.441392
+   ]
+  },
+  {
+   "instruction": "Turn left onto Nelson Street.",
+   "name": "Nelson Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 174,
+   "duration": 33,
+   "location": [
+    53.09133,
+    -2.44366
+   ]
+  },
+  {
+   "instruction": "Turn right onto Nile Street.",
+   "name": "Nile Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 35,
+   "duration": 13,
+   "location": [
+    53.089765,
+    -2.443539
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Nile Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.089752,
+    -2.444064
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "444 geometry points over 10 connected sections; largest checkpoint snap 1.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T22:23:26Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T22:23:26Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "28 min, 7.1 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T22:23:26Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "5 roundabouts, 6 signal-controlled junctions, 16 turns, 2 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T22:23:26Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T22:23:26Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "11 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 1.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T22:23:26Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "warn",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 2.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T22:23:26Z",
+   "blocking": true
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 3% of its own roads; shares 37% with crewe-g13",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T22:23:29Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.095156,
+    -2.445529
+   ],
+   "missedInstruction": "Turn left onto Wistaston Road.",
+   "wrongExitBearing": 92,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 239,
+   "connectorMetres": 1106,
+   "connector": "qcacI|m|M?QDiC@q@@mA@E?SBgA?M?Y?_@@}@?[?M?S@MFc@Hs@TkB@UDa@BUBS@UBi@?QAMC?G?EGCI?C?M@EBGBA@AF?BBDF@F?@?JADAFED@L?PCh@ATCRCTE`@ATUjBIr@Gb@AL?R?L?ZA|@?^?X?LCfA?RADAlAAp@EhCEdEArAApAAz@Az@?NApACxACrDMjH"
+  },
+  {
+   "at": [
+    53.098176,
+    -2.481085
+   ],
+   "missedInstruction": "Turn right onto Barthomley Crescent.",
+   "wrongExitBearing": 328,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 170,
+   "connectorMetres": 1027,
+   "connector": "oyacIltcNQJa@TWJOFWHWF_@FQBQ@M?M?K?WAYCwAO@UBOBOR{@F[PwAHw@Fg@F{@N}BBg@?K?K?QAQEe@NIRIJGLIHIFGDIDIBKBGBMBMBWDc@B]Ba@B_@@O@KDWBODKLW}@sBU{@]sAMy@Ga@SgBUmBGi@E]Gk@CKYcCAI_@mC?EUyAIg@"
+  },
+  {
+   "at": [
+    53.099281,
+    -2.476663
+   ],
+   "missedInstruction": "Turn left onto West Street/A532.",
+   "wrongExitBearing": 228,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 10,
+   "connectorMetres": 115,
+   "connector": "g{acIhzbNN\\BFzAbENb@"
+  },
+  {
+   "at": [
+    53.110281,
+    -2.429141
+   ],
+   "missedInstruction": "Turn right onto Elm Drive.",
+   "wrongExitBearing": 146,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 38,
+   "connectorMetres": 300,
+   "connector": "g_dcIdjyMp@o@pAkAdCcC~@pEJj@NMNKVS"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 336,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    53.098936,
+    -2.477297
+   ],
+   [
+    53.111002,
+    -2.433359
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "crewe-g01": 0.331,
+  "crewe-g02": 0.21,
+  "crewe-g03": 0.014,
+  "crewe-g04": 0.0,
+  "crewe-g05": 0.0,
+  "crewe-g06": 0.0,
+  "crewe-g07": 0.0,
+  "crewe-g08": 0.0,
+  "crewe-g09": 0.0,
+  "crewe-g10": 0.265,
+  "crewe-g11": 0.265,
+  "crewe-g12": 0.265,
+  "crewe-g13": 0.366,
+  "crewe-g14": 0.333
+ },
+ "classification": "needs_investigation",
+ "reasons": [
+  "Forward reconnection after a missed turn: 4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 2.1 km"
+ ],
+ "score": 84.8,
+ "version": 1,
+ "generatedAt": "2026-12-22T22:23:29Z"
+}

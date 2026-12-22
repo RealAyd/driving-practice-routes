@@ -1,0 +1,844 @@
+{
+ "id": "norris-green-liverpool-g02",
+ "centreId": "norris-green-liverpool",
+ "vehicle": "car",
+ "sector": 24,
+ "title": "Brookfield Drive and Stonebridge Lane",
+ "distanceMetres": 11182,
+ "durationSeconds": 1552,
+ "geometry": "ygeeIdh{PGOIS{@uB_ClDcBhCCHAJ?LCn@w@Q?LAHCJ_ElGe@n@aBlC?DAB?D@D@LQJOHa@R]V_@VoIzGMJC@QVQNGDONc@XOL]ZWLK?m@n@c@\\aAx@[Ve@b@u@l@sCvBkAz@IFwAvA]p@St@Kd@Kb@SlAMx@a@xBMv@CJAJG^s@pEWfAGXQr@Of@CHe@xAUp@O^Qd@Uh@S`@MRUb@W\\QTc@r@c@f@_@d@EDeAdA}@z@o@l@cCjBa@VOP]\\eBvBQRMNKL]d@MNKPOs@EYCg@AOGSOw@a@kCCIUyBS_COcECw@?_@Aw@?wA?y@A}A?uBCaK@oB?wB?G@sD??@kAD{@DcAd@qH@K?IDeAJiI@M@WNyCXoDBS~@sGLs@BaBKwAWiA]cA[q@qJyKMOKIIIIIEICKAGEMCGEE]L[Aa@NGBk@TQNIBk@Ra@RmAr@kAt@WwASmAYqAg@_Bo@uAo@iAm@q@}AsB`@kBLgBCcBO{AS{@_@y@a@w@i@e@s@Ww@CIkHEoCG}CbAAv@Np@ZCcBEmBGeECeDIiBd@Kb@Od@Qh@WZQ\\Ut@k@TObAk@XMl@[HElASl@Wl@c@`@_@Va@~@sAr@s@jAs@PKz@[nD}@TM??VQd@g@`@}@R}@Fi@EiAAQCSIIEMEOAQ?QBQFUJOFEHAJOHQDQFWFYNs@Lk@DMFMHMFEDERODCD?D?F@DBDBBDDFFZTlAx@hEx@rE@FNz@VQlAe@l@k@r@k@jBcBPOFGpCgCPShCsDXa@V_@b@q@PYfEgGlBwCBEDGNWPSRYNM\\]XSfAq@j@[j@YbAe@FCDCNG^O\\O~@_@xB}@~Am@HEf@UVKfB_Av@g@v@i@`C}Af@Yf@g@PUj@w@f@}@BWBELS@CFKFIJOFNR^r@z@\\Jd@RZXRTZf@`@z@l@nAt@bBp@fBr@jBl@dBh@xA^t@b@v@BDb@p@Vf@Nf@Hh@N^FNNTN@NLJTDV@\\CPITKPMDO?MESBIDOJa@\\gA~@qC~BURe@`@kFnE{BjBmB|As@n@g@h@EDk@n@m@x@c@r@}@~AkArBy@zAg@|@Kf@?HAF?X@TJ^`@jA~@pChCvHhA`Dx@bCbAtCBFBFNb@FTvAdEfCvHh@nB~@tDBFJh@HZp@vCxAtGtCrMBLJ`@W\\ORiAbBS\\cAdBz@tBHRFN",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.443966,
+   "longitude": -2.930114,
+   "heading": 49.7
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.451208,
+   "longitude": -2.936939,
+   "heading": 332.9
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.45749,
+   "longitude": -2.947234,
+   "heading": 330.3
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.460579,
+   "longitude": -2.938995,
+   "heading": 92.8
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.462712,
+   "longitude": -2.926439,
+   "heading": 345.1
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.467122,
+   "longitude": -2.918614,
+   "heading": 85.4
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.460792,
+   "longitude": -2.911078,
+   "heading": 157.3
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.454979,
+   "longitude": -2.907038,
+   "heading": 141.0
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.446884,
+   "longitude": -2.900354,
+   "heading": 143.5
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.444352,
+   "longitude": -2.907686,
+   "heading": 332.1
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 53.447157,
+   "longitude": -2.917666,
+   "heading": 233.1
+  },
+  {
+   "name": "Norris Green (Liverpool) test centre",
+   "latitude": 53.443966,
+   "longitude": -2.930114,
+   "heading": 229.7
+  }
+ ],
+ "contentHash": "8975d5c1f8dcb231",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 17,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 7,
+  "rightTurns": 11,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 6868,
+   "street": 1865,
+   "secondary": 1780,
+   "tertiary_link": 637,
+   "primary": 31,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "30 mph": 8920,
+   "40 mph": 413
+  },
+  "unknownSpeedLimitMetres": 1849,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Brookfield Drive",
+   "Stonebridge Lane",
+   "Utting Avenue East",
+   "Parthenon Drive",
+   "Stopgate Lane",
+   "Dwerryhouse Lane"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northeast on Falklands Approach.",
+   "name": "Falklands Approach",
+   "type": "depart",
+   "modifier": "",
+   "distance": 67,
+   "duration": 35,
+   "location": [
+    53.443966,
+    -2.930114
+   ]
+  },
+  {
+   "instruction": "Turn left onto Parthenon Drive.",
+   "name": "Parthenon Drive",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 193,
+   "duration": 47,
+   "location": [
+    53.444358,
+    -2.929341
+   ]
+  },
+  {
+   "instruction": "Turn right onto Townsend Avenue/A580.",
+   "name": "Townsend Avenue",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 31,
+   "duration": 4,
+   "location": [
+    53.445551,
+    -2.931321
+   ]
+  },
+  {
+   "instruction": "Turn left onto Parthenon Drive.",
+   "name": "Parthenon Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 263,
+   "duration": 51,
+   "location": [
+    53.445827,
+    -2.931234
+   ]
+  },
+  {
+   "instruction": "Turn right onto Parthenon Drive/B5187. Continue on B5187.",
+   "name": "Parthenon Drive",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 462,
+   "duration": 93,
+   "location": [
+    53.447489,
+    -2.933893
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Parthenon Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.451208,
+    -2.936939
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Stopgate Lane/B5187. Continue on B5187.",
+   "name": "Stopgate Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1016,
+   "duration": 114,
+   "location": [
+    53.451208,
+    -2.936939
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Stopgate Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.45749,
+    -2.947234
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Long Lane/B5187.",
+   "name": "Long Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 301,
+   "duration": 41,
+   "location": [
+    53.45749,
+    -2.947234
+   ]
+  },
+  {
+   "instruction": "Turn right onto Brookfield Drive.",
+   "name": "Brookfield Drive",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 715,
+   "duration": 63,
+   "location": [
+    53.459804,
+    -2.949566
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Brookfield Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.460579,
+    -2.939003
+   ]
+  },
+  {
+   "instruction": "Drive east on Brookfield Drive.",
+   "name": "Brookfield Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1004,
+   "duration": 83,
+   "location": [
+    53.460579,
+    -2.939003
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lower Lane.",
+   "name": "Lower Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 53,
+   "duration": 12,
+   "location": [
+    53.462246,
+    -2.926295
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lower Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.462712,
+    -2.926439
+   ]
+  },
+  {
+   "instruction": "Drive north on Lower Lane.",
+   "name": "Lower Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 185,
+   "duration": 19,
+   "location": [
+    53.462712,
+    -2.926439
+   ]
+  },
+  {
+   "instruction": "Turn right onto De Lagoa Road.",
+   "name": "De Lagoa Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 301,
+   "duration": 53,
+   "location": [
+    53.464269,
+    -2.927401
+   ]
+  },
+  {
+   "instruction": "Turn right onto Montrovia Crescent.",
+   "name": "Montrovia Crescent",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 303,
+   "duration": 60,
+   "location": [
+    53.465999,
+    -2.92405
+   ]
+  },
+  {
+   "instruction": "Turn right onto Drake Road.",
+   "name": "Drake Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 147,
+   "duration": 29,
+   "location": [
+    53.467036,
+    -2.920833
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Drake Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.467122,
+    -2.918614
+   ]
+  },
+  {
+   "instruction": "Drive east on Drake Road.",
+   "name": "Drake Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 53,
+   "duration": 12,
+   "location": [
+    53.467122,
+    -2.918614
+   ]
+  },
+  {
+   "instruction": "Turn right onto Drake Crescent.",
+   "name": "Drake Crescent",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 99,
+   "duration": 18,
+   "location": [
+    53.46716,
+    -2.917819
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hawksmoor Road.",
+   "name": "Hawksmoor Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 226,
+   "duration": 51,
+   "location": [
+    53.466292,
+    -2.91803
+   ]
+  },
+  {
+   "instruction": "Turn right onto Copple House Lane.",
+   "name": "Copple House Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 681,
+   "duration": 56,
+   "location": [
+    53.466446,
+    -2.914628
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Copple House Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.460776,
+    -2.911067
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Bridgehouse Lane.",
+   "name": "Bridgehouse Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 143,
+   "duration": 14,
+   "location": [
+    53.460776,
+    -2.911067
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Stonebridge Lane.",
+   "name": "Stonebridge Lane",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 183,
+   "duration": 48,
+   "location": [
+    53.460224,
+    -2.909391
+   ]
+  },
+  {
+   "instruction": "Stay straight to take the A580 slip road.",
+   "name": "",
+   "type": "on ramp",
+   "modifier": "straight",
+   "distance": 11,
+   "duration": 4,
+   "location": [
+    53.459471,
+    -2.907346
+   ]
+  },
+  {
+   "instruction": "Take the A580 slip road on the right.",
+   "name": "East Lancashire Road",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 234,
+   "duration": 45,
+   "location": [
+    53.459378,
+    -2.907332
+   ]
+  },
+  {
+   "instruction": "Turn left onto Stonebridge Lane.",
+   "name": "Stonebridge Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 444,
+   "duration": 46,
+   "location": [
+    53.458407,
+    -2.910389
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Stonebridge Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.454979,
+    -2.907038
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Stonebridge Lane.",
+   "name": "Stonebridge Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1017,
+   "duration": 139,
+   "location": [
+    53.454979,
+    -2.907038
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Stonebridge Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.446884,
+    -2.900354
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Croxteth Hall Lane.",
+   "name": "Croxteth Hall Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 105,
+   "duration": 37,
+   "location": [
+    53.446884,
+    -2.900354
+   ]
+  },
+  {
+   "instruction": "Turn right onto Oak Lane.",
+   "name": "Oak Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 592,
+   "duration": 58,
+   "location": [
+    53.446198,
+    -2.899295
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Dwerryhouse Lane.",
+   "name": "Dwerryhouse Lane",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 319,
+   "duration": 35,
+   "location": [
+    53.442467,
+    -2.905451
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Dwerryhouse Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.444352,
+    -2.907686
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Dwerryhouse Lane.",
+   "name": "Dwerryhouse Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 624,
+   "duration": 57,
+   "location": [
+    53.444352,
+    -2.907686
+   ]
+  },
+  {
+   "instruction": "Turn left onto Utting Avenue East.",
+   "name": "Utting Avenue East",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 393,
+   "duration": 64,
+   "location": [
+    53.448997,
+    -2.912835
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Utting Avenue East",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.447157,
+    -2.917666
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Utting Avenue East.",
+   "name": "Utting Avenue East",
+   "type": "depart",
+   "modifier": "",
+   "distance": 803,
+   "duration": 113,
+   "location": [
+    53.447157,
+    -2.917666
+   ]
+  },
+  {
+   "instruction": "Turn right onto Parthenon Drive.",
+   "name": "Parthenon Drive",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 146,
+   "duration": 21,
+   "location": [
+    53.443353,
+    -2.927934
+   ]
+  },
+  {
+   "instruction": "Turn left onto Falklands Approach.",
+   "name": "Falklands Approach",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 67,
+   "duration": 28,
+   "location": [
+    53.444358,
+    -2.929341
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Falklands Approach",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.443966,
+    -2.930114
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "407 geometry points over 11 connected sections; largest checkpoint snap 1.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T22:29:21Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T22:29:21Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "26 min, 6.9 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T22:29:21Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 17 signal-controlled junctions, 18 turns, 2 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T22:29:21Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T22:29:21Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "12 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 1.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T22:29:21Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T22:29:21Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 52% with norris-green-liverpool-g03",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T22:31:03Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.447489,
+    -2.933893
+   ],
+   "missedInstruction": "Turn right onto Parthenon Drive/B5187. Continue on B5187.",
+   "wrongExitBearing": 163,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 155,
+   "connectorMetres": 637,
+   "connector": "ozeeI`~{P??JjEI@KB]No@XWJe@T_@T[RWPa@Zy@p@QNORQZKVIXI\\ETCTCAwAm@c@SKGEKG[Ku@C@QVQNGDONc@XOL]ZWLK?m@n@c@\\"
+  },
+  {
+   "at": [
+    53.465999,
+    -2.92405
+   ],
+   "missedInstruction": "Turn right onto Montrovia Crescent.",
+   "wrongExitBearing": 313,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 91,
+   "connectorMetres": 544,
+   "connector": "}sieIxezPe@X}@RIeEt@a@^i@RaADcACaASs@IOS]_@Ue@GGgEIkHEoC"
+  },
+  {
+   "at": [
+    53.466292,
+    -2.91803
+   ],
+   "missedInstruction": "Turn left onto Hawksmoor Road.",
+   "wrongExitBearing": 267,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 7,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 8,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    53.459378,
+    -2.907332
+   ],
+   "missedInstruction": "Take the A580 slip road on the right.",
+   "wrongExitBearing": 283,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 169,
+   "connectorMetres": 1051,
+   "connector": "_hheIn~vPGWCGEGEEIAG?I@GDEHm@lCARARDN@N?RCVGREFEFEBIBG?GCGEIIEMEOAQ?QBQFUJOFEHAJOHQDQFWFYNs@Lk@DMFMHMFEDERODCD?D?F@DBDBBDDFFZTlAx@hEx@rE@FNz@VQlAe@l@k@r@k@jBcBPOFGpCgCPShCsDXa@V_@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 24,
+  "loopRadiusMetres": 2158,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    53.460571,
+    -2.944183
+   ],
+   [
+    53.463419,
+    -2.912934
+   ],
+   [
+    53.448462,
+    -2.90158
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "norris-green-liverpool-g01": 0.296,
+  "norris-green-liverpool-g03": 0.52,
+  "norris-green-liverpool-g04": 0.307,
+  "norris-green-liverpool-g05": 0.211,
+  "norris-green-liverpool-g06": 0.211,
+  "norris-green-liverpool-g07": 0.211,
+  "norris-green-liverpool-g08": 0.0,
+  "norris-green-liverpool-g09": 0.0,
+  "norris-green-liverpool-g10": 0.005,
+  "norris-green-liverpool-g11": 0.005,
+  "norris-green-liverpool-g12": 0.005,
+  "norris-green-liverpool-g13": 0.157,
+  "norris-green-liverpool-g14": 0.029,
+  "norris-green-liverpool-g15": 0.139
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 69.4,
+ "version": 1,
+ "generatedAt": "2026-12-22T22:31:03Z"
+}
