@@ -27,11 +27,23 @@ class BudgetTests(unittest.TestCase):
             log(tmp, "b-lorry", [{"api": "directions:driving", "at": "2026-12-22T00:00:00Z"}])
             self.assertEqual(batch.month_usage(tmp, "2026-12"), ("2026-12", {"directions": 3, "tilequery": 1}))
 
+    def test_window_counts_the_last_31_days_across_months(self):
+        now = batch.datetime.datetime(2027, 1, 10, tzinfo=batch.datetime.timezone.utc)
+        with tempfile.TemporaryDirectory() as tmp:
+            log(tmp, "a", [{"api": "directions:driving", "at": "2026-12-22T00:00:00Z"},   # counted
+                           {"api": "directions:driving", "at": "2026-12-09T23:59:59Z"},   # older than 31 days
+                           {"api": "tilequery", "at": "2027-01-02T00:00:00Z"}])
+            self.assertEqual(batch.window_usage(tmp, now=now)[1], {"directions": 1, "tilequery": 1})
+
+    def test_default_cap_leaves_40_percent_of_the_free_allowance(self):
+        with mock.patch.dict("os.environ", {}, clear=True):
+            self.assertEqual(batch.cap(), 60_000)
+
     def test_refuses_once_the_cap_would_be_passed(self):
         with tempfile.TemporaryDirectory() as tmp, mock.patch.dict("os.environ", {"MAPBOX_MONTHLY_CAP": "400"}):
-            month = batch.month_usage(tmp)[0]
             self.assertTrue(batch.room_for("car", tmp)[0])
-            log(tmp, "a", [{"api": "tilequery", "at": f"{month}-01T00:00:00Z"}] * 101)
+            recent = batch.datetime.datetime.now(batch.datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            log(tmp, "a", [{"api": "tilequery", "at": recent}] * 101)
             ok, detail = batch.room_for("car", tmp)
             self.assertFalse(ok)
             self.assertIn("tilequery 101 used", detail)

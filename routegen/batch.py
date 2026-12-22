@@ -7,6 +7,11 @@ including the app's maps. Generation therefore stops well short of the free
 allowance. The count comes from the request logs committed with every library
 (route-library/*/requests-log.json), which record each request this pipeline
 makes, so usage outside the pipeline (the app itself) is covered by the margin.
+
+The cap applies to the last 31 days, not the calendar month: Mapbox's billing
+period may not start on the 1st, and a rolling window keeps any 31-day period,
+whatever its start, under the cap. Every logged request counts, refused ones
+included.
 """
 import concurrent.futures
 import datetime
@@ -18,7 +23,10 @@ import tempfile
 import sys
 
 FREE_MONTHLY = 100_000
-DEFAULT_CAP = 80_000  # per API family, leaving 20% for the app and uncounted requests
+# Per API family in any 31 days: 60% of the free allowance, leaving 40,000 for
+# the app, testers' drives and any other use of the same token.
+DEFAULT_CAP = 60_000
+WINDOW_DAYS = 31
 # Typical requests for one library (December 2026 runs): Directions about 250,
 # Tilequery about 290 before OpenStreetMap via points. Lorry routes are longer.
 ESTIMATE = {"car": {"directions": 350, "tilequery": 300}, "motorcycle": {"directions": 350, "tilequery": 300},
@@ -44,13 +52,29 @@ def month_usage(library="route-library", month=None):
     return month, used
 
 
+def window_usage(library="route-library", days=WINDOW_DAYS, now=None):
+    """Requests per API family logged in the last `days` days across every library."""
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    since = (now - datetime.timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    used = {"directions": 0, "tilequery": 0}
+    for path in pathlib.Path(library).glob("*/requests-log.json"):
+        try:
+            entries = json.loads(path.read_text())
+        except ValueError:
+            continue
+        for e in entries:
+            if str(e.get("at", "")) >= since:
+                used[family(e.get("api", ""))] = used.get(family(e.get("api", "")), 0) + 1
+    return f"last {days} days (since {since})", used
+
+
 def cap():
     return int(os.environ.get("MAPBOX_MONTHLY_CAP", DEFAULT_CAP))
 
 
 def room_for(vehicle, library="route-library"):
-    """(ok, detail): whether one more library fits under the cap this month."""
-    month, used = month_usage(library)
+    """(ok, detail): whether one more library fits under the cap in the last 31 days."""
+    month, used = window_usage(library)
     need = ESTIMATE[vehicle]
     over = [k for k in need if used.get(k, 0) + need[k] > cap()]
     detail = (f"{month}: " + ", ".join(f"{k} {used.get(k, 0):,} used + {need[k]} needed of {cap():,} cap "

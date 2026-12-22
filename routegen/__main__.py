@@ -107,7 +107,9 @@ def main(argv=None):
     elif args.cmd == "budget":
         from . import batch
         month, used = batch.month_usage(args.library)
-        print(json.dumps({"month": month, "used": used, "cap": batch.cap(), "freeMonthly": batch.FREE_MONTHLY}))
+        window, recent = batch.window_usage(args.library)
+        print(json.dumps({"month": month, "used": used, "window": window, "usedInWindow": recent,
+                          "cap": batch.cap(), "freeMonthly": batch.FREE_MONTHLY}))
         if args.vehicle:
             ok, detail = batch.room_for(args.vehicle, args.library)
             print(detail)
@@ -124,7 +126,9 @@ def main(argv=None):
                 except Exception as error:  # the routes stand without a review map
                     r["basemap"] = f"failed: {error}"[:200]
         month, used = batch.month_usage(args.library)
-        out = {"results": results, "month": month, "used": used, "cap": batch.cap()}
+        window, recent = batch.window_usage(args.library)
+        out = {"results": results, "month": month, "used": used, "window": window, "usedInWindow": recent,
+               "cap": batch.cap()}
         pathlib.Path(args.out).write_text(json.dumps(out, indent=1))
         print(json.dumps({k: sum(1 for r in results if r["status"] == k) for k in ("generated", "failed", "skipped_budget")}
                          | {"used": used}))
