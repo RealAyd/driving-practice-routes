@@ -1,0 +1,574 @@
+{
+ "id": "nottingham-chilwell-g04",
+ "centreId": "nottingham-chilwell",
+ "vehicle": "car",
+ "sector": 72,
+ "title": "Long Lane and Queens Road West",
+ "distanceMetres": 5319,
+ "durationSeconds": 840,
+ "geometry": "{|{aIlypFYLSHSFcAZGDIBIDGBGBOy@AAUkASaAGm@KSIQPu@X}ANu@d@mBFe@AUCWo@}Aa@_A{AaEUo@Uq@Ja@c@g@k@{@Q[c@kAi@gBg@_BSo@Ws@i@sAsAuCe@kAaBkDaAyBO]m@sAw@}Ak@aAGKo@gAq@qAq@{A_@s@e@y@aAcBu@wAw@cB{@iBg@{@k@}@eAwASUKIMEOCY?O@QBi@PQJm@XMFaBt@{@b@wAdAq@n@EFg@j@m@`Aq@|A]`AEHi@bA}@dAQRcAdAMRHh@P~@Rx@ZbAv@xBHRnAlCtAnDf@|AJ\\b@tAb@rArAvCv@xA~@vAbBpBRRb@^lBnBlAt@nAx@p@^tAz@NH~@l@lF`DfBdAdCtAD@b@TXHb@FRBBSBODMNYZa@`@c@vA_ALMHQ~AmD`ByDJa@Nq@ZmAHc@Lk@BI@KBId@}B|@uDV}@HSFGJ?HBHDJLHDBTJZv@nA\\h@\\\\PJHIFIFSB]?QASIU]]k@u@Yy@a@h@KJGDMAIEKMIEICK?GFIRW|@}@tDe@|BCHAJCHMj@Ib@[lAOp@K`@Tp@Tn@zA`E`@~@n@|ABV@TGd@e@lBOt@Y|AQt@HPJRNPPn@Nr@RdA@B?DJh@HEHCFEbA[RGRIXM",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 52.904621,
+   "longitude": -1.238155,
+   "heading": 343.8
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 52.909431,
+   "longitude": -1.227202,
+   "heading": 48.0
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 52.916903,
+   "longitude": -1.223594,
+   "heading": 315.2
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 52.911939,
+   "longitude": -1.23382,
+   "heading": 202.3
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 52.904759,
+   "longitude": -1.230348,
+   "heading": 220.2
+  },
+  {
+   "name": "Nottingham (Chilwell) test centre",
+   "latitude": 52.904621,
+   "longitude": -1.238155,
+   "heading": 164.0
+  }
+ ],
+ "contentHash": "cada0b26010d3418",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 6,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 4,
+  "leftTurns": 7,
+  "rightTurns": 6,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 3290,
+   "primary": 1548,
+   "street": 480,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "30 mph": 3609,
+   "40 mph": 650
+  },
+  "unknownSpeedLimitMetres": 1060,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Long Lane",
+   "Queens Road West",
+   "Attenborough Lane",
+   "Barratt Lane",
+   "Bye Pass Road",
+   "Church Lane"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive north on Eldon Road.",
+   "name": "Eldon Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 103,
+   "duration": 36,
+   "location": [
+    52.904621,
+    -1.238155
+   ]
+  },
+  {
+   "instruction": "Turn right onto Nottingham Road/A6005.",
+   "name": "Nottingham Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 109,
+   "duration": 17,
+   "location": [
+    52.905513,
+    -1.238573
+   ]
+  },
+  {
+   "instruction": "Turn right onto Barratt Lane.",
+   "name": "Barratt Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 341,
+   "duration": 54,
+   "location": [
+    52.905957,
+    -1.237139
+   ]
+  },
+  {
+   "instruction": "Turn right onto Attenborough Lane.",
+   "name": "Attenborough Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 13,
+   "duration": 2,
+   "location": [
+    52.906551,
+    -1.232907
+   ]
+  },
+  {
+   "instruction": "Turn left onto Long Lane.",
+   "name": "Long Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 497,
+   "duration": 81,
+   "location": [
+    52.906493,
+    -1.232741
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Long Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.909431,
+    -1.227202
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Long Lane.",
+   "name": "Long Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1064,
+   "duration": 153,
+   "location": [
+    52.909431,
+    -1.227202
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Long Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.916903,
+    -1.223594
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Meadow Lane.",
+   "name": "Meadow Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 141,
+   "duration": 35,
+   "location": [
+    52.916903,
+    -1.223594
+   ]
+  },
+  {
+   "instruction": "Turn left onto Queens Road West/A6005. Continue on A6005.",
+   "name": "Queens Road West",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 922,
+   "duration": 78,
+   "location": [
+    52.917925,
+    -1.224831
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Queens Road West",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.911939,
+    -1.23382
+   ]
+  },
+  {
+   "instruction": "Drive south on Bye Pass Road/A6005.",
+   "name": "Bye Pass Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 405,
+   "duration": 47,
+   "location": [
+    52.911939,
+    -1.23382
+   ]
+  },
+  {
+   "instruction": "Turn left onto Attenborough Lane.",
+   "name": "Attenborough Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 567,
+   "duration": 103,
+   "location": [
+    52.908538,
+    -1.235915
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Attenborough Lane.",
+   "name": "Attenborough Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 32,
+   "duration": 4,
+   "location": [
+    52.905388,
+    -1.229545
+   ]
+  },
+  {
+   "instruction": "Move right onto Church Lane.",
+   "name": "Church Lane",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 60,
+   "duration": 18,
+   "location": [
+    52.905121,
+    -1.229705
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Church Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.904759,
+    -1.230348
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Church Lane.",
+   "name": "Church Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 52,
+   "duration": 10,
+   "location": [
+    52.904759,
+    -1.230348
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Church Lane.",
+   "name": "Church Lane",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 126,
+   "duration": 22,
+   "location": [
+    52.904367,
+    -1.230767
+   ]
+  },
+  {
+   "instruction": "Turn left onto The Strand.",
+   "name": "The Strand",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 44,
+   "duration": 12,
+   "location": [
+    52.90478,
+    -1.229407
+   ]
+  },
+  {
+   "instruction": "Move right onto Attenborough Lane.",
+   "name": "Attenborough Lane",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 32,
+   "duration": 5,
+   "location": [
+    52.905121,
+    -1.229705
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Attenborough Lane.",
+   "name": "Attenborough Lane",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 261,
+   "duration": 71,
+   "location": [
+    52.905388,
+    -1.229545
+   ]
+  },
+  {
+   "instruction": "Turn left onto Barratt Lane.",
+   "name": "Barratt Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 341,
+   "duration": 52,
+   "location": [
+    52.906551,
+    -1.232907
+   ]
+  },
+  {
+   "instruction": "Turn left onto Nottingham Road/A6005.",
+   "name": "Nottingham Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 112,
+   "duration": 18,
+   "location": [
+    52.905957,
+    -1.237139
+   ]
+  },
+  {
+   "instruction": "Turn left onto Eldon Road.",
+   "name": "Eldon Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 94,
+   "duration": 23,
+   "location": [
+    52.905434,
+    -1.238532
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Eldon Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.904621,
+    -1.238155
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "214 geometry points over 5 connected sections; largest checkpoint snap 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T10:02:59Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T10:02:59Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "14 min, 3.3 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T10:02:59Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 6 signal-controlled junctions, 13 turns, 2 speed-limit bands, 3 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T10:02:59Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "warn",
+   "detail": "0 closed segment(s) and 2 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T10:02:59Z",
+   "blocking": true,
+   "incidents": [
+    {
+     "type": "construction",
+     "description": "Church Lane: gas main work between Attenborough Lane and Adenburgh Drive",
+     "start": "2026-11-26T14:27:00Z",
+     "end": "2026-12-23T23:59:00Z"
+    },
+    {
+     "type": "construction",
+     "description": "Church Lane: gas main work between Attenborough Lane and Adenburgh Drive",
+     "start": "2026-11-26T14:27:00Z",
+     "end": "2026-12-23T23:59:00Z"
+    }
+   ]
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "6 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T10:02:59Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "warn",
+   "detail": "2/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T10:02:59Z",
+   "blocking": true
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 0% of its own roads; shares 100% with nottingham-chilwell-g05; near-duplicate of higher-scoring nottingham-chilwell-g05",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T10:03:15Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    52.906551,
+    -1.232907
+   ],
+   "missedInstruction": "Turn right onto Attenborough Lane.",
+   "wrongExitBearing": 311,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 215,
+   "connectorMetres": 1400,
+   "connector": "ck|aIz|oF[r@_BlDIPMLwA~@a@b@[`@OXELCNCRZBrARb@DZDZFl@Rr@VLDrAj@j@VHHPJLL\\l@Pu@X}ANu@d@mBFe@AUCWo@}Aa@_A{AaEUo@Uq@Ja@c@g@k@{@Q[c@kAi@gBg@_BSo@Ws@i@sAsAuCe@kAaBkDaAyB"
+  },
+  {
+   "at": [
+    52.917925,
+    -1.224831
+   ],
+   "missedInstruction": "Turn left onto Queens Road West/A6005. Continue on A6005.",
+   "wrongExitBearing": 68,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 290,
+   "connectorMetres": 2439,
+   "connector": "kq~aI`anFCMOm@Qu@Og@[}@Yo@u@_Bi@sAQe@Me@a@aBG[c@uB[sBSeBMuBAUCa@KeCa@kHOBm@LECEGmAcBGCIDoA`Bf@|@vCnFJLF?JCz@QJdCB`@@TLtBRdBZrBb@tBFZ`@`BLd@Pd@h@rAt@~AXn@Z|@Nf@Pt@Nl@P`ARhAHd@Hh@P~@Rx@ZbAv@xBHRnAlCtAnDf@|AJ\\b@tAb@rArAvCv@xA~@vAbBpBRRb@^lBnBlAt@nAx@p@^tAz@"
+  },
+  {
+   "at": [
+    52.905388,
+    -1.229545
+   ],
+   "missedInstruction": "Turn right to stay on Attenborough Lane.",
+   "ok": false,
+   "reason": "no forward checkpoint left"
+  },
+  {
+   "at": [
+    52.90478,
+    -1.229407
+   ],
+   "missedInstruction": "Turn left onto The Strand.",
+   "ok": false,
+   "reason": "no forward checkpoint left"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 72,
+  "loopRadiusMetres": 1943,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    52.915777,
+    -1.221925
+   ],
+   [
+    52.905121,
+    -1.229705
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "nottingham-chilwell-g01": 0.446,
+  "nottingham-chilwell-g02": 0.446,
+  "nottingham-chilwell-g03": 0.576,
+  "nottingham-chilwell-g05": 1.0,
+  "nottingham-chilwell-g06": 1.0,
+  "nottingham-chilwell-g07": 0.0,
+  "nottingham-chilwell-g08": 0.0,
+  "nottingham-chilwell-g09": 0.0,
+  "nottingham-chilwell-g10": 0.0,
+  "nottingham-chilwell-g11": 0.0,
+  "nottingham-chilwell-g12": 0.0,
+  "nottingham-chilwell-g13": 0.0,
+  "nottingham-chilwell-g14": 0.0,
+  "nottingham-chilwell-g15": 0.435
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Estimated duration and distance: 14 min, 3.3 miles (target about 30 min; free-flow estimate, real traffic varies)",
+  "Similarity to other routes and self-repetition: repeats 0% of its own roads; shares 100% with nottingham-chilwell-g05; near-duplicate of higher-scoring nottingham-chilwell-g05"
+ ],
+ "score": 27.9,
+ "version": 1,
+ "generatedAt": "2026-12-22T10:03:15Z"
+}

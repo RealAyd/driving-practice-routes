@@ -1,0 +1,602 @@
+{
+ "id": "cambridge-brookmount-court-g09",
+ "centreId": "cambridge-brookmount-court",
+ "vehicle": "car",
+ "sector": 192,
+ "title": "Kings Hedges Road and Gilbert Road",
+ "distanceMetres": 8453,
+ "durationSeconds": 1267,
+ "geometry": "gxx}HqrYU]QSfAsBfAoBrA{BNUbCaEZk@\\q@xAkC|@aBtCgFhB}ChByCrA{B|AmCDINWDGBEXa@V[BEBEPUHKFK\\e@Xc@f@s@RWb@o@BAt@}@x@{@l@k@`@a@|AsA`Am@XKPKtAD`BT~Bv@h@T@@`@VXRFFRRp@t@n@l@TNv@l@ZTPNJLT\\RZXj@Rd@LOPW`BcCTOFCD?H?\\JPTZ~@RT@VN|@H`@Jb@`@|ANd@@HPd@`@p@FNLZFLVt@Jf@ZfBTzAF`@@HLrA@F?L?NCPEJELQ^KVEX?X@TFb@Lr@Pz@V|AF`@Hp@J\\@DJZ\\dAFTTv@FPN`@Vv@Vz@D`A?n@Ef@Kz@Ep@Gp@Aj@Cj@Cj@JPBDTVRERDRJJNHTBh@Lp@Hf@FNNb@J^Jr@LhAFp@L~@`@dDBRd@pDp@lFZbCNlAPjAFj@L`AJh@Nz@Hr@@H@LFl@NvA@NBTBH@HPpARlAPbAF^XhBBN?^AXGPKPk@d@KFS@KGGKCO@UJoAFq@Fe@B[B[?WEYEQEMUa@EEQMYSMGm@e@qAq@]Oo@[_@Q_@Sa@SECGECCOQIFOTEHGF_@j@y@lAcAzAmA`CmAdCgBrDCHEHEHKRgAtBk@jAuAtC}A`De@jAa@fA[jAAFKb@I^CPMv@M|@MrAIhAGfAm@xI]dF]nFC\\AD?DAL?FC^Q?E?E?GASASCgAEcA?o@?o@BwAJQBq@DK?SBg@De@De@De@DC?oAHs@DkADyA@U?Y?aBCW?_A?a@?y@?I?w@HoAR_AL]BI@_AFg@Fk@DW@u@BWAy@Aa@Ce@EOCSCSCQAGCMGQGMEuAs@UYGS?g@B]@GHSVu@@Kh@uDHg@R}AFg@@GDUp@}EDW?WJcAFwADoBAyCA]?_@A[AQEy@K}@Kq@A_@YqA_AwC_AeCOa@i@wAWo@yBuFUo@Qs@a@eBe@}CQeBM}AWuGQaDGiAOyCGsAA[AcB?eAF_BLiBPoAPcAXiBH_@t@cDNq@VgAn@eCZeARg@PRT\\",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 52.233156,
+   "longitude": 0.136248,
+   "heading": 39.0
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 52.226525,
+   "longitude": 0.146642,
+   "heading": 142.3
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 52.218705,
+   "longitude": 0.144911,
+   "heading": 238.2
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 52.215602,
+   "longitude": 0.13152,
+   "heading": 250.5
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 52.216871,
+   "longitude": 0.12587,
+   "heading": 320.6
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 52.221736,
+   "longitude": 0.113813,
+   "heading": 282.0
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 52.230364,
+   "longitude": 0.111469,
+   "heading": 355.8
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 52.233059,
+   "longitude": 0.122647,
+   "heading": 51.1
+  },
+  {
+   "name": "Cambridge (Brookmount Court) test centre",
+   "latitude": 52.233156,
+   "longitude": 0.136248,
+   "heading": 219.9
+  }
+ ],
+ "contentHash": "2ac3d1fdab0e9cc2",
+ "situations": {
+  "roundabouts": 1,
+  "trafficSignals": 15,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 2,
+  "rightTurns": 6,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 5869,
+   "primary": 1334,
+   "secondary": 1192,
+   "street": 57,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1872,
+   "30 mph": 6137,
+   "40 mph": 444
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "mainRoads": [
+   "Kings Hedges Road",
+   "Gilbert Road",
+   "Green End Road",
+   "Histon Road",
+   "Chesterton Road",
+   "High Street"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northeast on Kirkwood Road.",
+   "name": "Kirkwood Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 28,
+   "duration": 14,
+   "location": [
+    52.233156,
+    0.136248
+   ]
+  },
+  {
+   "instruction": "Turn right onto Kings Hedges Road.",
+   "name": "Kings Hedges Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 1028,
+   "duration": 137,
+   "location": [
+    52.233357,
+    0.136504
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kings Hedges Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.226525,
+    0.146642
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Green End Road.",
+   "name": "Green End Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 756,
+   "duration": 101,
+   "location": [
+    52.226525,
+    0.146642
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Green End Road.",
+   "name": "Green End Road",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 301,
+   "duration": 60,
+   "location": [
+    52.220512,
+    0.145988
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Green End Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.218705,
+    0.144911
+   ]
+  },
+  {
+   "instruction": "Drive southwest on High Street.",
+   "name": "High Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 768,
+   "duration": 122,
+   "location": [
+    52.218705,
+    0.144911
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Chesterton Road/A1303.",
+   "name": "Chesterton Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 289,
+   "duration": 48,
+   "location": [
+    52.216759,
+    0.134982
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Chesterton Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.215602,
+    0.13152
+   ]
+  },
+  {
+   "instruction": "Drive west on Chesterton Road/A1303.",
+   "name": "Chesterton Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 567,
+   "duration": 98,
+   "location": [
+    52.215602,
+    0.13152
+   ]
+  },
+  {
+   "instruction": "Move right onto A1134.",
+   "name": "",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 72,
+   "duration": 27,
+   "location": [
+    52.213876,
+    0.123705
+   ]
+  },
+  {
+   "instruction": "Turn right onto Victoria Road/A1134.",
+   "name": "Victoria Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 147,
+   "duration": 27,
+   "location": [
+    52.214273,
+    0.123001
+   ]
+  },
+  {
+   "instruction": "Move left onto Milton Road/A1134.",
+   "name": "Milton Road",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 260,
+   "duration": 52,
+   "location": [
+    52.214387,
+    0.124813
+   ]
+  },
+  {
+   "instruction": "Turn left onto Gilbert Road.",
+   "name": "Gilbert Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 51,
+   "duration": 13,
+   "location": [
+    52.216512,
+    0.126327
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Gilbert Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.216871,
+    0.125869
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Gilbert Road.",
+   "name": "Gilbert Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1017,
+   "duration": 144,
+   "location": [
+    52.216871,
+    0.125869
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Gilbert Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.221736,
+    0.113813
+   ]
+  },
+  {
+   "instruction": "Drive west on Gilbert Road.",
+   "name": "Gilbert Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 117,
+   "duration": 26,
+   "location": [
+    52.221736,
+    0.113813
+   ]
+  },
+  {
+   "instruction": "Turn right onto Histon Road/B1049. Continue on B1049.",
+   "name": "Histon Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 939,
+   "duration": 108,
+   "location": [
+    52.221951,
+    0.112129
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Histon Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.230364,
+    0.111469
+   ]
+  },
+  {
+   "instruction": "Drive north on Cambridge Road/B1049.",
+   "name": "Cambridge Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 253,
+   "duration": 49,
+   "location": [
+    52.230364,
+    0.111469
+   ]
+  },
+  {
+   "instruction": "Turn right onto Kings Hedges Road.",
+   "name": "Kings Hedges Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 804,
+   "duration": 106,
+   "location": [
+    52.232593,
+    0.111969
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kings Hedges Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.233059,
+    0.122647
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Kings Hedges Road.",
+   "name": "Kings Hedges Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1028,
+   "duration": 122,
+   "location": [
+    52.233059,
+    0.122647
+   ]
+  },
+  {
+   "instruction": "Turn right onto Kirkwood Road.",
+   "name": "Kirkwood Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 28,
+   "duration": 14,
+   "location": [
+    52.233357,
+    0.136504
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kirkwood Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.233156,
+    0.136248
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "366 geometry points over 8 connected sections; largest checkpoint snap 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T10:09:12Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T10:09:12Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "warn",
+   "detail": "21 min, 5.3 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T10:09:12Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "1 roundabouts, 15 signal-controlled junctions, 8 turns, 3 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T10:09:12Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T10:09:12Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "9 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T10:09:12Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "warn",
+   "detail": "2/3 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T10:09:12Z",
+   "blocking": true
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 0% of its own roads; shares 82% with cambridge-brookmount-court-g10",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T10:09:22Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    52.214273,
+    0.123001
+   ],
+   "missedInstruction": "Turn right onto Victoria Road/A1134.",
+   "wrongExitBearing": 334,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 6,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    52.216512,
+    0.126327
+   ],
+   "missedInstruction": "Turn left onto Gilbert Road.",
+   "wrongExitBearing": 38,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 214,
+   "connectorMetres": 1501,
+   "connector": "oru}HkxWEO]iAs@cCuAaEIUEDCFIJ}BfDeA|AFN`GrNHPmA`CmAdCgBrDCHEHEHKRgAtBk@jAuAtC}A`De@jAa@fA[jAAFKb@I^CPMv@M|@MrAIhAGfAm@xI]dF"
+  },
+  {
+   "at": [
+    52.221951,
+    0.112129
+   ],
+   "missedInstruction": "Turn right onto Histon Road/B1049. Continue on B1049.",
+   "wrongExitBearing": 180,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 219,
+   "connectorMetres": 1334,
+   "connector": "{nv}Hm{TJ@ZBrBV^Fr@L^HAXAPIAIMwASIABU@OsBW[Co@GSAKAGAE?E?Q?Q?E?E?GASASCgAEcA?o@?o@BwAJQBq@DK?SBg@De@De@De@DC?oAHs@DkADyA@U?Y?aBCW?_A?a@?y@?I?w@HoAR_AL]BI@_AFg@Fk@D"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 192,
+  "loopRadiusMetres": 1943,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    52.21961,
+    0.146942
+   ],
+   [
+    52.215409,
+    0.13063
+   ],
+   [
+    52.224784,
+    0.112002
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "cambridge-brookmount-court-g01": 0.16,
+  "cambridge-brookmount-court-g02": 0.16,
+  "cambridge-brookmount-court-g03": 0.015,
+  "cambridge-brookmount-court-g04": 0.015,
+  "cambridge-brookmount-court-g05": 0.149,
+  "cambridge-brookmount-court-g06": 0.022,
+  "cambridge-brookmount-court-g07": 0.112,
+  "cambridge-brookmount-court-g08": 0.123,
+  "cambridge-brookmount-court-g10": 0.818,
+  "cambridge-brookmount-court-g11": 0.242,
+  "cambridge-brookmount-court-g12": 0.413,
+  "cambridge-brookmount-court-g13": 0.323,
+  "cambridge-brookmount-court-g14": 0.16,
+  "cambridge-brookmount-court-g15": 0.16
+ },
+ "classification": "needs_investigation",
+ "reasons": [
+  "Forward reconnection after a missed turn: 2/3 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km"
+ ],
+ "score": 47.0,
+ "version": 1,
+ "generatedAt": "2026-12-22T10:09:22Z"
+}
