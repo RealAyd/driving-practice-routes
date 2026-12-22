@@ -14,6 +14,10 @@ PASS, WARN, FAIL = "pass", "warn", "fail"
 UNSUITABLE = {"service", "track", "path", "pedestrian", "golf", "construction", "ferry"}
 # Unsuitable road allowed at each end when it is the centre's own road.
 CENTRE_ACCESS_METRES = 400.0
+# Restricted-access roads ("access only", e.g. a business park's estate roads)
+# within this distance of the start or finish are the way into the centre
+# itself (Ipswich LGV, Ransomes Europark): every route must use them.
+CENTRE_ESTATE_METRES = 1000.0
 
 
 def unsuitable_metres(analysis):
@@ -45,7 +49,7 @@ def analyse(route):
     """Driving situations, road classes and speed limits from a Mapbox route."""
     steps = steps_of(route)
     roundabouts = signals = stops = give_ways = rail = lefts = rights = uturns = 0
-    classes, names, restricted = {}, {}, set()
+    classes, names, restricted, restricted_at = {}, {}, set(), []
     for step in steps:
         m = step["maneuver"]
         kind, modifier = m.get("type", ""), m.get("modifier", "") or ""
@@ -68,6 +72,8 @@ def analyse(route):
             give_ways += 1 if x.get("yield_sign") else 0
             rail += 1 if x.get("railway_crossing") else 0
             restricted |= RESTRICTED_FLAGS.intersection(x.get("classes") or [])
+            if "restricted" in (x.get("classes") or []) and x.get("location"):
+                restricted_at.append((x["location"][1], x["location"][0]))
     # The start and finish on the centre's own road cannot be avoided: a test
     # centre on an estate access road (Isleworth, Fleming Way) is reached by it.
     access = {}
@@ -83,6 +89,25 @@ def analyse(route):
             metres += step.get("distance", 0)
             if road_class in UNSUITABLE:
                 access[road_class] = access.get(road_class, 0) + take
+    # How far from the nearer end of the route the furthest restricted-access
+    # junction is: all of them close to the centre means its own estate roads.
+    restricted_from_ends = None
+    if restricted_at:
+        line = geometry_of(route)
+        total = geo.length(line)
+        restricted_from_ends = round(max(min(along, total - along)
+                                         for along in (geo.project(p, line)[1] for p in restricted_at)))
+    # Limited-access street beyond the centre's estate (the stretch within
+    # CENTRE_ESTATE_METRES of either end is the way in and out).
+    total_steps = sum(s.get("distance", 0) for s in steps)
+    along, limited_away = 0.0, 0.0
+    for step in steps:
+        first = (step.get("intersections") or [{}])[0]
+        length = step.get("distance", 0)
+        if (first.get("mapbox_streets_v8") or {}).get("class") == "street_limited":
+            lo, hi = max(along, CENTRE_ESTATE_METRES), min(along + length, total_steps - CENTRE_ESTATE_METRES)
+            limited_away += max(0.0, hi - lo)
+        along += length
     bands, unknown_speed = {}, 0.0
     for leg in route["legs"]:
         annotation = leg.get("annotation") or {}
@@ -102,6 +127,8 @@ def analyse(route):
         "unknownSpeedLimitMetres": round(unknown_speed),
         "highSpeedMetres": round(sum(v for k, v in bands.items() if k >= 50)),
         "restrictedFlags": sorted(restricted),
+        "restrictedFromEndsMetres": restricted_from_ends,
+        "streetLimitedAwayMetres": round(limited_away),
         "mainRoads": [n for n, _ in sorted(names.items(), key=lambda kv: -kv[1])][:6],
     }
 
@@ -155,9 +182,19 @@ def check_geometry(route, waypoints, at):
     return check("geometry", "Valid driving geometry on connected roads", FAIL if problems else PASS, detail, DIRECTIONS_SOURCE, at)
 
 
+def estate_access_only(analysis):
+    """Restricted access only on the centre's own estate roads near the ends."""
+    far = analysis.get("restrictedFromEndsMetres")
+    return far is not None and far <= CENTRE_ESTATE_METRES
+
+
 def forbidden_flags(analysis, vehicle=CAR):
-    """Road flags this vehicle must not use (lorries may use motorways)."""
-    return sorted(set(analysis["restrictedFlags"]) & vehicle.forbidden_flags)
+    """Road flags this vehicle must not use (lorries may use motorways). A
+    restricted-access road used only next to the centre is its way in."""
+    flags = set(analysis["restrictedFlags"]) & vehicle.forbidden_flags
+    if estate_access_only(analysis):
+        flags.discard("restricted")
+    return sorted(flags)
 
 
 def check_restrictions(analysis, at, vehicle=CAR):
@@ -166,6 +203,9 @@ def check_restrictions(analysis, at, vehicle=CAR):
         problems.append(f"{analysis['uTurns']} U-turn manoeuvre(s)")
     if forbidden_flags(analysis, vehicle):
         problems.append("passes road flagged " + ", ".join(forbidden_flags(analysis, vehicle)))
+    if "restricted" in analysis["restrictedFlags"] and estate_access_only(analysis):
+        notes.append(f"restricted-access roads only within {analysis['restrictedFromEndsMetres']} m of the centre "
+                     "(the centre's own estate or access roads)")
     allowed = sorted(set(analysis["restrictedFlags"]) - vehicle.forbidden_flags)
     if allowed:
         notes.append("uses " + ", ".join(allowed) + f" (allowed for {vehicle.label.lower()} learners)")
@@ -179,8 +219,13 @@ def check_restrictions(analysis, at, vehicle=CAR):
         problems.append("unsuitable road classes: " + ", ".join(f"{k} {v} m" for k, v in unsuitable.items()))
     elif unsuitable:
         warnings.append("short unsuitable section: " + ", ".join(f"{k} {v} m" for k, v in unsuitable.items()))
-    if analysis["roadClassMetres"].get("street_limited", 0) > 0:
-        warnings.append(f"{analysis['roadClassMetres']['street_limited']} m of limited-access street")
+    limited = analysis["roadClassMetres"].get("street_limited", 0)
+    if limited > 0:
+        away = analysis.get("streetLimitedAwayMetres", limited)  # older analyses: treat all as away
+        if away > 0:
+            warnings.append(f"{limited} m of limited-access street ({away} m away from the centre)")
+        else:
+            notes.append(f"{limited} m of limited-access street, all within {int(CENTRE_ESTATE_METRES)} m of the centre")
     outcome = FAIL if problems else WARN if warnings else PASS
     detail = "; ".join(problems + warnings) or (
         "No U-turns, " + ", ".join(sorted(vehicle.forbidden_flags)) + " or service roads in the routing data")

@@ -288,5 +288,38 @@ class ReviewFixTests(unittest.TestCase):
         self.assertEqual(len(published), 1)
 
 
+class CentreEstateTests(unittest.TestCase):
+    """Ipswich LGV is inside Ransomes Europark: its estate roads are flagged
+    restricted access and limited-access street, and every route uses them."""
+
+    def route(self, restricted_at):
+        # 6 km due east and back; the estate road is the first and last 600 m.
+        def step(name, cls, metres, flagged):
+            return {"name": name, "distance": metres, "maneuver": {"type": "turn", "modifier": "left"},
+                    "intersections": [{"mapbox_streets_v8": {"class": cls}, "location": [-1.0, 52.0],
+                                       "classes": ["restricted"] if flagged else []}]}
+        line = [go(J, 90, d) for d in (0, 600, 3000, 600, 0)]
+        steps = [step("Wentworth Road", "street_limited", 600, False), step("Main Road", "primary", 2400, False),
+                 step("Main Road", "primary", 2400, False), step("Wentworth Road", "street_limited", 600, False)]
+        for along in restricted_at:
+            p = go(J, 90, along)
+            steps.append({"name": "x", "distance": 0, "maneuver": {"type": "continue"},
+                          "intersections": [{"location": [p[1], p[0]], "classes": ["restricted"]}]})
+        return {"geometry": {"coordinates": [[lon, lat] for lat, lon in line]}, "distance": 6000, "duration": 1800,
+                "legs": [{"steps": steps, "annotation": {}}]}
+
+    def test_estate_roads_next_to_the_centre_are_a_note(self):
+        a = v.analyse(self.route([300]))
+        self.assertEqual(a["restrictedFlags"], ["restricted"])
+        self.assertEqual(a["streetLimitedAwayMetres"], 0)
+        result = v.check_restrictions(a, AT, LORRY)
+        self.assertEqual(result["outcome"], v.PASS)
+        self.assertIn("the centre's own estate", result["detail"])
+
+    def test_restricted_road_away_from_the_centre_still_fails(self):
+        a = v.analyse(self.route([300, 2500]))
+        self.assertEqual(v.check_restrictions(a, AT, CAR)["outcome"], v.FAIL)
+
+
 if __name__ == "__main__":
     unittest.main()
