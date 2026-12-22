@@ -76,6 +76,14 @@ class RegistryTests(unittest.TestCase):
         self.assertTrue(centres.generation_ready(brentwood))
         self.assertEqual(g.centre_for_generation("brentwood")["approximate"], [51.61054, 0.2969])
 
+    def test_unnamed_access_road_needs_the_flag_and_a_note(self):
+        berwick = next(r for r in centres.load() if r["id"] == "berwick-on-tweed")
+        self.assertIsNone(berwick["road"])
+        self.assertTrue(centres.generation_ready(berwick, "motorcycle"))
+        self.assertIsNone(g.centre_for_generation("berwick-on-tweed")["road"])
+        self.assertFalse(centres.generation_ready({**berwick, "roadUnnamed": False}))
+        self.assertFalse(centres.generation_ready({**berwick, "notes": ""}))
+
     def test_check_rejects_incomplete_active_and_bad_values(self):
         bad = [seed(status="active"), seed(id="Bad Id", dvsaName="X", postcode="cm14 5jn"),
                seed(id="far", dvsaName="Far", approximate=[40.0, 2.0]), seed(id="nr", dvsaName="NR", status="needs_review"),

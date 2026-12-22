@@ -44,6 +44,15 @@ ID = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 USER_AGENT = "driving-test-routes-practice-registry/1.0"
 
 
+def has_field(record, field):
+    """A required field is present. A centre whose access road has no name in
+    OpenStreetMap or Mapbox sets `roadUnnamed` (with a note saying how that
+    was checked) instead of `road`; routes then start on the nearest road."""
+    if field == "road" and record.get("roadUnnamed") and record.get("notes"):
+        return True
+    return bool(record.get(field))
+
+
 def slug(text):
     """Stable id from a centre name: 'Brentwood (London)' -> 'brentwood-london'."""
     return re.sub(r"[^a-z0-9]+", "-", text.lower().replace("&", " and ")).strip("-")
@@ -96,7 +105,7 @@ def check(records):
             if not str(source.get("url", "")).startswith("https://") or not source.get("retrieved"):
                 problems.append(f"{where}: every source needs an https url and a retrieved date")
         if r.get("status") == "active":
-            missing = [f for f in REQUIRED_ACTIVE if not r.get(f)]
+            missing = [f for f in REQUIRED_ACTIVE if not has_field(r, f)]
             if missing:
                 problems.append(f"{where}: active centre is missing {', '.join(missing)}")
         if r.get("status") in ("needs_review", "closed") and not r.get("notes"):
@@ -109,7 +118,7 @@ def check(records):
 def generation_ready(record, vehicle="car"):
     """Complete, active and verified enough to generate practice routes from,
     for a vehicle class that has on-road tests at this centre."""
-    return (record.get("status") == "active" and all(record.get(f) for f in REQUIRED_ACTIVE)
+    return (record.get("status") == "active" and all(has_field(record, f) for f in REQUIRED_ACTIVE)
             and vehicle in classes_of(record))
 
 

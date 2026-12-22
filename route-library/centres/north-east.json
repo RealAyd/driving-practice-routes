@@ -130,7 +130,7 @@
     -2.016319
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Northumberland Street",
+   "road": null,
    "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
@@ -172,7 +172,9 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": null,
-   "notes": "road: kept 'Northumberland Street' from the address. Nominatim reverse geocoding gives no road at the pin (zoom 17 and 18, only Tweedmouth TD15 2UY), and Nominatim search finds no Northumberland Street in Berwick-upon-Tweed, so the OSM spelling could not be cross-checked."
+   "notes": "road: the centre's access road in Tweedmouth Industrial Estate has no name in OpenStreetMap (way 79689714, unclassified, nearest road to the finder position by Nominatim reverse lookup on 2026-12-22) or in Mapbox (Directions snaps to an unnamed road). No 'Northumberland Street' exists in either within 600 m, so routes start on the nearest road to the finder position. Previous note: road: kept 'Northumberland Street' from the address. Nominatim reverse geocoding gives no road at the pin (zoom 17 and 18, only Tweedmouth TD15 2UY), and Nominatim search finds no Northumberland Street in Berwick-upon-Tweed, so the OSM spelling could not be cross-checked.",
+   "previousRoad": "Northumberland Street",
+   "roadUnnamed": true
   },
   {
    "id": "blyth",
