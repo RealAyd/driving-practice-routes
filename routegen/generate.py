@@ -333,7 +333,7 @@ def validate_all(mapbox, generated, existing=None):
             v.check_app(d["loop"], app_route, d["app"]["waypoints"], d["checkpoints"], at),
         ]
         probes = v.probe_missed_turns(mapbox, app_route, d["checkpoints"], d["headings"], offsets, at)
-        checks.append(v.check_recovery(probes, offsets, total, at))
+        checks.append(v.check_recovery(probes, offsets, total, at, vehicle))
         extra_checks = generated.get("extraChecks")
         if extra_checks:
             checks.extend(extra_checks(app_route, line, at))

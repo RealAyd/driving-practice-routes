@@ -75,11 +75,12 @@ def restrictions(body):
 def fetch(bbox, overpass=osm.overpass):
     south, west, north, east = bbox
     box = f"({south},{west},{north},{east})"
-    query = ("[out:json][timeout:90];("
-             + "".join(f"way[highway][{k}]{box};" for k in ("maxheight", "maxheight:physical", "maxwidth",
-                                                             "maxwidth:physical", "maxweight"))
-             + f"way[highway][hgv~\"^({'|'.join(sorted(BANNED))})$\"]{box};"
-             + "".join(f"node[{k}]{box};" for k in ("maxheight", "maxwidth", "maxweight"))
+    # Keys are quoted: Overpass QL rejects a bare key with a colon (maxheight:physical).
+    query = ("[out:json][timeout:180];("
+             + "".join(f'way["highway"]["{k}"]{box};' for k in ("maxheight", "maxheight:physical", "maxwidth",
+                                                                  "maxwidth:physical", "maxweight"))
+             + f'way["highway"]["hgv"~"^({"|".join(sorted(BANNED))})$"]{box};'
+             + "".join(f'node["{k}"]{box};' for k in ("maxheight", "maxwidth", "maxweight"))
              + ");out geom;")
     return restrictions(overpass(query))
 
@@ -163,10 +164,11 @@ def passes_point(route, point):
     return next(route.index.near(point, POINT_RADIUS), None) is not None
 
 
-def check_limits(route_line, found, vehicle, at):
+def check_limits(route_line, found, vehicle, at, error=None):
     if found is None:
         return check("lorry_limits", "Lorry height, width, weight and access limits", WARN,
-                     "OpenStreetMap restrictions could not be fetched, so lorry limits were not checked", SOURCE, at)
+                     "OpenStreetMap restrictions could not be fetched, so lorry limits were not checked"
+                     + (f" ({error})" if error else ""), SOURCE, at)
     problems, close = [], []
     route = RouteIndex(route_line)
     for way in found:
@@ -196,11 +198,11 @@ def attach(generated, vehicle, fetcher=fetch):
         return generated
     lines = [[(lat, lon) for lon, lat in d["app"]["routes"][0]["geometry"]["coordinates"]]
              for d in generated["drafts"] if "app" in d]
-    found = None
+    found, error = None, "no routes"
     if lines:
         try:
             found = fetcher(osm.bbox_of(lines, margin=300.0))
-        except RuntimeError:
-            found = None
-    generated["extraChecks"] = lambda app_route, line, at: [check_limits(line, found, vehicle, at)]
+        except RuntimeError as failure:
+            found, error = None, str(failure)[:200]
+    generated["extraChecks"] = lambda app_route, line, at: [check_limits(line, found, vehicle, at, error)]
     return generated

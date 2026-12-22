@@ -30,7 +30,7 @@ jobs:
 
   generate:
     needs: tests
-    if: contains(github.event.head_commit.message, '[generate') || contains(github.event.head_commit.message, '[revalidate]')
+    if: contains(github.event.head_commit.message, '[generate') || contains(github.event.head_commit.message, '[revalidate')
     runs-on: ubuntu-latest
     timeout-minutes: 150
     env:
@@ -43,7 +43,8 @@ jobs:
         run: |
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import os, re
-          m = re.search(r"\[generate([^\]]*)\]", os.environ["COMMIT_MESSAGE"])
+          # [revalidate centre=<library id>] re-checks one library (e.g. watnall-lorry).
+          m = re.search(r"\[(?:generate|revalidate)([^\]]*)\]", os.environ["COMMIT_MESSAGE"])
           words = (m.group(1) if m else "").split()
           ids = [w for w in words if re.fullmatch(r"[a-z0-9-]+-g\d\d", w)]
           attempt = next((w.split("=", 1)[1] for w in words if re.fullmatch(r"attempt=\d+", w)), "0")
@@ -61,7 +62,7 @@ jobs:
           print("centre=" + centre)
           PY
       - name: Revalidate the committed library for the centre without changing routes
-        if: contains(github.event.head_commit.message, '[revalidate]')
+        if: contains(github.event.head_commit.message, '[revalidate')
         run: |
           set -o pipefail
           python3 -m routegen revalidate --centre "${{ steps.request.outputs.centre }}" | tee generation-summary.json

@@ -38,7 +38,15 @@ def overpass(query, opener=urllib.request.urlopen):
                         raise RuntimeError(f"partial answer: {body['remark'][:160]}")
                     return body
                 except Exception as error:  # mirror busy or unreachable: back off, try the next one
-                    last = error
+                    detail = ""
+                    if hasattr(error, "read"):  # an HTTP 400 carries Overpass's own explanation
+                        try:
+                            detail = " " + error.read().decode(errors="replace")[:200]
+                        except Exception:
+                            pass
+                    last = f"{error}{detail}"
+                    if getattr(error, "code", None) == 400:
+                        break  # a malformed query never succeeds on a retry
                     time.sleep(min(60, 5 + 10 * attempt))
         finally:
             fcntl.flock(lock, fcntl.LOCK_UN)

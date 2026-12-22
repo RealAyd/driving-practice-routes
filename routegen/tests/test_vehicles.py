@@ -235,6 +235,20 @@ class LorryMatchingTests(unittest.TestCase):
         self.assertIn("node/5", result["detail"])
         self.assertNotIn("node/6", result["detail"])
 
+    def test_overpass_keys_are_quoted(self):
+        asked = []
+        hgv.fetch([52.0, -1.0, 52.1, -0.9], overpass=lambda q: asked.append(q) or {"elements": []})
+        self.assertIn('["maxheight:physical"]', asked[0])
+        self.assertNotIn("[maxheight:physical]", asked[0])
+        result = hgv.check_limits(ROAD, None, LORRY, AT, "HTTP Error 400: parse error")
+        self.assertIn("parse error", result["detail"])
+
+    def test_lorry_checkpoint_spacing_is_not_a_recovery_warning(self):
+        probes = [{"ok": True}] * 4
+        offsets = [i * 2300.0 for i in range(10)]
+        self.assertEqual(v.check_recovery(probes, offsets, 23000.0, AT, LORRY)["outcome"], v.PASS)
+        self.assertEqual(v.check_recovery(probes, offsets, 23000.0, AT, CAR)["outcome"], v.WARN)
+
     def test_comma_decimal(self):
         self.assertEqual(hgv.parse_metres("4,2 m"), 4.2)
 

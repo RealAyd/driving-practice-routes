@@ -359,14 +359,14 @@ def probe_missed_turns(mapbox, route, checkpoints, headings, leg_offsets, at, li
     return probes
 
 
-def check_recovery(probes, leg_offsets, total, at):
+def check_recovery(probes, leg_offsets, total, at, vehicle=CAR):
     gaps = [b - a for a, b in zip(leg_offsets, leg_offsets[1:] + [total])]
     biggest = max(gaps) if gaps else total
     passed = sum(1 for p in probes if p.get("ok"))
     detail = f"{passed}/{len(probes)} simulated missed turns found a legal forward connector; largest gap between reconnection points {biggest / 1000:.1f} km"
     if not probes:
         outcome, detail = FAIL, "No junction suitable for a missed-turn test. " + detail
-    elif passed / len(probes) >= 0.75 and biggest <= 1600:
+    elif passed / len(probes) >= 0.75 and biggest <= vehicle.recovery_gap:
         outcome = PASS
     elif passed / len(probes) >= 0.5:
         outcome = WARN

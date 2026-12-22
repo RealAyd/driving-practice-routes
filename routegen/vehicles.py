@@ -32,6 +32,10 @@ class Vehicle:
     start_radius: float
     max_radius: float
     dimensions: dict = field(default_factory=dict)  # Mapbox max_height / max_width / max_weight
+    # Largest gap between reconnection points before the missed-turn check warns.
+    # The app sends at most 25 waypoints, so an hour-long lorry route has
+    # checkpoints about 2 km apart however they are placed.
+    recovery_gap: float = 1600.0
 
     def mapbox_options(self):
         return {"exclude": self.exclude, **{k: str(v) for k, v in self.dimensions.items()}}
@@ -54,7 +58,7 @@ MOTORCYCLE = Vehicle("motorcycle", "Motorcycle", 1800, (24, 36), (18, 45), "moto
 # so a route that suits this lorry suits a test bus.
 LORRY = Vehicle("lorry", "Lorry and bus", 3600, (50, 70), (40, 80), "toll,ferry",
                 frozenset({"restricted", "toll", "ferry"}), 5000.0, 16000.0,
-                {"max_height": 4.0, "max_width": 2.55, "max_weight": 18})
+                {"max_height": 4.0, "max_width": 2.55, "max_weight": 18}, recovery_gap=3500.0)
 
 VEHICLES = {v.key: v for v in (CAR, MOTORCYCLE, LORRY)}
 
