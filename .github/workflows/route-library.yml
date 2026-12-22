@@ -25,7 +25,7 @@ jobs:
     needs: tests
     if: contains(github.event.head_commit.message, '[generate') || contains(github.event.head_commit.message, '[revalidate]')
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 45
     env:
       MAPBOX_PUBLIC_TOKEN: ${{ secrets.MAPBOX_PUBLIC_TOKEN }}
       COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
@@ -43,13 +43,7 @@ jobs:
           # One centre per request: [generate centre=<registry id>]. Each centre costs
           # several hundred Mapbox requests; keep within the account's free allowance.
           centre = next((w.split("=", 1)[1] for w in words if re.fullmatch(r"centre=[a-z0-9-]+", w)), "brentwood")
-          vehicle = next((w.split("=", 1)[1] for w in words if re.fullmatch(r"vehicle=(car|motorcycle|lorry)", w)), "car")
-          # A batch: [generate batch=<name>] runs route-library/batches/<name>.txt,
-          # several centres at a time, each checked against the monthly Mapbox cap.
-          batch = next((w.split("=", 1)[1] for w in words if re.fullmatch(r"batch=[a-z0-9-]+", w)), "")
           print("only=" + " ".join(ids))
-          print("vehicle=" + vehicle)
-          print("batch=" + batch)
           print("attempt=" + attempt)
           print("centre=" + centre)
           PY
@@ -58,35 +52,20 @@ jobs:
         run: |
           set -o pipefail
           python3 -m routegen revalidate --centre "${{ steps.request.outputs.centre }}" | tee generation-summary.json
-      - name: Mapbox requests used this month
-        if: contains(github.event.head_commit.message, '[generate')
-        run: python3 -m routegen budget
-      - name: Generate a batch of centres
-        if: contains(github.event.head_commit.message, '[generate') && steps.request.outputs.batch != ''
-        run: |
-          python3 -m routegen batch --file "route-library/batches/${{ steps.request.outputs.batch }}.txt" --jobs 5 --out batch-summary.json
-          cp batch-summary.json generation-summary.json
       - name: Generate and validate candidates for the centre with Mapbox
-        if: contains(github.event.head_commit.message, '[generate') && steps.request.outputs.batch == ''
+        if: contains(github.event.head_commit.message, '[generate')
         run: |
           set -o pipefail
           if [ -n "${{ steps.request.outputs.only }}" ]; then ONLY="--only ${{ steps.request.outputs.only }}"; fi
-          python3 -m routegen generate --centre "${{ steps.request.outputs.centre }}" --vehicle "${{ steps.request.outputs.vehicle }}" --attempt "${{ steps.request.outputs.attempt }}" $ONLY | tee generation-summary.json
+          python3 -m routegen generate --centre "${{ steps.request.outputs.centre }}" --attempt "${{ steps.request.outputs.attempt }}" $ONLY | tee generation-summary.json
       - name: Fetch OpenStreetMap roads for the review map
-        if: contains(github.event.head_commit.message, '[generate') && steps.request.outputs.batch == ''
-        run: |
-          LIB=$(python3 -c "import sys; from routegen.vehicles import get; print(get(sys.argv[2]).library_id(sys.argv[1]))" "${{ steps.request.outputs.centre }}" "${{ steps.request.outputs.vehicle }}")
-          python3 -m routegen basemap --centre "$LIB"
-      - name: Keep only the files this run changed
-        if: always()
-        run: |
-          mkdir -p output
-          git ls-files -m -o --exclude-standard route-library | tar -cf - -T - | tar -xf - -C output
-          cp generation-summary.json output/ 2>/dev/null || true
-          du -sh output
+        if: contains(github.event.head_commit.message, '[generate')
+        run: python3 -m routegen basemap --centre "${{ steps.request.outputs.centre }}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: route-library-output
-          path: output/
+          path: |
+            route-library/
+            generation-summary.json
           retention-days: 14
