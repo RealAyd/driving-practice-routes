@@ -1,0 +1,816 @@
+{
+ "id": "luton-g15",
+ "centreId": "luton",
+ "vehicle": "car",
+ "sector": 336,
+ "title": "Stockingstone Road and Hitchin Road",
+ "distanceMetres": 10601,
+ "durationSeconds": 2000,
+ "geometry": "yis{HvaqAVqA_BqBMQSYMRMVOZMTIR[r@g@hAQ^Sf@Uf@Q`@IPMXMXMRKRORKNOR]h@_@d@i@r@SVc@j@QVQRSTONOLMLOJSLSLEN?D?H@XVpBL|@N`AHf@Bh@@R?D?LOtFE`AKnCG`BA\\CZIzAY|CAPGr@c@vDKj@a@pCG^M`AUzAERe@`DCLSzA?JIbAAHEn@Cl@E`BAdEALAn@ABQxB?HAJ[pEEt@KlA]nFQfCEh@YHs@VKDeBj@mBn@{Bt@mA`@a@Jw@Ni@HaAL_@FyATWDODMNQZ@F@FAFAFADC@C@C?CACCCEAE?G?G[SSCS?qAPQB?Q?CCg@Cw@AG@MHYXm@Zo@h@kAh@oAk@cAmAuBkAoBYg@KOGKq@qAiDaGoEkIZk@hAsBf@{@~@eBr@sAl@cAr@yAd@s@fAsBN_@Fa@Q?c@?i@Ak@OYAq@@y@Ty@d@_@^ONGJ??uAhB}AtByApB}AvB{C|DMPW\\{@hAe@t@m@fACHKXOS_EeGQi@YoAGa@GWcB{JMu@EWDWD_@?CEi@Aq@CyBGoFOgRAiAAS?KKoJSiTDk@F]GDI@IAIEGIEOEO?Q@SBMDKNu@Lw@?qACcC?yD?SAsI?MCw@?a@?CCkD?aB?}C?iC?iBHw@Nc@V_@ZS\\GpGeAdA_@v@g@t@u@Xi@f@_BJa@lAgE??Ne@FWH[HWj@}Bb@cCF[TiBHwA?eA?M@cF@mB?}@DaAHiA@SD_A@w@Ag@?]?OBYGCCEAEAG@M@GBGFAB?D@DHBHALPDJDFFRPZX`@`@TRLLLJJHJFRHRFLD`@FXH@?ND^Jb@Nf@NXHTJXLTNPJPNRLB@RNh@^VPVR??dF`EhE~E~AfBv@fAfBfC^f@bAzA\\^RVb@f@l@r@NVJVLR@CBCDAB@B@BD@F@FAFXNNN\\b@PP|@`Aj@b@F?D@FDLFFDPLB@B@?SAY@M@SHeAHi@PgBFa@?CDWBQPgAJo@Lm@Li@Pk@Ru@Ro@Rm@To@Xs@\\w@Tc@P[R]Xc@Xa@~@kA\\a@\\]??HQDIJEJEHCH?N@F@LFBBLLHLLZFXZfAT|@Nj@HZb@fB`@xADJ@FDBDBD@FATI??FEFCL?F@HBHHHJDRBN@L?NCPIb@Kb@AT?NBRHPvAnBnApBFLDFz@tBJNZf@LVNVLZJZH\\H\\F^F^D`@@^@X?Z?^A`@C`@AVCNCXEVIh@Mn@G^I`@I^G\\I^G\\I\\Mb@I^GZCL?F?D?F@FDTJd@Jb@BJ?H?JALAHCHCFEDIHORCDADCFAHAHWvAMf@I\\I^K\\Mb@O`@O`@Sf@OZMXINUb@QZCFGHKNOXS\\[j@RXLP~ApBWpA",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.877566,
+   "longitude": -0.420283,
+   "heading": 115.0
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.881208,
+   "longitude": -0.428765,
+   "heading": 281.4
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.883642,
+   "longitude": -0.442066,
+   "heading": 344.9
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.889073,
+   "longitude": -0.439925,
+   "heading": 42.7
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.890816,
+   "longitude": -0.432953,
+   "heading": 322.4
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.896229,
+   "longitude": -0.433394,
+   "heading": 66.9
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.896663,
+   "longitude": -0.418023,
+   "heading": 89.6
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.893107,
+   "longitude": -0.408779,
+   "heading": 124.1
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.88854,
+   "longitude": -0.403565,
+   "heading": 207.5
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.88204,
+   "longitude": -0.408531,
+   "heading": 110.2
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 51.876777,
+   "longitude": -0.408831,
+   "heading": 226.2
+  },
+  {
+   "name": "Luton test centre",
+   "latitude": 51.877566,
+   "longitude": -0.420283,
+   "heading": 295.0
+  }
+ ],
+ "contentHash": "58dbee71a6cb9b54",
+ "situations": {
+  "roundabouts": 7,
+  "trafficSignals": 9,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 7,
+  "rightTurns": 5,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 3092,
+   "tertiary": 2793,
+   "trunk": 2650,
+   "street": 1325,
+   "secondary": 740,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 700,
+   "30 mph": 7286
+  },
+  "unknownSpeedLimitMetres": 2615,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Stockingstone Road",
+   "Hitchin Road",
+   "Dallow Road",
+   "Montrose Avenue",
+   "Crescent Road",
+   "Leagrave Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southeast on Adelaide Street.",
+   "name": "Adelaide Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 31,
+   "duration": 13,
+   "location": [
+    51.877566,
+    -0.420283
+   ]
+  },
+  {
+   "instruction": "Turn left onto Wellington Street.",
+   "name": "Wellington Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 91,
+   "duration": 22,
+   "location": [
+    51.877447,
+    -0.41987
+   ]
+  },
+  {
+   "instruction": "Turn left onto A505/Stuart Street. Continue on A505.",
+   "name": "Stuart Street",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 476,
+   "duration": 123,
+   "location": [
+    51.878102,
+    -0.419076
+   ]
+  },
+  {
+   "instruction": "Turn left onto Dallow Road.",
+   "name": "Dallow Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 365,
+   "duration": 85,
+   "location": [
+    51.881299,
+    -0.423593
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Dallow Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.881208,
+    -0.428765
+   ]
+  },
+  {
+   "instruction": "Drive west on Dallow Road.",
+   "name": "Dallow Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 932,
+   "duration": 231,
+   "location": [
+    51.881208,
+    -0.428765
+   ]
+  },
+  {
+   "instruction": "Turn right onto Kingsway.",
+   "name": "Kingsway",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 52,
+   "duration": 17,
+   "location": [
+    51.883189,
+    -0.44187
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kingsway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.883642,
+    -0.442066
+   ]
+  },
+  {
+   "instruction": "Drive north on Kingsway.",
+   "name": "Kingsway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 465,
+   "duration": 65,
+   "location": [
+    51.883642,
+    -0.442066
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Kingsway.",
+   "name": "Kingsway",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 133,
+   "duration": 37,
+   "location": [
+    51.887672,
+    -0.443664
+   ]
+  },
+  {
+   "instruction": "Turn right onto Portland Road.",
+   "name": "Portland Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 174,
+   "duration": 40,
+   "location": [
+    51.888654,
+    -0.44369
+   ]
+  },
+  {
+   "instruction": "Turn left onto Beresford Road.",
+   "name": "Beresford Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 171,
+   "duration": 55,
+   "location": [
+    51.887946,
+    -0.441614
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Beresford Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.889073,
+    -0.439925
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Beresford Road.",
+   "name": "Beresford Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 347,
+   "duration": 87,
+   "location": [
+    51.889073,
+    -0.439925
+   ]
+  },
+  {
+   "instruction": "Turn right onto Selbourne Road.",
+   "name": "Selbourne Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 388,
+   "duration": 106,
+   "location": [
+    51.891312,
+    -0.436419
+   ]
+  },
+  {
+   "instruction": "Turn left onto Leagrave Road/B579.",
+   "name": "Leagrave Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 227,
+   "duration": 51,
+   "location": [
+    51.888856,
+    -0.432431
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Leagrave Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.890805,
+    -0.43294
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Leagrave Road/B579.",
+   "name": "Leagrave Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 512,
+   "duration": 107,
+   "location": [
+    51.890805,
+    -0.43294
+   ]
+  },
+  {
+   "instruction": "Turn right onto Woodland Avenue/A5228. Continue on A5228.",
+   "name": "Woodland Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 363,
+   "duration": 80,
+   "location": [
+    51.894393,
+    -0.437598
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Woodland Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.896229,
+    -0.433394
+   ]
+  },
+  {
+   "instruction": "Drive east on Montrose Avenue/A5228. Continue on Montrose Avenue.",
+   "name": "Montrose Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 50,
+   "duration": 15,
+   "location": [
+    51.896229,
+    -0.433394
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Montrose Avenue/A5228.",
+   "name": "Montrose Avenue",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 794,
+   "duration": 117,
+   "location": [
+    51.896272,
+    -0.432716
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Stockingstone Road/A5228.",
+   "name": "Stockingstone Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 250,
+   "duration": 43,
+   "location": [
+    51.896555,
+    -0.421201
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Stockingstone Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.896663,
+    -0.418023
+   ]
+  },
+  {
+   "instruction": "Drive east on Stockingstone Road/A5228.",
+   "name": "Stockingstone Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 890,
+   "duration": 121,
+   "location": [
+    51.896663,
+    -0.418023
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Stockingstone Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.893123,
+    -0.408817
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Stockingstone Road/A5228.",
+   "name": "Stockingstone Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 528,
+   "duration": 86,
+   "location": [
+    51.893123,
+    -0.408817
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Hitchin Road.",
+   "name": "Hitchin Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 468,
+   "duration": 72,
+   "location": [
+    51.89214,
+    -0.401469
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hitchin Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.888553,
+    -0.403554
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Hitchin Road.",
+   "name": "Hitchin Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 653,
+   "duration": 76,
+   "location": [
+    51.888553,
+    -0.403554
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Hitchin Road.",
+   "name": "Hitchin Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 193,
+   "duration": 56,
+   "location": [
+    51.883743,
+    -0.408945
+   ]
+  },
+  {
+   "instruction": "Turn left onto A6/Crescent Road.",
+   "name": "Crescent Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 119,
+   "duration": 24,
+   "location": [
+    51.882281,
+    -0.410201
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Crescent Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.88204,
+    -0.408531
+   ]
+  },
+  {
+   "instruction": "Drive east on A6/Crescent Road. Continue on A6.",
+   "name": "Crescent Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 707,
+   "duration": 102,
+   "location": [
+    51.88204,
+    -0.408531
+   ]
+  },
+  {
+   "instruction": "Enter St Marys Roundabout and take the 2nd exit onto A505.",
+   "name": "",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 257,
+   "duration": 37,
+   "location": [
+    51.877991,
+    -0.406382
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.876777,
+    -0.408831
+   ]
+  },
+  {
+   "instruction": "Drive southwest on A505/Park Viaduct.",
+   "name": "Park Viaduct",
+   "type": "depart",
+   "modifier": "",
+   "distance": 468,
+   "duration": 57,
+   "location": [
+    51.876777,
+    -0.408831
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto A505.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 373,
+   "duration": 42,
+   "location": [
+    51.876434,
+    -0.414786
+   ]
+  },
+  {
+   "instruction": "Turn left onto Wellington Street.",
+   "name": "Wellington Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 91,
+   "duration": 18,
+   "location": [
+    51.878102,
+    -0.419076
+   ]
+  },
+  {
+   "instruction": "Turn right onto Adelaide Street.",
+   "name": "Adelaide Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 31,
+   "duration": 13,
+   "location": [
+    51.877447,
+    -0.41987
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Adelaide Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.877566,
+    -0.420283
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "514 geometry points over 11 connected sections; largest checkpoint snap 3.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T11:43:46Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T11:43:46Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "33 min, 6.6 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T11:43:46Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "7 roundabouts, 9 signal-controlled junctions, 12 turns, 2 speed-limit bands, 5 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T11:43:46Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T11:43:46Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "12 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 3.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T11:43:46Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T11:43:46Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 54% with luton-g01",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T11:43:48Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.881299,
+    -0.423593
+   ],
+   "missedInstruction": "Turn left onto Dallow Road.",
+   "wrongExitBearing": 341,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 222,
+   "connectorMetres": 1117,
+   "connector": "gdt{HxxqAC?G?EEEECEAGCK?M@KBIDIDEFAD?JDT@L?LAJCHEJE\\UNKNONMPQPQPUPU^g@b@k@Za@j@w@V_@HXL`@\\x@`@dAz@nBxArDBL?r@APC\\IlAYhCAFCP{@fHGl@i@jEcAWiBe@mA[kBe@G`BA\\CZ"
+  },
+  {
+   "at": [
+    51.883189,
+    -0.44187
+   ],
+   "missedInstruction": "Turn right onto Kingsway.",
+   "wrongExitBearing": 284,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 407,
+   "connectorMetres": 1974,
+   "connector": "wmt{H~muAa@`FI|@m@lJC^C`@IdAATEr@G`A\\FjBVn@J`ANRE^Sx@c@a@_Cq@kEAG{@mFO_AEMOI}@[YGr@wIFs@YHs@VqBp@mBn@{Bt@mA`@a@Jw@Ni@HaAL_@FyATWDODMNQZ@F@FAFAFADC@C@C?CACCCEAE?G?G[SSCS?qAPQB?Q?CCg@Cw@AG@MHYXm@Zo@h@kAh@oAk@cAmAuBkAoBYg@"
+  },
+  {
+   "at": [
+    51.891312,
+    -0.436419
+   ],
+   "missedInstruction": "Turn right onto Selbourne Road.",
+   "wrongExitBearing": 315,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 262,
+   "connectorMetres": 1029,
+   "connector": "abv{HnjtAILbB|DdBhD\\}@|@gBoEkIZk@hAsBf@{@~@eBr@sAl@cAr@yAd@s@fAsBN_@Fa@Q?c@?i@Ak@OYAq@@y@Ty@d@_@^ONGJ"
+  },
+  {
+   "at": [
+    51.894393,
+    -0.437598
+   ],
+   "missedInstruction": "Turn right onto Woodland Avenue/A5228. Continue on A5228.",
+   "wrongExitBearing": 304,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 130,
+   "connectorMetres": 483,
+   "connector": "{tv{HnrtAIVGKAC_GkJOc@Y_Bt@k@j@a@TOGWcB{J"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 336,
+  "loopRadiusMetres": 1508,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    51.883052,
+    -0.440825
+   ],
+   [
+    51.890004,
+    -0.432365
+   ],
+   [
+    51.892871,
+    -0.408177
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "luton-g01": 0.535,
+  "luton-g02": 0.249,
+  "luton-g03": 0.231,
+  "luton-g04": 0.24,
+  "luton-g05": 0.257,
+  "luton-g06": 0.029,
+  "luton-g07": 0.009,
+  "luton-g08": 0.009,
+  "luton-g09": 0.009,
+  "luton-g10": 0.006,
+  "luton-g11": 0.099,
+  "luton-g12": 0.175,
+  "luton-g13": 0.094,
+  "luton-g14": 0.325
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 77.5,
+ "version": 1,
+ "generatedAt": "2026-12-22T11:43:48Z"
+}

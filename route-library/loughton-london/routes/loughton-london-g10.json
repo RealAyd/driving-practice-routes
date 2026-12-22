@@ -1,0 +1,812 @@
+{
+ "id": "loughton-london-g10",
+ "centreId": "loughton-london",
+ "vehicle": "car",
+ "sector": 216,
+ "title": "Epping New Road and Palmerston Road",
+ "distanceMetres": 10241,
+ "durationSeconds": 1517,
+ "geometry": "oxfzHmcJf@^PNTP@@VRDDDBDBVRv@l@VPF]BMBGPs@DIHQV]`@Y`@Y^M^Cl@Dv@J|AXfA\\l@\\pDhCdAqBz@wB^[xDoBJdA\\rCRQr@k@bAm@NQPGh@U??XMRMh@g@f@k@`@i@`@m@\\o@Xo@T]T[@Cp@_ABCn@{@z@oAT[^k@|@uADGR_@BDHVDHL^Vh@j@xAfBdE^x@dAzBp@vA~@jBP\\p@nAr@pAp@dAt@~@^b@^`@XZZXZVvAoFBKbAuDNu@HwA@QF_ADSJORMNAN?cAiAGCGBe@|AAJBLb@`ADBKhBOt@cAtD{AzF|@r@d@ZvA|@hBlANJZZ?@BBFDdAjAh@l@XZhBtBXZp@t@nB~B|BhC|A~Bd@x@Zp@LZf@tAP^^b@\\NNBpC\\rC`@PBB@PB@b@@LDnB?\\?p@EtC?x@JjDNfEDrA?h@?LCZANARI`AKpAGtBExCI|EA|@?p@An@@r@@j@@hA@L?JNrHJdF?FBbBFvCFhDAPALCFqB_AKGo@[{@]CNc@nAKPIVEZIhAARCJCJCHIREHKXYt@Un@K\\IZCTAP?\\?b@?p@]Is@Q_@Kq@Qk@O{Bk@e@KwA_@{G_BoBg@i@MgCo@kA[IA[GeAUqAYyBi@}A_@u@SkAY]ImAMuEu@m@IcAMKA]MyAKyAS_AMy@Ou@MmBo@g@OA?{Ac@eAY{I_CqEmAu@QwBk@}Bo@cCo@cBc@sA[{DgAaBa@iIyBeCs@wHkBs@SmAg@MG_@Ms@GC@OBG?GAIAGECGAGEUAO@KFOLIR?NBNk@@ANYBCjAoAhBmB|CoFJO^eAbCkAzBsFDIb@eAVe@NSd@e@f@s@d@w@f@sAd@cAj@aAP]Zo@No@Jc@Fo@F{@BUFu@Do@V}E?E@E`CyGHU~CsIPUNKPKz@YlBQhAQtAITEFIDIOOOMGGEE][MKc@g@oBmCEEEG{@y@u@m@e@_@EEYSWQw@m@WSECECEEWSAAUQQOg@_@",
+ "selfOverlap": 0.025,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.649517,
+   "longitude": 0.05703,
+   "heading": 207.4
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.641855,
+   "longitude": 0.057617,
+   "heading": 162.8
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.63546,
+   "longitude": 0.055722,
+   "heading": 214.2
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.634451,
+   "longitude": 0.056358,
+   "heading": 120.8
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.633957,
+   "longitude": 0.058043,
+   "heading": 100.8
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.632451,
+   "longitude": 0.053047,
+   "heading": 214.4
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.626971,
+   "longitude": 0.044048,
+   "heading": 262.5
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.628671,
+   "longitude": 0.032083,
+   "heading": 310.8
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.636984,
+   "longitude": 0.033015,
+   "heading": 12.3
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.645893,
+   "longitude": 0.035775,
+   "heading": 12.9
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 51.655005,
+   "longitude": 0.039167,
+   "heading": 16.7
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 51.649934,
+   "longitude": 0.048775,
+   "heading": 99.9
+  },
+  {
+   "name": "Loughton (London) test centre",
+   "latitude": 51.649517,
+   "longitude": 0.05703,
+   "heading": 27.4
+  }
+ ],
+ "contentHash": "eb455a2fc458bf14",
+ "situations": {
+  "roundabouts": 1,
+  "trafficSignals": 11,
+  "stopSigns": 0,
+  "giveWaySigns": 1,
+  "railwayCrossings": 0,
+  "leftTurns": 7,
+  "rightTurns": 5,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 4696,
+   "tertiary": 3143,
+   "street": 1349,
+   "secondary": 1054,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "30 mph": 7327,
+   "40 mph": 2914
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Epping New Road",
+   "Palmerston Road",
+   "Earl's Path",
+   "Valley Hill",
+   "High Road",
+   "Loughton Way"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southwest on High Road/A121.",
+   "name": "High Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 142,
+   "duration": 47,
+   "location": [
+    51.649517,
+    0.05703
+   ]
+  },
+  {
+   "instruction": "Turn left onto Brooklyn Avenue.",
+   "name": "Brooklyn Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 438,
+   "duration": 68,
+   "location": [
+    51.648379,
+    0.056097
+   ]
+  },
+  {
+   "instruction": "Turn left onto Brook Road.",
+   "name": "Brook Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 239,
+   "duration": 62,
+   "location": [
+    51.644893,
+    0.05605
+   ]
+  },
+  {
+   "instruction": "Turn right onto Alderton Hill.",
+   "name": "Alderton Hill",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 79,
+   "duration": 19,
+   "location": [
+    51.643153,
+    0.057925
+   ]
+  },
+  {
+   "instruction": "Turn left onto Roding Road.",
+   "name": "Roding Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 132,
+   "duration": 20,
+   "location": [
+    51.642941,
+    0.056834
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Roding Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.641862,
+    0.057614
+   ]
+  },
+  {
+   "instruction": "Drive south on Roding Road.",
+   "name": "Roding Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 429,
+   "duration": 118,
+   "location": [
+    51.641862,
+    0.057614
+   ]
+  },
+  {
+   "instruction": "Turn right onto Valley Hill.",
+   "name": "Valley Hill",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 548,
+   "duration": 69,
+   "location": [
+    51.638847,
+    0.061433
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Valley Hill",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.63546,
+    0.055722
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Valley Hill.",
+   "name": "Valley Hill",
+   "type": "depart",
+   "modifier": "",
+   "distance": 74,
+   "duration": 9,
+   "location": [
+    51.63546,
+    0.055722
+   ]
+  },
+  {
+   "instruction": "Turn left onto Greensted Road.",
+   "name": "Greensted Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 96,
+   "duration": 19,
+   "location": [
+    51.634893,
+    0.055163
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Greensted Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.634451,
+    0.056358
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Greensted Road.",
+   "name": "Greensted Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 130,
+   "duration": 21,
+   "location": [
+    51.634451,
+    0.056358
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Greensted Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.633957,
+    0.058043
+   ]
+  },
+  {
+   "instruction": "Drive east on Greensted Road.",
+   "name": "Greensted Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 75,
+   "duration": 14,
+   "location": [
+    51.633957,
+    0.058043
+   ]
+  },
+  {
+   "instruction": "Make a sharp left to stay on Greensted Road.",
+   "name": "Greensted Road",
+   "type": "continue",
+   "modifier": "sharp left",
+   "distance": 50,
+   "duration": 9,
+   "location": [
+    51.63356,
+    0.058714
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Greensted Road.",
+   "name": "Greensted Road",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 88,
+   "duration": 16,
+   "location": [
+    51.633939,
+    0.059102
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Greensted Road.",
+   "name": "Greensted Road",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 233,
+   "duration": 48,
+   "location": [
+    51.633946,
+    0.058134
+   ]
+  },
+  {
+   "instruction": "Turn left onto Valley Hill.",
+   "name": "Valley Hill",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 310,
+   "duration": 27,
+   "location": [
+    51.634893,
+    0.055163
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Valley Hill",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.632451,
+    0.053047
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Loughton Way.",
+   "name": "Loughton Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 706,
+   "duration": 120,
+   "location": [
+    51.632451,
+    0.053047
+   ]
+  },
+  {
+   "instruction": "Turn right onto Palmerston Road/B170.",
+   "name": "Palmerston Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 286,
+   "duration": 49,
+   "location": [
+    51.627127,
+    0.048163
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Palmerston Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.626971,
+    0.044048
+   ]
+  },
+  {
+   "instruction": "Drive west on Palmerston Road/B170.",
+   "name": "Palmerston Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 768,
+   "duration": 132,
+   "location": [
+    51.626971,
+    0.044048
+   ]
+  },
+  {
+   "instruction": "Turn right onto High Road/A121.",
+   "name": "High Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 138,
+   "duration": 17,
+   "location": [
+    51.626986,
+    0.032996
+   ]
+  },
+  {
+   "instruction": "Turn left onto Church Road.",
+   "name": "Church Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 125,
+   "duration": 25,
+   "location": [
+    51.628156,
+    0.03365
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Church Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.628671,
+    0.032083
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Church Road.",
+   "name": "Church Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 138,
+   "duration": 39,
+   "location": [
+    51.628671,
+    0.032083
+   ]
+  },
+  {
+   "instruction": "Turn right onto Epping New Road/A104.",
+   "name": "Epping New Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 893,
+   "duration": 76,
+   "location": [
+    51.629137,
+    0.030323
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Epping New Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.636984,
+    0.033015
+   ]
+  },
+  {
+   "instruction": "Drive north on Epping New Road/A104.",
+   "name": "Epping New Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1011,
+   "duration": 79,
+   "location": [
+    51.636984,
+    0.033015
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Epping New Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.645893,
+    0.035775
+   ]
+  },
+  {
+   "instruction": "Drive north on Epping New Road/A104.",
+   "name": "Epping New Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1041,
+   "duration": 73,
+   "location": [
+    51.645893,
+    0.035775
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Epping New Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.655005,
+    0.039167
+   ]
+  },
+  {
+   "instruction": "Drive north on Epping New Road/A104.",
+   "name": "Epping New Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 47,
+   "duration": 6,
+   "location": [
+    51.655005,
+    0.039167
+   ]
+  },
+  {
+   "instruction": "Enter Robin Hood Roundabout and take the 3rd exit onto Earl's Path.",
+   "name": "Earl's Path",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 994,
+   "duration": 94,
+   "location": [
+    51.65542,
+    0.039283
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Earl's Path",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.649934,
+    0.048775
+   ]
+  },
+  {
+   "instruction": "Drive east on Forest Road.",
+   "name": "Forest Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 603,
+   "duration": 129,
+   "location": [
+    51.649934,
+    0.048775
+   ]
+  },
+  {
+   "instruction": "Turn left onto High Road/A121.",
+   "name": "High Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 429,
+   "duration": 109,
+   "location": [
+    51.64621,
+    0.053889
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.649517,
+    0.05703
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "344 geometry points over 12 connected sections; largest checkpoint snap 0.8 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T11:39:11Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T11:39:11Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "25 min, 6.4 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T11:39:11Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "1 roundabouts, 11 signal-controlled junctions, 12 turns, 2 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T11:39:11Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T11:39:11Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "fail",
+   "detail": "checkpoints reproduce only 93% of the route (0.7% length change)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T11:39:11Z",
+   "blocking": true
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T11:39:11Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 2% of its own roads; shares 92% with loughton-london-g11; near-duplicate of higher-scoring loughton-london-g11",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T11:39:21Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.644893,
+    0.05605
+   ],
+   "missedInstruction": "Turn left onto Brook Road.",
+   "wrongExitBearing": 318,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 2,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 3,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    51.642941,
+    0.056834
+   ],
+   "missedInstruction": "Turn left onto Roding Road.",
+   "wrongExitBearing": 265,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 111,
+   "connectorMetres": 479,
+   "connector": "ynezH{|IBh@@\\FnA@FH|ABp@@NF@DFBH?JAJCFEDG?EAEGCI?I@KBGDEDAAOCq@I}AAGGoAA]GqAAKAICq@AUCU?MRQr@k@bAm@NQPGh@U"
+  },
+  {
+   "at": [
+    51.634893,
+    0.055163
+   ],
+   "missedInstruction": "Turn left onto Valley Hill.",
+   "wrongExitBearing": 27,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 89,
+   "connectorMetres": 591,
+   "connector": "}_dzHqzISUa@c@u@_Aq@eAe@lACLAH@RDHbAxALDHADEh@uA`@b@\\`@XZZXZVzA{FbAuDNu@HwA"
+  },
+  {
+   "at": [
+    51.626986,
+    0.032996
+   ],
+   "missedInstruction": "Turn right onto High Road/A121.",
+   "wrongExitBearing": 201,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 125,
+   "connectorMetres": 729,
+   "connector": "ohbzH}jE~@|@HFCNEXK|@KpBGpBAPKtE?LqBe@MCiA[aCk@cAUFg@Di@Jo@D_@|@eFc@WyA{@ARCJCJCHIR"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 216,
+  "loopRadiusMetres": 2119,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    51.632468,
+    0.057525
+   ],
+   [
+    51.646322,
+    0.035933
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "loughton-london-g01": 0.094,
+  "loughton-london-g02": 0.088,
+  "loughton-london-g03": 0.0,
+  "loughton-london-g04": 0.0,
+  "loughton-london-g05": 0.0,
+  "loughton-london-g06": 0.273,
+  "loughton-london-g07": 0.273,
+  "loughton-london-g08": 0.288,
+  "loughton-london-g09": 0.652,
+  "loughton-london-g11": 0.918,
+  "loughton-london-g12": 0.608,
+  "loughton-london-g13": 0.27,
+  "loughton-london-g14": 0.088,
+  "loughton-london-g15": 0.094
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Valid for the iOS navigation engine: checkpoints reproduce only 93% of the route (0.7% length change)",
+  "Similarity to other routes and self-repetition: repeats 2% of its own roads; shares 92% with loughton-london-g11; near-duplicate of higher-scoring loughton-london-g11"
+ ],
+ "score": 53.3,
+ "version": 1,
+ "generatedAt": "2026-12-22T11:39:21Z"
+}

@@ -1,0 +1,817 @@
+{
+ "id": "clacton-on-sea-g09",
+ "centreId": "clacton-on-sea",
+ "vehicle": "car",
+ "sector": 192,
+ "title": "West Road and Marine Parade West",
+ "distanceMetres": 8758,
+ "durationSeconds": 1058,
+ "geometry": "e`c{Hed`Fb@c@x@}@f@m@JMVWBCDEj@q@f@m@HKTU\\_@PSd@i@`BiBJMJKJK|@cA`@a@DELOLODEb@g@tA_BhBqBTWNQNYNQHQPk@BOBK@G@O@S?A@I@GDQBWGa@EUEUGUI[a@yAMc@Qe@GFqAbAqAnAn@|BPl@h@fBFP@J@P?TCRHDDFDJDJ?@DJTWNQNYNQHQPk@BOBK@G@ODIBIBCFCH?DVH`@FRH\\@BFRJVLZRb@JTJVFRF\\Hb@FXDRFPDLJRR^FNFRBTJnAJz@Hl@Lr@@LFZJh@Ln@Nf@Th@^x@LVFb@RXRf@h@zAh@pA^`AFLDL~@`CFNJT\\z@Rh@@DNVDHXXFFTX`@j@NZL\\FPVbADLT|@HZ\\lAFRRt@h@vBNj@d@`Br@zBp@rBh@pA^|@P^^bALVBFH\\B^@b@Ej@CVSnAa@bCSdAQjAMnAMxAGfACfA@dA@|ALnB@R\\bCb@bB\\nAPt@h@bCDXP~@P|@DZDZJx@J`AHfAFvAD|A@bAAhB?h@Ej@Ip@Kn@a@rBe@bC[pBUbBQjBQjCKpBIpCCjAArAAvA?F@bBHrBThCDp@Dv@PxI?r@PFV?HA~@Gn@?b@FRF?X@ZDTRjA?BVbBHf@Jn@Lr@Jn@Jp@FZDXNnANnATGj@SZQDCVYLMFIFKR]DKFMHSBGNg@BGHOHWBCR_@R[FIBCLM^[DC??`@YRGTCLB@SAIe@}BAEe@}Ba@kBYL]NE@YLGB[NG@QH[LOBe@BSBM@WBM@U@O@c@Da@Dk@D]CSGc@Go@?_AFI@W?QG?s@QyIEw@Eq@UiCIsBAcB@_B@sABkABgADiAJqBPkCPkBTcBZqBd@cC`@sBJo@Hq@Dk@?i@@iBAcAE}AGwAIgAKaAKy@E[E[Q}@Q_AEYWTIDwBC{ACmFKcACaBGqACoEKyCmJsAkEkBoGy@uCi@iBq@_CIQMOQMgBoAq@_@QKu@]iAg@e@Uc@SiAg@GCq@[YQQMSUWa@KUM]K_@GYKo@S_CIo@GQOCBc@BkA?UCaACUEe@Kc@ESYkBCm@?a@_@EFc@HgAJiAXqDBWRiCPaCuBi@eCm@IK]IC@E?IECGAGAKBMDIDCBALSRUb@g@PU",
+ "selfOverlap": 0.204,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.794106,
+   "longitude": 1.152831,
+   "heading": 147.4
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.791646,
+   "longitude": 1.155513,
+   "heading": 145.2
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.790672,
+   "longitude": 1.156557,
+   "heading": 145.9
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.790217,
+   "longitude": 1.159066,
+   "heading": 237.9
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.785503,
+   "longitude": 1.150182,
+   "heading": 232.8
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.782979,
+   "longitude": 1.137999,
+   "heading": 258.6
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.782758,
+   "longitude": 1.124602,
+   "heading": 271.4
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.778785,
+   "longitude": 1.118712,
+   "heading": 153.8
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.782695,
+   "longitude": 1.126205,
+   "heading": 96.6
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.784954,
+   "longitude": 1.135394,
+   "heading": 2.4
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 51.791453,
+   "longitude": 1.143062,
+   "heading": 18.1
+  },
+  {
+   "name": "Clacton-on-Sea test centre",
+   "latitude": 51.794106,
+   "longitude": 1.152831,
+   "heading": 144.5
+  }
+ ],
+ "contentHash": "f396224648efcbf3",
+ "situations": {
+  "roundabouts": 1,
+  "trafficSignals": 5,
+  "stopSigns": 0,
+  "giveWaySigns": 1,
+  "railwayCrossings": 0,
+  "leftTurns": 12,
+  "rightTurns": 6,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 7162,
+   "trunk": 930,
+   "street": 666,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "30 mph": 6520,
+   "40 mph": 2238
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "West Road",
+   "Marine Parade West",
+   "Marine Parade East",
+   "Carnarvon Road",
+   "Leas Road",
+   "Cherry Tree Avenue"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southeast on A133/Carnarvon Road.",
+   "name": "Carnarvon Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 330,
+   "duration": 42,
+   "location": [
+    51.794106,
+    1.152831
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Carnarvon Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.791646,
+    1.155513
+   ]
+  },
+  {
+   "instruction": "Drive southeast on A133/Carnarvon Road.",
+   "name": "Carnarvon Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 130,
+   "duration": 25,
+   "location": [
+    51.791646,
+    1.155513
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Carnarvon Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.790672,
+    1.156557
+   ]
+  },
+  {
+   "instruction": "Drive southeast on A133/Carnarvon Road. Continue on A133.",
+   "name": "Carnarvon Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 254,
+   "duration": 28,
+   "location": [
+    51.790672,
+    1.156557
+   ]
+  },
+  {
+   "instruction": "Turn left onto Marine Parade East.",
+   "name": "Marine Parade East",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 116,
+   "duration": 22,
+   "location": [
+    51.789078,
+    1.159017
+   ]
+  },
+  {
+   "instruction": "Turn left onto Harold Road.",
+   "name": "Harold Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 111,
+   "duration": 20,
+   "location": [
+    51.789595,
+    1.160479
+   ]
+  },
+  {
+   "instruction": "Turn left onto Church Road.",
+   "name": "Church Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 52,
+   "duration": 11,
+   "location": [
+    51.790464,
+    1.159703
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Church Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.790217,
+    1.159066
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Church Road.",
+   "name": "Church Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 94,
+   "duration": 13,
+   "location": [
+    51.790217,
+    1.159066
+   ]
+  },
+  {
+   "instruction": "Turn left onto Holland Road.",
+   "name": "Holland Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 27,
+   "duration": 9,
+   "location": [
+    51.789883,
+    1.157867
+   ]
+  },
+  {
+   "instruction": "Turn left onto A133/Anglefield.",
+   "name": "Anglefield",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 116,
+   "duration": 25,
+   "location": [
+    51.789708,
+    1.157606
+   ]
+  },
+  {
+   "instruction": "Turn right onto Marine Parade East.",
+   "name": "Marine Parade East",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 716,
+   "duration": 91,
+   "location": [
+    51.789005,
+    1.158749
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Marine Parade East",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.785503,
+    1.150182
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Marine Parade West.",
+   "name": "Marine Parade West",
+   "type": "depart",
+   "modifier": "",
+   "distance": 973,
+   "duration": 94,
+   "location": [
+    51.785503,
+    1.150182
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Marine Parade West",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.782979,
+    1.137999
+   ]
+  },
+  {
+   "instruction": "Drive west on West Road.",
+   "name": "West Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 973,
+   "duration": 84,
+   "location": [
+    51.782979,
+    1.137999
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "West Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.782758,
+    1.124602
+   ]
+  },
+  {
+   "instruction": "Drive west on West Road.",
+   "name": "West Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 301,
+   "duration": 24,
+   "location": [
+    51.782758,
+    1.124602
+   ]
+  },
+  {
+   "instruction": "Turn left onto Golf Green Road.",
+   "name": "Golf Green Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 123,
+   "duration": 13,
+   "location": [
+    51.782437,
+    1.120271
+   ]
+  },
+  {
+   "instruction": "Turn right onto Crossways.",
+   "name": "Crossways",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 260,
+   "duration": 29,
+   "location": [
+    51.781339,
+    1.120202
+   ]
+  },
+  {
+   "instruction": "Turn left onto Meadow Way.",
+   "name": "Meadow Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 246,
+   "duration": 30,
+   "location": [
+    51.780548,
+    1.116661
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Meadow Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.778805,
+    1.118696
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Meadow Way.",
+   "name": "Meadow Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 53,
+   "duration": 6,
+   "location": [
+    51.778805,
+    1.118696
+   ]
+  },
+  {
+   "instruction": "Turn left onto Jasmine Way.",
+   "name": "Jasmine Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 151,
+   "duration": 31,
+   "location": [
+    51.77835,
+    1.118871
+   ]
+  },
+  {
+   "instruction": "Turn left onto Golf Green Road.",
+   "name": "Golf Green Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 400,
+   "duration": 45,
+   "location": [
+    51.778907,
+    1.120848
+   ]
+  },
+  {
+   "instruction": "Turn right onto West Road.",
+   "name": "West Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 412,
+   "duration": 41,
+   "location": [
+    51.782437,
+    1.120271
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "West Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.782695,
+    1.126205
+   ]
+  },
+  {
+   "instruction": "Drive east on West Road.",
+   "name": "West Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 663,
+   "duration": 54,
+   "location": [
+    51.782695,
+    1.126205
+   ]
+  },
+  {
+   "instruction": "Turn left onto Cherry Tree Avenue.",
+   "name": "Cherry Tree Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 310,
+   "duration": 38,
+   "location": [
+    51.782192,
+    1.135412
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cherry Tree Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.784954,
+    1.135394
+   ]
+  },
+  {
+   "instruction": "Drive north on Cherry Tree Avenue.",
+   "name": "Cherry Tree Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 216,
+   "duration": 20,
+   "location": [
+    51.784954,
+    1.135394
+   ]
+  },
+  {
+   "instruction": "Turn right onto Leas Road.",
+   "name": "Leas Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 757,
+   "duration": 88,
+   "location": [
+    51.786892,
+    1.135513
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Leas Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.791453,
+    1.143062
+   ]
+  },
+  {
+   "instruction": "Drive north on Alton Park Road.",
+   "name": "Alton Park Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 278,
+   "duration": 40,
+   "location": [
+    51.791453,
+    1.143062
+   ]
+  },
+  {
+   "instruction": "Turn right onto St Osyth Road.",
+   "name": "St Osyth Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 180,
+   "duration": 30,
+   "location": [
+    51.793107,
+    1.145645
+   ]
+  },
+  {
+   "instruction": "Turn left onto Old Road.",
+   "name": "Old Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 17,
+   "duration": 3,
+   "location": [
+    51.793383,
+    1.148158
+   ]
+  },
+  {
+   "instruction": "Turn right onto Meredith Road.",
+   "name": "Meredith Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 231,
+   "duration": 56,
+   "location": [
+    51.793535,
+    1.14819
+   ]
+  },
+  {
+   "instruction": "Turn left onto Wellesley Road.",
+   "name": "Wellesley Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 167,
+   "duration": 25,
+   "location": [
+    51.793047,
+    1.151454
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto A133/Carnarvon Road.",
+   "name": "Carnarvon Road",
+   "type": "roundabout",
+   "modifier": "straight",
+   "distance": 100,
+   "duration": 22,
+   "location": [
+    51.794507,
+    1.152005
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Carnarvon Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.794106,
+    1.152831
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "416 geometry points over 11 connected sections; largest checkpoint snap 2.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T11:31:35Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T11:31:35Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "18 min, 5.4 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T11:31:35Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "1 roundabouts, 5 signal-controlled junctions, 18 turns, 2 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T11:31:35Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T11:31:35Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "12 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 2.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T11:31:35Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T11:31:35Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 20% of its own roads; shares 98% with clacton-on-sea-g08; near-duplicate of higher-scoring clacton-on-sea-g06",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T11:31:45Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.789078,
+    1.159017
+   ],
+   "missedInstruction": "Turn left onto Marine Parade East.",
+   "wrongExitBearing": 246,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 74,
+   "connectorMetres": 445,
+   "connector": "c_b{HueaFFRJVGLIFK@UEOCK?A?G?E?E@GECECK?G?OPk@BOBK@G@O@S?A@I@GDQBWGa@EUEUGUI[a@yAMc@Qe@GFqAbAqAnAn@|B"
+  },
+  {
+   "at": [
+    51.789883,
+    1.157867
+   ],
+   "missedInstruction": "Turn left onto Holland Road.",
+   "wrongExitBearing": 15,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 202,
+   "connectorMetres": 1296,
+   "connector": "_ib{HieaFMIqAu@i@Ui@Qi@SYQe@_@FOHMHGZIlA_@DA|Bs@FEpAoApAcAFGPd@Lb@`@xAHZFTDTDTF`@F^FTDVH`@FRH\\@BFRJVLZRb@JTJVFRF\\Hb@FXDRFPDLJRR^FNFRBTJnAJz@Hl@Lr@@LFZJh@Ln@Nf@Th@^x@LVFb@RXRf@h@zAh@pA^`AFLDL~@`CFNJT\\z@Rh@"
+  },
+  {
+   "at": [
+    51.781339,
+    1.120202
+   ],
+   "missedInstruction": "Turn right onto Crossways.",
+   "wrongExitBearing": 183,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 71,
+   "connectorMetres": 572,
+   "connector": "_m`{H_xyE?Oa@Dk@D]C?X@ZDTRjA?BVbBHf@Jn@Lr@Jn@Jp@FZDXNnANnATGj@SZQDCVYLMFIFKR]DKFMHSBGNg@BGHOHWBCR_@R[FIBCLM^[DC"
+  },
+  {
+   "at": [
+    51.782437,
+    1.120271
+   ],
+   "missedInstruction": "Turn right onto West Road.",
+   "wrongExitBearing": 353,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 168,
+   "connectorMetres": 1281,
+   "connector": "qz`{HkxyEkABaADwDPs@Lq@Lo@NQFSD@`@v@Mx@a@bBUxAIp@Cp@BNEN]hAChAC`@EPFV?HA~@Gn@?b@FRF?X@ZDTRjA?BVbBHf@Jn@Lr@Jn@Jp@FZDXNnANnATGj@SZQDCVYLMFIFKR]DKFMHSBGNg@BGHOHWBCR_@R[FIBCLM^[DC"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 192,
+  "loopRadiusMetres": 2905,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    51.789378,
+    1.159941
+   ],
+   [
+    51.78414,
+    1.147458
+   ],
+   [
+    51.780549,
+    1.116661
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "clacton-on-sea-g01": 0.0,
+  "clacton-on-sea-g02": 0.0,
+  "clacton-on-sea-g03": 0.0,
+  "clacton-on-sea-g04": 0.0,
+  "clacton-on-sea-g05": 0.654,
+  "clacton-on-sea-g06": 0.887,
+  "clacton-on-sea-g07": 0.912,
+  "clacton-on-sea-g08": 0.983,
+  "clacton-on-sea-g10": 0.679,
+  "clacton-on-sea-g11": 0.654,
+  "clacton-on-sea-g12": 0.654,
+  "clacton-on-sea-g13": 0.679,
+  "clacton-on-sea-g14": 0.567,
+  "clacton-on-sea-g15": 0.0
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Estimated duration and distance: 18 min, 5.4 miles (target about 30 min; free-flow estimate, real traffic varies)",
+  "Similarity to other routes and self-repetition: repeats 20% of its own roads; shares 98% with clacton-on-sea-g08; near-duplicate of higher-scoring clacton-on-sea-g06"
+ ],
+ "score": 35.7,
+ "version": 1,
+ "generatedAt": "2026-12-22T11:31:45Z"
+}

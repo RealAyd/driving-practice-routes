@@ -1,0 +1,735 @@
+{
+ "id": "lowestoft-mobbs-way-g13",
+ "centreId": "lowestoft-mobbs-way",
+ "vehicle": "car",
+ "sector": 288,
+ "title": "Flixton Road and Hall Lane",
+ "distanceMetres": 10144,
+ "durationSeconds": 1010,
+ "geometry": "ojj_IoxmI[mDIq@KqAGe@MaAKmACa@O}CSuChBe@pBm@d@It@CnA?vCFV@f@RRJ?`@BZNnBFhAB`@@\\@J@\\F~@?JN`ABRL`A?HFp@HpA@ZDj@Fl@VfCJnABTJlA^zANv@DXD^D\\@f@A`@CZEd@SrA[~A[~A[xBETKjAEfA?|@?v@LdDV|CJz@Hj@BZFz@Bx@FnAVxFBd@BZJdCLlCAP?JOEQAwDP{@HkEd@MDGLCRDpBARGNMJaDVm@D_H^kAB}C]gCYOBmDoV_@oCgAoHMs@Ym@WQ[EqBFYEUMU_@y@wCO{A?IE{ABkBAs@A]GUOR_@?oBS[C]CWHOXEd@G|@GdBAtBDjCKtBQ`B[hBgArDi@v@GJa@b@u@n@_Aj@a@TgCfBi@Rc@HeEd@eBJuBM}@Og@K_DmBwB_A[OeBo@cBy@YGUBUH[TcBrBaArAGHkAtAg@dAk@`Aa@h@i@f@e@f@MLg@ZiFnAwItBaD|@w@X}BaJ\\]ZUCMEYG]EWI}@COEOGQSi@GQUb@OVSNNn@ZpAb@nB|B`Jv@Y`D}@vIuBhFoAf@[LMd@g@h@g@`@i@j@aAf@eAjAuAhA}AvAeBJMZUTITCXFbBx@dBn@ZNvB~@~ClBf@J|@NtBLdBKdEe@b@Ih@SfCgB`@U~@k@t@o@`@c@p@cAfAsD??ZiBPaBJuBEkC@uBFeBF}@De@NYVI\\BZBnBR^?NSFc@?}@@qAI_CW{CS{BM_AY_BW{AMkA?oAHq@Nq@Pi@JWzAiD|@}Bl@kB@E@GLq@Hu@PcC@a@A_BCCCE?GAG@GBEBEBAB?BBBBBFNLNLrCnATHbEvAh@Nb@Nt@B\\BjAI|@E~@C\\CVEhBQ`AIRtCN|CB`@JlAL`AFd@JpAHp@ZlD",
+ "selfOverlap": 0.35,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 52.48696,
+   "longitude": 1.714161,
+   "heading": 74.8
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 52.483691,
+   "longitude": 1.713301,
+   "heading": 255.9
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 52.484664,
+   "longitude": 1.70101,
+   "heading": 354.2
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 52.491343,
+   "longitude": 1.704215,
+   "heading": 69.3
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 52.495755,
+   "longitude": 1.704134,
+   "heading": 320.5
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 52.50427,
+   "longitude": 1.702954,
+   "heading": 322.4
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 52.510745,
+   "longitude": 1.70187,
+   "heading": 241.3
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 52.503499,
+   "longitude": 1.70388,
+   "heading": 144.9
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 52.495179,
+   "longitude": 1.705366,
+   "heading": 113.2
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 52.492831,
+   "longitude": 1.71726,
+   "heading": 115.0
+  },
+  {
+   "name": "Lowestoft(Mobbs Way) test centre",
+   "latitude": 52.48696,
+   "longitude": 1.714161,
+   "heading": 254.8
+  }
+ ],
+ "contentHash": "092d06766323586e",
+ "situations": {
+  "roundabouts": 1,
+  "trafficSignals": 0,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 5,
+  "rightTurns": 7,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "secondary": 6125,
+   "tertiary": 2445,
+   "street": 1574,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "30 mph": 6664,
+   "40 mph": 642
+  },
+  "unknownSpeedLimitMetres": 2838,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Flixton Road",
+   "Hall Lane",
+   "Sands Lane",
+   "Gorleston Road",
+   "Church Lane",
+   "Mobbs Way"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive east on Mobbs Way.",
+   "name": "Mobbs Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 290,
+   "duration": 62,
+   "location": [
+    52.48696,
+    1.714161
+   ]
+  },
+  {
+   "instruction": "Turn right onto Gorleston Road/B1375.",
+   "name": "Gorleston Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 355,
+   "duration": 41,
+   "location": [
+    52.487582,
+    1.718313
+   ]
+  },
+  {
+   "instruction": "Turn right onto Sands Lane.",
+   "name": "Sands Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 369,
+   "duration": 40,
+   "location": [
+    52.484437,
+    1.718589
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Sands Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.483691,
+    1.713301
+   ]
+  },
+  {
+   "instruction": "Drive west on Sands Lane.",
+   "name": "Sands Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 859,
+   "duration": 86,
+   "location": [
+    52.483691,
+    1.713301
+   ]
+  },
+  {
+   "instruction": "Turn right onto Church Lane.",
+   "name": "Church Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 156,
+   "duration": 27,
+   "location": [
+    52.483271,
+    1.701107
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Church Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.484664,
+    1.70101
+   ]
+  },
+  {
+   "instruction": "Drive north on Church Lane.",
+   "name": "Church Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 690,
+   "duration": 73,
+   "location": [
+    52.484664,
+    1.70101
+   ]
+  },
+  {
+   "instruction": "Turn right onto Hall Lane.",
+   "name": "Hall Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 324,
+   "duration": 34,
+   "location": [
+    52.490314,
+    1.699739
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hall Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.491343,
+    1.704215
+   ]
+  },
+  {
+   "instruction": "Drive east on Hall Lane.",
+   "name": "Hall Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 490,
+   "duration": 47,
+   "location": [
+    52.491343,
+    1.704215
+   ]
+  },
+  {
+   "instruction": "Turn left onto Flixton Road/B1074.",
+   "name": "Flixton Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 524,
+   "duration": 48,
+   "location": [
+    52.493519,
+    1.709357
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Flixton Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.495755,
+    1.704134
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Flixton Road/B1074.",
+   "name": "Flixton Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1014,
+   "duration": 82,
+   "location": [
+    52.495755,
+    1.704134
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Flixton Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.50427,
+    1.702954
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Flixton Road/B1074.",
+   "name": "Flixton Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 686,
+   "duration": 48,
+   "location": [
+    52.50427,
+    1.702954
+   ]
+  },
+  {
+   "instruction": "Turn right onto Hall Road.",
+   "name": "Hall Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 139,
+   "duration": 12,
+   "location": [
+    52.509932,
+    1.699537
+   ]
+  },
+  {
+   "instruction": "Turn right onto Lakeside Rise.",
+   "name": "Lakeside Rise",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 37,
+   "duration": 5,
+   "location": [
+    52.510559,
+    1.701311
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Lakeside Rise.",
+   "name": "Lakeside Rise",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 102,
+   "duration": 13,
+   "location": [
+    52.510268,
+    1.701566
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Lakeside Rise.",
+   "name": "Lakeside Rise",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 41,
+   "duration": 5,
+   "location": [
+    52.510671,
+    1.702895
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hall Road.",
+   "name": "Hall Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 50,
+   "duration": 11,
+   "location": [
+    52.510957,
+    1.702522
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hall Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.510745,
+    1.70187
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Hall Road.",
+   "name": "Hall Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 182,
+   "duration": 21,
+   "location": [
+    52.510745,
+    1.70187
+   ]
+  },
+  {
+   "instruction": "Turn left onto Flixton Road/B1074.",
+   "name": "Flixton Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 792,
+   "duration": 61,
+   "location": [
+    52.509932,
+    1.699537
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Flixton Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.503499,
+    1.70388
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Flixton Road/B1074.",
+   "name": "Flixton Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1011,
+   "duration": 79,
+   "location": [
+    52.503499,
+    1.70388
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Flixton Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.495193,
+    1.705312
+   ]
+  },
+  {
+   "instruction": "Drive east on Flixton Road/B1074.",
+   "name": "Flixton Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 422,
+   "duration": 32,
+   "location": [
+    52.495193,
+    1.705312
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hall Lane/B1074.",
+   "name": "Hall Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 597,
+   "duration": 53,
+   "location": [
+    52.493519,
+    1.709357
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hall Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.492831,
+    1.71726
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Hall Lane/B1074.",
+   "name": "Hall Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 95,
+   "duration": 9,
+   "location": [
+    52.492831,
+    1.71726
+   ]
+  },
+  {
+   "instruction": "Move left.",
+   "name": "",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 33,
+   "duration": 11,
+   "location": [
+    52.492607,
+    1.71861
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Gorleston Road/B1375.",
+   "name": "Gorleston Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 596,
+   "duration": 59,
+   "location": [
+    52.492618,
+    1.719092
+   ]
+  },
+  {
+   "instruction": "Turn right onto Mobbs Way.",
+   "name": "Mobbs Way",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 290,
+   "duration": 48,
+   "location": [
+    52.487582,
+    1.718313
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mobbs Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.48696,
+    1.714161
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "303 geometry points over 10 connected sections; largest checkpoint snap 4.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T11:44:26Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-22T11:44:26Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "17 min, 6.3 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-22T11:44:26Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "1 roundabouts, 0 signal-controlled junctions, 12 turns, 2 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-22T11:44:26Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-22T11:44:26Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "11 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-22T11:44:26Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-22T11:44:26Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 35% of its own roads; shares 100% with lowestoft-mobbs-way-g14",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-22T11:44:29Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    52.484437,
+    1.718589
+   ],
+   "missedInstruction": "Turn right onto Sands Lane.",
+   "wrongExitBearing": 182,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 191,
+   "connectorMetres": 1730,
+   "connector": "mwi_ImsnIjA^RFt@V\\Jx@\\n@V`Bp@rAv@tCfBz@j@~@`@h@LZJhBXHDP@JJNCTBRKHIJMFIBMDIHEF?HDDDBJ?B@L?NELGFGDE?GCKBQAIAWEUCOBKKQAIEiBY[Ki@M_Aa@{@k@uCgBsAw@aBq@o@Wy@]]Ku@WSGuAc@e@Mc@GU@?`@BZNnBFhAB`@@\\@J@\\F~@?JN`ABRL`A?HFp@HpA@ZDj@Fl@VfCJnA"
+  },
+  {
+   "at": [
+    52.490314,
+    1.699739
+   ],
+   "missedInstruction": "Turn right onto Hall Lane.",
+   "wrongExitBearing": 258,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 146,
+   "connectorMetres": 1268,
+   "connector": "i~j_IiyjIJd@`@jA`C|EpAtAXFp@KNK~A}@d@a@JEPEvADPE@{ADgBHwF_H^kAB}C]gCYOBmDoV_@oC"
+  },
+  {
+   "at": [
+    52.509932,
+    1.699537
+   ],
+   "missedInstruction": "Turn right onto Hall Road.",
+   "wrongExitBearing": 338,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 177,
+   "connectorMetres": 1672,
+   "connector": "e}n_Ia{jI[ReCpA_ClAw@l@g@RoBZGDGDCKG_@UeAwAeDm@qAWo@O[MWw@}@KOKSGSIWGWCWGw@Ey@Ei@Cc@Au@?gC?OCWSmAUwAIk@BIDSFOBIFIPW\\e@Vc@lA}BBElBeEh@mATc@RYJKNKTKNIPKNSLUNe@Vr@Pn@N|@|AxJ`DvPNn@ZpA"
+  },
+  {
+   "at": [
+    52.510957,
+    1.702522
+   ],
+   "missedInstruction": "Turn left onto Hall Road.",
+   "wrongExitBearing": 65,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 265,
+   "connectorMetres": 2414,
+   "connector": "}ao_IwtkIsBwK}AyJO}@Qo@Ws@Od@MTORQJOHUJOJKJSXUb@i@lAmBdECDmA|BWb@]d@QVGHCHGNERCHHj@TvARlABV?N?fC@t@Bb@Dh@Dx@Fv@BVFVHVFRJRJNv@|@LVNZVn@l@pAvAdDTdAF^BJFEFEnB[f@Sv@m@~BmAdCqA~BuAv@Y`D}@vIuBhFoAf@[LMd@g@h@g@`@i@j@aAf@eAjAuAhA}AvAeB"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 288,
+  "loopRadiusMetres": 1494,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    52.485897,
+    1.699808
+   ],
+   [
+    52.497409,
+    1.7028
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "lowestoft-mobbs-way-g01": 0.726,
+  "lowestoft-mobbs-way-g02": 0.669,
+  "lowestoft-mobbs-way-g03": 0.0,
+  "lowestoft-mobbs-way-g04": 0.0,
+  "lowestoft-mobbs-way-g05": 0.0,
+  "lowestoft-mobbs-way-g06": 0.0,
+  "lowestoft-mobbs-way-g07": 0.0,
+  "lowestoft-mobbs-way-g08": 0.0,
+  "lowestoft-mobbs-way-g09": 0.0,
+  "lowestoft-mobbs-way-g10": 0.226,
+  "lowestoft-mobbs-way-g11": 0.729,
+  "lowestoft-mobbs-way-g12": 0.748,
+  "lowestoft-mobbs-way-g14": 1.0,
+  "lowestoft-mobbs-way-g15": 0.252
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Estimated duration and distance: 17 min, 6.3 miles (target about 30 min; free-flow estimate, real traffic varies)",
+  "Similarity to other routes and self-repetition: repeats 35% of its own roads; shares 100% with lowestoft-mobbs-way-g14"
+ ],
+ "score": 21.5,
+ "version": 1,
+ "generatedAt": "2026-12-22T11:44:29Z"
+}
