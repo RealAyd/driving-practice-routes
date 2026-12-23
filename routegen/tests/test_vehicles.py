@@ -274,18 +274,21 @@ class ReviewFixTests(unittest.TestCase):
         with mock.patch.object(osm, "overpass", side_effect=RuntimeError("partial")):
             self.assertIsNone(osm.via_roads((52.0, -1.0), 1000))
 
-    def test_lorry_routes_cannot_be_published_until_the_app_supports_them(self):
+    def test_lorry_routes_publish_with_the_profile_the_app_routes_with(self):
         from routegen import publish
-        route = {"id": "watnall-lorry-g01", "vehicle": "lorry", "version": 1, "contentHash": "h", "classification": v.READY,
-                 "checks": [{"name": "x", "outcome": v.PASS, "checkedAt": AT}]}
-        decision = {"routeId": route["id"], "version": 1, "hash": "h", "byOwner": True, "decision": "approve", "at": AT}
         import datetime
+        route = {"id": "watnall-lorry-g01", "vehicle": "lorry", "version": 1, "contentHash": "h", "classification": v.READY,
+                 "title": "t", "checks": [{"name": "x", "outcome": v.PASS, "checkedAt": AT}],
+                 "checkpoints": [{"name": "a", "latitude": 53.0, "longitude": -1.2, "heading": 0}]}
+        decision = {"routeId": route["id"], "version": 1, "hash": "h", "byOwner": True, "decision": "approve", "at": AT}
         published, refused = publish.gate([route], [decision], datetime.datetime(2026, 12, 23, tzinfo=datetime.timezone.utc))
-        self.assertEqual(published, [])
-        self.assertIn("cannot navigate lorry", refused[0]["reasons"][0])
-        published, _ = publish.gate([dict(route, vehicle="motorcycle")], [decision],
-                                    datetime.datetime(2026, 12, 23, tzinfo=datetime.timezone.utc))
         self.assertEqual(len(published), 1)
+        self.assertEqual(refused, [])
+        # The app's seed carries exactly the generator's lorry limits and allows motorways.
+        self.assertEqual(publish.seed(route)["vehicle"], {"kind": "lorry", "avoidsMotorways": False, "maxHeightMetres": 4.0,
+                                                          "maxWidthMetres": 2.55, "maxWeightTonnes": 18})
+        self.assertEqual(publish.seed(dict(route, vehicle="motorcycle"))["vehicle"], {"kind": "motorcycle", "avoidsMotorways": True})
+        self.assertEqual(publish.seed({k: x for k, x in route.items() if k != "vehicle"})["vehicle"]["kind"], "car")
 
 
 class CentreEstateTests(unittest.TestCase):

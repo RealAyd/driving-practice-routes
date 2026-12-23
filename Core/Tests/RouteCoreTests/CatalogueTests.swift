@@ -73,4 +73,32 @@ final class CatalogueTests: XCTestCase {
         XCTAssertEqual(DistanceUnits.kilometres.length(9817), "9.8 km")
         XCTAssertEqual(DistanceUnits.miles.turnDistance(.nan), "")
     }
+    func testRouteVehicleFromCatalogue() throws {
+        let json = Data("""
+        {"centres": [{"id": "c", "name": "C", "address": "", "postcode": "", "latitude": 52, "longitude": -1}],
+         "routes": [
+          {"id": "a", "centreId": "c", "name": "a", "summary": "", "resource": "a", "status": "draft", "rehearsal": false},
+          {"id": "m", "centreId": "c", "name": "m", "summary": "", "resource": "m", "status": "draft", "rehearsal": false, "vehicle": "motorcycle"},
+          {"id": "l", "centreId": "c", "name": "l", "summary": "", "resource": "l", "status": "draft", "rehearsal": false, "vehicle": "lorry"},
+          {"id": "x", "centreId": "c", "name": "x", "summary": "", "resource": "x", "status": "draft", "rehearsal": false, "vehicle": "tractor"}]}
+        """.utf8)
+        let c = try JSONDecoder().decode(Catalogue.self, from: json)
+        XCTAssertEqual(c.routes.map(\.vehicleKind), [.car, .motorcycle, .lorry, .car])
+    }
+    func testVehicleProfileFromRouteFile() throws {
+        let lorry = try JSONDecoder().decode(VehicleProfile.self, from: Data("""
+        {"kind": "lorry", "avoidsMotorways": false, "maxHeightMetres": 4.0, "maxWidthMetres": 2.55, "maxWeightTonnes": 18}
+        """.utf8))
+        XCTAssertEqual(lorry.kind, .lorry)
+        XCTAssertFalse(lorry.avoidsMotorways)
+        XCTAssertEqual(lorry.maxHeightMetres, 4.0)
+        XCTAssertTrue(lorry.isValid)
+        let car = try JSONDecoder().decode(VehicleProfile.self, from: Data(#"{"kind": "car", "avoidsMotorways": true}"#.utf8))
+        XCTAssertEqual(car, .car)
+        XCTAssertTrue(car.isValid)
+        // A learner car or motorcycle must never be routed onto a motorway; a lorry needs its dimensions.
+        XCTAssertFalse(VehicleProfile(kind: .motorcycle, avoidsMotorways: false).isValid)
+        XCTAssertFalse(VehicleProfile(kind: .lorry, avoidsMotorways: false, maxHeightMetres: 4).isValid)
+        XCTAssertFalse(VehicleProfile(kind: .lorry, avoidsMotorways: false, maxHeightMetres: 12, maxWidthMetres: 2.55, maxWeightTonnes: 18).isValid)
+    }
 }

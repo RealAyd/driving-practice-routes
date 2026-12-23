@@ -28,6 +28,10 @@ public struct CatalogueRoute: Codable, Identifiable, Hashable, Sendable {
     public var approved: Bool { status.hasPrefix("approved") }
     /// Injected only into simulator test builds; never published.
     public var testOnly: Bool { status == "candidate_test_only" }
+    /// "car", "motorcycle" or "lorry"; absent in older catalogues (car).
+    public var vehicle: String? = nil
+    /// An unknown value reads as car rather than refusing the catalogue.
+    public var vehicleKind: VehicleKind { vehicle.flatMap(VehicleKind.init(rawValue:)) ?? .car }
 }
 
 public struct Catalogue: Codable, Equatable, Sendable {

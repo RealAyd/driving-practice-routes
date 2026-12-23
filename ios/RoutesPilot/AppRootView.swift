@@ -1,6 +1,7 @@
 import CoreLocation
 import RouteCore
 import SwiftUI
+import UIKit
 
 struct AppRootView: View {
     @StateObject private var model = PilotModel()
@@ -151,7 +152,8 @@ struct RouteRow: View {
 
     var body: some View {
         HStack(spacing: 14) {
-            Image(systemName: "car.fill").font(.title3).foregroundStyle(.teal).frame(width: 30)
+            Image(systemName: RouteRow.symbol(for: route.vehicleKind)).font(.title3).foregroundStyle(.teal).frame(width: 30)
+                .accessibilityLabel(route.vehicleKind.label)
             VStack(alignment: .leading, spacing: 4) {
                 Text(route.name).font(.headline)
                 Text(route.summary).font(.subheadline).foregroundStyle(.secondary)
@@ -163,6 +165,11 @@ struct RouteRow: View {
             Spacer()
             CompletionBadge(count: record.completions)
         }.padding(.vertical, 4)
+    }
+
+    /// The first symbol this iOS version has (the motorcycle symbol is not on every version).
+    static func symbol(for kind: VehicleKind) -> String {
+        kind.symbolNames.first { UIImage(systemName: $0) != nil } ?? "car.fill"
     }
 
     static func historyText(_ record: RouteRecord) -> String {

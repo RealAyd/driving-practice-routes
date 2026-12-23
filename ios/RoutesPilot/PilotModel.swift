@@ -12,6 +12,8 @@ struct RouteSeed: Decodable {
     struct Checkpoint: Decodable { let name: String; let point: RouteCore.Point; let heading: Double }
     let title: String
     let checkpoints: [Checkpoint]
+    /// Written by the route generator: the restrictions the route was checked with.
+    let vehicle: VehicleProfile?
     static func load(resource: String = "brentwood-pilot") throws -> RouteSeed {
         guard let url = Bundle.main.url(forResource: resource, withExtension: "json") else { throw PilotError.route }
         return try JSONDecoder().decode(Self.self, from: Data(contentsOf: url))
@@ -97,6 +99,9 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate, A
     @Published var canInjectMissedTurn = false
     /// The catalogue route being prepared or driven.
     @Published private(set) var currentRoute: CatalogueRoute?
+    /// Restrictions for every Mapbox request on the current route: the route,
+    /// the approach to its start and missed-turn connectors.
+    private(set) var vehicle = VehicleProfile.car
     @Published private(set) var routeLengthMetres: Double?
     @Published private(set) var routeDurationSeconds: Double?
     @Published private(set) var speedLimitText: String?
@@ -216,6 +221,9 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate, A
         status = "Requesting the draft route from Mapbox…"
         do {
             let seed = try RouteSeed.load(resource: route?.resource ?? "brentwood-pilot")
+            let profile = seed.vehicle ?? .car
+            guard profile.isValid else { status = "This route's vehicle settings are not usable. No drive has started."; return }
+            vehicle = profile
             MapboxOptions.accessToken = token
             // Local speech keeps the pilot independent of a cloud voice request.
             let routing = RoutingConfig(datasetProfileIdentifier: .automobile,
@@ -311,7 +319,12 @@ final class PilotModel: NSObject, ObservableObject, CLLocationManagerDelegate, A
         options.includesAlternativeRoutes = false
         options.refreshingEnabled = false
         options.allowsUTurnAtWaypoint = false
-        options.roadClassesToAvoid = [.motorway, .ferry, .toll]
+        // Learner cars and motorcycles may not use motorways; a test lorry may,
+        // but only on roads that take its height, width and weight.
+        options.roadClassesToAvoid = vehicle.avoidsMotorways ? [.motorway, .ferry, .toll] : [.ferry, .toll]
+        options.maximumHeight = vehicle.maxHeightMetres.map { Measurement(value: $0, unit: UnitLength.meters) }
+        options.maximumWidth = vehicle.maxWidthMetres.map { Measurement(value: $0, unit: UnitLength.meters) }
+        options.maximumWeight = vehicle.maxWeightTonnes.map { Measurement(value: $0, unit: UnitMass.metricTons) }
         return options
     }
 

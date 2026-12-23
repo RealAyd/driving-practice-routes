@@ -13,10 +13,12 @@ from .validate import READY, PASS, estate_access_only
 
 MAX_PER_LIBRARY = 6
 END_METRES = 60.0          # start and finish checkpoints must be at the centre
-MIN_MINUTES, MAX_MINUTES = 20, 45
+# Practice drive length by vehicle: car and motorcycle tests have about 30-40
+# min on the road, a lorry or bus test about an hour.
+MINUTES = {"car": (20, 45), "motorcycle": (20, 45), "lorry": (40, 80)}
 MAX_SELF_REPEAT = 0.25     # share of its own roads a route may drive twice
 MAX_SHARED = 0.5           # overlap allowed with a route already chosen
-APP_VEHICLES = {"car", "motorcycle"}
+APP_VEHICLES = {"car", "motorcycle", "lorry"}
 
 
 def _metres(a, b):
@@ -43,15 +45,20 @@ def concerns(route, centre):
             gap = _metres((p["latitude"], p["longitude"]), start)
             if gap > END_METRES:
                 found.append(f"{label} checkpoint {gap:.0f} m from the centre")
+    vehicle = route.get("vehicle", "car")
+    low, high = MINUTES.get(vehicle, MINUTES["car"])
     minutes = (route.get("durationSeconds") or 0) / 60
-    if not MIN_MINUTES <= minutes <= MAX_MINUTES:
-        found.append(f"estimated {minutes:.0f} min, outside {MIN_MINUTES}-{MAX_MINUTES} min")
+    if not low <= minutes <= high:
+        found.append(f"estimated {minutes:.0f} min, outside {low}-{high} min")
+    if len(points) > 25:
+        found.append(f"{len(points)} checkpoints; the app can send at most 25")
     if (route.get("selfOverlap") or 0) > MAX_SELF_REPEAT:
         found.append(f"repeats {route['selfOverlap']:.0%} of its own roads")
     s = route.get("situations") or {}
     if s.get("uTurns"):
         found.append(f"{s['uTurns']} U-turn(s)")
-    if (s.get("roadClassMetres") or {}).get("motorway"):
+    # Learner lorry and bus drivers may use motorways; car and motorcycle learners may not.
+    if vehicle != "lorry" and (s.get("roadClassMetres") or {}).get("motorway"):
         found.append("uses a motorway")
     # Restricted access used only within the centre's own estate near the ends
     # is its way in; the validator accepts that and so does the reviewer.

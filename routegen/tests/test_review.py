@@ -45,12 +45,22 @@ class ConcernTests(unittest.TestCase):
         self.assertEqual(review.concerns(near, CENTRE), [])
         self.assertIn("away from the centre", review.concerns(far, CENTRE)[0])
 
-    def test_blocking_warning_and_lorry(self):
-        r = route("x-g01", vehicle="lorry")
+    def test_blocking_warning(self):
+        r = route("x-g01")
         r["checks"].append({"name": "Closures and roadworks", "outcome": "warn", "blocking": True})
-        found = " | ".join(review.concerns(r, CENTRE))
-        self.assertIn("lorry", found)
-        self.assertIn("Closures and roadworks", found)
+        self.assertIn("Closures and roadworks", " | ".join(review.concerns(r, CENTRE)))
+
+    def test_lorry_rules(self):
+        # An hour-long lorry route on a motorway is fine; the same for a car is not.
+        lorry = route("x-lorry-g01", minutes=60, vehicle="lorry",
+                      situations={"uTurns": 0, "roadClassMetres": {"motorway": 4000}, "restrictedFlags": []})
+        self.assertEqual(review.concerns(lorry, CENTRE), [])
+        car = dict(lorry, vehicle="car")
+        found = " | ".join(review.concerns(car, CENTRE))
+        self.assertIn("motorway", found)
+        self.assertIn("outside 20-45 min", found)
+        short = route("x-lorry-g02", minutes=30, vehicle="lorry")
+        self.assertIn("outside 40-80 min", review.concerns(short, CENTRE)[0])
 
 
 class ChooseTests(unittest.TestCase):
@@ -94,6 +104,9 @@ class CatalogueTests(unittest.TestCase):
             self.assertEqual(names["x-motorcycle-g01"]["centreId"], "x")
             self.assertTrue(names["x-motorcycle-g01"]["name"].startswith("Motorcycle · "))
             self.assertEqual(names["x-g01"]["status"], "approved_not_field_verified")
+            self.assertEqual(names["x-motorcycle-g01"]["vehicle"], "motorcycle")
+            seed = json.loads((res / "gen-x-motorcycle-g01.json").read_text())
+            self.assertEqual(seed["vehicle"], {"kind": "motorcycle", "avoidsMotorways": True})
             self.assertIn("pilot-v1", names)
 
 
