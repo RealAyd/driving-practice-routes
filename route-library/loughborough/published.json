@@ -2,6 +2,22 @@
  "centre": "loughborough",
  "published": [
   {
+   "id": "loughborough-g02",
+   "version": 1,
+   "contentHash": "2a231d7f6765f01c",
+   "approval": {
+    "routeId": "loughborough-g02",
+    "version": 1,
+    "hash": "2a231d7f6765f01c",
+    "decision": "approve",
+    "at": "2026-12-23T17:54:38Z",
+    "byOwner": true,
+    "reviewer": "Claude (routegen/review.py)",
+    "delegatedBy": "library owner, chat instruction 23 Dec 2026: target 15 practice routes per centre; same rules, cap raised from 6 to 15",
+    "note": "Approved from the automated evidence and the reviewer checks in routegen/review.py; not driven or surveyed."
+   }
+  },
+  {
    "id": "loughborough-g03",
    "version": 1,
    "contentHash": "85f9ca9359908583",
@@ -94,6 +110,22 @@
     "byOwner": true,
     "reviewer": "Claude (routegen/review.py plus map spot-check)",
     "delegatedBy": "library owner, chat instruction 23 Dec 2026: approve up to 6 ready car and motorcycle routes per premium-requested and simulator centre",
+    "note": "Approved from the automated evidence and the reviewer checks in routegen/review.py; not driven or surveyed."
+   }
+  },
+  {
+   "id": "loughborough-g15",
+   "version": 1,
+   "contentHash": "a40655d11de42ef9",
+   "approval": {
+    "routeId": "loughborough-g15",
+    "version": 1,
+    "hash": "a40655d11de42ef9",
+    "decision": "approve",
+    "at": "2026-12-23T17:54:38Z",
+    "byOwner": true,
+    "reviewer": "Claude (routegen/review.py)",
+    "delegatedBy": "library owner, chat instruction 23 Dec 2026: target 15 practice routes per centre; same rules, cap raised from 6 to 15",
     "note": "Approved from the automated evidence and the reviewer checks in routegen/review.py; not driven or surveyed."
    }
   }
