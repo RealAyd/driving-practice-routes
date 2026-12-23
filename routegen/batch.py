@@ -72,10 +72,10 @@ def cap():
     return int(os.environ.get("MAPBOX_MONTHLY_CAP", DEFAULT_CAP))
 
 
-def room_for(vehicle, library="route-library"):
+def room_for(vehicle, library="route-library", candidates=15):
     """(ok, detail): whether one more library fits under the cap in the last 31 days."""
     month, used = window_usage(library)
-    need = ESTIMATE[vehicle]
+    need = {k: round(n * candidates / 15) for k, n in ESTIMATE[vehicle].items()}
     over = [k for k in need if used.get(k, 0) + need[k] > cap()]
     detail = (f"{month}: " + ", ".join(f"{k} {used.get(k, 0):,} used + {need[k]} needed of {cap():,} cap "
                                         f"({FREE_MONTHLY:,} free)" for k in need))
@@ -83,13 +83,14 @@ def room_for(vehicle, library="route-library"):
 
 
 def read_batch(path):
-    """Lines of 'centre-id vehicle'; blank lines and # comments ignored."""
+    """Lines of 'centre-id vehicle [more=N]'; blank lines and # comments ignored.
+    more=N adds N candidates to an existing set instead of generating a new one."""
     items = []
     for line in pathlib.Path(path).read_text().splitlines():
-        line = line.split("#", 1)[0].strip()
-        if line:
-            centre, _, vehicle = line.partition(" ")
-            items.append((centre, vehicle.strip() or "car"))
+        words = line.split("#", 1)[0].split()
+        if words:
+            more = next((int(w[5:]) for w in words[2:] if w.startswith("more=") and w[5:].isdigit()), 0)
+            items.append((words[0], words[1] if len(words) > 1 else "car", more))
     return items
 
 
@@ -99,14 +100,16 @@ def run_batch(path, jobs=5, library="route-library", runner=None):
     pace_dir = os.environ.get("ROUTEGEN_MAPBOX_PACE_DIR") or tempfile.mkdtemp(prefix="routegen-pace-")
 
     def generate(item):
-        centre, vehicle = item
+        centre, vehicle, more = item
         try:
             if vehicle not in ESTIMATE:
                 return {"centre": centre, "vehicle": vehicle, "status": "failed", "detail": f"unknown vehicle {vehicle!r}"}
-            ok, detail = room_for(vehicle, library)
+            ok, detail = room_for(vehicle, library, more or 15)
             if not ok:
                 return {"centre": centre, "vehicle": vehicle, "status": "skipped_budget", "detail": detail}
             cmd = [sys.executable, "-m", "routegen", "generate", "--centre", centre, "--vehicle", vehicle, "--library", library]
+            if more:
+                cmd += ["--more", str(more)]
             # Parallel jobs share Mapbox's per-minute limits: pace them together.
             env = {**os.environ, "ROUTEGEN_MAPBOX_PACE_DIR": pace_dir}
             done = (runner or subprocess.run)(cmd, capture_output=True, text=True, timeout=3600, env=env)

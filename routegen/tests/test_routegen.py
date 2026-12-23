@@ -156,6 +156,19 @@ class PipelineTests(unittest.TestCase):
             app = next(c for c in rechecked[0]["checks"] if c["id"] == "app")
             self.assertEqual(app["outcome"], v.PASS)
 
+    def test_more_candidates_are_added_after_the_existing_ones(self):
+        fake = FakeMapbox()
+        first = g.generate(fake, "brentwood", count=2)
+        with tempfile.TemporaryDirectory() as tmp:
+            library.write(tmp, first, g.validate_all(fake, first), [])
+            more = g.generate(fake, "brentwood", count=3, first=16)
+            self.assertEqual([d["id"] for d in more["drafts"]], ["brentwood-g16", "brentwood-g17", "brentwood-g18"])
+            self.assertEqual([d["sector"] for d in more["drafts"]], [12, 132, 252])
+            existing = library.load_routes(tmp, "brentwood")
+            index = library.write(tmp, more, g.validate_all(fake, more, existing=existing), [])
+            self.assertEqual([r["id"] for r in index["routes"]],
+                             ["brentwood-g01", "brentwood-g02", "brentwood-g16", "brentwood-g17", "brentwood-g18"])
+
     def test_generate_validate_and_store(self):
         fake = FakeMapbox()
         generated = g.generate(fake, "brentwood", count=4)

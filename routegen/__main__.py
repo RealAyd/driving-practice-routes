@@ -16,6 +16,7 @@ def main(argv=None):
     gen.add_argument("--count", type=int, default=15)
     gen.add_argument("--only", nargs="*", help="regenerate these route ids only")
     gen.add_argument("--attempt", type=int, default=0, help="variation number for regeneration")
+    gen.add_argument("--more", type=int, default=0, help="add this many candidates after the set's existing ones")
     gen.add_argument("--library", default="route-library")
     gen.add_argument("--vehicle", default="car", choices=["car", "motorcycle", "lorry"])
     rev = sub.add_parser("revalidate", help="re-run every check on existing routes without changing them")
@@ -71,9 +72,13 @@ def main(argv=None):
         roads = osm.via_roads(tuple(centre["approximate"]), vehicle.max_radius + 1500)
         library_id = vehicle.library_id(args.centre)
         written = False
+        first, count = 1, args.count
+        if args.more:
+            numbers = [int(r["id"].rsplit("-g", 1)[1]) for r in library.load_routes(args.library, library_id)]
+            first, count = max(numbers, default=0) + 1, args.more
         try:
-            generated = g.generate(mapbox, args.centre, count=args.count, only=set(args.only or []), attempt=args.attempt,
-                                   vehicle=vehicle, roads=roads)
+            generated = g.generate(mapbox, args.centre, count=count, only=set(args.only or []), attempt=args.attempt,
+                                   vehicle=vehicle, roads=roads, first=first)
             hgv.attach(generated, vehicle)
             existing = [r for r in library.load_routes(args.library, library_id) if r["id"] not in {d["id"] for d in generated["drafts"]}]
             routes = g.validate_all(mapbox, generated, existing=[r for r in existing if "geometry" in r])

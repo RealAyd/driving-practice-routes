@@ -134,3 +134,33 @@ class PaceTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MoreCandidatesTests(unittest.TestCase):
+    """Owner target 23 Dec 2026: 15 car routes per centre needs more candidates."""
+
+    def test_more_lines_pass_the_count_and_scale_the_budget(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            listing = pathlib.Path(tmp) / "b.txt"
+            listing.write_text("carlisle car more=15\nhull car\n")
+            self.assertEqual(batch.read_batch(listing), [("carlisle", "car", 15), ("hull", "car", 0)])
+            calls = []
+
+            def runner(cmd, **kw):
+                calls.append(cmd)
+                return subprocess.CompletedProcess(cmd, 0, json.dumps({"centre": "x"}) + "\n", "")
+            batch.run_batch(listing, jobs=1, library=tmp, runner=runner)
+            self.assertEqual(calls[0][-2:], ["--more", "15"])
+            self.assertNotIn("--more", calls[1])
+        ok, detail = batch.room_for("car", tmp, candidates=30)
+        self.assertIn("700 needed", detail)
+
+    def test_extra_rounds_look_between_earlier_directions_at_other_lengths(self):
+        from routegen import generate as g
+        self.assertEqual(g.extra_round(1), (0, 1.0))
+        self.assertEqual(g.extra_round(16), (12, 0.85))
+        self.assertEqual(g.extra_round(31), (6, 1.25))
+        self.assertEqual(g.extra_round(61), (18, 1.0))
+        # Every round's loops stay inside the car duration rule (20-45 min).
+        for _, scale in g.EXTRA_ROUNDS:
+            self.assertTrue(20 * 60 * 1.1 <= 1800 * scale <= 45 * 60 * 0.9)

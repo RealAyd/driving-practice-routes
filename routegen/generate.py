@@ -238,16 +238,31 @@ def content_hash(checkpoints, headings):
     return hashlib.sha256(data.encode()).hexdigest()[:16]
 
 
-def generate(mapbox, centre_id, count=15, only=None, attempt=0, vehicle=CAR, roads=None):
-    """roads: osm.ViaRoads near the centre (saves Mapbox Tilequery requests), or None."""
+# Extra rounds of candidates for a set that already has some (owner target of 15
+# car routes per centre, 23 Dec 2026). Each round looks between the earlier
+# directions and at a different loop length, so it finds other roads rather
+# than near-copies. (direction offset in degrees, share of the target duration)
+EXTRA_ROUNDS = [(12, 0.85), (6, 1.25), (18, 1.0)]
+
+
+def extra_round(first):
+    """Direction offset and duration scale for candidates numbered from `first`."""
+    return EXTRA_ROUNDS[min((first - 1) // 15 - 1, len(EXTRA_ROUNDS) - 1)] if first > 15 else (0, 1.0)
+
+
+def generate(mapbox, centre_id, count=15, only=None, attempt=0, vehicle=CAR, roads=None, first=1):
+    """roads: osm.ViaRoads near the centre (saves Mapbox Tilequery requests), or None.
+    first: number of the first candidate; above 15 adds a further round to a set."""
     centre = centre_for_generation(centre_id, vehicle)
     # Car libraries keep the centre id; other vehicles get their own library.
     library_id = vehicle.library_id(centre_id)
     centre = {**centre, "id": library_id, "registryId": centre_id, "vehicle": vehicle.key}
     start, start_road, snapped = snap(mapbox, tuple(centre["approximate"]), centre.get("road"))
-    sectors = [round(360 * i / count) for i in range(count)]
+    offset, scale = extra_round(first)
+    target = round(vehicle.target_seconds * scale)
+    sectors = [round(360 * i / count + offset) % 360 for i in range(count)]
     drafts = []
-    for n, theta in enumerate(sectors, start=1):
+    for n, theta in enumerate(sectors, start=first):
         route_id = f"{library_id}-g{n:02d}"
         if only and route_id not in only:
             continue
@@ -256,7 +271,7 @@ def generate(mapbox, centre_id, count=15, only=None, attempt=0, vehicle=CAR, roa
         options = []
         for spread in (40, -50, 28, 55):
             try:
-                fit, route, vias, radius = loop_near_target(mapbox, start, theta, spread, vehicle.target_seconds,
+                fit, route, vias, radius = loop_near_target(mapbox, start, theta, spread, target,
                                                             vehicle.start_radius, vehicle.max_radius, roads)
             except MapboxError as error:
                 options.append((9.0, None, str(error)))
