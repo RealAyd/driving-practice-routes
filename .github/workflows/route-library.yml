@@ -61,10 +61,21 @@ jobs:
           print("centre=" + centre)
           PY
       - name: Revalidate the committed library for the centre without changing routes
-        if: contains(github.event.head_commit.message, '[revalidate')
+        if: contains(github.event.head_commit.message, '[revalidate') && steps.request.outputs.batch == ''
         run: |
           set -o pipefail
           python3 -m routegen revalidate --centre "${{ steps.request.outputs.centre }}" | tee generation-summary.json
+      - name: Revalidate a list of libraries without changing routes
+        # [revalidate batch=<name>]: one library id per line in route-library/batches/<name>.txt.
+        if: contains(github.event.head_commit.message, '[revalidate') && steps.request.outputs.batch != ''
+        run: |
+          : > revalidated.jsonl
+          grep -v '^#' "route-library/batches/${{ steps.request.outputs.batch }}.txt" | awk '{print $1}' | while read -r lib; do
+            [ -n "$lib" ] || continue
+            if out=$(python3 -m routegen revalidate --centre "$lib" | tail -1); then echo "$out" >> revalidated.jsonl
+            else echo "{\"centre\": \"$lib\", \"failed\": true}" >> revalidated.jsonl; fi
+          done
+          python3 -c "import json; print(json.dumps({'revalidated': [json.loads(l) for l in open('revalidated.jsonl')]}))" | tee generation-summary.json
       - name: Mapbox requests used this month
         if: contains(github.event.head_commit.message, '[generate')
         run: |
