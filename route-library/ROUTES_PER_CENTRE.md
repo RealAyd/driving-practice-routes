@@ -4,8 +4,8 @@ Active DVSA test centres in the registry. **App** = reviewed, approved routes in
 
 | Centre | Car app | Car generated / passed | Motorcycle app | Motorcycle generated / passed | Lorry app | Lorry generated / passed |
 |---|---|---|---|---|---|---|
-| Aberdeen North | 10 | 15 / 14 | 0 | – | 9 | 15 / 12 |
-| Aberdeen South (Cove) | 7 | 15 / 11 | 7 | 15 / 11 | 0 | – |
+| Aberdeen North | 10 | 15 / 14 | 0 | – | 6 | 15 / 12 |
+| Aberdeen South (Cove) | 7 | 15 / 11 | 6 | 15 / 11 | 0 | – |
 | Aberfeldy | 1 | 15 / 2 | 0 | – | 0 | – |
 | Abergavenny | 0 | – | 0 | – | 0 | – |
 | Aberystwyth (Park Avenue) | 3 | 15 / 4 | 0 | – | 0 | – |
@@ -13,23 +13,23 @@ Active DVSA test centres in the registry. **App** = reviewed, approved routes in
 | Alness | 2 | 15 / 5 | 0 | – | 0 | – |
 | Alnwick | 8 | 15 / 10 | 0 | – | 0 | – |
 | Arbroath | 6 | 15 / 8 | 0 | – | 0 | – |
-| Armagh | 14 | 15 / 14 | 14 | 15 / 14 | 0 | – |
+| Armagh | 14 | 15 / 14 | 6 | 15 / 14 | 0 | – |
 | Ashfield | 10 | 15 / 13 | 0 | – | 0 | – |
 | Ashford (Kent) | 0 | – | 0 | – | 0 | – |
-| Atherton (Manchester) | 10 | 15 / 14 | 10 | 15 / 14 | 7 | 15 / 10 |
+| Atherton (Manchester) | 10 | 15 / 14 | 6 | 15 / 14 | 6 | 15 / 10 |
 | Aylesbury | 6 | 15 / 9 | 6 | 15 / 9 | 0 | – |
-| Ayr | 7 | 15 / 11 | 7 | 15 / 11 | 0 | – |
+| Ayr | 7 | 15 / 11 | 6 | 15 / 11 | 0 | – |
 | Bala | 0 | – | 0 | – | 0 | – |
 | Ballater | 2 | 15 / 2 | 0 | – | 0 | – |
-| Ballymena | 11 | 15 / 15 | 11 | 15 / 15 | 0 | – |
-| Balmoral | 7 | 15 / 10 | 0 | – | 13 | 15 / 13 |
+| Ballymena | 11 | 15 / 15 | 6 | 15 / 15 | 0 | – |
+| Balmoral | 7 | 15 / 10 | 0 | – | 6 | 15 / 13 |
 | Banbury | 0 | – | 0 | – | 0 | – |
 | Banff | 5 | 15 / 11 | 0 | – | 0 | – |
 | Barnet (London) | 0 | 15 / 0 | 0 | – | 0 | – |
 | Barnsley | 0 | – | 0 | – | 0 | – |
 | Barnstaple | 0 | – | 0 | – | 0 | – |
 | Barra | 1 | 15 / 1 | 0 | – | 0 | – |
-| Barrow In Furness | 7 | 15 / 8 | 7 | 15 / 8 | 0 | – |
+| Barrow In Furness | 7 | 15 / 8 | 6 | 15 / 8 | 0 | – |
 | Barry | 0 | – | 0 | – | 0 | – |
 | Basildon | 6 | 15 / 9 | 6 | 15 / 9 | 0 | – |
 | Basingstoke | 0 | – | 0 | – | 0 | – |
@@ -39,21 +39,21 @@ Active DVSA test centres in the registry. **App** = reviewed, approved routes in
 | Berwick-On-Tweed | 4 | 15 / 8 | 4 | 15 / 8 | 6 | 15 / 7 |
 | Beverley LGV | 0 | – | 0 | – | 0 | – |
 | Birmingham (Cocks Moors) | 0 | – | 0 | – | 0 | – |
-| Birmingham (Garretts Green) | 10 | 15 / 13 | 8 | 15 / 13 | 4 | 15 / 4 |
+| Birmingham (Garretts Green) | 10 | 15 / 13 | 6 | 15 / 13 | 4 | 15 / 4 |
 | Birmingham (Kings Heath) | 0 | – | 0 | – | 0 | – |
 | Birmingham (Kingstanding) | 12 | 15 / 13 | 0 | – | 0 | – |
 | Birmingham (Shirley) | 0 | – | 0 | – | 0 | – |
 | Birmingham (South Yardley) | 8 | 15 / 9 | 0 | – | 0 | – |
 | Bishopbriggs | 6 | 15 / 11 | 0 | – | 0 | – |
 | Bishops Stortford | 5 | 15 / 8 | 0 | – | 0 | – |
-| Blackburn with Darwen | 6 | 15 / 8 | 7 | 15 / 9 | 0 | – |
+| Blackburn with Darwen | 6 | 15 / 8 | 6 | 15 / 9 | 0 | – |
 | Blackpool | 0 | 15 / 8 | 4 | 15 / 9 | 0 | – |
-| Bletchley | 11 | 15 / 13 | 11 | 15 / 12 | 0 | – |
+| Bletchley | 11 | 15 / 13 | 6 | 15 / 12 | 0 | – |
 | Blyth | 2 | 15 / 3 | 0 | – | 0 | – |
-| Bodmin | 7 | 15 / 9 | 8 | 15 / 13 | 0 | – |
+| Bodmin | 7 | 15 / 9 | 6 | 15 / 13 | 0 | – |
 | Bolton (Manchester) | 5 | 15 / 6 | 0 | – | 0 | – |
 | Borehamwood (London) | 5 | 15 / 7 | 0 | – | 0 | – |
-| Boston | 10 | 15 / 13 | 10 | 15 / 13 | 0 | – |
+| Boston | 10 | 15 / 13 | 6 | 15 / 13 | 0 | – |
 | Bradford (Heaton) | 8 | 15 / 9 | 0 | – | 0 | – |
 | Bradford (Thornbury) | 0 | 15 / 0 | 0 | 15 / 0 | 0 | – |
 | Brecon | 0 | – | 0 | – | 0 | – |
@@ -68,7 +68,7 @@ Active DVSA test centres in the registry. **App** = reviewed, approved routes in
 | Buckie | 0 | – | 0 | – | 0 | – |
 | Burgess Hill | 0 | – | 0 | – | 0 | – |
 | Burton on Trent | 5 | 15 / 8 | 6 | 15 / 9 | 0 | – |
-| Bury St Edmunds | 11 | 15 / 15 | 11 | 15 / 15 | 0 | – |
+| Bury St Edmunds | 11 | 15 / 15 | 6 | 15 / 15 | 0 | – |
 | Buxton | 3 | 15 / 5 | 0 | – | 0 | – |
 | Callander | 0 | 15 / 0 | 0 | – | 0 | – |
 | Camborne | 0 | 15 / 13 | 0 | – | 0 | – |
@@ -77,8 +77,8 @@ Active DVSA test centres in the registry. **App** = reviewed, approved routes in
 | Canterbury | 0 | – | 0 | – | 0 | – |
 | Cardiff (Llanishen) | 10 | 15 / 14 | 0 | – | 0 | – |
 | Cardigan | 0 | – | 0 | – | 0 | – |
-| Carlisle | 13 | 15 / 13 | 13 | 15 / 13 | 0 | – |
-| Carlisle LGV (Cars) | 7 | 15 / 13 | 0 | – | 9 | 15 / 10 |
+| Carlisle | 13 | 15 / 13 | 6 | 15 / 13 | 0 | – |
+| Carlisle LGV (Cars) | 7 | 15 / 13 | 0 | – | 6 | 15 / 10 |
 | Carmarthen | 0 | – | 0 | – | 0 | – |
 | Castle Douglas | 0 | – | 0 | – | 0 | – |
 | Chadderton | 10 | 15 / 12 | 0 | – | 0 | – |
@@ -86,37 +86,37 @@ Active DVSA test centres in the registry. **App** = reviewed, approved routes in
 | Chelmsford | 8 | 15 / 11 | 0 | – | 4 | 15 / 4 |
 | Cheltenham | 0 | – | 0 | – | 0 | – |
 | Chertsey (London) | 4 | 15 / 7 | 0 | – | 0 | – |
-| Chester | 8 | 15 / 9 | 8 | 15 / 9 | 0 | – |
-| Chesterfield | 7 | 15 / 14 | 7 | 15 / 14 | 0 | – |
+| Chester | 8 | 15 / 9 | 6 | 15 / 9 | 0 | – |
+| Chesterfield | 7 | 15 / 14 | 6 | 15 / 14 | 0 | – |
 | Chichester | 8 | 15 / 12 | 0 | – | 0 | – |
 | Chingford (London) | 3 | 15 / 5 | 0 | – | 0 | – |
 | Chippenham | 0 | – | 0 | – | 0 | – |
 | Chorley | 6 | 15 / 10 | 0 | – | 0 | – |
 | Clacton-on-Sea | 4 | 15 / 4 | 0 | – | 0 | – |
 | Colchester | 4 | 15 / 8 | 0 | – | 0 | – |
-| Coleraine | 10 | 15 / 14 | 10 | 15 / 14 | 12 | 15 / 14 |
+| Coleraine | 10 | 15 / 14 | 6 | 15 / 14 | 6 | 15 / 14 |
 | Coventry | 7 | 15 / 12 | 0 | – | 0 | – |
-| Craigavon | 6 | 15 / 6 | 6 | 15 / 6 | 12 | 15 / 14 |
+| Craigavon | 6 | 15 / 6 | 6 | 15 / 6 | 6 | 15 / 14 |
 | Crawley | 0 | – | 0 | – | 0 | – |
 | Crewe | 11 | 15 / 14 | 0 | – | 0 | – |
 | Crieff | 9 | 15 / 13 | 0 | – | 0 | – |
 | Cumnock | 8 | 15 / 15 | 0 | – | 0 | – |
-| Darlington | 7 | 15 / 9 | 7 | 15 / 9 | 7 | 15 / 7 |
+| Darlington | 7 | 15 / 9 | 6 | 15 / 9 | 6 | 15 / 7 |
 | Derby (Alvaston) | 4 | 15 / 5 | 0 | – | 0 | – |
 | Doncaster | 0 | – | 0 | – | 0 | – |
 | Dorchester | 0 | – | 0 | – | 0 | – |
-| Downpatrick | 9 | 15 / 15 | 9 | 15 / 15 | 0 | – |
+| Downpatrick | 9 | 15 / 15 | 6 | 15 / 15 | 0 | – |
 | Dudley | 7 | 15 / 10 | 0 | – | 0 | – |
 | Dumbarton | 3 | 15 / 5 | 0 | – | 0 | – |
-| Dumfries | 10 | 15 / 12 | 10 | 15 / 12 | 0 | – |
-| Dundee | 11 | 15 / 14 | 11 | 15 / 14 | 0 | – |
+| Dumfries | 10 | 15 / 12 | 6 | 15 / 12 | 0 | – |
+| Dundee | 11 | 15 / 14 | 6 | 15 / 14 | 0 | – |
 | Dunfermline (Vine) | 10 | 15 / 14 | 0 | – | 0 | – |
 | Duns | 6 | 15 / 11 | 0 | – | 0 | – |
 | Durham | 3 | 15 / 3 | 0 | – | 0 | – |
 | East Kilbride | 6 | 15 / 11 | 0 | – | 0 | – |
 | Eastbourne | 0 | – | 0 | – | 0 | – |
 | Edinburgh (Currie) | 7 | 15 / 8 | 0 | – | 0 | – |
-| Edinburgh (Musselburgh) | 8 | 15 / 12 | 8 | 15 / 12 | 0 | – |
+| Edinburgh (Musselburgh) | 8 | 15 / 12 | 6 | 15 / 12 | 0 | – |
 | Elgin | 8 | 15 / 11 | 0 | – | 0 | – |
 | Enfield (Brancroft Way) | 0 | – | 0 | – | 4 | 15 / 4 |
 | Enfield (Innova Business Park) | 6 | 15 / 9 | 5 | 15 / 9 | 0 | – |
@@ -133,7 +133,7 @@ Active DVSA test centres in the registry. **App** = reviewed, approved routes in
 | Gairloch | 0 | – | 0 | – | 0 | – |
 | Galashiels | 0 | – | 0 | – | 0 | – |
 | Gateshead | 3 | 15 / 6 | 2 | 15 / 3 | 0 | – |
-| Gillingham | 7 | 15 / 10 | 7 | 15 / 10 | 0 | – |
+| Gillingham | 7 | 15 / 10 | 6 | 15 / 10 | 0 | – |
 | Girvan | 0 | – | 0 | – | 0 | – |
 | Glasgow (Anniesland) | 4 | 15 / 7 | 0 | – | 0 | – |
 | Glasgow (Baillieston) | 5 | 15 / 7 | 0 | – | 0 | – |
@@ -141,7 +141,7 @@ Active DVSA test centres in the registry. **App** = reviewed, approved routes in
 | Gloucester | 0 | – | 0 | – | 0 | – |
 | Golspie | 0 | – | 0 | – | 0 | – |
 | Goodmayes (London) | 7 | 15 / 11 | 0 | – | 0 | – |
-| Gosforth | 7 | 15 / 11 | 0 | – | 7 | 15 / 7 |
+| Gosforth | 7 | 15 / 11 | 0 | – | 6 | 15 / 7 |
 | Grangemouth | 0 | – | 0 | – | 0 | – |
 | Grantham (Somerby) | 5 | 15 / 10 | 5 | 15 / 10 | 0 | – |
 | Grantown-On-Spey | 0 | – | 0 | – | 0 | – |
@@ -167,9 +167,9 @@ Active DVSA test centres in the registry. **App** = reviewed, approved routes in
 | Hornchurch (London) | 4 | 15 / 8 | 0 | – | 0 | – |
 | Horsforth | 0 | – | 0 | – | 0 | – |
 | Huddersfield | 6 | 15 / 8 | 0 | – | 0 | – |
-| Hull | 10 | 15 / 11 | 11 | 15 / 13 | 0 | – |
+| Hull | 10 | 15 / 11 | 6 | 15 / 13 | 0 | – |
 | Huntly | 0 | – | 0 | – | 0 | – |
-| Hydebank | 8 | 15 / 14 | 7 | 15 / 13 | 0 | – |
+| Hydebank | 8 | 15 / 14 | 6 | 15 / 13 | 0 | – |
 | Inveraray | 0 | – | 0 | – | 0 | – |
 | Inverness (Longman Drive) | 0 | – | 0 | – | 0 | – |
 | Inverness (Seafield Road) | 0 | – | 0 | – | 2 | 15 / 2 |
@@ -183,26 +183,26 @@ Active DVSA test centres in the registry. **App** = reviewed, approved routes in
 | Isleworth (Fleming Way) | 6 | 15 / 9 | 0 | – | 0 | – |
 | Kelso | 0 | – | 0 | – | 0 | – |
 | Kendal (Oxenholme Road) | 6 | 15 / 10 | 0 | – | 0 | – |
-| Kettering | 8 | 15 / 13 | 7 | 15 / 13 | 0 | – |
+| Kettering | 8 | 15 / 13 | 6 | 15 / 13 | 0 | – |
 | Kings Lynn | 5 | 15 / 10 | 5 | 15 / 7 | 0 | – |
 | Kingussie | 0 | – | 0 | – | 0 | – |
 | Kirkcaldy | 0 | – | 0 | – | 0 | – |
 | Knaresborough | 4 | 15 / 5 | 4 | 15 / 5 | 0 | – |
 | Kyle of Lochalsh | 0 | – | 0 | – | 0 | – |
 | Lanark | 0 | – | 0 | – | 0 | – |
-| Larne | 9 | 15 / 13 | 9 | 15 / 13 | 0 | – |
+| Larne | 9 | 15 / 13 | 6 | 15 / 13 | 0 | – |
 | Launceston | 0 | – | 0 | – | 0 | – |
 | Lee On The Solent | 0 | – | 0 | – | 0 | – |
 | Leeds (Colton Mill) | 0 | – | 0 | – | 0 | – |
 | Leeds (The Old Fire Station) | 2 | 15 / 2 | 0 | – | 0 | – |
-| Leicester (Cannock Street) | 8 | 15 / 11 | 0 | – | 7 | 15 / 7 |
+| Leicester (Cannock Street) | 8 | 15 / 11 | 0 | – | 6 | 15 / 7 |
 | Leicester (Wigston) | 6 | 15 / 9 | 6 | 15 / 9 | 0 | – |
 | Leighton Buzzard (Stanbridge Road) | 7 | 15 / 11 | 0 | – | 3 | 15 / 5 |
 | Lerwick | 0 | – | 0 | – | 0 | – |
-| Letchworth | 7 | 15 / 10 | 7 | 15 / 10 | 0 | – |
+| Letchworth | 7 | 15 / 10 | 6 | 15 / 10 | 0 | – |
 | Lichfield | 0 | – | 0 | – | 0 | – |
-| Lincoln | 7 | 15 / 8 | 7 | 15 / 8 | 0 | – |
-| Lisburn | 10 | 15 / 13 | 10 | 15 / 13 | 0 | – |
+| Lincoln | 7 | 15 / 8 | 6 | 15 / 8 | 0 | – |
+| Lisburn | 10 | 15 / 13 | 6 | 15 / 13 | 0 | – |
 | Livingston | 0 | – | 0 | – | 0 | – |
 | Llanelli | 0 | – | 0 | – | 0 | – |
 | Llantrisant | 0 | – | 0 | – | 0 | – |
@@ -213,7 +213,7 @@ Active DVSA test centres in the registry. **App** = reviewed, approved routes in
 | Lowestoft(Mobbs Way) | 4 | 15 / 5 | 4 | 15 / 5 | 0 | – |
 | Ludlow | 0 | – | 0 | – | 0 | – |
 | Luton | 9 | 15 / 14 | 0 | – | 0 | – |
-| Macclesfield | 10 | 15 / 12 | 10 | 15 / 12 | 0 | – |
+| Macclesfield | 10 | 15 / 12 | 6 | 15 / 12 | 0 | – |
 | Maidstone | 0 | – | 0 | – | 0 | – |
 | Mallaig | 0 | – | 0 | – | 0 | – |
 | Malton | 0 | – | 0 | – | 0 | – |
@@ -229,7 +229,7 @@ Active DVSA test centres in the registry. **App** = reviewed, approved routes in
 | Nelson | 9 | 15 / 14 | 0 | – | 0 | – |
 | Newport (Gwent) | 0 | – | 0 | – | 0 | – |
 | Newport (Isle of Wight) | 0 | – | 0 | – | 0 | – |
-| Newry | 12 | 15 / 15 | 11 | 15 / 15 | 0 | – |
+| Newry | 12 | 15 / 15 | 6 | 15 / 15 | 0 | – |
 | Newton Abbot | 0 | – | 0 | – | 0 | – |
 | Newton Stewart | 0 | – | 0 | – | 0 | – |
 | Newtown | 0 | – | 0 | – | 0 | – |
@@ -238,7 +238,7 @@ Active DVSA test centres in the registry. **App** = reviewed, approved routes in
 | Northallerton | 0 | – | 0 | – | 0 | – |
 | Northampton | 8 | 15 / 11 | 0 | – | 0 | – |
 | Northwich | 6 | 15 / 13 | 0 | – | 0 | – |
-| Norwich (Jupiter Road) | 0 | – | 0 | – | 7 | 15 / 9 |
+| Norwich (Jupiter Road) | 0 | – | 0 | – | 6 | 15 / 9 |
 | Norwich (Peachman Way) | 0 | 15 / 9 | 6 | 15 / 11 | 0 | – |
 | Nottingham (Chilwell) | 5 | 15 / 5 | 0 | – | 0 | – |
 | Nottingham (Colwick) | 2 | 15 / 3 | 2 | 15 / 3 | 0 | – |
@@ -268,15 +268,15 @@ Active DVSA test centres in the registry. **App** = reviewed, approved routes in
 | Redhill Aerodrome | 0 | – | 0 | – | 0 | – |
 | Rhyl | 0 | – | 0 | – | 0 | – |
 | Rochdale (Manchester) | 7 | 15 / 9 | 0 | – | 0 | – |
-| Rotherham | 9 | 15 / 15 | 9 | 15 / 15 | 0 | – |
+| Rotherham | 9 | 15 / 15 | 6 | 15 / 15 | 0 | – |
 | Rothesay | 0 | – | 0 | – | 0 | – |
 | Rugby | 0 | – | 0 | – | 0 | – |
 | Sale (Manchester) | 5 | 15 / 6 | 0 | – | 0 | – |
-| Salisbury | 7 | 15 / 9 | 7 | 15 / 9 | 0 | – |
+| Salisbury | 7 | 15 / 9 | 6 | 15 / 9 | 0 | – |
 | Scarborough | 0 | – | 0 | – | 0 | – |
 | Scunthorpe | 0 | – | 0 | – | 0 | – |
 | Sevenoaks | 0 | – | 0 | – | 0 | – |
-| Sheffield (Handsworth) | 5 | 15 / 10 | 0 | – | 8 | 15 / 10 |
+| Sheffield (Handsworth) | 5 | 15 / 10 | 0 | – | 6 | 15 / 10 |
 | Sheffield (Middlewood Road) | 8 | 15 / 8 | 0 | – | 0 | – |
 | Shrewsbury | 0 | – | 0 | – | 0 | – |
 | Sidcup (London) | 3 | 15 / 3 | 0 | – | 0 | – |
@@ -286,10 +286,10 @@ Active DVSA test centres in the registry. **App** = reviewed, approved routes in
 | Southall (London) | 5 | 15 / 5 | 0 | – | 0 | – |
 | Southampton (Maybush) | 6 | 15 / 9 | 0 | – | 0 | – |
 | Southend-on-Sea | 2 | 15 / 3 | 0 | – | 0 | – |
-| Southport (Liverpool) | 7 | 15 / 9 | 7 | 15 / 9 | 0 | – |
+| Southport (Liverpool) | 7 | 15 / 9 | 6 | 15 / 9 | 0 | – |
 | Speke (Liverpool) | 7 | 15 / 8 | 0 | – | 0 | – |
 | St Albans | 9 | 15 / 10 | 0 | – | 0 | – |
-| St Helens (Liverpool) | 11 | 15 / 14 | 11 | 15 / 14 | 0 | – |
+| St Helens (Liverpool) | 11 | 15 / 14 | 6 | 15 / 14 | 0 | – |
 | Stafford | 4 | 15 / 5 | 0 | – | 0 | – |
 | Steeton | 0 | – | 0 | – | 0 | – |
 | Stevenage | 9 | 15 / 12 | 0 | – | 0 | – |
@@ -300,7 +300,7 @@ Active DVSA test centres in the registry. **App** = reviewed, approved routes in
 | Stranraer | 0 | – | 0 | – | 0 | – |
 | Sunderland | 5 | 15 / 7 | 0 | – | 0 | – |
 | Swansea | 0 | – | 0 | – | 0 | – |
-| Swindon | 8 | 15 / 12 | 8 | 15 / 12 | 0 | – |
+| Swindon | 8 | 15 / 12 | 6 | 15 / 12 | 0 | – |
 | Swindon LGV | 0 | – | 0 | – | 0 | – |
 | Taunton | 0 | – | 0 | – | 0 | – |
 | Telford | 0 | – | 0 | – | 0 | – |
@@ -320,7 +320,7 @@ Active DVSA test centres in the registry. **App** = reviewed, approved routes in
 | Warrington | 9 | 15 / 13 | 0 | – | 0 | – |
 | Warwick (Wedgenock House) | 0 | – | 0 | – | 0 | – |
 | Watford | 10 | 15 / 10 | 0 | – | 0 | – |
-| Watnall | 0 | – | 0 | – | 8 | 15 / 8 |
+| Watnall | 0 | – | 0 | – | 6 | 15 / 8 |
 | Wednesbury | 0 | – | 0 | – | 0 | – |
 | Wellingborough | 0 | 15 / 12 | 0 | – | 0 | – |
 | West Didsbury (Manchester) | 6 | 15 / 8 | 0 | – | 0 | – |
@@ -328,7 +328,7 @@ Active DVSA test centres in the registry. **App** = reviewed, approved routes in
 | Whitby | 0 | – | 0 | – | 0 | – |
 | Widnes | 5 | 15 / 7 | 0 | – | 0 | – |
 | Winchester | 0 | – | 0 | – | 0 | – |
-| Wolverhampton | 8 | 15 / 10 | 8 | 15 / 10 | 0 | – |
+| Wolverhampton | 8 | 15 / 10 | 6 | 15 / 10 | 0 | – |
 | Wood Green (London) | 8 | 15 / 8 | 0 | – | 0 | – |
 | Worcester | 0 | – | 0 | – | 0 | – |
 | Workington | 6 | 15 / 8 | 6 | 15 / 8 | 0 | – |

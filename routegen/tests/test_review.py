@@ -117,3 +117,8 @@ class CatalogueTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TargetTests(unittest.TestCase):
+    def test_owner_targets(self):
+        self.assertEqual(review.MAX_PER_VEHICLE, {"car": 15, "motorcycle": 6, "lorry": 6})

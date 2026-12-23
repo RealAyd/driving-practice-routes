@@ -12,7 +12,9 @@ import math
 from .validate import READY, PASS, forbidden_flags
 from .vehicles import VEHICLES
 
-MAX_PER_LIBRARY = 15        # owner target 23 Dec 2026: 15 routes per centre per vehicle
+# Owner targets, 23 Dec 2026: 15 car routes per centre; motorcycle and lorry 6.
+MAX_PER_VEHICLE = {"car": 15, "motorcycle": 6, "lorry": 6}
+MAX_PER_LIBRARY = MAX_PER_VEHICLE["car"]
 END_METRES = 60.0          # start and finish checkpoints must be at the centre
 # Practice drive length by vehicle: car and motorcycle tests have about 30-40
 # min on the road, a lorry or bus test about an hour.

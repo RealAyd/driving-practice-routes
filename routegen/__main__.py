@@ -44,7 +44,7 @@ def main(argv=None):
     rv = sub.add_parser("review", help="reviewer pass over Ready for Review routes; writes approvals and a report")
     rv.add_argument("--libraries", nargs="+", required=True, help="library ids, e.g. stafford stafford-motorcycle")
     rv.add_argument("--library", default="route-library")
-    rv.add_argument("--max", type=int, default=review.MAX_PER_LIBRARY)
+    rv.add_argument("--max", type=int, default=None, help="cap per set (default: per-vehicle target)")
     rv.add_argument("--reviewer", required=True)
     rv.add_argument("--delegated-by", required=True)
     rv.add_argument("--decisions-out", required=True)
@@ -180,7 +180,7 @@ def main(argv=None):
         for lib in args.libraries:
             index = json.loads((pathlib.Path(args.library) / lib / "library.json").read_text())
             routes = library.load_routes(args.library, lib)
-            result = review.choose(routes, index["centre"], args.max)
+            result = review.choose(routes, index["centre"], args.max or review.MAX_PER_VEHICLE.get(index["centre"].get("vehicle", "car"), 6))
             decisions += review.decision_records(result, args.reviewer, args.delegated_by)
             chosen = [d for d in result if d["approve"]]
             lines.append(f"## {index['centre']['name']} ({index['centre'].get('vehicle', 'car')}, `{lib}`)")
