@@ -5,7 +5,7 @@
  "sector": 72,
  "title": "Temple Newsam Road and North Parkway",
  "distanceMetres": 13843,
- "durationSeconds": 1658,
+ "durationSeconds": 1659,
  "geometry": "ogkgIzubHCEKWCEYo@eBkE}DkJuAaDm@uAk@sAQ]GSm@wA_@k@wAPgCZ_@JUFWHMDUHu@ZYPoAv@g@ZGDYLSHc@R}@@s@Ea@KcAa@MKMOOSKMSYW[_@k@Sc@KS_@aA[_AaAwDOg@c@aBOc@CCOSCm@?GF{@JeBGA[IUI]_@Ui@_AuD_BqGKc@GWCIYcAQJS@SGQQKYG_@AO?UBYDWBCBKHMPMKu@Iu@Sw@_@mA?AQi@W{@So@Oe@_@oASm@Me@Mc@??GQMs@Mm@[{BI{@AICYQsBCc@A[Gy@Co@Ei@Cq@AIE_AEy@KgBGeAIoAC_@IkACO]aDCMCWIg@?AKg@GQ?ACICG?ACGKUEGS]Y]OZGNQNOLUJmAj@}BfASJgAf@m@RYB}@AM?yCQeAGQAmDQ[AG?G?w@N]J[L}@b@]N[NKDHn@LjAZ|CVxCLlBFv@F`ANbCHrABj@@FBb@?JJ`Bh@zHp@lGJx@J`AJv@Hf@LbA@JBP@J?J?HCHEFE@G?ECCGCIMoACQIq@YuBQqAa@}Da@mFMaCUiDAUEg@AQCo@Ek@KwAOcCGy@IiAIcAK_AWmCMkAIq@Gg@AOM_A_@cC_@}BUwAMk@Ia@AIQw@Mg@GYy@cEWiAScAEOMs@EUGc@Kq@KgAIcACq@Cy@@qC@_@DgA@QHu@Fg@Hg@XmBn@wBRi@Re@LEJYFG?C\\k@b@g@d@_@j@]VYBCHMDODU?C?O?QCWIa@Om@Sg@CGIIKKE@KCCAAAKMEKCOAKAG?EB[DSDIFIHER?Z@\\B`@GlAk@\\QjB{@BAlBw@ZMrBy@hCcAtC_AzBs@nA]|Bo@l@MxD}@LC@?\\QBSBK@CJOLGN?@?HDDDLHNDF@L@LCj@I^IjCe@\\ERE|AQtAKPAXADAR?JAdEMH?t@AR?FApAC??d@AV?x@A|@?V?`@HZDJDNFB@@?NCJANSRKJAH?RHXHPBNCRGHEVIHCJCRC\\?d@?b@@H@`@?N?D@H?fA@jBGf@EXCr@It@O@AVEPGFARG\\ODE@ARQRWHM\\e@HAF@D?J@BDBHDR?XLMNMPKx@m@v@s@l@y@LQLO\\W|Ae@d@KpAUPE`@Md@S|@_@h@IVA~A?t@B\\@L?dA?d@?RDH@^FNBH?P?DADATIE]Kw@CMXEb@GZDB?RBD@r@PPDf@b@FDXDp@DzB@~@E|@Eb@@F@H@LHb@Zf@d@h@l@`AzAlAzBDHBBb@x@`@v@\\v@t@zA|@lAr@bAj@fA\\l@h@z@X`@TXlBvAj@V??@?^PNHLFLHLHd@vB`@j@XVDB`K~GxCrBb@XnBnAVPb@XIRKRDf@CVGPc@VOAGDOfAKr@QvASxAQfBAJQrBM`DFnC@LFrAFtA?BFpDClCIvDKlCIfBQ`A_AjB_Ah@yA\\gAi@y@mAaBy@MBuAXmBh@IDoAf@aAf@C@o@p@uAxBmAfAUDk@LG@_@D[HeAVI@yBb@[F}Bb@e@H_AVIBULYR[XGHOTW`@g@|@aBtCi@`AQZi@z@IRaAjBMZu@lBsAlEWfAcAhEQt@WdAa@zAM`@CJKf@CPETGb@WjAi@zBITQl@GTa@zAu@|Ca@bBK^[tA[pAGXIZCFOr@IXYr@EFMTUPe@bBGVQ~AMpAKj@Kj@CLI^G\\@HFx@@N@HFv@@TFz@B\\JrC@PDdCBhFEzAIpCCb@APGtBAH?bAGJKTGDCBI@G?EAEAIGKUEIKWEESi@MYIU",
  "selfOverlap": 0.0,
  "checkpoints": [
@@ -122,6 +122,8 @@
   "leftTurns": 8,
   "rightTurns": 7,
   "uTurns": 0,
+  "centreUTurns": 0,
+  "startRoad": "Gipton Approach",
   "roadClassMetres": {
    "tertiary": 8423,
    "street": 2060,
@@ -616,7 +618,7 @@
    "type": "turn",
    "modifier": "right",
    "distance": 961,
-   "duration": 109,
+   "duration": 110,
    "location": [
     53.797886,
     -1.449113
@@ -798,7 +800,7 @@
    "outcome": "pass",
    "detail": "642 geometry points over 16 connected sections; largest checkpoint snap 3.7 m",
    "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
-   "checkedAt": "2026-12-23T01:07:25Z",
+   "checkedAt": "2026-12-23T01:48:18Z",
    "blocking": false
   },
   {
@@ -807,7 +809,7 @@
    "outcome": "pass",
    "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
    "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
-   "checkedAt": "2026-12-23T01:07:25Z",
+   "checkedAt": "2026-12-23T01:48:18Z",
    "blocking": false
   },
   {
@@ -816,7 +818,7 @@
    "outcome": "pass",
    "detail": "28 min, 8.6 miles (target about 30 min; free-flow estimate, real traffic varies)",
    "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
-   "checkedAt": "2026-12-23T01:07:25Z",
+   "checkedAt": "2026-12-23T01:48:18Z",
    "blocking": false
   },
   {
@@ -825,7 +827,7 @@
    "outcome": "pass",
    "detail": "5 roundabouts, 21 signal-controlled junctions, 15 turns, 3 speed-limit bands, 4 road classes",
    "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
-   "checkedAt": "2026-12-23T01:07:25Z",
+   "checkedAt": "2026-12-23T01:48:18Z",
    "blocking": false
   },
   {
@@ -834,18 +836,18 @@
    "outcome": "warn",
    "detail": "Traffic data unavailable: directions:driving-traffic returned NoRoute: No route found; directions:driving-traffic returned NoRoute: No route found. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
    "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
-   "checkedAt": "2026-12-23T01:07:25Z",
+   "checkedAt": "2026-12-23T01:48:18Z",
    "blocking": true,
    "incidents": []
   },
   {
    "id": "app",
    "name": "Valid for the iOS navigation engine",
-   "outcome": "fail",
-   "detail": "checkpoints reproduce only 97% of the route (4.0% length change)",
+   "outcome": "pass",
+   "detail": "17 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 3.7 m",
    "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
-   "checkedAt": "2026-12-23T01:07:25Z",
-   "blocking": true
+   "checkedAt": "2026-12-23T01:48:18Z",
+   "blocking": false
   },
   {
    "id": "recovery",
@@ -853,7 +855,7 @@
    "outcome": "pass",
    "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
    "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
-   "checkedAt": "2026-12-23T01:07:25Z",
+   "checkedAt": "2026-12-23T01:48:18Z",
    "blocking": false
   },
   {
@@ -862,7 +864,7 @@
    "outcome": "pass",
    "detail": "repeats 0% of its own roads; shares 38% with leeds-the-old-fire-station-g05",
    "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
-   "checkedAt": "2026-12-23T01:08:45Z",
+   "checkedAt": "2026-12-23T01:48:48Z",
    "blocking": false
   }
  ],
@@ -990,11 +992,11 @@
   "leeds-the-old-fire-station-g14": 0.006,
   "leeds-the-old-fire-station-g15": 0.319
  },
- "classification": "rejected",
+ "classification": "needs_investigation",
  "reasons": [
-  "Valid for the iOS navigation engine: checkpoints reproduce only 97% of the route (4.0% length change)"
+  "Closures and roadworks: Traffic data unavailable: directions:driving-traffic returned NoRoute: No route found; directions:driving-traffic returned NoRoute: No route found. UK street-works registers (e.g. one.network) are not consulted; recheck before driving"
  ],
- "score": 82.9,
+ "score": 83.0,
  "version": 1,
- "generatedAt": "2026-12-23T01:08:45Z"
+ "generatedAt": "2026-12-23T01:48:48Z"
 }

@@ -133,7 +133,9 @@
   "railwayCrossings": 0,
   "leftTurns": 10,
   "rightTurns": 6,
-  "uTurns": 1,
+  "uTurns": 0,
+  "centreUTurns": 1,
+  "startRoad": "Gipton Approach",
   "roadClassMetres": {
    "trunk": 6335,
    "tertiary": 5325,
@@ -474,7 +476,7 @@
    "type": "turn",
    "modifier": "left",
    "distance": 943,
-   "duration": 113,
+   "duration": 114,
    "location": [
     53.799416,
     -1.481134
@@ -726,7 +728,7 @@
    "type": "rotary",
    "modifier": "slight left",
    "distance": 247,
-   "duration": 27,
+   "duration": 26,
    "location": [
     53.783877,
     -1.491958
@@ -956,16 +958,16 @@
    "outcome": "pass",
    "detail": "781 geometry points over 18 connected sections; largest checkpoint snap 4.9 m",
    "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
-   "checkedAt": "2026-12-23T01:07:43Z",
+   "checkedAt": "2026-12-23T01:48:24Z",
    "blocking": false
   },
   {
    "id": "restrictions",
    "name": "Turn, access and direction restrictions",
-   "outcome": "fail",
-   "detail": "1 U-turn manoeuvre(s); note: starts and finishes on the centre's own access road (service 52 m)",
+   "outcome": "warn",
+   "detail": "1 U-turn(s) within 60 m of the centre on Gipton Approach: check which side the entrance is on; note: starts and finishes on the centre's own access road (service 52 m)",
    "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
-   "checkedAt": "2026-12-23T01:07:43Z",
+   "checkedAt": "2026-12-23T01:48:24Z",
    "blocking": true
   },
   {
@@ -974,7 +976,7 @@
    "outcome": "pass",
    "detail": "32 min, 10.3 miles (target about 30 min; free-flow estimate, real traffic varies)",
    "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
-   "checkedAt": "2026-12-23T01:07:43Z",
+   "checkedAt": "2026-12-23T01:48:24Z",
    "blocking": false
   },
   {
@@ -983,7 +985,7 @@
    "outcome": "pass",
    "detail": "9 roundabouts, 33 signal-controlled junctions, 16 turns, 4 speed-limit bands, 6 road classes",
    "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
-   "checkedAt": "2026-12-23T01:07:43Z",
+   "checkedAt": "2026-12-23T01:48:24Z",
    "blocking": false
   },
   {
@@ -992,7 +994,7 @@
    "outcome": "pass",
    "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
    "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
-   "checkedAt": "2026-12-23T01:07:43Z",
+   "checkedAt": "2026-12-23T01:48:24Z",
    "blocking": false,
    "incidents": []
   },
@@ -1002,7 +1004,7 @@
    "outcome": "pass",
    "detail": "19 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.9 m",
    "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
-   "checkedAt": "2026-12-23T01:07:43Z",
+   "checkedAt": "2026-12-23T01:48:24Z",
    "blocking": false
   },
   {
@@ -1011,7 +1013,7 @@
    "outcome": "pass",
    "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
    "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
-   "checkedAt": "2026-12-23T01:07:43Z",
+   "checkedAt": "2026-12-23T01:48:24Z",
    "blocking": false
   },
   {
@@ -1020,7 +1022,7 @@
    "outcome": "warn",
    "detail": "repeats 6% of its own roads; shares 84% with leeds-the-old-fire-station-g05",
    "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
-   "checkedAt": "2026-12-23T01:08:45Z",
+   "checkedAt": "2026-12-23T01:48:48Z",
    "blocking": false
   }
  ],
@@ -1140,11 +1142,11 @@
   "leeds-the-old-fire-station-g14": 0.018,
   "leeds-the-old-fire-station-g15": 0.0
  },
- "classification": "rejected",
+ "classification": "needs_investigation",
  "reasons": [
-  "Turn, access and direction restrictions: 1 U-turn manoeuvre(s); note: starts and finishes on the centre's own access road (service 52 m)"
+  "Turn, access and direction restrictions: 1 U-turn(s) within 60 m of the centre on Gipton Approach: check which side the entrance is on; note: starts and finishes on the centre's own access road (service 52 m)"
  ],
  "score": 73.0,
  "version": 1,
- "generatedAt": "2026-12-23T01:08:45Z"
+ "generatedAt": "2026-12-23T01:48:48Z"
 }

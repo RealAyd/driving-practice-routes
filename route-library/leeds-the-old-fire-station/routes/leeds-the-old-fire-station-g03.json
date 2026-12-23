@@ -5,7 +5,7 @@
  "sector": 48,
  "title": "Selby Road and Ring Road Seacroft",
  "distanceMetres": 15979,
- "durationSeconds": 1762,
+ "durationSeconds": 1763,
  "geometry": "ogkgIzubHCEKWCEYo@eBkE}DkJuAaDm@uAk@sAQ]GSm@wA_@k@wAPgCZ_@JUFWHMDUHu@ZYPoAv@g@ZGDYLSHc@R}@@s@Ea@KcAa@Kf@ERINKJQFMFm@PKB_@L[J_@Jo@PwAb@g@NsCx@w@XY\\GNAPETERKLGBC@K?KGIMEQOQKI}BAcBPw@Pq@N{@\\IB_@J]HWFWDa@DK@g@Bs@?K?g@Au@EgA@iAHk@Ji@LgAb@_@NwA`Au@p@o@|@s@nAa@t@a@z@_ArBm@pAKVOR?JEPAPCf@?HAPCNGNQLG@GAGCGGIMCMAY?SDS?GI]_@gBoCsMUgAOu@CMEQg@cCy@sDCKw@yDCMYqAEUCIQ{@]eB[{AMg@Kg@c@sBOo@CKAEGSWu@MYCEKSo@s@o@e@w@]}@Qw@Sq@]w@a@k@e@m@o@c@m@_@g@CGYk@KSMUCE]q@ISEIK[GOe@{ACEAEGCOCSTCnAGtBEtAq@tGIp@Q~AWrCSvBYzDUnCAVATCn@IzAA`@C`@EdAEbAA|@GbB?j@EtA|ADZ?\\EBd@BHBDt@j@tBhBj@kCl@aC@M@M?OC[yEpB_@NWF]D[?I?sAEDuA?k@FcB@}@DcADeABa@@a@H{ABo@@U@WToCX{DRwBVsCZqCp@uGDuAFuBBoA@c@By@@QO{@c@wCy@kDYkAo@wBa@_A[s@{@aBs@_AmAy@eAk@CCaFsBaBu@cDsAsFuBCAo@_@{B}@{A}@qB_Bg@OA?KAOJWFQEKKEGCMAQCYBUDMDEFINELCN?LE@AZWb@_Af@eAZq@\\q@nEkJ`CoEv@yA\\q@h@cA\\k@p@iAVc@T_@Xe@p@gAZg@R_@pCqE\\k@Za@vC{Dr@aAFIb@m@zAuBpBmCT]bCaDd@o@^g@X_@XYX]FGRSFMFGFGTMZSZQd@Yd@YTMFEDATMHCZMBA`@OZI^KN@xAYfCg@|@QHCLCBAf@G|@Qh@Q`@MLSHUHU?EB[DSDIFIHER?Z@\\B`@GlAk@\\QjB{@BAlBw@ZM|F}BtC_AzBs@nA]|Bo@l@MxD}@LC@?\\QBSBK@CJOLGN?@?HDDDLHNDF@L@LCj@I^IjCe@\\ERE\\E~@KfBMXADAR?JAdEMH?t@AR?FApACd@AV?x@A|@?V?|@NJDNFB@@?NCJANSRKJAH?RHXHPBNCRGHEVIHCJCRC\\?d@?l@B`@?N?D@H?fA@jBGf@EXCr@Ij@MHA@AVEPGFARG\\ODE@ARQRWHM\\e@FKNYPe@HQLWHQDIP[P[T_@PYDGLERc@N[n@sADKrAqChAaCVk@^y@n@wAhCkFrBoEdAyBN[zAcDJSj@kAZs@f@u@??NUDIX[?AFMBQ@[BYHYFKJKT?THNLF^Df@C\\IZMTIJSfBIrEIjDAp@EhDCdACvBA|@CzD?bB@~ADl@@J@`@BLJv@D\\Lh@@FDPFZDRHd@Hv@PtBTbCNhBDlB?j@?n@?HAh@CdACb@Er@En@Cf@KxAMxAc@lDIz@Gv@CbAChACfE?f@B`@Bh@FpALvBJ~B@JBl@Dt@f@~KN`DFtAJfBBx@Bb@Br@Bn@?B@d@Br@@VBP@FH^V`A\\xABJDT@@Hf@Jf@BJ??BJLj@BJ@FLf@Nd@@DDHHX^jADJJd@D^DP?J@RCRGh@It@GVIh@ETI`@]hBGXANAP?H@RB\\@Z?JCJIXi@`AQZi@z@IRaAjBMZu@lBsAlEWfAcAhEQt@WdAa@zAM`@CJKf@CPETGb@WjAi@zBITYbAUz@K^u@|Ca@bBK^[tA[pAGXIZCFOr@IXYr@EFMTUPe@bBGVQ~AMpAKj@Kj@CLI^G\\@HFx@@N@HFv@@TFz@B\\JrC@PDdCBhFEzAIpCCb@APGtBAH?bAGJKTGDCBI@G?EAEAIGKUEIKWEESi@MYIU",
  "selfOverlap": 0.055,
  "checkpoints": [
@@ -122,6 +122,8 @@
   "leftTurns": 8,
   "rightTurns": 3,
   "uTurns": 0,
+  "centreUTurns": 0,
+  "startRoad": "Gipton Approach",
   "roadClassMetres": {
    "secondary": 7178,
    "tertiary": 4085,
@@ -710,7 +712,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 339,
-   "duration": 57,
+   "duration": 58,
    "location": [
     53.799657,
     -1.48177
@@ -772,7 +774,7 @@
    "outcome": "pass",
    "detail": "704 geometry points over 16 connected sections; largest checkpoint snap 4.7 m",
    "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
-   "checkedAt": "2026-12-23T01:07:19Z",
+   "checkedAt": "2026-12-23T01:48:16Z",
    "blocking": false
   },
   {
@@ -781,7 +783,7 @@
    "outcome": "pass",
    "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
    "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
-   "checkedAt": "2026-12-23T01:07:19Z",
+   "checkedAt": "2026-12-23T01:48:16Z",
    "blocking": false
   },
   {
@@ -790,7 +792,7 @@
    "outcome": "pass",
    "detail": "29 min, 9.9 miles (target about 30 min; free-flow estimate, real traffic varies)",
    "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
-   "checkedAt": "2026-12-23T01:07:19Z",
+   "checkedAt": "2026-12-23T01:48:16Z",
    "blocking": false
   },
   {
@@ -799,7 +801,7 @@
    "outcome": "pass",
    "detail": "7 roundabouts, 35 signal-controlled junctions, 11 turns, 3 speed-limit bands, 5 road classes",
    "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
-   "checkedAt": "2026-12-23T01:07:19Z",
+   "checkedAt": "2026-12-23T01:48:16Z",
    "blocking": false
   },
   {
@@ -808,7 +810,7 @@
    "outcome": "pass",
    "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
    "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
-   "checkedAt": "2026-12-23T01:07:19Z",
+   "checkedAt": "2026-12-23T01:48:16Z",
    "blocking": false,
    "incidents": []
   },
@@ -818,7 +820,7 @@
    "outcome": "pass",
    "detail": "17 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.7 m",
    "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
-   "checkedAt": "2026-12-23T01:07:19Z",
+   "checkedAt": "2026-12-23T01:48:16Z",
    "blocking": false
   },
   {
@@ -827,7 +829,7 @@
    "outcome": "pass",
    "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.2 km",
    "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
-   "checkedAt": "2026-12-23T01:07:19Z",
+   "checkedAt": "2026-12-23T01:48:16Z",
    "blocking": false
   },
   {
@@ -836,7 +838,7 @@
    "outcome": "pass",
    "detail": "repeats 6% of its own roads; shares 32% with leeds-the-old-fire-station-g02",
    "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
-   "checkedAt": "2026-12-23T01:08:45Z",
+   "checkedAt": "2026-12-23T01:48:48Z",
    "blocking": false
   }
  ],
@@ -964,5 +966,5 @@
  "reasons": [],
  "score": 82.8,
  "version": 1,
- "generatedAt": "2026-12-23T01:08:45Z"
+ "generatedAt": "2026-12-23T01:48:48Z"
 }
