@@ -51,7 +51,7 @@ def main(argv=None):
     rv.add_argument("--report-out", required=True)
     pa = sub.add_parser("publish-all", help="gate every library named in a decisions file; export them all to the app")
     pa.add_argument("--library", default="route-library")
-    pa.add_argument("--decisions", required=True)
+    pa.add_argument("--decisions", nargs="+", required=True, help="one or more decision files")
     pa.add_argument("--ios-resources", required=True)
     cen = sub.add_parser("centres", help="UK test centre registry: check, look up and complete")
     cen.add_argument("action", choices=["check", "lookup", "complete", "summary"])
@@ -195,7 +195,7 @@ def main(argv=None):
         pathlib.Path(args.report_out).write_text("\n".join(lines))
         print(json.dumps({"libraries": len(args.libraries), "approved": len(decisions)}))
     elif args.cmd == "publish-all":
-        decisions = json.loads(pathlib.Path(args.decisions).read_text())
+        decisions = [d for f in args.decisions for d in json.loads(pathlib.Path(f).read_text())]
         libs = sorted({d["routeId"].rsplit("-g", 1)[0] for d in decisions})
         everything, refused_all = [], []
         for lib in libs:

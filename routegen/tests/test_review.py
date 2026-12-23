@@ -50,6 +50,11 @@ class ConcernTests(unittest.TestCase):
         r["checks"].append({"name": "Closures and roadworks", "outcome": "warn", "blocking": True})
         self.assertIn("Closures and roadworks", " | ".join(review.concerns(r, CENTRE)))
 
+    def test_motorway_flag_allowed_for_lorries_only(self):
+        sit = {"uTurns": 0, "roadClassMetres": {}, "restrictedFlags": ["motorway"], "restrictedFromEndsMetres": 5000}
+        self.assertEqual(review.concerns(route("x-lorry-g01", minutes=60, vehicle="lorry", situations=dict(sit)), CENTRE), [])
+        self.assertIn("motorway", review.concerns(route("x-g01", situations=dict(sit)), CENTRE)[0])
+
     def test_lorry_rules(self):
         # An hour-long lorry route on a motorway is fine; the same for a car is not.
         lorry = route("x-lorry-g01", minutes=60, vehicle="lorry",

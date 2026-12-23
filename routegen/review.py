@@ -9,7 +9,8 @@ says who looked: they are not field verification and not physical surveys.
 import datetime
 import math
 
-from .validate import READY, PASS, estate_access_only
+from .validate import READY, PASS, forbidden_flags
+from .vehicles import VEHICLES
 
 MAX_PER_LIBRARY = 6
 END_METRES = 60.0          # start and finish checkpoints must be at the centre
@@ -60,10 +61,13 @@ def concerns(route, centre):
     # Learner lorry and bus drivers may use motorways; car and motorcycle learners may not.
     if vehicle != "lorry" and (s.get("roadClassMetres") or {}).get("motorway"):
         found.append("uses a motorway")
-    # Restricted access used only within the centre's own estate near the ends
-    # is its way in; the validator accepts that and so does the reviewer.
-    if s.get("restrictedFlags") and not estate_access_only(s):
-        found.append("restricted roads away from the centre: " + ", ".join(map(str, s["restrictedFlags"])))
+    # The validator's own rule: flags this vehicle may not use (lorries may use
+    # motorways), ignoring restricted access on the centre's estate near the ends.
+    if s.get("restrictedFlags"):
+        bad = forbidden_flags({"restrictedFlags": [], "restrictedFromEndsMetres": None, **s},
+                              VEHICLES.get(vehicle, VEHICLES["car"]))
+        if bad:
+            found.append("restricted roads away from the centre: " + ", ".join(bad))
     return found
 
 
