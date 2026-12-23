@@ -133,7 +133,11 @@ def export_catalogue(published, registry, resources):
             "summary": f"{VEHICLE_LABEL[vehicle]} practice route. About {minutes} min from the test centre and back. "
                        f"Version {route['version']}; not driven to verify.",
             "resource": resource, "status": "approved_not_field_verified", "rehearsal": False})
-    catalogue["centres"] = sorted(centres.values(), key=lambda c: c["name"])
+    # Centres with hand-built routes stay first, in their order: the app's
+    # screenshot and rehearsal automation opens the first centre (Brentwood).
+    pilots = [c["id"] for c in catalogue["centres"] if any(r["centreId"] == c["id"] for r in kept)]
+    catalogue["centres"] = [centres[i] for i in pilots] + sorted(
+        (c for i, c in centres.items() if i not in pilots), key=lambda c: c["name"])
     catalogue["routes"] = routes
     catalogue_path.write_text(json.dumps(catalogue, indent=2) + "\n")
     return catalogue

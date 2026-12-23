@@ -19,10 +19,14 @@ usable = sorted((r for r in routes if r.get("classification") in order),
                 key=lambda r: (order[r["classification"]], -r.get("score", 0)))
 if not usable:
     raise SystemExit("No generated candidate is usable for the simulator test")
-route = usable[0]
 resources = ROOT / "ios/RoutesPilot/Resources"
-(resources / f"gen-test-{route['id']}.json").write_text(json.dumps(seed(route), indent=1))
 catalogue = json.loads((resources / "catalogue.json").read_text())
+# Prefer a candidate that is not already published: route ids must be unique,
+# and a duplicate would make the app refuse the whole catalogue.
+listed = {r["id"] for r in catalogue["routes"]}
+route = next((r for r in usable if r["id"] not in listed), usable[0])
+route = dict(route, id=route["id"] if route["id"] not in listed else route["id"] + "-test")
+(resources / f"gen-test-{route['id']}.json").write_text(json.dumps(seed(route), indent=1))
 catalogue["routes"].append({"id": route["id"], "centreId": route["centreId"], "name": route["title"],
                             "summary": f"Simulator test of generated candidate v{route['version']} ({route['classification']}).",
                             "resource": f"gen-test-{route['id']}", "status": "candidate_test_only", "rehearsal": False})

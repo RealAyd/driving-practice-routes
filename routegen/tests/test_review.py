@@ -84,7 +84,7 @@ class CatalogueTests(unittest.TestCase):
                             "status": "draft_not_field_verified", "rehearsal": True}]}))
             (res / "gen-old-g01.json").write_text("{}")
             car, moto = route("x-g01"), route("x-motorcycle-g01", vehicle="motorcycle")
-            registry = {"x": {"id": "x", "name": "Xtown", "address": "1 Road", "postcode": "XX1 1XX",
+            registry = {"x": {"id": "x", "name": "Atown", "address": "1 Road", "postcode": "XX1 1XX",
                               "approximate": [52.0, -1.0]}}
             cat = publish.export_catalogue([{"route": car}, {"route": moto}], registry, res)
             self.assertFalse((res / "gen-old-g01.json").exists())
