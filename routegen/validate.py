@@ -18,6 +18,12 @@ CENTRE_ACCESS_METRES = 400.0
 # within this distance of the start or finish are the way into the centre
 # itself (Ipswich LGV, Ransomes Europark): every route must use them.
 CENTRE_ESTATE_METRES = 1000.0
+# A U-turn this close to the start or finish, on the centre's own road, is
+# Mapbox turning round to reach the centre's point from the far side
+# (Leeds, The Old Fire Station: 11 of 15 routes). On a test the examiner
+# directs the candidate into the entrance, so it is a reviewer warning,
+# not a rejection. Anywhere else a U-turn still rejects the route.
+CENTRE_TURN_METRES = 60.0
 
 
 def unsuitable_metres(analysis):
@@ -48,7 +54,10 @@ def _mph(entry):
 def analyse(route):
     """Driving situations, road classes and speed limits from a Mapbox route."""
     steps = steps_of(route)
-    roundabouts = signals = stops = give_ways = rail = lefts = rights = uturns = 0
+    roundabouts = signals = stops = give_ways = rail = lefts = rights = uturns = centre_uturns = 0
+    line_points = (route.get("geometry") or {}).get("coordinates") or []
+    ends = [(line_points[0][1], line_points[0][0]), (line_points[-1][1], line_points[-1][0])] if line_points else []
+    start_road = next((s.get("name") for s in steps if s.get("name")), "")
     classes, names, restricted, restricted_at = {}, {}, set(), []
     for step in steps:
         m = step["maneuver"]
@@ -56,7 +65,13 @@ def analyse(route):
         if kind in ROUNDABOUT_TYPES:
             roundabouts += 1
         if kind == "uturn" or modifier == "uturn":
-            uturns += 1
+            where = m.get("location")
+            near_centre = bool(where and ends and start_road and step.get("name") == start_road and
+                               min(geo.distance((where[1], where[0]), e) for e in ends) <= CENTRE_TURN_METRES)
+            if near_centre:
+                centre_uturns += 1
+            else:
+                uturns += 1
         elif kind in TURN_TYPES and "left" in modifier:
             lefts += 1
         elif kind in TURN_TYPES and "right" in modifier:
@@ -121,6 +136,7 @@ def analyse(route):
     return {
         "roundabouts": roundabouts, "trafficSignals": signals, "stopSigns": stops, "giveWaySigns": give_ways,
         "railwayCrossings": rail, "leftTurns": lefts, "rightTurns": rights, "uTurns": uturns,
+        "centreUTurns": centre_uturns, "startRoad": start_road,
         "roadClassMetres": {k: round(v) for k, v in sorted(classes.items(), key=lambda kv: -kv[1])},
         "centreAccessMetres": {k: round(v) for k, v in access.items()},
         "speedLimitMetres": {f"{k} mph": round(v) for k, v in sorted(bands.items())},
@@ -201,6 +217,9 @@ def check_restrictions(analysis, at, vehicle=CAR):
     problems, warnings, notes = [], [], []
     if analysis["uTurns"]:
         problems.append(f"{analysis['uTurns']} U-turn manoeuvre(s)")
+    if analysis.get("centreUTurns"):
+        warnings.append(f"{analysis['centreUTurns']} U-turn(s) within {int(CENTRE_TURN_METRES)} m of the centre on "
+                        f"{analysis.get('startRoad') or 'its own road'}: check which side the entrance is on")
     if forbidden_flags(analysis, vehicle):
         problems.append("passes road flagged " + ", ".join(forbidden_flags(analysis, vehicle)))
     if "restricted" in analysis["restrictedFlags"] and estate_access_only(analysis):

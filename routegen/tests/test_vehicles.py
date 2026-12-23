@@ -321,5 +321,37 @@ class CentreEstateTests(unittest.TestCase):
         self.assertEqual(v.check_restrictions(a, AT, CAR)["outcome"], v.FAIL)
 
 
+class CentreUTurnTests(unittest.TestCase):
+    """Leeds (The Old Fire Station): Mapbox turns round on Gipton Approach to
+    reach the centre's point, so 11 of 15 routes were rejected for it."""
+
+    def route(self, uturn_at):
+        line = [go(J, 90, d) for d in (0, 500, 3000, 500, 0)]
+        def step(name, kind, modifier, where, metres=500):
+            return {"name": name, "distance": metres, "maneuver": {"type": kind, "modifier": modifier,
+                                                                   "location": [where[1], where[0]]},
+                    "intersections": [{"mapbox_streets_v8": {"class": "street"}}]}
+        steps = [step("Gipton Approach", "depart", "", J), step("Main Road", "turn", "left", go(J, 90, 500), 2500),
+                 step(uturn_at[0], "continue", "uturn", uturn_at[1], 30), step("Gipton Approach", "arrive", "", J, 0)]
+        return {"geometry": {"coordinates": [[lon, lat] for lat, lon in line]}, "distance": 6000, "duration": 1800,
+                "legs": [{"steps": steps, "annotation": {}}]}
+
+    def test_turning_round_at_the_centre_is_a_warning(self):
+        a = v.analyse(self.route(("Gipton Approach", go(J, 90, 25))))
+        self.assertEqual((a["uTurns"], a["centreUTurns"]), (0, 1))
+        result = v.check_restrictions(a, AT, CAR)
+        self.assertEqual(result["outcome"], v.WARN)
+        self.assertIn("within 60 m of the centre on Gipton Approach", result["detail"])
+
+    def test_u_turn_elsewhere_still_rejects(self):
+        a = v.analyse(self.route(("North Parkway", go(J, 90, 2000))))
+        self.assertEqual((a["uTurns"], a["centreUTurns"]), (1, 0))
+        self.assertEqual(v.check_restrictions(a, AT, CAR)["outcome"], v.FAIL)
+
+    def test_u_turn_near_the_centre_on_another_road_still_rejects(self):
+        a = v.analyse(self.route(("Main Road", go(J, 90, 25))))
+        self.assertEqual(a["uTurns"], 1)
+
+
 if __name__ == "__main__":
     unittest.main()
