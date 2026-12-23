@@ -1,0 +1,653 @@
+{
+ "id": "ballater-g08",
+ "centreId": "ballater",
+ "vehicle": "car",
+ "sector": 168,
+ "title": "Loch Muick Road and South Deeside Road",
+ "distanceMetres": 7679,
+ "durationSeconds": 1173,
+ "geometry": "std{I`_qQ{B}FmA|BCDcAnBCBoAbCyB}FeAqCc@iAK[MYnAyB|@cBBIDQHi@HWDMLYLUTu@|AmGp@eChBlCnA`CHNPTX`@FDJJlA`@TFhAT~Bp@lAz@~@lBlBjFpBjD^fAx@hCl@|B`@lBd@vA`AjCVp@JTx@nBpA`CDR@L?J?LJXf@|CLz@j@fCr@lCXhAXnBHx@NjBh@jEJv@pAdH~@nCv@vDfAbCpAj@|DtFVh@J\\Fl@@T?l@BTn@dBdAfCX\\RVj@fC?BR|@rBtC|@xDxKhMnBnBjAd@zA~C`@vAzAhFdAjDH_@GqDWqAe@{BK]iAyD_@gAOoCU}AsAcD]oEq@aEH_Cl@yDN}@TyAR}DL_ESeA[_@iBWiB|@}BYq@e@_BiA{AqBg@i@e@i@q@G}@IqCBsBMk@g@sAiB_@{@@}@Bg@?qBFu@Po@Pe@@[MqBCg@IAIIe@{AISOKQJoDhCQBQEKKmA{BKKi@[UMWEIy@YoBYiAs@mCk@gCu@yEKY?M?KAMESqAaCy@oBKUWq@aAkCe@wAa@mBm@}By@iC_@gAqBkDmBkF_AmBu@i@WQ_Cq@iAUUGmAa@KKGEYa@[e@oAaCiBmCq@dC}AlGUt@MTMXELIVIh@Xv@hBrEv@tBdAhClA}BzB|F",
+ "selfOverlap": 0.038,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 57.045375,
+   "longitude": -3.041288,
+   "heading": 47.9
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 57.045596,
+   "longitude": -3.036536,
+   "heading": 217.0
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 57.039394,
+   "longitude": -3.046527,
+   "heading": 245.3
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 57.034485,
+   "longitude": -3.05888,
+   "heading": 213.7
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 57.02885,
+   "longitude": -3.066541,
+   "heading": 61.1
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 57.032177,
+   "longitude": -3.05558,
+   "heading": 22.7
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 57.038304,
+   "longitude": -3.04954,
+   "heading": 19.9
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 57.043651,
+   "longitude": -3.037573,
+   "heading": 22.4
+  },
+  {
+   "name": "Ballater test centre",
+   "latitude": 57.045375,
+   "longitude": -3.041288,
+   "heading": 227.9
+  }
+ ],
+ "contentHash": "cc95b76a1b1aeb43",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 0,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 7,
+  "rightTurns": 6,
+  "uTurns": 0,
+  "centreUTurns": 0,
+  "startRoad": "Anderson Road",
+  "roadClassMetres": {
+   "street": 3019,
+   "secondary": 2478,
+   "service": 2040,
+   "primary": 142,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "30 mph": 546
+  },
+  "unknownSpeedLimitMetres": 7133,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Loch Muick Road",
+   "South Deeside Road",
+   "Bridge Road",
+   "Braichlie Road",
+   "Dee Bank Road",
+   "Victoria Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northeast on Anderson Road.",
+   "name": "Anderson Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 103,
+   "duration": 16,
+   "location": [
+    57.045375,
+    -3.041288
+   ]
+  },
+  {
+   "instruction": "Turn left onto Braichlie Road.",
+   "name": "Braichlie Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 173,
+   "duration": 35,
+   "location": [
+    57.045997,
+    -3.040022
+   ]
+  },
+  {
+   "instruction": "Turn right onto Victoria Road.",
+   "name": "Victoria Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 213,
+   "duration": 43,
+   "location": [
+    57.047166,
+    -3.041916
+   ]
+  },
+  {
+   "instruction": "Turn right onto Bridge Street/A93.",
+   "name": "Bridge Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 142,
+   "duration": 22,
+   "location": [
+    57.048436,
+    -3.039281
+   ]
+  },
+  {
+   "instruction": "Move right onto Bridge Road/B976. Continue on B976.",
+   "name": "Bridge Road",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 328,
+   "duration": 46,
+   "location": [
+    57.047547,
+    -3.037632
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bridge Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.045596,
+    -3.036536
+   ]
+  },
+  {
+   "instruction": "Drive southwest on South Deeside Road/B976.",
+   "name": "South Deeside Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 897,
+   "duration": 73,
+   "location": [
+    57.045596,
+    -3.036536
+   ]
+  },
+  {
+   "instruction": "Move left onto Loch Muick Road.",
+   "name": "Loch Muick Road",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 63,
+   "duration": 14,
+   "location": [
+    57.039654,
+    -3.045613
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Loch Muick Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.039394,
+    -3.046527
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Loch Muick Road.",
+   "name": "Loch Muick Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 960,
+   "duration": 258,
+   "location": [
+    57.039394,
+    -3.046527
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Loch Muick Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.034485,
+    -3.05888
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Loch Muick Road.",
+   "name": "Loch Muick Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 866,
+   "duration": 75,
+   "location": [
+    57.034485,
+    -3.05888
+   ]
+  },
+  {
+   "instruction": "Turn left.",
+   "name": "",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 94,
+   "duration": 23,
+   "location": [
+    57.028743,
+    -3.067996
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.02885,
+    -3.066541
+   ]
+  },
+  {
+   "instruction": "Drive northeast.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 960,
+   "duration": 174,
+   "location": [
+    57.02885,
+    -3.066541
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.032177,
+    -3.05558
+   ]
+  },
+  {
+   "instruction": "Drive north.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 660,
+   "duration": 120,
+   "location": [
+    57.032177,
+    -3.05558
+   ]
+  },
+  {
+   "instruction": "Turn left.",
+   "name": "",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 300,
+   "duration": 54,
+   "location": [
+    57.036014,
+    -3.05036
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.038304,
+    -3.04954
+   ]
+  },
+  {
+   "instruction": "Drive north.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 27,
+   "duration": 5,
+   "location": [
+    57.038304,
+    -3.04954
+   ]
+  },
+  {
+   "instruction": "Turn right onto Loch Muick Road.",
+   "name": "Loch Muick Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 264,
+   "duration": 30,
+   "location": [
+    57.038534,
+    -3.049435
+   ]
+  },
+  {
+   "instruction": "Move right onto South Deeside Road/B976.",
+   "name": "South Deeside Road",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 669,
+   "duration": 64,
+   "location": [
+    57.039654,
+    -3.045613
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "South Deeside Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.043651,
+    -3.037573
+   ]
+  },
+  {
+   "instruction": "Drive north on South Deeside Road/B976.",
+   "name": "South Deeside Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 368,
+   "duration": 25,
+   "location": [
+    57.043651,
+    -3.037573
+   ]
+  },
+  {
+   "instruction": "Turn left onto Bridge Road/B976.",
+   "name": "Bridge Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 216,
+   "duration": 23,
+   "location": [
+    57.046582,
+    -3.035101
+   ]
+  },
+  {
+   "instruction": "Turn left onto Dee Bank Road.",
+   "name": "Dee Bank Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 214,
+   "duration": 35,
+   "location": [
+    57.047683,
+    -3.038026
+   ]
+  },
+  {
+   "instruction": "Turn left onto Braichlie Road.",
+   "name": "Braichlie Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 58,
+   "duration": 9,
+   "location": [
+    57.046391,
+    -3.040651
+   ]
+  },
+  {
+   "instruction": "Turn right onto Anderson Road.",
+   "name": "Anderson Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 103,
+   "duration": 29,
+   "location": [
+    57.045997,
+    -3.040022
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Anderson Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.045375,
+    -3.041288
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "201 geometry points over 8 connected sections; largest checkpoint snap 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T02:42:19Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "fail",
+   "detail": "unsuitable road classes: service 2040 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T02:42:19Z",
+   "blocking": true
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "warn",
+   "detail": "20 min, 4.8 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T02:42:19Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 0 signal-controlled junctions, 13 turns, 1 speed-limit bands, 3 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T02:42:19Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T02:42:19Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "9 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T02:42:19Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T02:42:19Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 4% of its own roads; shares 100% with ballater-g05; near-duplicate of higher-scoring ballater-g05",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T02:42:31Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    57.048436,
+    -3.039281
+   ],
+   "missedInstruction": "Turn right onto Bridge Street/A93.",
+   "wrongExitBearing": 46,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 101,
+   "connectorMetres": 592,
+   "connector": "_je{I|mpQu@iB|@qBLShA}BRd@Tf@Td@N@B?d@XRRFFBHLYLUTu@|AmGp@eChBlCnA`CHN"
+  },
+  {
+   "at": [
+    57.039654,
+    -3.045613
+   ],
+   "missedInstruction": "Move left onto Loch Muick Road.",
+   "wrongExitBearing": 303,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 511,
+   "connectorMetres": 3685,
+   "connector": "msc{Ih~qQENWlAKv@G~@kArY_AhUS~Ei@lMiArYAX@TBRjBdINd@PT`@b@N`@Nr@HfA_@EiAq@_AW}@BMgDI}BBsARsA?]@WFGAU@YhAsYh@mMR_F~@iUjAsYF_AJw@VmAJ]DMHIn@{@DKBMBKJXt@xEj@fCr@lCXhAXnBHx@NjBh@jEJv@pAdH~@nCv@vDfAbCpAj@|DtFVh@J\\Fl@@T?l@BTn@dBdAfCX\\"
+  },
+  {
+   "at": [
+    57.036014,
+    -3.05036
+   ],
+   "missedInstruction": "Turn left.",
+   "wrongExitBearing": 80,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 552,
+   "connectorMetres": 3962,
+   "connector": "uzb{IrqrQGsARmBA[?[[Qa@sAq@cAoA}@}@w@uA]}@_@aAS}@SkA{@oAcAg@m@qAaCy@oBKUWq@aAkCe@wAa@mBm@}By@iC_@gAqBkDmBkF_AmBmA{@_Cq@iAUUGmAa@KKGEYa@[e@oAaCiBmCq@dC}AlGUt@MTMXELIVIh@I[i@sAKa@N@B?d@XRRFFBHLYLUTu@|AmGp@eChBlCnA`CZd@X`@FDJJlA`@TFhAT~Bp@lAz@~@lBlBjFpBjD^fAx@hCl@|B`@lBd@vA`AjCVp@JTx@nBpA`Cf@l@nAbAjAz@|@R`AR|@^tA\\|@v@nA|@p@bA`@rAZP?Z@ZSlBZvGIAIIe@{AISOKQJoDhCQBQEKKmA{BKKi@["
+  },
+  {
+   "at": [
+    57.039654,
+    -3.045613
+   ],
+   "missedInstruction": "Move right onto South Deeside Road/B976.",
+   "wrongExitBearing": 303,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 511,
+   "connectorMetres": 3685,
+   "connector": "msc{Ih~qQENWlAKv@G~@kArY_AhUS~Ei@lMiArYAX@TBRjBdINd@PT`@b@N`@Nr@HfA_@EiAq@_AW}@BMgDI}BBsARsA?]@WFGAU@YhAsYh@mMR_F~@iUjAsYF_AJw@VmAJ]DMHIn@{@DKBMBKJXt@xEj@fCr@lCXhAXnBHx@NjBh@jEJv@pAdH~@nCv@vDfAbCpAj@|DtFVh@J\\Fl@@T?l@BTn@dBdAfCX\\"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 168,
+  "loopRadiusMetres": 2177,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    57.035354,
+    -3.056663
+   ],
+   [
+    57.030062,
+    -3.064939
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "ballater-g01": 0.0,
+  "ballater-g02": 0.0,
+  "ballater-g03": 0.0,
+  "ballater-g04": 0.0,
+  "ballater-g05": 1.0,
+  "ballater-g06": 1.0,
+  "ballater-g07": 0.0,
+  "ballater-g09": 1.0,
+  "ballater-g10": 1.0,
+  "ballater-g11": 1.0,
+  "ballater-g12": 0.0,
+  "ballater-g13": 0.0,
+  "ballater-g14": 0.0,
+  "ballater-g15": 0.0
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Turn, access and direction restrictions: unsuitable road classes: service 2040 m",
+  "Similarity to other routes and self-repetition: repeats 4% of its own roads; shares 100% with ballater-g05; near-duplicate of higher-scoring ballater-g05"
+ ],
+ "score": 34.5,
+ "version": 1,
+ "generatedAt": "2026-12-23T02:42:31Z"
+}

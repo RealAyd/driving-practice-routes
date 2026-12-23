@@ -1,0 +1,240 @@
+{
+ "id": "plymouth-motorcycle-g13",
+ "centreId": "plymouth",
+ "vehicle": "motorcycle",
+ "sector": 288,
+ "title": "Local roads",
+ "distanceMetres": 1991,
+ "durationSeconds": 240,
+ "geometry": "gzurHxqpXIJy@~@wB|B_@`@w@f@s@^k@L_APsCJO@UMs@CQAc@HsBh@g@Na@Ve@Nc@NOHMJGDQTOXIRi@lCUjAADWrAQl@c@v@S\\EHKfBgAQoCc@xATt@LfAPJgBDIR]b@w@Pm@VsA@ETkAh@mCHSNYPUFELKNIb@Od@O`@Wf@OrBi@b@IP@r@BTLNArCK~@Qj@Mr@_@v@g@^a@vB}Bx@_AHK",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 50.415883,
+   "longitude": -4.186053,
+   "heading": 323.7
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 50.422794,
+   "longitude": -4.191434,
+   "heading": 189.1
+  },
+  {
+   "name": "Plymouth test centre",
+   "latitude": 50.415883,
+   "longitude": -4.186053,
+   "heading": 141.9
+  }
+ ],
+ "contentHash": "5cf0eccc64363e81",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 0,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 0,
+  "rightTurns": 0,
+  "uTurns": 1,
+  "centreUTurns": 0,
+  "startRoad": "Ernesettle Lane",
+  "roadClassMetres": {
+   "street": 1991,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {},
+  "unknownSpeedLimitMetres": 1991,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Ernesettle Lane"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northwest on Ernesettle Lane.",
+   "name": "Ernesettle Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 996,
+   "duration": 113,
+   "location": [
+    50.415883,
+    -4.186053
+   ]
+  },
+  {
+   "instruction": "Make a right U-turn to stay on Ernesettle Lane.",
+   "name": "Ernesettle Lane",
+   "type": "continue",
+   "modifier": "uturn",
+   "distance": 50,
+   "duration": 12,
+   "location": [
+    50.423238,
+    -4.191323
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ernesettle Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.422794,
+    -4.191434
+   ]
+  },
+  {
+   "instruction": "Drive south on Ernesettle Lane.",
+   "name": "Ernesettle Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 946,
+   "duration": 115,
+   "location": [
+    50.422794,
+    -4.191434
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ernesettle Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.415883,
+    -4.186053
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "74 geometry points over 2 connected sections; largest checkpoint snap 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T02:32:46Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "fail",
+   "detail": "1 U-turn manoeuvre(s)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T02:32:46Z",
+   "blocking": true
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "4 min, 1.2 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T02:32:46Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 0 signal-controlled junctions, 0 turns, 0 speed-limit bands, 1 road classes; no roundabouts; few turns; little variety in road type or speed limit",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T02:32:46Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T02:32:46Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "3 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T02:32:46Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "fail",
+   "detail": "No junction suitable for a missed-turn test. 0/0 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T02:32:46Z",
+   "blocking": true
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 0% of its own roads; shares 100% with plymouth-motorcycle-g01; near-duplicate of higher-scoring plymouth-motorcycle-g01",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T02:32:51Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 288,
+  "loopRadiusMetres": 900,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    50.417199,
+    -4.187386
+   ],
+   [
+    50.42235,
+    -4.191545
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "plymouth-motorcycle-g01": 1.0,
+  "plymouth-motorcycle-g02": 0.0,
+  "plymouth-motorcycle-g03": 0.0,
+  "plymouth-motorcycle-g04": 0.0,
+  "plymouth-motorcycle-g05": 0.0,
+  "plymouth-motorcycle-g06": 0.0,
+  "plymouth-motorcycle-g07": 0.0,
+  "plymouth-motorcycle-g08": 0.0,
+  "plymouth-motorcycle-g09": 0.0,
+  "plymouth-motorcycle-g10": 0.0,
+  "plymouth-motorcycle-g11": 0.0,
+  "plymouth-motorcycle-g12": 0.0,
+  "plymouth-motorcycle-g14": 1.0,
+  "plymouth-motorcycle-g15": 1.0
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Turn, access and direction restrictions: 1 U-turn manoeuvre(s)",
+  "Estimated duration and distance: 4 min, 1.2 miles (target about 30 min; free-flow estimate, real traffic varies)",
+  "Forward reconnection after a missed turn: No junction suitable for a missed-turn test. 0/0 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+  "Similarity to other routes and self-repetition: repeats 0% of its own roads; shares 100% with plymouth-motorcycle-g01; near-duplicate of higher-scoring plymouth-motorcycle-g01"
+ ],
+ "score": 1.5,
+ "version": 1,
+ "generatedAt": "2026-12-23T02:32:51Z"
+}

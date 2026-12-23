@@ -1,0 +1,490 @@
+{
+ "id": "plymouth-motorcycle-g01",
+ "centreId": "plymouth",
+ "vehicle": "motorcycle",
+ "sector": 0,
+ "title": "Budshead Road and Lakeside Drive",
+ "distanceMetres": 5556,
+ "durationSeconds": 755,
+ "geometry": "gzurHxqpXIJy@~@wB|B_@`@w@f@s@^k@L_APsCJO@UMs@CQAc@HsBh@g@Na@Ve@Nc@NOHMJGDQTOXIRi@lCUjAADWrAQl@c@v@S\\EHKfBgAQw@MwAUnCb@fAPJgBDIR]b@w@Pm@VsA@ETkAh@mCHSNYPUFELKNIb@Od@O`@Wf@OrBi@b@IP@r@BTLNArCK~@Qj@Mr@_@v@g@JMRSvB}Bx@_AzDiFlAkA`BwAp@mAfAyBr@wAN_@BGHe@Ns@H[P_@X_@NSROPMPKJGf@c@RSRSNWHWFSBW@]AIA_@Io@AG[oB_@qBUgAIY_@_BAM@M@KHMR[CE?EAE?G?E@EESES_@aAU_AQeAEWOqAI_AMyCE}ACmAg@FWH[RwAz@SLOFO@QEOKKMIMQ]OWi@gAa@s@Ua@e@OSCSCOCMAa@G[M]YUO]Ww@u@gAcAWYWSMEQIYCY@[JULEBIDS^_AhBc@fAo@vAa@vAYdBYdB_@vBIl@FBHBHFHFJHJJLNPTFHFJFLFJDJDNFLBLDLDNBNDTDTBTBXDj@@^?\\?V?VAd@AjA?PAV?d@?dA@v@?X@XBrA@n@?P@N?b@?P?PAP?P?NAPAP?DATABC`@CRARAHALEXCPCNCRCL?BETEPEPELGRIPIRGNKPOTORMLMJIHKHKFQHOHMBEBG@BTBTFf@BNHZL\\Z\\ZLP?VAzAo@AMBKBCFEF?DHBJAPAFGD`@`DZnDBTFxA@PNnCDn@~@Qj@Mr@_@v@g@^a@vB}Bx@_AHK",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 50.415883,
+   "longitude": -4.186053,
+   "heading": 323.7
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 50.422798,
+   "longitude": -4.191433,
+   "heading": 9.1
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 50.416916,
+   "longitude": -4.18716,
+   "heading": 146.4
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 50.412214,
+   "longitude": -4.178249,
+   "heading": 63.6
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 50.417292,
+   "longitude": -4.171216,
+   "heading": 17.2
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 50.418618,
+   "longitude": -4.181881,
+   "heading": 289.2
+  },
+  {
+   "name": "Plymouth test centre",
+   "latitude": 50.415883,
+   "longitude": -4.186053,
+   "heading": 141.9
+  }
+ ],
+ "contentHash": "53ae8df3d93ff888",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 0,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 4,
+  "rightTurns": 0,
+  "uTurns": 1,
+  "centreUTurns": 0,
+  "startRoad": "Ernesettle Lane",
+  "roadClassMetres": {
+   "street": 4715,
+   "tertiary": 549,
+   "secondary": 291,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 614,
+   "30 mph": 690
+  },
+  "unknownSpeedLimitMetres": 4251,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Ernesettle Lane",
+   "Budshead Road",
+   "Lakeside Drive",
+   "Northolt Avenue",
+   "Biggin Hill",
+   "Crownhill Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northwest on Ernesettle Lane.",
+   "name": "Ernesettle Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 946,
+   "duration": 111,
+   "location": [
+    50.415883,
+    -4.186053
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ernesettle Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.422798,
+    -4.191433
+   ]
+  },
+  {
+   "instruction": "Drive north on Ernesettle Lane.",
+   "name": "Ernesettle Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 50,
+   "duration": 7,
+   "location": [
+    50.422798,
+    -4.191433
+   ]
+  },
+  {
+   "instruction": "Make a right U-turn to stay on Ernesettle Lane.",
+   "name": "Ernesettle Lane",
+   "type": "continue",
+   "modifier": "uturn",
+   "distance": 856,
+   "duration": 106,
+   "location": [
+    50.423238,
+    -4.191323
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ernesettle Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.416916,
+    -4.18716
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Ernesettle Lane.",
+   "name": "Ernesettle Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 926,
+   "duration": 123,
+   "location": [
+    50.416916,
+    -4.18716
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ernesettle Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.412214,
+    -4.178249
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Ernesettle Lane.",
+   "name": "Ernesettle Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 86,
+   "duration": 17,
+   "location": [
+    50.412214,
+    -4.178249
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Crownhill Road/B3413.",
+   "name": "Crownhill Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 291,
+   "duration": 46,
+   "location": [
+    50.412265,
+    -4.177232
+   ]
+  },
+  {
+   "instruction": "Turn left onto Budshead Road.",
+   "name": "Budshead Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 549,
+   "duration": 82,
+   "location": [
+    50.412981,
+    -4.173359
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Budshead Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.417292,
+    -4.171216
+   ]
+  },
+  {
+   "instruction": "Drive north on Biggin Hill.",
+   "name": "Biggin Hill",
+   "type": "depart",
+   "modifier": "",
+   "distance": 397,
+   "duration": 64,
+   "location": [
+    50.417292,
+    -4.171216
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lakeside Drive.",
+   "name": "Lakeside Drive",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 529,
+   "duration": 71,
+   "location": [
+    50.419449,
+    -4.175116
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lakeside Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.418618,
+    -4.181881
+   ]
+  },
+  {
+   "instruction": "Drive west on Uxbridge Drive.",
+   "name": "Uxbridge Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 190,
+   "duration": 22,
+   "location": [
+    50.418618,
+    -4.181881
+   ]
+  },
+  {
+   "instruction": "Turn left onto Northolt Avenue.",
+   "name": "Northolt Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 175,
+   "duration": 24,
+   "location": [
+    50.41982,
+    -4.183599
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Northolt Avenue.",
+   "name": "Northolt Avenue",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 286,
+   "duration": 45,
+   "location": [
+    50.418648,
+    -4.184358
+   ]
+  },
+  {
+   "instruction": "Turn left onto Ernesettle Lane.",
+   "name": "Ernesettle Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 275,
+   "duration": 39,
+   "location": [
+    50.418064,
+    -4.187748
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ernesettle Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.415883,
+    -4.186053
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "298 geometry points over 6 connected sections; largest checkpoint snap 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T02:31:49Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "fail",
+   "detail": "1 U-turn manoeuvre(s)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T02:31:49Z",
+   "blocking": true
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "13 min, 3.5 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T02:31:49Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "2 roundabouts, 0 signal-controlled junctions, 4 turns, 2 speed-limit bands, 3 road classes; few turns",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T02:31:49Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T02:31:49Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "7 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T02:31:49Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "warn",
+   "detail": "2/3 simulated missed turns found a legal forward connector; largest gap between reconnection points 0.9 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T02:31:49Z",
+   "blocking": true
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 54% with plymouth-motorcycle-g15",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T02:32:51Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    50.412981,
+    -4.173359
+   ],
+   "missedInstruction": "Turn left onto Budshead Road.",
+   "wrongExitBearing": 86,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 88,
+   "connectorMetres": 621,
+   "connector": "ghurHb}mXJl@BJ@dA@j@O?g@FWH[RwAz@SLOFO@QEOKKMIMQ]OWi@gAa@s@Ua@e@OSCSCOCMAa@G[M]YUO]Ww@u@gAcAWYWSME"
+  },
+  {
+   "at": [
+    50.419449,
+    -4.175116
+   ],
+   "missedInstruction": "Turn left onto Lakeside Drive.",
+   "wrongExitBearing": 20,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 87,
+   "connectorMetres": 598,
+   "connector": "wsvrHtknX?\\Z@XBh@PDBFBHBHFHFJHJJLNPTFHFJFLFJDJDNFLBLDLDNBNDTDTBTBXDj@@^?\\?V?VAd@AjA?PAV?d@?dA@v@?X@XBrA@n@?P@N?b@?P?PAP?P?NAPAP?DATABC`@CRARAHALEXCP"
+  },
+  {
+   "at": [
+    50.41982,
+    -4.183599
+   ],
+   "missedInstruction": "Turn left onto Northolt Avenue.",
+   "ok": false,
+   "reason": "no forward checkpoint left"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 0,
+  "loopRadiusMetres": 900,
+  "viaCount": 2,
+  "viaSpreadDegrees": 55,
+  "vias": [
+   [
+    50.42235,
+    -4.191545
+   ],
+   [
+    50.415553,
+    -4.172541
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "plymouth-motorcycle-g02": 0.373,
+  "plymouth-motorcycle-g03": 0.373,
+  "plymouth-motorcycle-g04": 0.373,
+  "plymouth-motorcycle-g05": 0.373,
+  "plymouth-motorcycle-g06": 0.373,
+  "plymouth-motorcycle-g07": 0.0,
+  "plymouth-motorcycle-g08": 0.136,
+  "plymouth-motorcycle-g09": 0.136,
+  "plymouth-motorcycle-g10": 0.0,
+  "plymouth-motorcycle-g11": 0.136,
+  "plymouth-motorcycle-g12": 0.136,
+  "plymouth-motorcycle-g13": 0.169,
+  "plymouth-motorcycle-g14": 0.169,
+  "plymouth-motorcycle-g15": 0.542
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Turn, access and direction restrictions: 1 U-turn manoeuvre(s)",
+  "Estimated duration and distance: 13 min, 3.5 miles (target about 30 min; free-flow estimate, real traffic varies)"
+ ],
+ "score": 37.1,
+ "version": 1,
+ "generatedAt": "2026-12-23T02:32:51Z"
+}
