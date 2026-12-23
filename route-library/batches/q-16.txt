@@ -1,9 +1,12 @@
-# All-UK generation, batch 26 of 30: car, motorcycle and lorry practice routes
-birmingham-kingstanding car  # west-midlands.json
+# All-UK generation, priority order, batch 16 of 19 (re-ordered 23 Dec 2026):
+# premium-user requests first, then centres already in the simulator, other requested centres,
+# reruns, then the rest. Replaces uk-12..uk-30.
+birmingham-cocks-moors car  # west-midlands.json
+birmingham-kings-heath car  # west-midlands.json
+swansea motorcycle  # wales.json
+hereford motorcycle  # west-midlands.json
+llantrisant lorry  # wales.json
 birmingham-shirley car  # west-midlands.json
-burton-on-trent car  # west-midlands.json
-coventry car  # west-midlands.json
-dudley car  # west-midlands.json
 featherstone car  # west-midlands.json
 hereford car  # west-midlands.json
 lichfield car  # west-midlands.json
@@ -13,4 +16,3 @@ redditch motorcycle  # west-midlands.json
 shrewsbury motorcycle  # west-midlands.json
 stoke-on-trent-newcastle-under-lyme motorcycle  # west-midlands.json
 warwick-wedgenock-house motorcycle  # west-midlands.json
-featherstone lorry  # west-midlands.json
