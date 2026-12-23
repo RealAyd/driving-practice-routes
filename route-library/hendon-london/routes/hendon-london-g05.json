@@ -1,10 +1,11 @@
 {
  "id": "hendon-london-g05",
  "centreId": "hendon-london",
+ "vehicle": "car",
  "sector": 96,
  "title": "Watford Way and Holders Hill Road",
  "distanceMetres": 9902,
- "durationSeconds": 1673,
+ "durationSeconds": 1932,
  "geometry": "_i|yHlzm@L@|@B|@DX???xB@ZLFDZoALi@ZgBL}@PeBBWB[Fm@Di@@MDc@TeCDa@L_Ab@cDDc@Fa@N}@@MBOH]aCk@y@Se@K}@OkBKyAE{BCEA{@A}DGiGM}@AS?[?[?[BO@M@YB[Fi@Lu@Xa@RC@YP[PED[XGDYLSVQRW\\_@f@U`@Uh@O@O@UCEAQCKCm@IyDu@u@MOESIQI]SSQ_@a@Wa@e@w@W_@c@o@QWQO[Oc@Ou@YmAWk@Go@@YB_BB_@@[B]HQDKmCEcAOqDAa@A]ScFMoCMmBGm@[kDWiFC]Q{AYkBMo@Km@Ga@C]AGEe@AUAS@m@?WBSBUBQDOPw@JYXy@@C@EDId@wABEHWTg@@C\\_AXw@f@qAfAcEl@sDHk@FUHk@BOxAiHdAcFH_@\\_BXsAZwA`@wBVgANk@D_@Fg@B_@Bg@DoAHkBLiDF{E?gB?}@?WIAIGSg@Ga@@CFMn@}@FCFAFHNb@FR?PP@d@BF@T@b@Bl@DR@zAN^JlBh@h@^~BlCXNjAd@j@Tv@^rAp@D@VJdAb@nA^l@RRLp@f@fAjAJJbA`Bv@vBx@lCf@`B|@rCJZJ^`AtDTl@Vh@Tb@XZ`@`@h@`@TPLJf@\\DD\\RNHLJRJBBLFRLTNBB`@VTVJVNb@J^HT\\z@z@nAPVPTpAzBh@`AJR`@v@j@hAR^LXd@|@PTNLNHD@RD|@HrAJTBr@Ht@Dp@FHEBAD@`@EVGNDv@Gz@I^ENMv@Ov@ULD`@QHGLG~BeAn@YTMl@Yr@_@dAk@tAq@JGpA_AHGVWf@c@PQBODEDGBARGLV@J@FCP@d@@JB`AJjANfAPbABD@DLh@Ph@^dAZlAj@fDh@dCRpAH`B@Z@RB\\@d@TnCDl@@J@J@N?J?LBPBbA?J?D?T@L@b@QHi@XOPg@r@m@p@wA~AaAlAgAbB{@vA??s@lAOVUXs@jAYRQHUFUc@OUCGc@u@IESMIEeAk@CCy@e@OQoCeDEEg@]GGc@YGEe@W[QICIC]MGCSGKEOGOGKGGCYUEGGIGKGMEKIw@G_BM@WD{@Py@RUHMLGHOXUl@GZ?RCd@?jA@f@?J?JAJ?R?NCZ[xAADCPIb@A@?BIXy@zDw@lEI`@k@xCYxAGTK`@CRQn@AFIZKHMJMFI\\CNALO|@G`@Eb@c@bDM~@E`@UdCEb@ALEh@Gl@CZCVQdBM|@[fBMh@[nAGE[MyBA??Y?}@E}@CMA",
  "selfOverlap": 0.0,
  "checkpoints": [
@@ -78,13 +79,15 @@
  "contentHash": "1f474be853896451",
  "situations": {
   "roundabouts": 2,
-  "trafficSignals": 12,
+  "trafficSignals": 10,
   "stopSigns": 0,
   "giveWaySigns": 0,
   "railwayCrossings": 0,
   "leftTurns": 3,
   "rightTurns": 6,
   "uTurns": 0,
+  "centreUTurns": 0,
+  "startRoad": "Aviation Drive",
   "roadClassMetres": {
    "tertiary": 3747,
    "secondary": 3350,
@@ -105,6 +108,8 @@
   "unknownSpeedLimitMetres": 0,
   "highSpeedMetres": 1108,
   "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
   "mainRoads": [
    "Watford Way",
    "Holders Hill Road",
@@ -121,7 +126,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 181,
-   "duration": 36,
+   "duration": 68,
    "location": [
     51.595843,
     -0.239912
@@ -133,7 +138,7 @@
    "type": "end of road",
    "modifier": "left",
    "distance": 430,
-   "duration": 84,
+   "duration": 119,
    "location": [
     51.594229,
     -0.240082
@@ -145,7 +150,7 @@
    "type": "turn",
    "modifier": "left",
    "distance": 380,
-   "duration": 34,
+   "duration": 37,
    "location": [
     51.592948,
     -0.234243
@@ -169,7 +174,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 526,
-   "duration": 62,
+   "duration": 72,
    "location": [
     51.596327,
     -0.233651
@@ -181,7 +186,7 @@
    "type": "rotary",
    "modifier": "slight right",
    "distance": 122,
-   "duration": 16,
+   "duration": 24,
    "location": [
     51.600969,
     -0.234284
@@ -193,7 +198,7 @@
    "type": "turn",
    "modifier": "slight right",
    "distance": 342,
-   "duration": 57,
+   "duration": 58,
    "location": [
     51.601832,
     -0.235334
@@ -217,7 +222,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 361,
-   "duration": 59,
+   "duration": 101,
    "location": [
     51.604704,
     -0.233952
@@ -229,7 +234,7 @@
    "type": "turn",
    "modifier": "right",
    "distance": 630,
-   "duration": 77,
+   "duration": 82,
    "location": [
     51.607771,
     -0.233062
@@ -253,7 +258,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 990,
-   "duration": 122,
+   "duration": 136,
    "location": [
     51.608934,
     -0.224187
@@ -277,7 +282,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 239,
-   "duration": 40,
+   "duration": 42,
    "location": [
     51.605167,
     -0.211459
@@ -289,7 +294,7 @@
    "type": "rotary",
    "modifier": "left",
    "distance": 752,
-   "duration": 105,
+   "duration": 98,
    "location": [
     51.605012,
     -0.208024
@@ -313,7 +318,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 990,
-   "duration": 175,
+   "duration": 205,
    "location": [
     51.599432,
     -0.210124
@@ -337,7 +342,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 990,
-   "duration": 212,
+   "duration": 192,
    "location": [
     51.593014,
     -0.219465
@@ -361,7 +366,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 66,
-   "duration": 22,
+   "duration": 27,
    "location": [
     51.58488,
     -0.219244
@@ -373,7 +378,7 @@
    "type": "turn",
    "modifier": "right",
    "distance": 618,
-   "duration": 124,
+   "duration": 130,
    "location": [
     51.584387,
     -0.218772
@@ -385,7 +390,7 @@
    "type": "turn",
    "modifier": "right",
    "distance": 309,
-   "duration": 42,
+   "duration": 46,
    "location": [
     51.582696,
     -0.227114
@@ -409,7 +414,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 107,
-   "duration": 30,
+   "duration": 59,
    "location": [
     51.584941,
     -0.229695
@@ -421,7 +426,7 @@
    "type": "turn",
    "modifier": "right",
    "distance": 592,
-   "duration": 124,
+   "duration": 134,
    "location": [
     51.585654,
     -0.230721
@@ -433,7 +438,7 @@
    "type": "turn",
    "modifier": "left",
    "distance": 289,
-   "duration": 53,
+   "duration": 50,
    "location": [
     51.589958,
     -0.226746
@@ -457,7 +462,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 809,
-   "duration": 154,
+   "duration": 182,
    "location": [
     51.591366,
     -0.22947
@@ -469,7 +474,7 @@
    "type": "turn",
    "modifier": "right",
    "distance": 181,
-   "duration": 45,
+   "duration": 70,
    "location": [
     51.594229,
     -0.240082
@@ -494,35 +499,35 @@
    "name": "Valid driving geometry on connected roads",
    "outcome": "pass",
    "detail": "458 geometry points over 10 connected sections; largest checkpoint snap 2.4 m",
-   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
-   "checkedAt": "2026-12-05T05:38:54Z",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T07:56:10Z",
    "blocking": false
   },
   {
    "id": "restrictions",
    "name": "Turn, access and direction restrictions",
    "outcome": "pass",
-   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
-   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
-   "checkedAt": "2026-12-05T05:38:54Z",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T07:56:10Z",
    "blocking": false
   },
   {
    "id": "duration",
    "name": "Estimated duration and distance",
    "outcome": "pass",
-   "detail": "28 min, 6.2 miles (target about 30 min; free-flow estimate, real traffic varies)",
-   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
-   "checkedAt": "2026-12-05T05:38:54Z",
+   "detail": "32 min, 6.2 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T07:56:10Z",
    "blocking": false
   },
   {
    "id": "suitability",
    "name": "Road types and driving situations",
    "outcome": "pass",
-   "detail": "2 roundabouts, 12 signal-controlled junctions, 9 turns, 4 speed-limit bands, 6 road classes",
-   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
-   "checkedAt": "2026-12-05T05:38:54Z",
+   "detail": "2 roundabouts, 10 signal-controlled junctions, 9 turns, 4 speed-limit bands, 6 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T07:56:10Z",
    "blocking": false
   },
   {
@@ -531,7 +536,7 @@
    "outcome": "pass",
    "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
    "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
-   "checkedAt": "2026-12-05T05:38:54Z",
+   "checkedAt": "2026-12-23T07:56:10Z",
    "blocking": false,
    "incidents": []
   },
@@ -540,8 +545,8 @@
    "name": "Valid for the iOS navigation engine",
    "outcome": "pass",
    "detail": "11 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 2.4 m",
-   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
-   "checkedAt": "2026-12-05T05:38:54Z",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T07:56:10Z",
    "blocking": false
   },
   {
@@ -549,8 +554,8 @@
    "name": "Forward reconnection after a missed turn",
    "outcome": "pass",
    "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
-   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
-   "checkedAt": "2026-12-05T05:38:54Z",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T07:56:10Z",
    "blocking": false
   },
   {
@@ -559,7 +564,7 @@
    "outcome": "warn",
    "detail": "repeats 0% of its own roads; shares 71% with hendon-london-g06",
    "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
-   "checkedAt": "2026-12-05T05:39:09Z",
+   "checkedAt": "2026-12-23T07:56:24Z",
    "blocking": false
   }
  ],
@@ -580,7 +585,7 @@
    ],
    "targetCheckpoint": 1,
    "reason": "legal forward connector to checkpoint 1",
-   "connectorSeconds": 110,
+   "connectorSeconds": 108,
    "connectorMetres": 654,
    "connector": "wt{yHxtl@?RDLDJDHxA`@BUPmBiBmAGTK`@CRQn@AFIZKHMJMFaCk@y@Se@K}@OkBKyAE{BCEA{@A"
   },
@@ -600,7 +605,7 @@
    ],
    "targetCheckpoint": 2,
    "reason": "legal forward connector to checkpoint 2",
-   "connectorSeconds": 188,
+   "connectorSeconds": 197,
    "connectorMetres": 1098,
    "connector": "kk}yHj_m@fANh@BT@TAXGh@MLGFEFCDEJIDC@Aj@u@\\[nAcA^a@T]Vm@X{@BU@I?M}@AS?[?[?[BO@M@YB[Fi@Lu@Xa@RC@YP[PED[XGDYLSVQRW\\_@f@U`@Uh@O@O@UCEAQCKCm@IyDu@u@MOESIQI]SSQ_@a@Wa@e@w@"
   },
@@ -620,7 +625,7 @@
    ],
    "targetCheckpoint": 8,
    "reason": "legal forward connector to checkpoint 8",
-   "connectorSeconds": 294,
+   "connectorSeconds": 364,
    "connectorMetres": 1374,
    "connector": "_`zyHzpi@?KACCICMMYKUCBEBA@IFcErBSHk@ZEPj@vD@FLr@?DBJpA_AHG~@{@PQBODEDGBARGLV@J@FCP@d@@JB`AJjANfAPbABD@DLh@Ph@^dAZlAj@fDh@dCRpAH`B@Z@RB\\@d@TnCDl@@J@J@N?J?LBPBbA?J?D?T@L@b@QHi@XOPg@r@m@p@wA~AaAlAgAbB{@vA"
   },
@@ -640,13 +645,13 @@
    ],
    "targetCheckpoint": 8,
    "reason": "legal forward connector to checkpoint 8",
-   "connectorSeconds": 73,
+   "connectorSeconds": 100,
    "connectorMetres": 394,
    "connector": "wvyyHzok@JvBMD[FQHi@h@u@bASf@[x@i@xB[_@q@_AS]KQc@w@KQ{@vA"
   }
  ],
  "generation": {
-  "generatorVersion": "1.2",
+  "generatorVersion": "1.3",
   "sectorBearing": 96,
   "loopRadiusMetres": 1966,
   "viaCount": 2,
@@ -683,7 +688,7 @@
  "reasons": [
   "Advisory \u00b7 Similarity to other routes and self-repetition: repeats 0% of its own roads; shares 71% with hendon-london-g06"
  ],
- "score": 70.5,
+ "score": 70.4,
  "version": 1,
- "generatedAt": "2026-12-05T05:39:09Z"
+ "generatedAt": "2026-12-23T07:56:24Z"
 }

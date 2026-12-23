@@ -1,10 +1,11 @@
 {
  "id": "bedford-g14",
  "centreId": "bedford",
+ "vehicle": "car",
  "sector": 312,
  "title": "The Great Ouse Way and Oakley Road",
  "distanceMetres": 14629,
- "durationSeconds": 1817,
+ "durationSeconds": 1797,
  "geometry": "clh}Hbd|AI_@U{@Ec@EyAj@ONIBCHIh@`Ar@pAr@|AdAzBFNdCpFb@`AVh@BDFJNVPHHNDJHPD^Xt@Xx@L`@Vz@Vj@LXDHFJJJHBFBBBBDDHBJ?J?NALEHCHGDGBSf@EJa@nAW~@Mb@Sn@Uh@CHOVIHMPc@h@i@l@QLGH??QTELGVCLAPBb@D^?VEf@KZINCd@B~@DfABx@HjBJbEBfBFdBb@fHRlCDfA@bA@fA?fACxAGfBMhBIlAMvBKrBCfAUnHOjGALCxAD~@@ZBVBRHRBBDJBJ@L@LALAFADC^@dAAjAB~@JvCRnELvCNvCRvCVvCXrC\\rC^pCb@nCb@bCZxANr@Lb@??j@l@LJPHHAF@FBFFFH@DBDTL\\Pj@Gj@Kl@OZKPEX[JGJKBMDOFOHGLEJ@JFHFBJFNBN?N?RGREJGJIVGVIb@?dC?\\AdB?vBBbCBxA@Z[F]FWHIJIJIRE`@En@K~AOdCY|Ee@hIE`AEl@k@jJMnBKbBGhAA^AR@V@l@HbAFjADl@FpABv@?h@El@Ip@K~@Ef@EzAA~AU@O?K@OGIGm@SMGKGGCQAK?s@RSDSNi@@o@DmA@s@?[AUGUUQ[We@Yq@_@m@c@i@a@]c@W[KWC[Ai@GqAYMG??s@_@QMQMSUi@e@Y[W]S]Wg@q@eBM_@o@aBK[w@mB]aAYaAK_@_@yAMo@Ik@Gg@k@_EO}@GSGMKEGAG@ODm@Vy@\\uAl@OLUV]j@[r@c@rAUn@}@bBKTI\\In@Ef@Mb@OZOVOPQLGFa@Re@J]Fa@Dy@BgAEk@Ag@Do@HaAh@_BfAkAnAsDrFkBbDUKyBiAo@]_BiAA?uAm@m@Qg@KW?OHQLO\\YhCEZITMNSBC?UA_BUYEsASwAUUEIEGGCGEOCUKwGEcBA}@K_@OSSQUMQGSC_BEQKGWGg@Da@p@uJ?CVuDTsDL{@B[rAeJJaADw@@QDcCBeD@]?a@@i@?MDcBBkADu@N_DL_CF_AHoAJgBD_@HcA?m@ASGQCG?GE?GECICIAM@I@IDGBEFACs@Ac@Es@QwFEw@?KGAECEGAIAI@G?GDG@EFCH@RMTIHMl@cAZ}@Nc@No@Lm@PiAFq@Fm@@O?KN_D?OFmA?K@SAGACCCAC^w@h@eAb@aAd@{@R_@DGDG\\i@|A}Bj@y@h@_Af@}@f@aA^w@^{@N_@HYH[Ni@Jg@R{@N{@Nw@L{@p@_FZ}BF]@K@I\\eCJy@PyAP{ATqB@OTsCFc@Dc@@M@MFk@Fe@F[F_@Ha@Lc@L_@`@gA^}@^y@GEi@c@oD}@sAQw@A[AyAGq@WmBmBWWkBaAUIgBq@WTUDaBVi@H_@LMDODIDE@k@RIFEDCDCHEJIZa@zBELGNEDGDMBIAGEaI}DN{AZNLDNBL?NCXGPCJ?H@x@^dAf@j@RHBB?DCBETgABEB?B@DJLTJVBIBEDEHGj@SDAHENEJE`@Mh@I`BWTEVUfBp@THjB`AVVlBlBp@VxAFZ@v@@rAPnD|@h@b@FDh@cAPe@Pk@r@eCNc@Na@PWNSdAeAn@o@TWFGb@g@jAsAnAgApAeAh@]RMTI|@[nBy@v@Wv@SdBe@fCi@`@I|@Gn@Cl@AP?fA@~@FPBh@Ff@HLBf@LVHf@Rz@`@n@^n@XFBJDXJNFTDZHb@HXBVBLLHHFHHFPNJFLBHCHAVUPKNQ`@c@Za@^a@T_@f@m@FGR]Xw@b@sAJ]Fk@F_@@[?M?OE{B?SIw@W{@Ma@Yy@Yu@SSMWEICG?CEUOWGKCEWi@c@aAeCqFGOeA{Bs@}As@qAi@aAIHCBOHk@NDxADb@Tz@H^",
  "selfOverlap": 0.067,
  "checkpoints": [
@@ -115,6 +116,8 @@
   "leftTurns": 6,
   "rightTurns": 10,
   "uTurns": 0,
+  "centreUTurns": 0,
+  "startRoad": "Manton Lane",
   "roadClassMetres": {
    "tertiary": 6775,
    "street": 3892,
@@ -124,6 +127,7 @@
    "service": 297,
    "unknown": 0
   },
+  "centreAccessMetres": {},
   "speedLimitMetres": {
    "20 mph": 1741,
    "30 mph": 4902,
@@ -133,6 +137,8 @@
   "unknownSpeedLimitMetres": 3991,
   "highSpeedMetres": 2096,
   "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
   "mainRoads": [
    "The Great Ouse Way",
    "Manton Lane",
@@ -149,7 +155,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 80,
-   "duration": 17,
+   "duration": 20,
    "location": [
     52.149299,
     -0.476976
@@ -161,7 +167,7 @@
    "type": "continue",
    "modifier": "right",
    "distance": 44,
-   "duration": 10,
+   "duration": 20,
    "location": [
     52.149525,
     -0.475887
@@ -173,7 +179,7 @@
    "type": "end of road",
    "modifier": "right",
    "distance": 543,
-   "duration": 76,
+   "duration": 81,
    "location": [
     52.149148,
     -0.47569
@@ -185,7 +191,7 @@
    "type": "roundabout",
    "modifier": "slight left",
    "distance": 296,
-   "duration": 63,
+   "duration": 69,
    "location": [
     52.145904,
     -0.481552
@@ -209,7 +215,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 51,
-   "duration": 10,
+   "duration": 12,
    "location": [
     52.147303,
     -0.484587
@@ -221,7 +227,7 @@
    "type": "roundabout",
    "modifier": "slight left",
    "distance": 992,
-   "duration": 74,
+   "duration": 69,
    "location": [
     52.147473,
     -0.485226
@@ -257,7 +263,7 @@
    "type": "roundabout",
    "modifier": "slight left",
    "distance": 782,
-   "duration": 83,
+   "duration": 75,
    "location": [
     52.14745,
     -0.500837
@@ -293,7 +299,7 @@
    "type": "roundabout",
    "modifier": "slight left",
    "distance": 197,
-   "duration": 53,
+   "duration": 49,
    "location": [
     52.145394,
     -0.512125
@@ -305,7 +311,7 @@
    "type": "roundabout",
    "modifier": "slight left",
    "distance": 353,
-   "duration": 32,
+   "duration": 37,
    "location": [
     52.143736,
     -0.511952
@@ -317,7 +323,7 @@
    "type": "turn",
    "modifier": "right",
    "distance": 536,
-   "duration": 59,
+   "duration": 57,
    "location": [
     52.143487,
     -0.515963
@@ -341,7 +347,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 405,
-   "duration": 44,
+   "duration": 43,
    "location": [
     52.144853,
     -0.523013
@@ -353,7 +359,7 @@
    "type": "turn",
    "modifier": "right",
    "distance": 594,
-   "duration": 58,
+   "duration": 59,
    "location": [
     52.145052,
     -0.528838
@@ -413,7 +419,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 591,
-   "duration": 53,
+   "duration": 52,
    "location": [
     52.156017,
     -0.524254
@@ -425,7 +431,7 @@
    "type": "turn",
    "modifier": "right",
    "distance": 413,
-   "duration": 50,
+   "duration": 53,
    "location": [
     52.160684,
     -0.527594
@@ -449,7 +455,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 494,
-   "duration": 54,
+   "duration": 55,
    "location": [
     52.163765,
     -0.527569
@@ -461,7 +467,7 @@
    "type": "turn",
    "modifier": "right",
    "distance": 509,
-   "duration": 61,
+   "duration": 67,
    "location": [
     52.166731,
     -0.524164
@@ -485,7 +491,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 486,
-   "duration": 59,
+   "duration": 46,
    "location": [
     52.165789,
     -0.517075
@@ -509,7 +515,7 @@
    "type": "roundabout",
    "modifier": "slight left",
    "distance": 311,
-   "duration": 37,
+   "duration": 38,
    "location": [
     52.165511,
     -0.507396
@@ -533,7 +539,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 53,
-   "duration": 6,
+   "duration": 12,
    "location": [
     52.164373,
     -0.503794
@@ -545,7 +551,7 @@
    "type": "turn",
    "modifier": "right",
    "distance": 961,
-   "duration": 100,
+   "duration": 102,
    "location": [
     52.164372,
     -0.503056
@@ -569,7 +575,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 201,
-   "duration": 17,
+   "duration": 19,
    "location": [
     52.159945,
     -0.491419
@@ -581,7 +587,7 @@
    "type": "turn",
    "modifier": "left",
    "distance": 529,
-   "duration": 83,
+   "duration": 63,
    "location": [
     52.15905,
     -0.488918
@@ -593,7 +599,7 @@
    "type": "turn",
    "modifier": "slight left",
    "distance": 274,
-   "duration": 42,
+   "duration": 52,
    "location": [
     52.163559,
     -0.486831
@@ -617,7 +623,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 214,
-   "duration": 35,
+   "duration": 43,
    "location": [
     52.165568,
     -0.488565
@@ -629,7 +635,7 @@
    "type": "turn",
    "modifier": "right",
    "distance": 33,
-   "duration": 13,
+   "duration": 9,
    "location": [
     52.167384,
     -0.487623
@@ -641,7 +647,7 @@
    "type": "turn",
    "modifier": "right",
    "distance": 233,
-   "duration": 93,
+   "duration": 76,
    "location": [
     52.167295,
     -0.487162
@@ -653,7 +659,7 @@
    "type": "turn",
    "modifier": "right",
    "distance": 31,
-   "duration": 13,
+   "duration": 8,
    "location": [
     52.165423,
     -0.48726
@@ -665,7 +671,7 @@
    "type": "end of road",
    "modifier": "left",
    "distance": 68,
-   "duration": 12,
+   "duration": 18,
    "location": [
     52.165221,
     -0.48756
@@ -689,7 +695,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 127,
-   "duration": 20,
+   "duration": 25,
    "location": [
     52.164665,
     -0.487213
@@ -701,7 +707,7 @@
    "type": "turn",
    "modifier": "slight right",
    "distance": 529,
-   "duration": 83,
+   "duration": 71,
    "location": [
     52.163559,
     -0.486831
@@ -713,7 +719,7 @@
    "type": "turn",
    "modifier": "left",
    "distance": 348,
-   "duration": 27,
+   "duration": 35,
    "location": [
     52.15905,
     -0.488918
@@ -737,7 +743,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 984,
-   "duration": 89,
+   "duration": 79,
    "location": [
     52.15677,
     -0.485564
@@ -761,7 +767,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 45,
-   "duration": 10,
+   "duration": 11,
    "location": [
     52.14827,
     -0.484662
@@ -773,7 +779,7 @@
    "type": "roundabout",
    "modifier": "slight left",
    "distance": 246,
-   "duration": 28,
+   "duration": 25,
    "location": [
     52.147907,
     -0.48494
@@ -785,7 +791,7 @@
    "type": "turn",
    "modifier": "left",
    "distance": 608,
-   "duration": 87,
+   "duration": 82,
    "location": [
     52.14623,
     -0.4827
@@ -809,7 +815,7 @@
    "type": "continue",
    "modifier": "left",
    "distance": 80,
-   "duration": 21,
+   "duration": 22,
    "location": [
     52.149525,
     -0.475887
@@ -834,8 +840,8 @@
    "name": "Valid driving geometry on connected roads",
    "outcome": "pass",
    "detail": "681 geometry points over 15 connected sections; largest checkpoint snap 4.8 m",
-   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
-   "checkedAt": "2026-12-05T01:12:56Z",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T07:55:08Z",
    "blocking": false
   },
   {
@@ -843,8 +849,8 @@
    "name": "Turn, access and direction restrictions",
    "outcome": "fail",
    "detail": "unsuitable road classes: service 297 m",
-   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
-   "checkedAt": "2026-12-05T01:12:56Z",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T07:55:08Z",
    "blocking": true
   },
   {
@@ -852,8 +858,8 @@
    "name": "Estimated duration and distance",
    "outcome": "pass",
    "detail": "30 min, 9.1 miles (target about 30 min; free-flow estimate, real traffic varies)",
-   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
-   "checkedAt": "2026-12-05T01:12:56Z",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T07:55:08Z",
    "blocking": false
   },
   {
@@ -861,27 +867,27 @@
    "name": "Road types and driving situations",
    "outcome": "pass",
    "detail": "8 roundabouts, 18 signal-controlled junctions, 16 turns, 4 speed-limit bands, 6 road classes",
-   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
-   "checkedAt": "2026-12-05T01:12:56Z",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T07:55:08Z",
    "blocking": false
   },
   {
    "id": "closures",
    "name": "Closures and roadworks",
-   "outcome": "warn",
-   "detail": "Traffic data unavailable: directions:driving-traffic returned NoSegment: Could not find a matching segment for input coordinates; directions:driving-traffic returned NoSegment: Could not find a matching segment for input coordinates. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
    "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
-   "checkedAt": "2026-12-05T01:12:56Z",
-   "blocking": true,
+   "checkedAt": "2026-12-23T07:55:08Z",
+   "blocking": false,
    "incidents": []
   },
   {
    "id": "app",
    "name": "Valid for the iOS navigation engine",
    "outcome": "pass",
-   "detail": "16 checkpoints with headings reproduce 98% of the route (2.8% length change); every snap within 4.8 m",
-   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
-   "checkedAt": "2026-12-05T01:12:56Z",
+   "detail": "16 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.8 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T07:55:08Z",
    "blocking": false
   },
   {
@@ -889,8 +895,8 @@
    "name": "Forward reconnection after a missed turn",
    "outcome": "pass",
    "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
-   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
-   "checkedAt": "2026-12-05T01:12:56Z",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T07:55:08Z",
    "blocking": false
   },
   {
@@ -899,7 +905,7 @@
    "outcome": "pass",
    "detail": "repeats 7% of its own roads; shares 65% with bedford-g15",
    "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
-   "checkedAt": "2026-12-05T01:13:04Z",
+   "checkedAt": "2026-12-23T07:55:12Z",
    "blocking": false
   }
  ],
@@ -920,7 +926,7 @@
    ],
    "targetCheckpoint": 4,
    "reason": "legal forward connector to checkpoint 4",
-   "connectorSeconds": 131,
+   "connectorSeconds": 145,
    "connectorMetres": 1408,
    "connector": "ggg}Hd}cB@^HfAXhF^nGTtDPp@Lp@L`@PVFBDBBFJPDV?VCXCHCHEFMHOBOEIIGMEOCS?SBSIwCAq@UuD_@oGYiFIgASmE[F]FWHIJIJIRE`@En@K~AOdCY|Ee@hIE`AEl@k@jJ"
   },
@@ -940,7 +946,7 @@
    ],
    "targetCheckpoint": 7,
    "reason": "legal forward connector to checkpoint 7",
-   "connectorSeconds": 857,
+   "connectorSeconds": 816,
    "connectorMetres": 9852,
    "connector": "_uj}HdefBWzAQdAC`@[lBeAzFyDzUCl@B`@LZfArAj@~@d@hAb@|AVrALjAP|C@pAKnAq@dDSp@Ul@c@t@e@h@m@n@c@f@e@z@i@dAe@rAM~@_@bEGrAEfAGpAWpAa@l@c@Z]D{@@s@FG@YPi@b@[b@a@r@u@`BeAfBe@x@_@r@cA|DMr@E~@Ib@Mh@Wp@eA~B}@hBs@`BIVe@fBGXMh@Kp@CNO|BALKhAK~@JHd@b@t@fApA|B`AdCt@nBBHZ~@Vz@Hb@Fj@?bAI`DBv@Z`BV`AbAdBjApDNd@LRJVl@^b@L\\L~@UpAc@BA`Cw@DCb@EPC\\Ef@Bh@Dn@^d@Zx@v@dAbBjA|Cj@jAbApBXLd@?xB_@r@Md@B^Nf@X`@\\v@x@hBrBr@hAp@~Ap@l@x@XnHpAPDb@Hh@X~BjApGlD|BdBpBjAZDFuDCwKAcIKiEI_BK_B_A_Ia@eDa@aF[gGMkH@wDJuCV}BRcAP_AJi@J]Ro@ZcAb@qAh@qAl@oAh@_Ap@_AbAiA|@w@[mAIa@C[?a@@IBWJ_@`B{EzAwEVgAPaAN}@JsAJ}ABsAB_AC}@C_AIy@Iq@Kk@o@mDKy@Gk@Eg@CcA@_ADy@PmBZmC^eDT{AV}ALa@JUJOFo@D[XgCFmC?c@Ck@Ey@M_Ac@oCc@wBaAuFIg@G_@CYG{@CqAA{A?uAB}ADuA?}@@{BCwCi@GqAYMGs@_@QMQMSUi@e@Y[W]S]Wg@q@eBM_@o@aBK[w@mB]aAYaAK_@_@yAMo@Ik@Gg@k@_EO}@GSGMKEGAG@ODm@Vy@\\uAl@OLUV]j@[r@c@rAUn@}@bBKTI\\In@Ef@Mb@OZOVOPYTa@Re@J]Fa@Dy@BgAEk@Ag@Do@HaAh@_BfAkAnAsDrFkBbDUKyBiAo@]_BiAA?uAm@m@Qg@KW?OHQLO\\YhCEZITMNSBC?"
   },
@@ -960,7 +966,7 @@
    ],
    "targetCheckpoint": 11,
    "reason": "legal forward connector to checkpoint 11",
-   "connectorSeconds": 236,
+   "connectorSeconds": 259,
    "connectorMetres": 1246,
    "connector": "khk}Hb`~A_CaC]]a@c@iCmCmA_AFYNaA]]CKAOB_@?WESEMSWMMs@c@OGK?GDKNIXKf@[nBGb@vBn@tA^DDlA~@hClC`@b@\\\\hCjCh@VF@f@LWTUDaBVi@H_@LMDODIDE@k@RIFEDCDCHEJIZa@zBELGNED"
   },
@@ -990,7 +996,7 @@
   }
  ],
  "generation": {
-  "generatorVersion": "1.2",
+  "generatorVersion": "1.3",
   "sectorBearing": 312,
   "loopRadiusMetres": 2600,
   "viaCount": 2,
@@ -1027,7 +1033,7 @@
  "reasons": [
   "Turn, access and direction restrictions: unsuitable road classes: service 297 m"
  ],
- "score": 76.9,
+ "score": 77.3,
  "version": 1,
- "generatedAt": "2026-12-05T01:13:04Z"
+ "generatedAt": "2026-12-23T07:55:12Z"
 }

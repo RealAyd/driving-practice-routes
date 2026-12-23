@@ -1,11 +1,12 @@
 {
  "id": "tolworth-london-g09",
  "centreId": "tolworth-london",
+ "vehicle": "car",
  "sector": 192,
  "title": "Hook Road and Jubilee Way",
  "distanceMetres": 6681,
- "durationSeconds": 1166,
- "geometry": "uvrxHdhx@aE{AiAa@GACAGEBOPw@F_@fAiF@I`@{Bh@mCHg@DM@KRy@DQLq@@EBQXwALq@AGBQBI@GDA@KBIBIDYFYPeAH_@NiACU?CBK@I@E@KBO@IBMDW@IBKDYDWHm@Hs@He@DQ@GDIBI@CHQL[FIBGPUb@w@p@iANWTc@RWz@kARW`BeBHI~@_Ah@k@FIDKBOBUBSCM?KBSJ_@Ng@JUDIHEHCv@G@?TC^GTEPERKFGDERWnA}ADE`@c@j@m@d@i@bCmCpAqAJGHGXQHIDCDAD?L?DPPp@@DLd@DRFZPj@j@jB@B??HXBBDHFN?@DP?DBF^dABB`@`Ad@`A~AjCxCzDxCxDb@j@dAvAz@dAd@`@VThChBpBdAp@VfBl@JLFHHLHT@J@HBT@TA`@C\\ANEj@Gn@Ev@C~@ClA?bAAvAAhA?tB?zA?V?pA?R@rD?jADjF?BBjC@lADdF?fAAH?FCFCDBLBP@J@L@`@?T?JKBCBCJCLCJAJMbA]dCo@fFIj@MvALFdAdCHTv@fBHR|@xBFLpA~C@TBXD|BP~DFv@PdAV`BTnA@T?TIvAAZMA}@Qa@Os@K}@QcBWuAQeAOIAk@KoASu@OkA[g@Q{@YKC_@Oa@O??q@UiAa@aA_@c@Qc@Qg@QYIu@WKC_A[YIIAG?IBEBIJEDEDO?GAKCIEGEEGCMAQ?SBOUQg@QUIYKQGQGw@WEAo@Q[Ki@OOGgBk@oC{@a@MOEGCeBk@GCOE{Ae@]KGAF}@NkBDc@PkBFy@TiCFu@N_BNgBb@_BPm@n@wBTy@H[ZoEcAWmAYmAYcA[oAc@cA_@u@W}B{@eAc@UGOGSIuAg@cA_@GC",
+ "durationSeconds": 1234,
+ "geometry": "uvrxHdhx@aE{AiAa@GACAGEBODSBIBMBKF_@fAiF@I`@{Bh@mCHg@DM@KRy@DQHe@BK@EBQXwALq@BM?M@G@GDA@KBIBIDYFYPeAH_@NiACU?CBK@I@E@KBO@IBMDW@IBKDYDWHm@Hs@He@DQ@GDIBI@CHQL[FIBGPUb@w@p@iANWTc@RWz@kARW`BeBHI~@_Ah@k@FIDKBOBUBSCM?KBSJ_@Ng@JUDIHEHCv@G@?TC^GTEPERKFGDERWnA}ADE`@c@j@m@d@i@bCmCpAqAJGHGXQHIDCDAD?L?DPPp@@DLd@DRFZPj@j@jB@B??HXBBDHFN?@DP?DBF^dABB`@`Ad@`A~AjCxCzDxCxDb@j@dAvAz@dAd@`@VThChBpBdAp@VfBl@JLFHHLHT@J@HBT@TA`@C\\ANEj@Gn@Ev@C~@ClA?bAAvAAhA?tB?zA?V?pA?R@rD?jADjF?BBjC@lADdF?fAAH?FCFCDBLBP@J@L@`@?T?JKBCBCJCLCJAJMbA]dCo@fFIj@MvALFdAdCHTv@fBHR|@xBFLpA~C@TBXD|BP~DFv@PdAV`BTnA@T?TIvAAZMA}@Qa@Os@K}@QcBWuAQeAOIAk@KoASu@OkA[g@Q{@YKC_@Oa@O??q@UiAa@aA_@c@Qc@Qg@QYIu@WKC_A[YIIAG?IBEBIJEDEDO?GAKCIEGEEGCMAQ?SBOUQg@QUIYKQGQGw@WEAo@Q[Ki@OOGgBk@oC{@a@MOEGCeBk@GCOE{Ae@]KGAF}@NkBDc@PkBFy@TiCFu@N_BNgBb@_BPm@n@wBTy@H[ZoEcAWmAYmAYcA[oAc@cA_@u@W}B{@eAc@UGOGSIuAg@cA_@GC",
  "selfOverlap": 0.0,
  "checkpoints": [
   {
@@ -67,6 +68,8 @@
   "leftTurns": 2,
   "rightTurns": 5,
   "uTurns": 0,
+  "centreUTurns": 0,
+  "startRoad": "Douglas Road",
   "roadClassMetres": {
    "tertiary": 2219,
    "trunk": 1890,
@@ -75,6 +78,7 @@
    "tertiary_link": 298,
    "unknown": 0
   },
+  "centreAccessMetres": {},
   "speedLimitMetres": {
    "20 mph": 5083,
    "30 mph": 1376,
@@ -83,6 +87,8 @@
   "unknownSpeedLimitMetres": 0,
   "highSpeedMetres": 0,
   "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
   "mainRoads": [
    "Hook Road",
    "Jubilee Way",
@@ -99,7 +105,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 167,
-   "duration": 37,
+   "duration": 64,
    "location": [
     51.38299,
     -0.293312
@@ -111,7 +117,7 @@
    "type": "end of road",
    "modifier": "right",
    "distance": 787,
-   "duration": 160,
+   "duration": 162,
    "location": [
     51.38443,
     -0.292628
@@ -135,7 +141,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 230,
-   "duration": 52,
+   "duration": 54,
    "location": [
     51.381158,
     -0.282816
@@ -147,7 +153,7 @@
    "type": "rotary",
    "modifier": "slight left",
    "distance": 472,
-   "duration": 60,
+   "duration": 72,
    "location": [
     51.379563,
     -0.280823
@@ -159,7 +165,7 @@
    "type": "turn",
    "modifier": "right",
    "distance": 253,
-   "duration": 56,
+   "duration": 57,
    "location": [
     51.376123,
     -0.277367
@@ -183,7 +189,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 954,
-   "duration": 122,
+   "duration": 106,
    "location": [
     51.374714,
     -0.279524
@@ -207,7 +213,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 539,
-   "duration": 69,
+   "duration": 60,
    "location": [
     51.369093,
     -0.288087
@@ -219,7 +225,7 @@
    "type": "continue",
    "modifier": "left",
    "distance": 45,
-   "duration": 15,
+   "duration": 17,
    "location": [
     51.369059,
     -0.295819
@@ -231,7 +237,7 @@
    "type": "end of road",
    "modifier": "right",
    "distance": 236,
-   "duration": 30,
+   "duration": 31,
    "location": [
     51.368992,
     -0.29645
@@ -243,7 +249,7 @@
    "type": "turn",
    "modifier": "left",
    "distance": 135,
-   "duration": 25,
+   "duration": 27,
    "location": [
     51.369715,
     -0.299574
@@ -267,7 +273,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 430,
-   "duration": 74,
+   "duration": 84,
    "location": [
     51.368918,
     -0.301009
@@ -279,7 +285,7 @@
    "type": "end of road",
    "modifier": "right",
    "distance": 523,
-   "duration": 76,
+   "duration": 64,
    "location": [
     51.367702,
     -0.306636
@@ -303,7 +309,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 305,
-   "duration": 97,
+   "duration": 70,
    "location": [
     51.372312,
     -0.305232
@@ -315,7 +321,7 @@
    "type": "rotary",
    "modifier": "slight left",
    "distance": 590,
-   "duration": 96,
+   "duration": 155,
    "location": [
     51.374947,
     -0.304225
@@ -327,7 +333,7 @@
    "type": "turn",
    "modifier": "right",
    "distance": 60,
-   "duration": 18,
+   "duration": 22,
    "location": [
     51.379844,
     -0.301875
@@ -351,7 +357,7 @@
    "type": "depart",
    "modifier": "",
    "distance": 429,
-   "duration": 74,
+   "duration": 80,
    "location": [
     51.379715,
     -0.301034
@@ -363,7 +369,7 @@
    "type": "turn",
    "modifier": "left",
    "distance": 525,
-   "duration": 103,
+   "duration": 109,
    "location": [
     51.378439,
     -0.295275
@@ -387,27 +393,27 @@
    "id": "geometry",
    "name": "Valid driving geometry on connected roads",
    "outcome": "pass",
-   "detail": "321 geometry points over 7 connected sections; largest checkpoint snap 0.7 m",
-   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
-   "checkedAt": "2026-12-05T01:04:52Z",
+   "detail": "325 geometry points over 7 connected sections; largest checkpoint snap 0.7 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T07:52:12Z",
    "blocking": false
   },
   {
    "id": "restrictions",
    "name": "Turn, access and direction restrictions",
    "outcome": "pass",
-   "detail": "No U-turns, restricted, toll, motorway, ferry or service roads in the routing data",
-   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
-   "checkedAt": "2026-12-05T01:04:52Z",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T07:52:12Z",
    "blocking": false
   },
   {
    "id": "duration",
    "name": "Estimated duration and distance",
    "outcome": "warn",
-   "detail": "19 min, 4.2 miles (target about 30 min; free-flow estimate, real traffic varies)",
-   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints)",
-   "checkedAt": "2026-12-05T01:04:52Z",
+   "detail": "21 min, 4.2 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T07:52:12Z",
    "blocking": false
   },
   {
@@ -415,34 +421,27 @@
    "name": "Road types and driving situations",
    "outcome": "pass",
    "detail": "2 roundabouts, 13 signal-controlled junctions, 7 turns, 2 speed-limit bands, 5 road classes",
-   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
-   "checkedAt": "2026-12-05T01:04:52Z",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T07:52:12Z",
    "blocking": false
   },
   {
    "id": "closures",
    "name": "Closures and roadworks",
-   "outcome": "warn",
-   "detail": "0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
    "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
-   "checkedAt": "2026-12-05T01:04:52Z",
-   "blocking": true,
-   "incidents": [
-    {
-     "type": "construction",
-     "description": "A243 Hook Road: electricity work between Vale Road North and Vale Road South",
-     "start": "2026-11-12T08:00:00Z",
-     "end": "2026-12-10T18:00:00Z"
-    }
-   ]
+   "checkedAt": "2026-12-23T07:52:12Z",
+   "blocking": false,
+   "incidents": []
   },
   {
    "id": "app",
    "name": "Valid for the iOS navigation engine",
    "outcome": "pass",
    "detail": "8 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.7 m",
-   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
-   "checkedAt": "2026-12-05T01:04:52Z",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T07:52:12Z",
    "blocking": false
   },
   {
@@ -450,8 +449,8 @@
    "name": "Forward reconnection after a missed turn",
    "outcome": "warn",
    "detail": "2/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
-   "source": "Mapbox Directions API v5, mapbox/driving with the app's options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
-   "checkedAt": "2026-12-05T01:04:52Z",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T07:52:12Z",
    "blocking": true
   },
   {
@@ -460,7 +459,7 @@
    "outcome": "pass",
    "detail": "repeats 0% of its own roads; shares 51% with tolworth-london-g07",
    "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
-   "checkedAt": "2026-12-05T01:05:02Z",
+   "checkedAt": "2026-12-23T07:52:22Z",
    "blocking": false
   }
  ],
@@ -481,7 +480,7 @@
    ],
    "targetCheckpoint": 4,
    "reason": "legal forward connector to checkpoint 4",
-   "connectorSeconds": 60,
+   "connectorSeconds": 62,
    "connectorMetres": 370,
    "connector": "c|oxHp}x@|@r@EJa@fAGTCJ?BE\\Ej@Gl@SfAWr@EJY`AQz@O~@Ij@GRUXHTv@fBHR"
   },
@@ -501,7 +500,7 @@
    ],
    "targetCheckpoint": 4,
    "reason": "legal forward connector to checkpoint 4",
-   "connectorSeconds": 154,
+   "connectorSeconds": 222,
    "connectorMetres": 951,
    "connector": "kepxHrsy@{AbCJXAVmAbOGRILKDMCmEyAMMGOlAqBrCqELURSnAsBbBmCTk@Je@Hm@LFdAdCHTv@fBHR"
   },
@@ -525,7 +524,7 @@
   }
  ],
  "generation": {
-  "generatorVersion": "1.2",
+  "generatorVersion": "1.3",
   "sectorBearing": 192,
   "loopRadiusMetres": 1785,
   "viaCount": 2,
@@ -560,10 +559,9 @@
  },
  "classification": "needs_investigation",
  "reasons": [
-  "Closures and roadworks: 0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
   "Forward reconnection after a missed turn: 2/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km"
  ],
- "score": 51.0,
+ "score": 52.9,
  "version": 1,
- "generatedAt": "2026-12-05T01:05:02Z"
+ "generatedAt": "2026-12-23T07:52:22Z"
 }
