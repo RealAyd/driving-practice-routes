@@ -38,4 +38,22 @@ if unapproved:
 project = (ROOT / 'ios/RoutesPilot.xcodeproj/project.pbxproj').read_text()
 if 'Assets.xcassets' not in project or 'ASSETCATALOG_COMPILER_APPICON_NAME' not in project:
     raise SystemExit('Register Assets.xcassets and ASSETCATALOG_COMPILER_APPICON_NAME=AppIcon in the Xcode project/generator')
-print('Release identity and icon packaging validated')
+# Sign in with Apple and Google Sign-In: both must be configured before upload.
+entitlements = plistlib.loads((ROOT / 'ios/RoutesPilot/RoutesPilot.entitlements').read_bytes())
+if entitlements.get('com.apple.developer.applesignin') != ['Default']:
+    raise SystemExit('Sign in with Apple entitlement missing from RoutesPilot.entitlements')
+if 'CODE_SIGN_ENTITLEMENTS = "RoutesPilot/RoutesPilot.entitlements"' not in project and 'RoutesPilot/RoutesPilot.entitlements' not in project:
+    raise SystemExit('The Xcode project does not sign with RoutesPilot.entitlements')
+settings = dict(line.split('=', 1) for line in config.splitlines() if '=' in line and not line.strip().startswith('//'))
+settings = {k.strip(): v.strip() for k, v in settings.items()}
+client = settings.get('GOOGLE_IOS_CLIENT_ID', '')
+reversed_id = settings.get('GOOGLE_IOS_REVERSED_CLIENT_ID', '')
+import re
+match = re.fullmatch(r'([0-9]+-[a-z0-9]+)\.apps\.googleusercontent\.com', client)
+if not match:
+    raise SystemExit('Set GOOGLE_IOS_CLIENT_ID in ios/Config.xcconfig to the iOS OAuth client ID before uploading')
+if reversed_id != 'com.googleusercontent.apps.' + match.group(1):
+    raise SystemExit('GOOGLE_IOS_REVERSED_CLIENT_ID must be com.googleusercontent.apps.' + match.group(1))
+if info.get('GIDClientID') != '$(GOOGLE_IOS_CLIENT_ID)' or info.get('CFBundleURLTypes', [{}])[0].get('CFBundleURLSchemes') != ['$(GOOGLE_IOS_REVERSED_CLIENT_ID)']:
+    raise SystemExit('Info.plist does not take the Google client ID and URL scheme from the build settings')
+print('Release identity, icon and sign-in packaging validated')

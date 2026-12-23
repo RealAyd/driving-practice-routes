@@ -57,7 +57,7 @@ export ASC_PRIVATE_KEY_PATH="$SIGNING_DIR/private_keys/AuthKey_$ASC_KEY_ID.p8"
 python3 scripts/check_build_number.py
 CERTIFICATE_SHA256="$(python3 -c 'import json,os; print(json.load(open(os.environ["SIGNING_DIR"]+"/fingerprints.json"))["sha256"])')"
 python3 scripts/testflight_signing.py --certificate-sha256 "$CERTIFICATE_SHA256" \
-  --output-dir "$SIGNING_DIR" --create-profile
+  --output-dir "$SIGNING_DIR" --create-profile --enable-sign-in-with-apple
 security cms -D -i "$SIGNING_DIR/Routes.mobileprovision" > "$SIGNING_DIR/profile.plist"
 python3 - <<'PY'
 from datetime import datetime, timezone
@@ -69,6 +69,8 @@ if profile['Entitlements'].get('application-identifier') != expected:
     raise SystemExit('Provisioning profile does not authorize this exact app')
 if profile.get('TeamIdentifier') != ['QSS3H4SFQS'] or profile['Entitlements'].get('get-task-allow', False):
     raise SystemExit('Unexpected profile team or development entitlement')
+if profile['Entitlements'].get('com.apple.developer.applesignin') != ['Default']:
+    raise SystemExit('Provisioning profile does not include Sign in with Apple')
 if profile.get('ProvisionedDevices') or profile.get('ProvisionsAllDevices'):
     raise SystemExit('Expected an App Store distribution profile')
 if profile['ExpirationDate'].replace(tzinfo=timezone.utc) <= datetime.now(timezone.utc):

@@ -4,6 +4,7 @@ struct MenuView: View {
     @EnvironmentObject private var data: AppData
     @State private var confirmClear = false
     @State private var showSettings = UISnapshot.value("open") == "settings"
+    @State private var showAccount = UISnapshot.value("open") == "account"
 
     private var version: String {
         let info = Bundle.main.infoDictionary
@@ -13,6 +14,7 @@ struct MenuView: View {
     var body: some View {
         NavigationStack {
             List {
+                Section("Account") { AccountRow() }
                 Section("Navigation") {
                     NavigationLink { NavigationSettingsView() } label: {
                         Label("Navigation settings", systemImage: "gearshape")
@@ -47,6 +49,7 @@ struct MenuView: View {
             }
             .navigationTitle("Menu")
             .navigationDestination(isPresented: $showSettings) { NavigationSettingsView() }
+            .navigationDestination(isPresented: $showAccount) { AccountView() }
             .confirmationDialog("Clear practice history?", isPresented: $confirmClear, titleVisibility: .visible) {
                 Button("Clear history", role: .destructive) { data.resetHistory() }
             } message: {
@@ -89,7 +92,7 @@ struct YourDataView: View {
                 Text("Test event reports you choose to share contain event times and section numbers, not your GPS trace.")
             }
             Section {
-                Text("There is no account in this version.").foregroundStyle(.secondary)
+                Text("If you sign in with Apple or Google, your name, email (if you share them) and account ID are kept only on this iPhone. Nothing is sent to a Driving Practice server in this version.").foregroundStyle(.secondary)
             }
         }
         .navigationTitle("Your data")

@@ -61,15 +61,20 @@ if asset_catalog.exists():
     source_refs.append(catalog_ref)
     resource_builds.append(add("assets-build", "PBXBuildFile", fileRef=catalog_ref))
 info_ref = add("info", "PBXFileReference", lastKnownFileType="text.plist.xml", path="RoutesPilot/Info.plist", sourceTree="<group>")
+# Sign in with Apple. The App ID capability and a profile that includes it are
+# prepared by scripts/testflight_signing.py before the release archive.
+entitlements_ref = add("entitlements", "PBXFileReference", lastKnownFileType="text.plist.entitlements", path="RoutesPilot/RoutesPilot.entitlements", sourceTree="<group>")
 config_ref = add("config", "PBXFileReference", lastKnownFileType="text.xcconfig", path="Config.xcconfig", sourceTree="<group>")
 product_ref = add("app-product", "PBXFileReference", explicitFileType="wrapper.application", includeInIndex=0, path="RoutesPilot.app", sourceTree="BUILT_PRODUCTS_DIR")
 products = add("products", "PBXGroup", children=[product_ref], name="Products", sourceTree="<group>")
-main_group = add("main", "PBXGroup", children=source_refs + resource_refs + [info_ref, config_ref, products], sourceTree="<group>")
+main_group = add("main", "PBXGroup", children=source_refs + resource_refs + [info_ref, entitlements_ref, config_ref, products], sourceTree="<group>")
 nav_package = add("mapbox-nav", "XCRemoteSwiftPackageReference", repositoryURL="https://github.com/mapbox/mapbox-navigation-ios.git", requirement={"kind": "exactVersion", "version": "3.27.3"})
 maps_package = add("mapbox-maps", "XCRemoteSwiftPackageReference", repositoryURL="https://github.com/mapbox/mapbox-maps-ios.git", requirement={"kind": "exactVersion", "version": "11.27.3"})
+google_package = add("google-signin", "XCRemoteSwiftPackageReference", repositoryURL="https://github.com/google/GoogleSignIn-iOS.git", requirement={"kind": "exactVersion", "version": "10.1.0"})
 core_package = add("route-core", "XCLocalSwiftPackageReference", relativePath="../Core")
 deps, frameworks = [], []
-for name, package in [("MapboxNavigationCore", nav_package), ("MapboxDirections", nav_package), ("MapboxMaps", maps_package), ("RouteCore", core_package)]:
+for name, package in [("MapboxNavigationCore", nav_package), ("MapboxDirections", nav_package), ("MapboxMaps", maps_package),
+                      ("GoogleSignIn", google_package), ("GoogleSignInSwift", google_package), ("RouteCore", core_package)]:
     fields = {"productName": name}
     if package != core_package:
         fields["package"] = package
@@ -88,6 +93,7 @@ for name in ["Debug", "Release"]:
         "DEBUG_INFORMATION_FORMAT": "dwarf" if name == "Debug" else "dwarf-with-dsym"}))
     target_configs.append(add("target-config:" + name, "XCBuildConfiguration", name=name, baseConfigurationReference=config_ref, buildSettings={
         "PRODUCT_NAME": "$(TARGET_NAME)", "INFOPLIST_FILE": "RoutesPilot/Info.plist", "GENERATE_INFOPLIST_FILE": "NO",
+        "CODE_SIGN_ENTITLEMENTS": "RoutesPilot/RoutesPilot.entitlements",
         "TARGETED_DEVICE_FAMILY": "1", "SUPPORTED_PLATFORMS": "iphoneos iphonesimulator", "SUPPORTS_MACCATALYST": "NO",
         "LD_RUNPATH_SEARCH_PATHS": ["$(inherited)", "@executable_path/Frameworks"], "ENABLE_USER_SCRIPT_SANDBOXING": "YES",
         **({"ASSETCATALOG_COMPILER_APPICON_NAME": "AppIcon"} if asset_catalog.exists() else {})}))
@@ -96,7 +102,7 @@ target_list = add("target-configs", "XCConfigurationList", buildConfigurations=t
 target = add("target", "PBXNativeTarget", name="RoutesPilot", productName="RoutesPilot", productType="com.apple.product-type.application", productReference=product_ref,
              buildConfigurationList=target_list, buildPhases=[sources, framework_phase, resources], buildRules=[], dependencies=[], packageProductDependencies=deps)
 project = add("project", "PBXProject", attributes={"LastUpgradeCheck": "1600"}, buildConfigurationList=project_list, compatibilityVersion="Xcode 14.0", developmentRegion="en", hasScannedForEncodings=0,
-              knownRegions=["en", "Base"], mainGroup=main_group, productRefGroup=products, projectDirPath="", projectRoot="", targets=[target], packageReferences=[nav_package, maps_package, core_package])
+              knownRegions=["en", "Base"], mainGroup=main_group, productRefGroup=products, projectDirPath="", projectRoot="", targets=[target], packageReferences=[nav_package, maps_package, google_package, core_package])
 PROJECT.mkdir(parents=True, exist_ok=True)
 root = {"archiveVersion": 1, "classes": {}, "objectVersion": 56, "objects": objects, "rootObject": project}
 (PROJECT / "project.pbxproj").write_text("// !$*UTF8*$!\n" + encode(root) + "\n")
@@ -122,7 +128,13 @@ info = {
     "UIBackgroundModes": ["audio", "location"],
     # Public (pk.) Mapbox token injected at build time from the CI secret; empty otherwise.
     "RoutesMapboxPublicToken": "$(MAPBOX_PUBLIC_TOKEN)",
+    # Google Sign-In: the public iOS OAuth client ID and its reversed form as the
+    # callback URL scheme, both from ios/Config.xcconfig.
+    "GIDClientID": "$(GOOGLE_IOS_CLIENT_ID)",
+    "CFBundleURLTypes": [{"CFBundleURLName": "google-sign-in", "CFBundleURLSchemes": ["$(GOOGLE_IOS_REVERSED_CLIENT_ID)"]}],
     "UISupportedInterfaceOrientations": ["UIInterfaceOrientationPortrait", "UIInterfaceOrientationLandscapeLeft", "UIInterfaceOrientationLandscapeRight"],
 }
 (IOS / "RoutesPilot/Info.plist").write_bytes(plistlib.dumps(info, sort_keys=False))
+(IOS / "RoutesPilot/RoutesPilot.entitlements").write_bytes(plistlib.dumps(
+    {"com.apple.developer.applesignin": ["Default"]}, sort_keys=False))
 print("Generated ios/RoutesPilot.xcodeproj and Info.plist")

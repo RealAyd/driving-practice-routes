@@ -30,7 +30,8 @@ except subprocess.CalledProcessError as error:
     print("Could not pre-grant simulator location:", error.output.strip()[:200], flush=True)
 for name, args, wait in [("test_centres", ["--ui-tab=centres"], 10), ("centre", ["--ui-tab=centres", "--ui-open=centre"], 10),
                          ("route", ["--ui-tab=centres", "--ui-open=route"], 25), ("my_routes", ["--ui-tab=routes"], 8),
-                         ("menu", ["--ui-tab=menu"], 8), ("settings", ["--ui-tab=menu", "--ui-open=settings"], 8)]:
+                         ("menu", ["--ui-tab=menu"], 8), ("settings", ["--ui-tab=menu", "--ui-open=settings"], 8),
+                         ("account", ["--ui-tab=menu", "--ui-open=account"], 8)]:
     try:
         run("xcrun", "simctl", "launch", "--terminate-running-process", udid, bundle, *args, env=env)
         time.sleep(wait)

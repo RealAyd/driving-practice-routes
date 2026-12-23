@@ -6,6 +6,7 @@ import UIKit
 struct AppRootView: View {
     @StateObject private var model = PilotModel()
     @StateObject private var data = AppData()
+    @StateObject private var accounts = AccountStore()
     @State private var tab = UISnapshot.value("tab") ?? "centres"
 
     var body: some View {
@@ -20,10 +21,13 @@ struct AppRootView: View {
         .tint(.teal)
         .environmentObject(model)
         .environmentObject(data)
+        .environmentObject(accounts)
+        .onOpenURL { accounts.handle($0) }
         .fullScreenCover(isPresented: $model.driving) {
             PilotDrive(model: model).environmentObject(data)
         }
         .task {
+            accounts.refresh()
             model.onPracticeLogged = { [weak appData = data] id, finished, skipped in
                 appData?.log(routeId: id, finished: finished, skippedSections: skipped)
             }

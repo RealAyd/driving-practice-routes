@@ -63,6 +63,35 @@ def expiry(value):
     return datetime.fromisoformat(value.replace("Z", "+00:00"))
 
 
+SIGN_IN_WITH_APPLE = "APPLE_ID_AUTH"
+APPLE_SIGN_IN_ENTITLEMENT = "com.apple.developer.applesignin"
+
+
+def profile_entitlements(profile_content_b64):
+    """Entitlements from a provisioning profile (a CMS-signed plist)."""
+    import plistlib
+    data = base64.b64decode(profile_content_b64 or "")
+    start, end = data.find(b"<?xml"), data.find(b"</plist>")
+    if start < 0 or end < 0:
+        return {}
+    return plistlib.loads(data[start:end + len(b"</plist>")]).get("Entitlements", {})
+
+
+def ensure_sign_in_with_apple(api, bundle):
+    """Enable Sign in with Apple on this app's own App ID, if it is not already.
+    Touches nothing else in the account. Returns True if it was enabled now."""
+    capabilities = api.all(f"/v1/bundleIds/{bundle['id']}/bundleIdCapabilities")
+    if any(c["attributes"].get("capabilityType") == SIGN_IN_WITH_APPLE for c in capabilities):
+        return False
+    api.request("/v1/bundleIdCapabilities", "POST", {"data": {
+        "type": "bundleIdCapabilities",
+        "attributes": {"capabilityType": SIGN_IN_WITH_APPLE, "settings": [
+            {"key": "APPLE_ID_AUTH_APP_CONSENT", "options": [{"key": "PRIMARY_APP_CONSENT"}]}]},
+        "relationships": {"bundleId": {"data": {"type": "bundleIds", "id": bundle["id"]}}},
+    }})
+    return True
+
+
 def select_profile(profiles, bundle_resource_id, certificate_id, now):
     for profile in profiles:
         attributes = profile["attributes"]
@@ -78,7 +107,7 @@ def select_profile(profiles, bundle_resource_id, certificate_id, now):
     return None
 
 
-def prepare(api, certificate_sha256, *, create_profile=False, now=None):
+def prepare(api, certificate_sha256, *, create_profile=False, enable_sign_in_with_apple=False, now=None):
     now = now or datetime.now(timezone.utc)
     app = api.request(f"/v1/apps/{APP_ID}")["data"]
     if app["attributes"].get("bundleId") != BUNDLE_ID:
@@ -107,8 +136,16 @@ def prepare(api, certificate_sha256, *, create_profile=False, now=None):
     certificate = matches[0]
     if expiry(certificate["attributes"]["expirationDate"]) <= now + timedelta(days=1):
         raise RuntimeError("Existing distribution certificate is expired or about to expire")
+    if enable_sign_in_with_apple:
+        ensure_sign_in_with_apple(api, bundle)
     profiles = api.all("/v1/profiles?limit=200&include=bundleId,certificates")
     profile = select_profile(profiles, bundle["id"], certificate["id"], now)
+    if profile is not None and enable_sign_in_with_apple:
+        # A profile made before the capability was enabled lacks the entitlement
+        # and would fail the archive: make a new one for this app instead.
+        content = api.request("/v1/profiles/" + profile["id"])["data"]["attributes"].get("profileContent")
+        if APPLE_SIGN_IN_ENTITLEMENT not in profile_entitlements(content):
+            profile = None
     created = False
     if profile is None:
         if not create_profile:
@@ -133,9 +170,11 @@ def main():
     parser.add_argument("--certificate-sha256", required=True)
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument("--create-profile", action="store_true")
+    parser.add_argument("--enable-sign-in-with-apple", action="store_true")
     args = parser.parse_args()
     profile, certificate, created = prepare(AppleAPI(), args.certificate_sha256,
-                                           create_profile=args.create_profile)
+                                           create_profile=args.create_profile,
+                                           enable_sign_in_with_apple=args.enable_sign_in_with_apple)
     args.output_dir.mkdir(parents=True, exist_ok=True)
     path = args.output_dir / "Routes.mobileprovision"
     path.write_bytes(base64.b64decode(profile["attributes"]["profileContent"]))

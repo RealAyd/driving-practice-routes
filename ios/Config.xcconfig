@@ -2,5 +2,10 @@
 PRODUCT_BUNDLE_IDENTIFIER = com.drivingtestroutespractice.app
 CODE_SIGN_STYLE = Manual
 DEVELOPMENT_TEAM = QSS3H4SFQS
+// Google Sign-In iOS OAuth client (public, not a secret). Created by the owner in
+// Google Cloud project 683997440834 for this bundle ID. The release packaging
+// check refuses an upload while these are empty or do not match.
+GOOGLE_IOS_CLIENT_ID =
+GOOGLE_IOS_REVERSED_CLIENT_ID =
 // Approved local signing values may be placed in the ignored Local.xcconfig.
 #include? "Local.xcconfig"
