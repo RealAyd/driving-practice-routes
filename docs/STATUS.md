@@ -140,3 +140,21 @@ and motorcycle, up to 6 routes per centre, with Claude recording the approvals o
   - Screenshots show the 63-centre catalogue, with Brentwood's routes labelled "Approved · not road-verified".
 - **Apple:** validation and upload succeeded (1 warning). Apple processing and tester availability still need checking in App Store Connect. Nothing was submitted for review or public release.
 - **Known cosmetic issue:** motorcycle routes show the car icon. Their names start "Motorcycle ·". To be fixed in the next build.
+
+## Build 11 preparation — lorry routes and sign-in (23 December 2026, not uploaded)
+
+- **Lorry navigation.** Route seeds carry the vehicle profile the route was checked with. The app routes with it everywhere: the route, the approach to the start and missed-turn connectors.
+  - Cars and motorcycles avoid motorways.
+  - Lorries may use motorways and send Mapbox `max_height` 4.0 m, `max_width` 2.55 m and `max_weight` 18 t.
+- **Lorry routes.** 20 reviewed lorry routes at 4 priority centres, added by owner decision ([review](../route-library/reviews/2026-12-23-lorry-report.md)). The catalogue now has 63 centres and 477 routes. Route rows show a car, motorcycle or lorry symbol.
+- **Sign in with Apple and Google.** Accounts stay on the device (owner decision), with sign-out and deletion from the phone. Signing enables Sign in with Apple on this App ID and requires the entitlement in the profile. The Google button appears only when an iOS OAuth client ID is configured. The packaging check refuses an upload until it is set.
+- **CI.** https://github.com/RealAyd/driving-practice-routes/actions/runs/51340394291 (fdb2fa4, upload off) passed:
+  - Swift core tests, including the new vehicle and account tests.
+  - The simulator build with GoogleSignIn 10.1.0.
+  - Missed-turn recovery: rejoined at 299 s, all three messages spoken.
+  - UI screenshots, including the Account screen with Sign in with Apple. The Google button is hidden because no client ID is set.
+- **Not established:**
+  - Real sign-in on a device.
+  - That the App Store Connect API key can enable the capability; this is checked at upload.
+  - Lorry navigation on a real road.
+- **Blocked:** the owner's Google iOS client ID.
