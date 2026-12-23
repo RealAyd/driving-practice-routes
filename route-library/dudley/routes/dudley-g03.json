@@ -1,0 +1,865 @@
+{
+ "id": "dudley-g03",
+ "centreId": "dudley",
+ "vehicle": "car",
+ "sector": 48,
+ "title": "Himley Road and Cinder Road",
+ "distanceMetres": 11121,
+ "durationSeconds": 1678,
+ "geometry": "sjm_IrwcLs@CoAEoACq@C_BEkBG@wB@w@D_E?kA@y@?Sa@@cBEYAc@?IA_AC_AE??C?sCIW?_@AWAwACc@Ag@AE?OMAs@C}@IcAMoAMgA]gB[cBCOOiAMmAGeAEkAGu@A{@EcBAqB?OAgCAc@E}@EECGCK?K@KBIDGASCi@Cq@MaAEIQi@CIGUIQKIGCEICKAK@IA]?YEQsAwEgCkJ_@qA_@aAK[]{@{@mBs@gBUg@Yy@ACGOkBuEqCwGGK}@oAm@}@cAwAc@o@wC]qCc@_AOUE_@EUCo@W[SYOSMGG@XDfAT`EHzB?d@Cf@Gx@QxAId@UtACNGHcAx@{@lASXs@x@{@bAw@|AITEPG^A`@G~CE|AEZKZU^iAf@w@TMHKHQRW^mBpCg@dA_@~AO~@UbCOx@Uj@MReC~B]b@QPU?IDKJOXGT?d@bAgBPQ\\c@JKxBsBLSTk@Ny@TcCN_A^_Bf@eAlBqCV_@PSJILIv@UhAg@T_@J[D[D}AF_D@a@F_@DQHUv@}Az@cAr@y@RYx@kAdA{@FIBOTuAHe@PyAFy@Bg@?e@CeAEu@UaEEgAAYFFRLXNZRn@VTB^DTD~@NpCb@vC\\NoAr@mEF[fAwFbAcF~AmI|@qEj@eE??V{Bx@cIVuB@mACk@Ek@AOEECIAK@O@GDGDCFAf@y@Pc@Rg@Ho@Fg@^_DH}ADwA?{@MwDKsDMuEAUG_Ep@Ea@sOEeBCOEGMAY?f@xSF~D@TLtEJrDLvD?z@EvAI|A_@~CGf@In@Kd@K^Un@Id@CJ?J?l@At@A\\Gn@GVWtBy@bIIr@MfAk@dE}@pE_BlIcAbFgAvFGZs@lEOnAb@n@bAvAl@|@|@nAFJpCvGjBrEFP@BXx@Tf@r@fBz@lB\\z@JZ^`A^pAfCjJrAvEDPLJNLDBFHBJ@NCNDd@FZ@@?DJn@BHL`APj@Fd@DZBBBDBH@JAJAJEz@?n@@jC?`@@dF?nADjAFdALlANhABNZ|A\\lBPj@PrAFj@Dj@F|@@dAD?f@@b@@vABV@^@V?rCHB???~@D~@BH@b@?X@bBD`@A?RAx@?jAE~DAv@AvBjBF~ADp@BnABnADr@B",
+ "selfOverlap": 0.446,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 52.502341,
+   "longitude": -2.154338,
+   "heading": 2.7
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 52.508735,
+   "longitude": -2.149114,
+   "heading": 65.0
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 52.512286,
+   "longitude": -2.136006,
+   "heading": 50.2
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 52.518008,
+   "longitude": -2.135438,
+   "heading": 332.4
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 52.522612,
+   "longitude": -2.143703,
+   "heading": 150.0
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 52.517324,
+   "longitude": -2.132923,
+   "heading": 82.6
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 52.512571,
+   "longitude": -2.124451,
+   "heading": 110.6
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 52.511475,
+   "longitude": -2.110591,
+   "heading": 84.1
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 52.512496,
+   "longitude": -2.124066,
+   "heading": 287.4
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 52.512289,
+   "longitude": -2.136001,
+   "heading": 230.2
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 52.508744,
+   "longitude": -2.149083,
+   "heading": 245.0
+  },
+  {
+   "name": "Dudley test centre",
+   "latitude": 52.502341,
+   "longitude": -2.154338,
+   "heading": 182.7
+  }
+ ],
+ "contentHash": "7ccafcebb389a96a",
+ "situations": {
+  "roundabouts": 6,
+  "trafficSignals": 3,
+  "stopSigns": 0,
+  "giveWaySigns": 2,
+  "railwayCrossings": 0,
+  "leftTurns": 9,
+  "rightTurns": 6,
+  "uTurns": 0,
+  "centreUTurns": 0,
+  "startRoad": "Third Avenue",
+  "roadClassMetres": {
+   "secondary": 6689,
+   "tertiary": 2392,
+   "street_limited": 1702,
+   "street": 338,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1184,
+   "30 mph": 3490
+  },
+  "unknownSpeedLimitMetres": 6447,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [
+   "restricted"
+  ],
+  "restrictedFromEndsMetres": 845,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Himley Road",
+   "Cinder Road",
+   "Stallings Lane",
+   "The Straits",
+   "Straits Road",
+   "Third Avenue"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive north on Third Avenue.",
+   "name": "Third Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 259,
+   "duration": 118,
+   "location": [
+    52.502341,
+    -2.154338
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Third Avenue.",
+   "name": "Third Avenue",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 177,
+   "duration": 76,
+   "location": [
+    52.504666,
+    -2.154183
+   ]
+  },
+  {
+   "instruction": "Turn left onto Second Avenue.",
+   "name": "Second Avenue",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 420,
+   "duration": 84,
+   "location": [
+    52.50461,
+    -2.15157
+   ]
+  },
+  {
+   "instruction": "Turn right onto Stallings Lane/B4175.",
+   "name": "Stallings Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 155,
+   "duration": 21,
+   "location": [
+    52.50837,
+    -2.151301
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Stallings Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.508735,
+    -2.149114
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Stallings Lane/B4175.",
+   "name": "Stallings Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 345,
+   "duration": 35,
+   "location": [
+    52.508735,
+    -2.149114
+   ]
+  },
+  {
+   "instruction": "Enter Brick Island and take the 1st exit onto Shut End/B4175.",
+   "name": "",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 141,
+   "duration": 17,
+   "location": [
+    52.509261,
+    -2.144152
+   ]
+  },
+  {
+   "instruction": "Enter Stallings Lane and take the 2nd exit onto Stallings Lane/B4175.",
+   "name": "",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 526,
+   "duration": 51,
+   "location": [
+    52.509678,
+    -2.142362
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.512286,
+    -2.136007
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Cinder Road/B4175. Continue on B4175.",
+   "name": "Cinder Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 700,
+   "duration": 116,
+   "location": [
+    52.512286,
+    -2.136007
+   ]
+  },
+  {
+   "instruction": "Turn left onto Louise Street.",
+   "name": "Louise Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 273,
+   "duration": 40,
+   "location": [
+    52.517504,
+    -2.13119
+   ]
+  },
+  {
+   "instruction": "Move right onto Straits Road.",
+   "name": "Straits Road",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 48,
+   "duration": 13,
+   "location": [
+    52.517633,
+    -2.135098
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Straits Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.518008,
+    -2.135439
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Straits Road.",
+   "name": "Straits Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 849,
+   "duration": 79,
+   "location": [
+    52.518008,
+    -2.135439
+   ]
+  },
+  {
+   "instruction": "Move right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 60,
+   "duration": 9,
+   "location": [
+    52.52291,
+    -2.144029
+   ]
+  },
+  {
+   "instruction": "Make a sharp left onto The Straits.",
+   "name": "The Straits",
+   "type": "turn",
+   "modifier": "sharp left",
+   "distance": 92,
+   "duration": 15,
+   "location": [
+    52.523249,
+    -2.144552
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "The Straits",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.522612,
+    -2.143703
+   ]
+  },
+  {
+   "instruction": "Drive southeast on The Straits.",
+   "name": "The Straits",
+   "type": "depart",
+   "modifier": "",
+   "distance": 857,
+   "duration": 79,
+   "location": [
+    52.522612,
+    -2.143703
+   ]
+  },
+  {
+   "instruction": "Move left onto Louise Street.",
+   "name": "Louise Street",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 154,
+   "duration": 30,
+   "location": [
+    52.517633,
+    -2.135098
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Louise Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.517324,
+    -2.132923
+   ]
+  },
+  {
+   "instruction": "Drive east on Louise Street.",
+   "name": "Louise Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 119,
+   "duration": 25,
+   "location": [
+    52.517324,
+    -2.132923
+   ]
+  },
+  {
+   "instruction": "Turn right onto Bull Street/B4175.",
+   "name": "Bull Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 324,
+   "duration": 59,
+   "location": [
+    52.517504,
+    -2.13119
+   ]
+  },
+  {
+   "instruction": "Turn left onto Himley Road/B4176.",
+   "name": "Himley Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 570,
+   "duration": 52,
+   "location": [
+    52.514661,
+    -2.132092
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Himley Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.512566,
+    -2.12443
+   ]
+  },
+  {
+   "instruction": "Drive east on Himley Road/B4176.",
+   "name": "Himley Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 263,
+   "duration": 25,
+   "location": [
+    52.512566,
+    -2.12443
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Himley Road/B4176.",
+   "name": "Himley Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 537,
+   "duration": 45,
+   "location": [
+    52.512087,
+    -2.120692
+   ]
+  },
+  {
+   "instruction": "Turn right onto Sandford Road.",
+   "name": "Sandford Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 29,
+   "duration": 5,
+   "location": [
+    52.511564,
+    -2.113284
+   ]
+  },
+  {
+   "instruction": "Turn left onto Merryfield Road.",
+   "name": "Merryfield Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 181,
+   "duration": 41,
+   "location": [
+    52.511308,
+    -2.113247
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Merryfield Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.511475,
+    -2.110591
+   ]
+  },
+  {
+   "instruction": "Drive east on Merryfield Road.",
+   "name": "Merryfield Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 68,
+   "duration": 15,
+   "location": [
+    52.511475,
+    -2.110591
+   ]
+  },
+  {
+   "instruction": "Turn left onto Himley Road/B4176.",
+   "name": "Himley Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 734,
+   "duration": 60,
+   "location": [
+    52.511763,
+    -2.109951
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Himley Road/B4176.",
+   "name": "Himley Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 249,
+   "duration": 31,
+   "location": [
+    52.511941,
+    -2.120532
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Himley Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.512496,
+    -2.124066
+   ]
+  },
+  {
+   "instruction": "Drive west on Himley Road/B4176.",
+   "name": "Himley Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 595,
+   "duration": 82,
+   "location": [
+    52.512496,
+    -2.124066
+   ]
+  },
+  {
+   "instruction": "Turn left onto Cinder Road/B4175.",
+   "name": "Cinder Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 376,
+   "duration": 40,
+   "location": [
+    52.514661,
+    -2.132092
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cinder Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.512289,
+    -2.136001
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Cinder Road/B4175. Continue on B4175.",
+   "name": "Cinder Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 504,
+   "duration": 45,
+   "location": [
+    52.512289,
+    -2.136001
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Stallings Lane/B4175.",
+   "name": "Stallings Lane",
+   "type": "roundabout",
+   "modifier": "straight",
+   "distance": 139,
+   "duration": 18,
+   "location": [
+    52.509634,
+    -2.14197
+   ]
+  },
+  {
+   "instruction": "Enter Brick Island and take the 1st exit onto Stallings Lane/B4175.",
+   "name": "Stallings Lane",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 368,
+   "duration": 41,
+   "location": [
+    52.509158,
+    -2.143801
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Stallings Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.508744,
+    -2.149083
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Stallings Lane/B4175.",
+   "name": "Stallings Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 165,
+   "duration": 17,
+   "location": [
+    52.508744,
+    -2.149083
+   ]
+  },
+  {
+   "instruction": "Turn left onto Second Avenue.",
+   "name": "Second Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 410,
+   "duration": 82,
+   "location": [
+    52.50829,
+    -2.151369
+   ]
+  },
+  {
+   "instruction": "Turn right onto Third Avenue.",
+   "name": "Third Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 177,
+   "duration": 75,
+   "location": [
+    52.50461,
+    -2.15157
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Third Avenue.",
+   "name": "Third Avenue",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 259,
+   "duration": 137,
+   "location": [
+    52.504666,
+    -2.154183
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Third Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.502341,
+    -2.154338
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "385 geometry points over 11 connected sections; largest checkpoint snap 1.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T01:54:36Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data; note: restricted-access roads only within 845 m of the centre (the centre's own estate or access roads); 1702 m of limited-access street, all within 1000 m of the centre",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T01:54:36Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "28 min, 6.9 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T01:54:36Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "6 roundabouts, 3 signal-controlled junctions, 15 turns, 2 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T01:54:36Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T01:54:36Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "12 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 1.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T01:54:36Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T01:54:36Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 45% of its own roads; shares 65% with dudley-g15",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T01:55:21Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    52.50461,
+    -2.15157
+   ],
+   "missedInstruction": "Turn left onto Second Avenue.",
+   "wrongExitBearing": 182,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 340,
+   "connectorMetres": 1950,
+   "connector": "mum_InfcLbEJ?QAgC?qA?_AA{FA]Ea@?iA?i@Bc@G_F?S?MAkECQCQII_E@AtF?PH?jEA?RF~EDb@?nA?b@C`@@\\@zF?~@?pA@fC?PoHQa@@cBEYAc@?IA_AC_AE??C?sCIW?_@AWAwACc@Ag@AE?OMAs@C}@IcAMoAMgA]gB"
+  },
+  {
+   "at": [
+    52.52291,
+    -2.144029
+   ],
+   "missedInstruction": "Move right.",
+   "wrongExitBearing": 317,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 109,
+   "connectorMetres": 1060,
+   "connector": "smq_I~zaLKV_@|@a@`Ai@rAeAbCsAzCiAhCCHWd@y@~AIL[`@{A|AJLtBn@F_DGk@x@_BVe@BIhAiCrA{CdAcCh@sA`@aA^}@Ti@bAgBPQ\\c@JK"
+  },
+  {
+   "at": [
+    52.511564,
+    -2.113284
+   ],
+   "missedInstruction": "Turn right onto Sandford Road.",
+   "wrongExitBearing": 84,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 218,
+   "connectorMetres": 1722,
+   "connector": "sdo_Inq{K[iNX?L@DFBNf@xRq@DF~D@TLtEJrDLvD?z@EvAI|A_@~CGf@In@Kd@K^Un@Id@CJ?JCHEFCBI@ECEECIAK@O@GDGDCFAf@y@Pc@Rg@Ho@Fg@^_DH}ADwA?{@MwDKsDMuEAUG_Ep@Ea@sO"
+  },
+  {
+   "at": [
+    52.514661,
+    -2.132092
+   ],
+   "missedInstruction": "Turn left onto Cinder Road/B4175.",
+   "wrongExitBearing": 7,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 91,
+   "connectorMetres": 585,
+   "connector": "_{o_I|k_Lk@IqCc@_AOUE_@EUCo@W[SYOSMGG@XDfAT`EHzB?d@Cf@Gx@QxAId@UtACNGHcAx@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 48,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    52.522924,
+    -2.144051
+   ],
+   [
+    52.511309,
+    -2.11729
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "dudley-g01": 0.43,
+  "dudley-g02": 0.636,
+  "dudley-g04": 0.466,
+  "dudley-g05": 0.433,
+  "dudley-g06": 0.0,
+  "dudley-g07": 0.0,
+  "dudley-g08": 0.0,
+  "dudley-g09": 0.0,
+  "dudley-g10": 0.0,
+  "dudley-g11": 0.0,
+  "dudley-g12": 0.0,
+  "dudley-g13": 0.22,
+  "dudley-g14": 0.22,
+  "dudley-g15": 0.647
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Similarity to other routes and self-repetition: repeats 45% of its own roads; shares 65% with dudley-g15"
+ ],
+ "score": 59.3,
+ "version": 1,
+ "generatedAt": "2026-12-23T01:55:21Z"
+}

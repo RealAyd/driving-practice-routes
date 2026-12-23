@@ -1,0 +1,857 @@
+{
+ "id": "slough-london-g12",
+ "centreId": "slough-london",
+ "vehicle": "car",
+ "sector": 264,
+ "title": "Uxbridge Road and Langley Road",
+ "distanceMetres": 10636,
+ "durationSeconds": 1626,
+ "geometry": "uhkyHrniBFoA@YNoCFuABY?QDg@HeABa@n@FB?b@Av@BVDLFb@TXPTNKl@UvAC^A\\QvGMfDPBfBXbBTPPFVApK|@FjAb@~@Xp@PtCjAS|Aa@fC]lBOn@Ox@CPEz@Cf@Cp@Dx@PzBFl@@l@Ch@En@GpAEnBAp@?`ACh@An@Gl@KbAIn@Kp@nBr@VJ~@\\rBv@bBl@^NVJ~@\\YhCWxBK`AU|BMfAE^E^K|@IfB?fAFpA?FF|@@b@BRFTJFn@G\\@f@@f@Dz@R~@d@HB@?b@TNLTRDDRVPTDJj@n@FJV`@Z^TXn@fAl@xBX~ATzB@`CCtAAFE|@OhAIj@CH?\\@\\BN@HDH@J?JAJCHA@CDEBG?GRUZMb@{@fGMlAAPGn@SEo@Me@FeCrA}D`C_@XiClBuApAy@x@Q\\kCrGiAaBMQs@cAAAQICPEf@?HCJMv@Oz@G\\Il@E\\G^CREREPIXOb@Uj@Wh@OV]f@_AnA[b@]d@Yb@ITO^CHCJCJAHALCTCNGn@AVAH?D?JCNCLCNELGHEHKHGBIBG?GAGAICEAEEECEGKQCIEMAOAMAO?O?OBO@K@M?M?IAKEMCIg@kACGu@yA}@}Au@wAq@_Bs@eB??EKo@{AGO_BoDYm@OSKM][MK[[[[s@s@mAcAcCwBIIw@s@cA_Ay@aAWc@Yc@qB}DaAiAy@k@mAk@WIgA]gAg@eAy@{@u@y@cAS[yA_CCEaLkPs@eAs@cAGIm@aAg@u@e@cAe@qAe@qBSgAKgAOoBGm@OqAIu@Kg@POJI^WBCBABEROl@gAT]\\k@DKTk@j@sCZq@x@eBTcANmAR}ABa@?[E}@IuAOiDAuAA]AGr@LRBjARfATf@BlBH~A@b@Bl@Lj@Np@\\n@d@\\f@\\v@Xv@Zn@b@d@RJDBf@Th@Xb@Vf@PlADpABj@@f@Jh@RBB`@NXn@^d@b@j@^t@BHRl@Pj@Vl@NNPJt@d@JDZHb@Bf@BVGNOJM^m@Z_@b@g@BE^_@\\c@Z_@b@i@R[`@}@P_@r@}ALWn@uAn@mAFKXg@JQ??VEN?N@NDPAFEBCVW`@e@nAcBRYHKp@{@X]b@g@^KRB`Ab@NDVDVAx@MdBOjAGRCAm@Gm@Q{BEy@Bq@Bg@D{@BQNy@No@\\mB`@gCR}ARmBLoAH}@H}@@IDs@F}@?IEAECCGCG?I@IBGBEDAB?@IFg@FqA?S?oC?WAe@?Y?KU}CEc@MYIKKIECM?I@_@PQLMHKFu@VY@Y@c@GSEYMOIa@Wq@c@cAo@_@SgBeAUOYQc@UMGWEw@Cc@@C?OLMDUDIdAEf@?PCXGtAOnCAXGnA",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.508749,
+   "longitude": -0.545215,
+   "heading": 99.4
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.505248,
+   "longitude": -0.549049,
+   "heading": 193.8
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.50288,
+   "longitude": -0.55853,
+   "heading": 196.7
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.499478,
+   "longitude": -0.568932,
+   "heading": 280.0
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.505231,
+   "longitude": -0.576537,
+   "heading": 39.7
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.510115,
+   "longitude": -0.577711,
+   "heading": 50.7
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.51725,
+   "longitude": -0.570145,
+   "heading": 28.2
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.521425,
+   "longitude": -0.560261,
+   "heading": 139.3
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.516034,
+   "longitude": -0.556701,
+   "heading": 199.1
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.508858,
+   "longitude": -0.555702,
+   "heading": 138.6
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 51.50398,
+   "longitude": -0.547946,
+   "heading": 103.7
+  },
+  {
+   "name": "Slough (London) test centre",
+   "latitude": 51.508749,
+   "longitude": -0.545215,
+   "heading": 279.4
+  }
+ ],
+ "contentHash": "8f97d7520704f785",
+ "situations": {
+  "roundabouts": 3,
+  "trafficSignals": 18,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 10,
+  "rightTurns": 8,
+  "uTurns": 0,
+  "centreUTurns": 0,
+  "startRoad": "Waterside Drive",
+  "roadClassMetres": {
+   "tertiary": 3840,
+   "street": 3435,
+   "primary": 2617,
+   "tertiary_link": 506,
+   "secondary": 153,
+   "primary_link": 85,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1400,
+   "30 mph": 7140,
+   "40 mph": 2088
+  },
+  "unknownSpeedLimitMetres": 9,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Uxbridge Road",
+   "Langley Road",
+   "Middlegreen",
+   "Quaves Road",
+   "Blandford Road South",
+   "George Green Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive east on Waterside Drive.",
+   "name": "Waterside Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 184,
+   "duration": 52,
+   "location": [
+    51.508749,
+    -0.545215
+   ]
+  },
+  {
+   "instruction": "Turn right onto Station Road/B470.",
+   "name": "Station Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 153,
+   "duration": 24,
+   "location": [
+    51.508464,
+    -0.542601
+   ]
+  },
+  {
+   "instruction": "Turn right onto Alderbury Road.",
+   "name": "Alderbury Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 228,
+   "duration": 41,
+   "location": [
+    51.507129,
+    -0.543
+   ]
+  },
+  {
+   "instruction": "Turn left onto Barton Road.",
+   "name": "Barton Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 285,
+   "duration": 43,
+   "location": [
+    51.507488,
+    -0.546222
+   ]
+  },
+  {
+   "instruction": "Turn left onto Talbot Avenue.",
+   "name": "Talbot Avenue",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 116,
+   "duration": 21,
+   "location": [
+    51.506264,
+    -0.5487
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Talbot Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.505248,
+    -0.549049
+   ]
+  },
+  {
+   "instruction": "Drive south on Talbot Avenue.",
+   "name": "Talbot Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 116,
+   "duration": 30,
+   "location": [
+    51.505248,
+    -0.549049
+   ]
+  },
+  {
+   "instruction": "Turn right onto Langley Road.",
+   "name": "Langley Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 571,
+   "duration": 67,
+   "location": [
+    51.504251,
+    -0.549521
+   ]
+  },
+  {
+   "instruction": "Turn left onto Cockett Road.",
+   "name": "Cockett Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 260,
+   "duration": 47,
+   "location": [
+    51.505119,
+    -0.557466
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cockett Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.50288,
+    -0.55853
+   ]
+  },
+  {
+   "instruction": "Drive south on Cockett Road.",
+   "name": "Cockett Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 51,
+   "duration": 12,
+   "location": [
+    51.50288,
+    -0.55853
+   ]
+  },
+  {
+   "instruction": "Turn right onto Trelawney Avenue.",
+   "name": "Trelawney Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 378,
+   "duration": 55,
+   "location": [
+    51.502445,
+    -0.558738
+   ]
+  },
+  {
+   "instruction": "Turn left onto Blandford Road South.",
+   "name": "Blandford Road South",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 588,
+   "duration": 116,
+   "location": [
+    51.502953,
+    -0.564024
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Blandford Road South",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.499478,
+    -0.568932
+   ]
+  },
+  {
+   "instruction": "Drive west on Upton Court Road.",
+   "name": "Upton Court Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 100,
+   "duration": 12,
+   "location": [
+    51.499478,
+    -0.568932
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Upton Court Road.",
+   "name": "Upton Court Road",
+   "type": "roundabout",
+   "modifier": "straight",
+   "distance": 222,
+   "duration": 26,
+   "location": [
+    51.499617,
+    -0.570314
+   ]
+  },
+  {
+   "instruction": "Turn right onto Quaves Road.",
+   "name": "Quaves Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 592,
+   "duration": 90,
+   "location": [
+    51.500349,
+    -0.573114
+   ]
+  },
+  {
+   "instruction": "Turn right onto Lascelles Road.",
+   "name": "Lascelles Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 53,
+   "duration": 17,
+   "location": [
+    51.504864,
+    -0.577027
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lascelles Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.505231,
+    -0.576537
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Lascelles Road.",
+   "name": "Lascelles Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 59,
+   "duration": 39,
+   "location": [
+    51.505231,
+    -0.576537
+   ]
+  },
+  {
+   "instruction": "Turn left onto Sussex Place/A4. Continue on A4.",
+   "name": "Sussex Place",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 350,
+   "duration": 43,
+   "location": [
+    51.505657,
+    -0.576051
+   ]
+  },
+  {
+   "instruction": "Move left onto Wellington Street/A4.",
+   "name": "Wellington Street",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 85,
+   "duration": 27,
+   "location": [
+    51.507453,
+    -0.580023
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 4th exit onto Uxbridge Road/A412.",
+   "name": "Uxbridge Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 441,
+   "duration": 66,
+   "location": [
+    51.507753,
+    -0.581132
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Uxbridge Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.510103,
+    -0.577735
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Uxbridge Road/A412.",
+   "name": "Uxbridge Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 969,
+   "duration": 121,
+   "location": [
+    51.510103,
+    -0.577735
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Uxbridge Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.51725,
+    -0.570145
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Uxbridge Road/A412.",
+   "name": "Uxbridge Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 857,
+   "duration": 81,
+   "location": [
+    51.51725,
+    -0.570145
+   ]
+  },
+  {
+   "instruction": "Turn right onto George Green Road.",
+   "name": "George Green Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 110,
+   "duration": 25,
+   "location": [
+    51.522229,
+    -0.561159
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "George Green Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.521425,
+    -0.560261
+   ]
+  },
+  {
+   "instruction": "Drive southeast on George Green Road.",
+   "name": "George Green Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 442,
+   "duration": 63,
+   "location": [
+    51.521425,
+    -0.560261
+   ]
+  },
+  {
+   "instruction": "Turn right onto Middlegreen.",
+   "name": "Middlegreen",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 525,
+   "duration": 52,
+   "location": [
+    51.520357,
+    -0.554538
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Middlegreen",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.516034,
+    -0.556701
+   ]
+  },
+  {
+   "instruction": "Drive south on Middlegreen.",
+   "name": "Middlegreen",
+   "type": "depart",
+   "modifier": "",
+   "distance": 969,
+   "duration": 112,
+   "location": [
+    51.516034,
+    -0.556701
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Middlegreen",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.508846,
+    -0.555684
+   ]
+  },
+  {
+   "instruction": "Drive south on St Mary's Road.",
+   "name": "St Mary's Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 498,
+   "duration": 79,
+   "location": [
+    51.508846,
+    -0.555684
+   ]
+  },
+  {
+   "instruction": "Turn left onto Langley Road.",
+   "name": "Langley Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 437,
+   "duration": 53,
+   "location": [
+    51.504753,
+    -0.553962
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Langley Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.50398,
+    -0.547946
+   ]
+  },
+  {
+   "instruction": "Drive east on Langley Road.",
+   "name": "Langley Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 47,
+   "duration": 9,
+   "location": [
+    51.50398,
+    -0.547946
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Langley Road.",
+   "name": "Langley Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 241,
+   "duration": 41,
+   "location": [
+    51.503903,
+    -0.547277
+   ]
+  },
+  {
+   "instruction": "Turn left onto Langley Road.",
+   "name": "Langley Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 506,
+   "duration": 113,
+   "location": [
+    51.503956,
+    -0.544035
+   ]
+  },
+  {
+   "instruction": "Keep left at the fork.",
+   "name": "",
+   "type": "fork",
+   "modifier": "slight left",
+   "distance": 31,
+   "duration": 7,
+   "location": [
+    51.508215,
+    -0.542644
+   ]
+  },
+  {
+   "instruction": "Turn left onto Waterside Drive.",
+   "name": "Waterside Drive",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 172,
+   "duration": 42,
+   "location": [
+    51.508482,
+    -0.542766
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Waterside Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.508749,
+    -0.545215
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "481 geometry points over 11 connected sections; largest checkpoint snap 2.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T02:03:44Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T02:03:44Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "27 min, 6.6 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T02:03:44Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "3 roundabouts, 18 signal-controlled junctions, 18 turns, 3 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T02:03:44Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "warn",
+   "detail": "0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T02:03:44Z",
+   "blocking": true,
+   "incidents": [
+    {
+     "type": "construction",
+     "description": "St Mary's Road: electricity work at Maryside",
+     "start": "2026-12-18T10:54:00Z",
+     "end": "2026-12-24T23:59:00Z"
+    }
+   ]
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "12 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 2.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T02:03:44Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T02:03:44Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 0% of its own roads; shares 78% with slough-london-g13",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T02:03:52Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.507129,
+    -0.543
+   ],
+   "missedInstruction": "Turn right onto Alderbury Road.",
+   "wrongExitBearing": 203,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 261,
+   "connectorMetres": 1574,
+   "connector": "i{jyH|biB^RbAn@p@b@`@VNHXLRDb@FXAXAt@WJGLIPMZm@BE@ALWPBJXFRH\\@\\Db@T|C?J?X@d@?V?nC?RGpAGf@AHD@BBBB@F?F?FAFCFCDE@?HG|@Er@KfAI|@MnASlBS|Aa@fC]lBOn@Ox@CPEz@Cf@Cp@Dx@PzBFl@@l@Ch@En@GpAEnBAp@?`ACh@An@Gl@KbAIn@Kp@nBr@VJ~@\\rBv@bBl@^N"
+  },
+  {
+   "at": [
+    51.504251,
+    -0.549521
+   ],
+   "missedInstruction": "Turn right onto Langley Road.",
+   "wrongExitBearing": 106,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 163,
+   "connectorMetres": 1155,
+   "connector": "skjyHhdjBBWH}@JgADs@F}@?IEAECCGCG?I@IBGBEDAB?D@BBBB@F?F?FAFCFCDE@?HG|@Er@KfAI|@MnASlBS|Aa@fC]lBOn@Ox@CPEz@Cf@Cp@Dx@PzBFl@@l@Ch@En@GpAEnBAp@?`ACh@An@Gl@KbAIn@Kp@nBr@VJ~@\\rBv@bBl@^N"
+  },
+  {
+   "at": [
+    51.502953,
+    -0.564024
+   ],
+   "missedInstruction": "Turn left onto Blandford Road South.",
+   "wrongExitBearing": 332,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    51.505657,
+    -0.576051
+   ],
+   "missedInstruction": "Turn left onto Sussex Place/A4. Continue on A4.",
+   "wrongExitBearing": 113,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 351,
+   "connectorMetres": 1871,
+   "connector": "atjyHhjoBJs@RwAF[@KJm@DQBM@OTs@r@}Bl@aBPe@dA}CNa@f@xAjC`HvAfEiClBuApAy@x@Q\\kCrGwAsBs@cAAAQICPEf@?HCJMv@Oz@G\\Il@E\\G^CREREPIXOb@Uj@Wh@OV]f@_AnA[b@]d@Yb@ITO^CHCJCJAHALCTCNGn@AVAH?D?JCNCLCNELGHEHKHGBIBG?GAGAICEAEEECEGKQCIEMAOAMAO?O?OBO@K@M?M?IAKEMCIg@kACGu@yA}@}Au@wAq@_Bs@eB"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 264,
+  "loopRadiusMetres": 2266,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    51.499458,
+    -0.568203
+   ],
+   [
+    51.518334,
+    -0.568779
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "slough-london-g01": 0.126,
+  "slough-london-g02": 0.0,
+  "slough-london-g03": 0.0,
+  "slough-london-g04": 0.0,
+  "slough-london-g05": 0.0,
+  "slough-london-g06": 0.0,
+  "slough-london-g07": 0.0,
+  "slough-london-g08": 0.032,
+  "slough-london-g09": 0.032,
+  "slough-london-g10": 0.07,
+  "slough-london-g11": 0.214,
+  "slough-london-g13": 0.779,
+  "slough-london-g14": 0.396,
+  "slough-london-g15": 0.095
+ },
+ "classification": "needs_investigation",
+ "reasons": [
+  "Closures and roadworks: 0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving"
+ ],
+ "score": 69.4,
+ "version": 1,
+ "generatedAt": "2026-12-23T02:03:52Z"
+}

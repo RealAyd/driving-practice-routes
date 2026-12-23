@@ -1,0 +1,856 @@
+{
+ "id": "dudley-g05",
+ "centreId": "dudley",
+ "vehicle": "car",
+ "sector": 96,
+ "title": "Bromley and Standhills Road",
+ "distanceMetres": 10701,
+ "durationSeconds": 1673,
+ "geometry": "sjm_IrwcLs@CoAEoACq@C_BEkBG@wB@w@D_E?kA@y@?Sa@@cBEYAc@?IA_AC_AE??C?sCIW?_@AWAwACc@Ag@AE?OMAs@C}@IcAMoAMgAOw@i@sCCOOiAMmAGeAEkAGu@A{@EcBAqB?OAgCAc@E}@EECGCK?K@KBIDGASCi@Cq@MaAEIQi@CIGUIQKIGCEICKAK@IA]?YEQsAwEgCkJ_@qA_@aAK[]{@{@mBs@gBQa@CEYy@ACsBeFqCwGGK}@oAm@}@cAwAc@o@NoAr@mEF[fAwFbAcF~AmI|@qEj@eEt@zBj@`BvC`JP^^x@N\\P`@R^d@r@Xb@pAfAzBzAj@`@XPd@v@Vt@BHVhAZvA\\jAPf@d@`AZf@NVT`@@DN^Xt@V|@ZxAd@t@Zh@p@hAh@bAHLnAjCz@dBL`@@DHXr@zDHEhAu@RSn@e@f@_@JGNGREp@MFAlAUzCg@~@Of@KbBYB@LHBMf@qBBOJe@Hc@F[@EJw@VeCDa@@MDi@@IDw@Bc@BiA?A?I@_@AM?M?E?O?_@Ao@AU?UAyA?{C@iAEM?G?EDM?E?I??BeC?k@?C?gAJC^IRGXI\\GdBg@ZG^IVIREpCu@TE^MBJ`@`BJ^?BNh@@F`@dBDAD?B@BD@F@HAHHHdA~@LJDDv@r@|BpBDBLLNLf@b@h@d@PPLJz@v@HPNRPf@Fh@JdA@DD^Fl@@LRGTEBLNl@H^@HJ^DRHZh@dBt@rCZxA@JBJDTBHDTBLH^FXJb@FVTjANp@FRFZ\\dBH`@FXPr@FNDFJFLDf@FPD\\LPLDBFDDBJHx@d@`BhAh@`@TL\\Td@NNFJHFJHRZv@JXDNBL?P?\\GrA[fEG~@SjCIxAE|@An@At@?f@Aj@@`A@r@DtBDbA@`ABz@BzAFjAD`ADl@Dp@D`@LtAPjBD^Fh@TtBRnBTlBFj@Bh@Bb@BvB@JFnAFp@PnATpBFnADxAqFf@u@CcD@q@@}A@aA?oC@k@Bm@D_@D[BgARA?y@RkBn@o@XaB|@e@Xy@n@YTk@f@k@l@s@v@i@t@a@l@e@r@_AlBOXkA~BQ^Wf@EFeAvBq@iAi@{@]c@uA{AGI[g@Qi@Mm@Ic@IcACq@Ea@@g@?M@y@B}@Bg@H}BBw@HmC@w@?o@AYCk@AQEq@AOKkAE[??C_@Gq@Gg@AOAGAMKy@AGGaAAGAM?MAO?]M?O?gACQ?_@KyAA}EMoHQ?RAx@?jAE~DAv@AvBjBF~ADp@BnABnADr@B",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 52.502341,
+   "longitude": -2.154338,
+   "heading": 2.7
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 52.508667,
+   "longitude": -2.149354,
+   "heading": 65.0
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 52.512092,
+   "longitude": -2.136428,
+   "heading": 48.9
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 52.512297,
+   "longitude": -2.125051,
+   "heading": 234.5
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 52.506477,
+   "longitude": -2.13498,
+   "heading": 224.6
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 52.500858,
+   "longitude": -2.131436,
+   "heading": 87.8
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 52.500856,
+   "longitude": -2.129544,
+   "heading": 91.7
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 52.495805,
+   "longitude": -2.130631,
+   "heading": 208.6
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 52.490681,
+   "longitude": -2.139543,
+   "heading": 202.9
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 52.489344,
+   "longitude": -2.153187,
+   "heading": 260.9
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 52.496217,
+   "longitude": -2.157229,
+   "heading": 333.3
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 52.500501,
+   "longitude": -2.153655,
+   "heading": 75.6
+  },
+  {
+   "name": "Dudley test centre",
+   "latitude": 52.502341,
+   "longitude": -2.154338,
+   "heading": 182.7
+  }
+ ],
+ "contentHash": "3a573ecffdec7b19",
+ "situations": {
+  "roundabouts": 3,
+  "trafficSignals": 7,
+  "stopSigns": 0,
+  "giveWaySigns": 5,
+  "railwayCrossings": 0,
+  "leftTurns": 6,
+  "rightTurns": 8,
+  "uTurns": 0,
+  "centreUTurns": 0,
+  "startRoad": "Third Avenue",
+  "roadClassMetres": {
+   "tertiary": 4727,
+   "secondary": 2135,
+   "street_limited": 1721,
+   "primary": 1258,
+   "street": 861,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1731,
+   "30 mph": 4589
+  },
+  "unknownSpeedLimitMetres": 4381,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [
+   "restricted"
+  ],
+  "restrictedFromEndsMetres": 863,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Bromley",
+   "Standhills Road",
+   "High Street",
+   "Coopers Bank Road",
+   "Third Avenue",
+   "Second Avenue"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive north on Third Avenue.",
+   "name": "Third Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 259,
+   "duration": 118,
+   "location": [
+    52.502341,
+    -2.154338
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Third Avenue.",
+   "name": "Third Avenue",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 177,
+   "duration": 76,
+   "location": [
+    52.504666,
+    -2.154183
+   ]
+  },
+  {
+   "instruction": "Turn left onto Second Avenue.",
+   "name": "Second Avenue",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 420,
+   "duration": 84,
+   "location": [
+    52.50461,
+    -2.15157
+   ]
+  },
+  {
+   "instruction": "Turn right onto Stallings Lane/B4175.",
+   "name": "Stallings Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 137,
+   "duration": 20,
+   "location": [
+    52.50837,
+    -2.151301
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Stallings Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.508667,
+    -2.149354
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Stallings Lane/B4175.",
+   "name": "Stallings Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 363,
+   "duration": 37,
+   "location": [
+    52.508667,
+    -2.149354
+   ]
+  },
+  {
+   "instruction": "Enter Brick Island and take the 1st exit onto Shut End/B4175.",
+   "name": "",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 141,
+   "duration": 17,
+   "location": [
+    52.509261,
+    -2.144152
+   ]
+  },
+  {
+   "instruction": "Enter Stallings Lane and take the 2nd exit onto Stallings Lane/B4175.",
+   "name": "",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 490,
+   "duration": 47,
+   "location": [
+    52.509678,
+    -2.142362
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.512092,
+    -2.136428
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Cinder Road/B4175.",
+   "name": "Cinder Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 412,
+   "duration": 67,
+   "location": [
+    52.512092,
+    -2.136428
+   ]
+  },
+  {
+   "instruction": "Turn right onto Himley Road/B4176.",
+   "name": "Himley Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 570,
+   "duration": 53,
+   "location": [
+    52.514661,
+    -2.132092
+   ]
+  },
+  {
+   "instruction": "Turn right onto Coopers Bank Road.",
+   "name": "Coopers Bank Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 52,
+   "duration": 12,
+   "location": [
+    52.512566,
+    -2.12443
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Coopers Bank Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.512297,
+    -2.125051
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Coopers Bank Road.",
+   "name": "Coopers Bank Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 953,
+   "duration": 84,
+   "location": [
+    52.512297,
+    -2.125051
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Coopers Bank Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.506477,
+    -2.13498
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Smithy Lane.",
+   "name": "Smithy Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 217,
+   "duration": 39,
+   "location": [
+    52.506477,
+    -2.13498
+   ]
+  },
+  {
+   "instruction": "Turn left onto Tansey Green Road.",
+   "name": "Tansey Green Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 437,
+   "duration": 62,
+   "location": [
+    52.505337,
+    -2.137532
+   ]
+  },
+  {
+   "instruction": "Turn left onto High Street/A4101.",
+   "name": "High Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 330,
+   "duration": 57,
+   "location": [
+    52.501568,
+    -2.136068
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.500858,
+    -2.131436
+   ]
+  },
+  {
+   "instruction": "Drive east on High Street/A4101.",
+   "name": "High Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 130,
+   "duration": 12,
+   "location": [
+    52.500858,
+    -2.131436
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.500856,
+    -2.129548
+   ]
+  },
+  {
+   "instruction": "Drive east on High Street/A4101.",
+   "name": "High Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 86,
+   "duration": 7,
+   "location": [
+    52.500856,
+    -2.129548
+   ]
+  },
+  {
+   "instruction": "Turn right onto Chapel Street.",
+   "name": "Chapel Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 299,
+   "duration": 42,
+   "location": [
+    52.500837,
+    -2.128278
+   ]
+  },
+  {
+   "instruction": "Turn right onto Queen Street.",
+   "name": "Queen Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 116,
+   "duration": 17,
+   "location": [
+    52.498211,
+    -2.127335
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Blewitt Street.",
+   "name": "Blewitt Street",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 249,
+   "duration": 37,
+   "location": [
+    52.497696,
+    -2.128828
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Blewitt Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.495805,
+    -2.130632
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Blewitt Street.",
+   "name": "Blewitt Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 196,
+   "duration": 44,
+   "location": [
+    52.495805,
+    -2.130632
+   ]
+  },
+  {
+   "instruction": "Turn left onto Commonside/B4179.",
+   "name": "Commonside",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 23,
+   "duration": 5,
+   "location": [
+    52.494716,
+    -2.132691
+   ]
+  },
+  {
+   "instruction": "Turn right onto Bromley.",
+   "name": "Bromley",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 673,
+   "duration": 79,
+   "location": [
+    52.494514,
+    -2.132615
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bromley",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.490681,
+    -2.139543
+   ]
+  },
+  {
+   "instruction": "Drive south on Bromley.",
+   "name": "Bromley",
+   "type": "depart",
+   "modifier": "",
+   "distance": 993,
+   "duration": 122,
+   "location": [
+    52.490681,
+    -2.139543
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bromley",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.489344,
+    -2.153187
+   ]
+  },
+  {
+   "instruction": "Drive west on Bromley Lane.",
+   "name": "Bromley Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 173,
+   "duration": 20,
+   "location": [
+    52.489344,
+    -2.153187
+   ]
+  },
+  {
+   "instruction": "Turn right onto Standhills Road.",
+   "name": "Standhills Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 820,
+   "duration": 92,
+   "location": [
+    52.488987,
+    -2.155658
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Standhills Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.496217,
+    -2.157229
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Standhills Road.",
+   "name": "Standhills Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 409,
+   "duration": 46,
+   "location": [
+    52.496217,
+    -2.157229
+   ]
+  },
+  {
+   "instruction": "Turn right onto High Street/A4101. Continue on A4101.",
+   "name": "High Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 582,
+   "duration": 74,
+   "location": [
+    52.498991,
+    -2.161131
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.500496,
+    -2.153689
+   ]
+  },
+  {
+   "instruction": "Drive east on Dudley Road/A4101.",
+   "name": "Dudley Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 131,
+   "duration": 16,
+   "location": [
+    52.500496,
+    -2.153689
+   ]
+  },
+  {
+   "instruction": "Turn left onto Second Avenue.",
+   "name": "Second Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 428,
+   "duration": 80,
+   "location": [
+    52.500769,
+    -2.151817
+   ]
+  },
+  {
+   "instruction": "Turn left onto Third Avenue.",
+   "name": "Third Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 177,
+   "duration": 75,
+   "location": [
+    52.50461,
+    -2.15157
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Third Avenue.",
+   "name": "Third Avenue",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 259,
+   "duration": 136,
+   "location": [
+    52.504666,
+    -2.154183
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Third Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.502341,
+    -2.154338
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "447 geometry points over 12 connected sections; largest checkpoint snap 2.4 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T01:54:43Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data; note: restricted-access roads only within 863 m of the centre (the centre's own estate or access roads); 1721 m of limited-access street, all within 1000 m of the centre",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T01:54:43Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "28 min, 6.6 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T01:54:43Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "3 roundabouts, 7 signal-controlled junctions, 14 turns, 2 speed-limit bands, 5 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T01:54:43Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T01:54:43Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "fail",
+   "detail": "checkpoints reproduce only 96% of the route (2.0% length change)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T01:54:43Z",
+   "blocking": true
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T01:54:43Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 34% with dudley-g04",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T01:55:21Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    52.50461,
+    -2.15157
+   ],
+   "missedInstruction": "Turn left onto Second Avenue.",
+   "wrongExitBearing": 182,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 338,
+   "connectorMetres": 1932,
+   "connector": "mum_InfcLbEJ?QAgC?qA?_AA{FA]Ea@?iA?i@Bc@G_F?S?MAkECQCQII_E@AtF?PH?jEA?RF~EDb@?nA?b@C`@@\\@zF?~@?pA@fC?PoHQa@@cBEYAc@?IA_AC_AE??C?sCIW?_@AWAwACc@Ag@AE?OMAs@C}@IcAMoAMgAOw@"
+  },
+  {
+   "at": [
+    52.512566,
+    -2.12443
+   ],
+   "missedInstruction": "Turn right onto Coopers Bank Road.",
+   "wrongExitBearing": 75,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 6,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    52.498211,
+    -2.127335
+   ],
+   "missedInstruction": "Turn right onto Queen Street.",
+   "wrongExitBearing": 59,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 107,
+   "connectorMetres": 746,
+   "connector": "orl_I`j~KOk@Ge@Cw@AY|Fi@VBObAShAWx@GLMR[d@sArABJ`@`BJ^?BNh@@F`@dBDAD?B@BD@F@HAHHHdA~@LJDDv@r@|BpBDBLLNLf@b@"
+  },
+  {
+   "at": [
+    52.488987,
+    -2.155658
+   ],
+   "missedInstruction": "Turn right onto Standhills Road.",
+   "wrongExitBearing": 262,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 10,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 10,
+   "reason": "legal forward connector to checkpoint 10",
+   "connectorSeconds": 171,
+   "connectorMetres": 1462,
+   "connector": "{vj_IjedLBr@?N@fACf@Gf@UnA}@bEE^Cb@?T?l@Bh@@`@PtBIDm@|@g@r@c@TwAv@o@`@OBUCUKg@?WkF?sA?uD@sA?sA@kA?k@Cg@EeAGaA[uCIaA}A@aA?oC@k@Bm@D_@D[BgARA?y@RkBn@o@XaB|@e@Xy@n@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 96,
+  "loopRadiusMetres": 1842,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    52.513449,
+    -2.133753
+   ],
+   [
+    52.500872,
+    -2.127321
+   ],
+   [
+    52.489909,
+    -2.140394
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "dudley-g01": 0.182,
+  "dudley-g02": 0.294,
+  "dudley-g03": 0.261,
+  "dudley-g04": 0.34,
+  "dudley-g06": 0.076,
+  "dudley-g07": 0.076,
+  "dudley-g08": 0.036,
+  "dudley-g09": 0.036,
+  "dudley-g10": 0.036,
+  "dudley-g11": 0.0,
+  "dudley-g12": 0.0,
+  "dudley-g13": 0.132,
+  "dudley-g14": 0.132,
+  "dudley-g15": 0.182
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Valid for the iOS navigation engine: checkpoints reproduce only 96% of the route (2.0% length change)"
+ ],
+ "score": 79.2,
+ "version": 1,
+ "generatedAt": "2026-12-23T01:55:21Z"
+}

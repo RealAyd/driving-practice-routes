@@ -1,0 +1,665 @@
+{
+ "id": "oxford-cowley-g13",
+ "centreId": "oxford-cowley",
+ "vehicle": "car",
+ "sector": 288,
+ "title": "Windmill Road and Henley Avenue",
+ "distanceMetres": 9873,
+ "durationSeconds": 2134,
+ "geometry": "{sxzHrtiFUt@[~@y@lCi@lBIVYx@ENnArAlBfBZ\\rCtC^Z`Ap@NHFDDBNHRLNHPJDBDBRN\\VHFRLLHp@f@LJFBDD^VPL^XPJn@d@DBTNVPx@j@j@`@f@Z\\Vp@f@JF`@ZLHXRHFLH@?t@f@FDnBtATPB@`@Xl@`@FDJFLJMl@Kf@Kt@G^ANOlBCVj@b@PNxAxAd@h@v@jA\\x@JZFXLh@PdA@^Ah@E~@Cr@ERCv@Ar@?fA@NDv@NbAZ`BT|@Nr@Fb@Dl@Dh@?~@ChAAZATCbA@\\BvB@xBApCYpQAx@Ad@?ZCdAO|IAjAA\\?VBJ@HLZO`@CHKV]|@Qb@]v@Qd@GNQ\\g@dAs@nAaAvAg@l@YXa@b@a@`@OJm@b@MH??SLWPULEDKHE@EB{BnAMHC?YRqAt@}@l@k@\\}@f@u@`@QJIFWPSLgBfAULm@Za@VE@EDc@Ty@f@gB|AQPEDoDxDmCxCc@h@y@nASTa@\\]Ve@^cBpA]Zo@n@C@WRe@ZOHSHwA^{@T{@NK@YDYBYD[FGB_@T_@Xq@j@yArA]ZSNsAnAc@`@WV]Zy@t@eCbCEBCBqAjAMPGDGBIBG@AFEHEFOLGDEFE@C?CAEEAECE?GAG?O?M@]?S?GBa@@I@a@BYDcA@O@y@Ac@MmAMeBCQEg@AOEa@?GO}AEk@Gc@Ee@CUCQIk@Ic@I_@G_@Oi@K]]aAACKUQ]EE?AGGe@u@]k@KGMS?ACEEGMY[s@e@uAm@uB]uA[yAo@qDUmAa@wBc@yBs@}C[mAYeAuAkFm@yBi@eBk@cBIYMg@CKES[kCGe@Y{BEUG_@Ga@Ke@]cB[yA[}AAGSeACKAAIg@G]CGAICI?AEQOu@WqAQcAMs@Ms@g@yCMs@Mg@Kk@AEAECIKk@Ke@ESACCKKe@g@yBKc@GW_@cBIY_@_BMm@I[Mg@I_@I[GU{@{DGUI]EUMm@GWEQOs@GWCKCICKCMAEKe@Ic@s@eDWmAEMOw@]gBCKGc@VOBAFEl@a@BAr@e@|@m@tBwA`@Yd@[n@c@`@WJGnBsAz@k@|@m@LIFGNI`@Yb@UNIf@[PSz@g@ZSPK|@k@x@i@f@]VQ~AeAt@e@BCBABAFENKJCZKFAHCdAS^IZEZGb@IHAb@I~@QXGf@K\\IHAl@QjA]f@Qj@Uh@Up@[XOj@[x@c@n@]RMr@a@`Ai@t@c@xCaBb@Yv@c@RMbAk@~@i@JIlA_Av@q@^[HEJEVKNN~B~BVVFHFDZZr@r@h@h@f@f@JLHHdCfCHHJJDOXy@HWh@mBx@mCZ_ATu@",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.740941,
+   "longitude": -1.201544,
+   "heading": 303.6
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.735567,
+   "longitude": -1.209126,
+   "heading": 205.0
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.732233,
+   "longitude": -1.220159,
+   "heading": 266.2
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.735008,
+   "longitude": -1.232421,
+   "heading": 335.7
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.742868,
+   "longitude": -1.238902,
+   "heading": 333.7
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.750336,
+   "longitude": -1.241412,
+   "heading": 75.1
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.754014,
+   "longitude": -1.230869,
+   "heading": 57.5
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.758065,
+   "longitude": -1.217681,
+   "heading": 61.8
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.75659,
+   "longitude": -1.208349,
+   "heading": 155.5
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.748228,
+   "longitude": -1.203813,
+   "heading": 158.2
+  },
+  {
+   "name": "Oxford (Cowley) test centre",
+   "latitude": 51.740941,
+   "longitude": -1.201544,
+   "heading": 123.6
+  }
+ ],
+ "contentHash": "85a4a46616bfccee",
+ "situations": {
+  "roundabouts": 1,
+  "trafficSignals": 14,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 3,
+  "rightTurns": 4,
+  "uTurns": 0,
+  "centreUTurns": 0,
+  "startRoad": "James Wolfe Road",
+  "roadClassMetres": {
+   "primary": 4892,
+   "secondary": 4594,
+   "street": 387,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 7561,
+   "30 mph": 2312
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Windmill Road",
+   "Henley Avenue",
+   "Hollow Way",
+   "St Clements Street",
+   "Headington Road",
+   "Iffley Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northwest on James Wolfe Road.",
+   "name": "James Wolfe Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 194,
+   "duration": 60,
+   "location": [
+    51.740941,
+    -1.201544
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hollow Way/B4495.",
+   "name": "Hollow Way",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 794,
+   "duration": 213,
+   "location": [
+    51.741902,
+    -1.203883
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hollow Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.735567,
+    -1.209126
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Hollow Way/B4495.",
+   "name": "Hollow Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 203,
+   "duration": 98,
+   "location": [
+    51.735567,
+    -1.209126
+   ]
+  },
+  {
+   "instruction": "Turn right onto Oxford Road/B480.",
+   "name": "Oxford Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 118,
+   "duration": 39,
+   "location": [
+    51.733915,
+    -1.210366
+   ]
+  },
+  {
+   "instruction": "Turn left onto Between Towns Road/B4495. Continue on B4495.",
+   "name": "Between Towns Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 666,
+   "duration": 166,
+   "location": [
+    51.734262,
+    -1.211983
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Between Towns Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.732233,
+    -1.220159
+   ]
+  },
+  {
+   "instruction": "Drive west on Church Cowley Road/B4495.",
+   "name": "Church Cowley Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 593,
+   "duration": 121,
+   "location": [
+    51.732233,
+    -1.220159
+   ]
+  },
+  {
+   "instruction": "Turn right onto Henley Avenue/A4158.",
+   "name": "Henley Avenue",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 392,
+   "duration": 50,
+   "location": [
+    51.732379,
+    -1.228688
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Henley Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.734988,
+    -1.232406
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Henley Avenue/A4158. Continue on A4158.",
+   "name": "Henley Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 990,
+   "duration": 202,
+   "location": [
+    51.734988,
+    -1.232406
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Henley Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.742868,
+    -1.238902
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Iffley Road/A4158.",
+   "name": "Iffley Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 875,
+   "duration": 175,
+   "location": [
+    51.742868,
+    -1.238902
+   ]
+  },
+  {
+   "instruction": "Enter The Plain and take the 3rd exit onto St Clements Street/A420.",
+   "name": "St Clements Street",
+   "type": "rotary",
+   "modifier": "left",
+   "distance": 253,
+   "duration": 51,
+   "location": [
+    51.749933,
+    -1.244151
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "St Clements Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.750336,
+    -1.241412
+   ]
+  },
+  {
+   "instruction": "Drive east on St Clements Street/A420. Continue on A420.",
+   "name": "St Clements Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 847,
+   "duration": 148,
+   "location": [
+    51.750336,
+    -1.241412
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "St Clements Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.754014,
+    -1.230869
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Headington Road/A420. Continue on A420.",
+   "name": "Headington Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1017,
+   "duration": 184,
+   "location": [
+    51.754014,
+    -1.230869
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Headington Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.758065,
+    -1.217681
+   ]
+  },
+  {
+   "instruction": "Drive northeast on London Road/A420.",
+   "name": "London Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 518,
+   "duration": 182,
+   "location": [
+    51.758065,
+    -1.217681
+   ]
+  },
+  {
+   "instruction": "Turn right onto Windmill Road/B4495.",
+   "name": "Windmill Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 439,
+   "duration": 67,
+   "location": [
+    51.760182,
+    -1.210992
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Windmill Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.75659,
+    -1.208349
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Windmill Road/B4495. Continue on B4495.",
+   "name": "Windmill Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 987,
+   "duration": 193,
+   "location": [
+    51.75659,
+    -1.208349
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Windmill Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.748228,
+    -1.203813
+   ]
+  },
+  {
+   "instruction": "Drive south on The Slade/B4495.",
+   "name": "The Slade",
+   "type": "depart",
+   "modifier": "",
+   "distance": 450,
+   "duration": 82,
+   "location": [
+    51.748228,
+    -1.203813
+   ]
+  },
+  {
+   "instruction": "Turn right onto Hollow Way/B4495.",
+   "name": "Hollow Way",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 344,
+   "duration": 45,
+   "location": [
+    51.744523,
+    -1.201236
+   ]
+  },
+  {
+   "instruction": "Turn left onto James Wolfe Road.",
+   "name": "James Wolfe Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 194,
+   "duration": 58,
+   "location": [
+    51.741902,
+    -1.203883
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "James Wolfe Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.740941,
+    -1.201544
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "470 geometry points over 10 connected sections; largest checkpoint snap 2.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T02:01:56Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T02:01:56Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "36 min, 6.1 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T02:01:56Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "1 roundabouts, 14 signal-controlled junctions, 7 turns, 2 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T02:01:56Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "warn",
+   "detail": "0 closed segment(s) and 2 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T02:01:56Z",
+   "blocking": true,
+   "incidents": [
+    {
+     "type": "construction",
+     "description": "A420 Headington Road: emergency repairs from Pullens Lane to B4150 Marston Road",
+     "start": "2026-12-21T12:30:00Z",
+     "end": "2027-01-03T23:59:00Z"
+    },
+    {
+     "type": "construction",
+     "description": "A420 Headington Road: emergency repairs from Pullens Lane to B4150 Marston Road",
+     "start": "2026-12-21T12:30:00Z",
+     "end": "2027-01-03T23:59:00Z"
+    }
+   ]
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "11 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 2.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T02:01:56Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T02:01:56Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 58% with oxford-cowley-g12",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T02:02:04Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.733915,
+    -1.210366
+   ],
+   "missedInstruction": "Turn right onto Oxford Road/B480.",
+   "wrongExitBearing": 120,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 351,
+   "connectorMetres": 1429,
+   "connector": "cfwzHdgkFDQ^kA^iA`@iAh@qA\\w@P_@\\m@FGDIPu@EO?OAIBUHSLKL?PJHNBP?L?HERIPMHK?i@^EHGF]l@Q^]v@i@pAa@hA_@hA_@jAEPKZa@pAMd@Ml@Kf@Kt@G^ANOlBCVj@b@PNxAxAd@h@v@jA\\x@JZFXLh@PdA@^Ah@E~@Cr@ERCv@Ar@?fA@NDv@NbAZ`BT|@Nr@Fb@Dl@Dh@?~@ChAAZATCbA@\\"
+  },
+  {
+   "at": [
+    51.734262,
+    -1.211983
+   ],
+   "missedInstruction": "Turn left onto Between Towns Road/B4495. Continue on B4495.",
+   "wrongExitBearing": 284,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 256,
+   "connectorMetres": 933,
+   "connector": "ckwzH`{kFE^Of@AFIXK|@KlADBDB@Cf@uBSQIGHY@GNg@Hm@Hw@J}@Da@j@b@PNxAxAd@h@v@jA\\x@JZFXLh@PdA@^Ah@E~@Cr@ERCv@Ar@?fA@NDv@NbAZ`BT|@Nr@Fb@Dl@Dh@?~@ChAAZATCbA@\\"
+  },
+  {
+   "at": [
+    51.732379,
+    -1.228688
+   ],
+   "missedInstruction": "Turn right onto Henley Avenue/A4158.",
+   "wrongExitBearing": 127,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 98,
+   "connectorMetres": 604,
+   "connector": "k|vzH|ynFdAwCHJHJ]`AYt@y@xB?@k@|A[A]|@Qb@]v@Qd@GNQ\\g@dAs@nAaAvAg@l@YXa@b@a@`@OJm@b@MH"
+  },
+  {
+   "at": [
+    51.760182,
+    -1.210992
+   ],
+   "missedInstruction": "Turn right onto Windmill Road/B4495.",
+   "wrongExitBearing": 68,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 94,
+   "connectorMetres": 530,
+   "connector": "km|zHrjkFIk@NI\\WhGgEJj@@@\\rBH`@@J`@Yd@[n@c@`@WJGnBsAz@k@|@m@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 288,
+  "loopRadiusMetres": 2201,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    51.733781,
+    -1.231195
+   ],
+   [
+    51.757857,
+    -1.218304
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "oxford-cowley-g01": 0.271,
+  "oxford-cowley-g02": 0.079,
+  "oxford-cowley-g03": 0.0,
+  "oxford-cowley-g04": 0.0,
+  "oxford-cowley-g05": 0.0,
+  "oxford-cowley-g06": 0.0,
+  "oxford-cowley-g07": 0.0,
+  "oxford-cowley-g08": 0.028,
+  "oxford-cowley-g09": 0.028,
+  "oxford-cowley-g10": 0.278,
+  "oxford-cowley-g11": 0.347,
+  "oxford-cowley-g12": 0.58,
+  "oxford-cowley-g14": 0.192,
+  "oxford-cowley-g15": 0.151
+ },
+ "classification": "needs_investigation",
+ "reasons": [
+  "Closures and roadworks: 0 closed segment(s) and 2 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving"
+ ],
+ "score": 61.0,
+ "version": 1,
+ "generatedAt": "2026-12-23T02:02:04Z"
+}

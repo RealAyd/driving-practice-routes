@@ -1,0 +1,606 @@
+{
+ "id": "glasgow-anniesland-g12",
+ "centreId": "glasgow-anniesland",
+ "vehicle": "car",
+ "sector": 264,
+ "title": "Archerhill Road and Dyke Road",
+ "distanceMetres": 7755,
+ "durationSeconds": 1143,
+ "geometry": "i|btIzfnYDn@B`@LfCLjBLzBL|A^~Bl@jCZ`A`@fApA|DtBjGbAvCp@nBfBlFzBlGJb@Lz@Cl@JbE?HBj@REBA~@Up@Od@O~@WNCLEHCD?JCNCPCPCLA`@ETA^ATAJ?b@Ah@@^@D@T@R@p@H\\FZD^HPD^J\\Jf@Pn@XVLx@b@XNd@Z`@VJJRPb@b@NLJLLJnAbBxAlB|@lAPVzBxCI\\I\\Ql@K^]lAe@~A]dAUr@kCpIUp@IZyCnJy@lCKZM`@oAtDa@lA[`AGNuBjGUr@CDABCDC@A?C?AACCGEKM]c@KKc@k@IIq@y@]c@E`AEtAC`@Cl@CdA?@E~@CpAALCp@Cd@CVCRKp@Sx@Ut@]bAe@zAs@vBoFtPIG}BuA_@W_BaAg@[IEoCgBOKmD{Bm@_@IG[S{ByAaC}A{B{AaC}Ay@e@_C{AsBuAKIGEOACAOEcBa@uCu@mCw@ICgAYe@KWIcBc@SGMCy@Sk@OGAMEc@MqA[PyCRcCJmANyAlAgMP}ATqBRsABWL}@Hk@Hk@ZuBjBeKPkA^eB@KVoALk@XoA\\cBViA|@sEH]NaAD_@h@gEBWBi@HgBDs@@yABiBAqAC_BMuFA_@SqE?MWsGCe@Ce@MWMW[m@J]Ja@Ry@DOHa@Fc@Fa@BUL_AHu@Fw@FeAFgANuCNmDN{CB_@FaAFq@Fo@Jy@Fg@Lu@N_ABKTeALe@x@{C\\oA`@b@JNdB`BNATKp@[xCwAtAm@xAu@@v@Fr@BjAF`ABr@@RBl@Dh@JhBp@fMRrD@R",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 55.88949,
+   "longitude": -4.337896,
+   "heading": 258.9
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 55.885103,
+   "longitude": -4.350614,
+   "heading": 169.1
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 55.877708,
+   "longitude": -4.354828,
+   "heading": 303.6
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 55.882945,
+   "longitude": -4.364304,
+   "heading": 279.0
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 55.888873,
+   "longitude": -4.368969,
+   "heading": 22.2
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 55.897167,
+   "longitude": -4.364472,
+   "heading": 13.2
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 55.894708,
+   "longitude": -4.350944,
+   "heading": 118.0
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 55.893943,
+   "longitude": -4.336118,
+   "heading": 102.7
+  },
+  {
+   "name": "Glasgow (Anniesland) test centre",
+   "latitude": 55.88949,
+   "longitude": -4.337896,
+   "heading": 259.4
+  }
+ ],
+ "contentHash": "339470b859e0392a",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 11,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 2,
+  "rightTurns": 7,
+  "uTurns": 0,
+  "centreUTurns": 0,
+  "startRoad": "Anniesland Road",
+  "roadClassMetres": {
+   "tertiary": 6221,
+   "primary": 1195,
+   "street": 339,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 317,
+   "30 mph": 7438
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Archerhill Road",
+   "Dyke Road",
+   "Anniesland Road",
+   "Lincoln Avenue",
+   "South Street",
+   "Great Western Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive west on Anniesland Road.",
+   "name": "Anniesland Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 940,
+   "duration": 123,
+   "location": [
+    55.88949,
+    -4.337896
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lincoln Avenue.",
+   "name": "Lincoln Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 50,
+   "duration": 13,
+   "location": [
+    55.885542,
+    -4.350764
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lincoln Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.885103,
+    -4.350614
+   ]
+  },
+  {
+   "instruction": "Drive south on Lincoln Avenue.",
+   "name": "Lincoln Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 918,
+   "duration": 159,
+   "location": [
+    55.885103,
+    -4.350614
+   ]
+  },
+  {
+   "instruction": "Turn right onto South Street.",
+   "name": "South Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 51,
+   "duration": 12,
+   "location": [
+    55.877457,
+    -4.354145
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "South Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.877708,
+    -4.354829
+   ]
+  },
+  {
+   "instruction": "Drive northwest on South Street.",
+   "name": "South Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 773,
+   "duration": 91,
+   "location": [
+    55.877708,
+    -4.354829
+   ]
+  },
+  {
+   "instruction": "Turn right onto Burnham Road.",
+   "name": "Burnham Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 128,
+   "duration": 64,
+   "location": [
+    55.881909,
+    -4.36465
+   ]
+  },
+  {
+   "instruction": "Turn left onto Dumbarton Road/A814.",
+   "name": "Dumbarton Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 48,
+   "duration": 15,
+   "location": [
+    55.88288,
+    -4.363545
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Dumbarton Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.882945,
+    -4.364304
+   ]
+  },
+  {
+   "instruction": "Drive west on Dumbarton Road/A814.",
+   "name": "Dumbarton Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 531,
+   "duration": 66,
+   "location": [
+    55.882945,
+    -4.364304
+   ]
+  },
+  {
+   "instruction": "Turn right onto Dyke Road.",
+   "name": "Dyke Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 439,
+   "duration": 45,
+   "location": [
+    55.885209,
+    -4.371559
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Dyke Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.888873,
+    -4.368969
+   ]
+  },
+  {
+   "instruction": "Drive north on Dyke Road.",
+   "name": "Dyke Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 969,
+   "duration": 129,
+   "location": [
+    55.888873,
+    -4.368969
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Dyke Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.897167,
+    -4.364472
+   ]
+  },
+  {
+   "instruction": "Drive north on Dyke Road.",
+   "name": "Dyke Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 67,
+   "duration": 16,
+   "location": [
+    55.897167,
+    -4.364472
+   ]
+  },
+  {
+   "instruction": "Turn right onto Archerhill Road.",
+   "name": "Archerhill Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 902,
+   "duration": 91,
+   "location": [
+    55.89776,
+    -4.364263
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Archerhill Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.894708,
+    -4.350944
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Archerhill Road.",
+   "name": "Archerhill Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 611,
+   "duration": 100,
+   "location": [
+    55.894708,
+    -4.350944
+   ]
+  },
+  {
+   "instruction": "Turn right onto Great Western Road/A82.",
+   "name": "Great Western Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 359,
+   "duration": 63,
+   "location": [
+    55.89484,
+    -4.341576
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Great Western Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.893943,
+    -4.336118
+   ]
+  },
+  {
+   "instruction": "Drive east on Great Western Road/A82.",
+   "name": "Great Western Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 258,
+   "duration": 29,
+   "location": [
+    55.893943,
+    -4.336118
+   ]
+  },
+  {
+   "instruction": "Turn right onto Munro Place.",
+   "name": "Munro Place",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 339,
+   "duration": 78,
+   "location": [
+    55.892929,
+    -4.332441
+   ]
+  },
+  {
+   "instruction": "Turn right onto Anniesland Road.",
+   "name": "Anniesland Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 373,
+   "duration": 50,
+   "location": [
+    55.890096,
+    -4.332035
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Anniesland Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.88949,
+    -4.337896
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "266 geometry points over 8 connected sections; largest checkpoint snap 0.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T01:59:12Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T01:59:12Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "warn",
+   "detail": "19 min, 4.8 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T01:59:12Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 11 signal-controlled junctions, 9 turns, 2 speed-limit bands, 3 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T01:59:12Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T01:59:12Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "9 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T01:59:12Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T01:59:12Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 0% of its own roads; shares 79% with glasgow-anniesland-g11",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T01:59:36Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    55.885542,
+    -4.350764
+   ],
+   "missedInstruction": "Turn left onto Lincoln Avenue.",
+   "wrongExitBearing": 265,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 252,
+   "connectorMetres": 1617,
+   "connector": "icbtIf}pYDfB@`AJ^H|E?R@XB|B?j@@R?R@NB^@ZBVB`@DZFh@D^BLBPF\\FXDTFVJ^H\\p@tBBWD[@MFm@B_@DW@MBUD[Ho@Hm@Jo@Jm@Lq@Nm@~@sDx@cDn@cCRs@Jg@R{@Hc@H_@Hg@Jq@BSDWD[Hu@Hq@D]Fe@R@p@H\\FZD^HPD^J\\Jf@Pn@XVLx@b@XNd@Z`@VJJRPb@b@NLJLLJnAbBxAlB|@lAPVzBxCI\\I\\Ql@K^"
+  },
+  {
+   "at": [
+    55.877457,
+    -4.354145
+   ],
+   "missedInstruction": "Turn right onto South Street.",
+   "wrongExitBearing": 122,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 295,
+   "connectorMetres": 1672,
+   "connector": "ko`tIfgqYFUDMBMBOViADODUFYFYVsA\\eB^qBf@kCFY{AmBgAwAU]CCu@eAq@}@s@_AUv@m@rBq@bCk@rBs@bC_@tAWhAQt@Qj@Od@m@tB_AhD}@xCqArEw@nCe@lBKb@On@Mn@_AbFKf@QdAW|A_@`CKn@GXIr@OhAU`BCVEVE^Eb@Eb@Ef@E^CZCJAFEDAPCZEr@Cj@E`AEtA"
+  },
+  {
+   "at": [
+    55.88288,
+    -4.363545
+   ],
+   "missedInstruction": "Turn left onto Dumbarton Road/A814.",
+   "wrongExitBearing": 34,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 155,
+   "connectorMetres": 844,
+   "connector": "uuatIvcsY??U`@OTaClDq@~@]f@QXOZS^EJIPENy@bCe@vAuAbE{@jCEJIJEDIBGBEAEAICMKiAs@CFCDEBC?S`AKf@Mj@YnACPc@nBGJmD{Bm@_@IG[S"
+  },
+  {
+   "at": [
+    55.89776,
+    -4.364263
+   ],
+   "missedInstruction": "Turn right onto Archerhill Road.",
+   "wrongExitBearing": 280,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 175,
+   "connectorMetres": 1601,
+   "connector": "qpdtIpqsYY|GEx@E|@AXAJMzCKzBGfAlAVZEPKLQDYBc@HkBN_Eb@oKBo@JsBq@SqA[PyCRcCJmANyAlAgMP}ATqBRsABWL}@Hk@Hk@ZuBjBeKPkA^eB@KVoALk@XoA\\cBViA|@sE"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 264,
+  "loopRadiusMetres": 1698,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    55.878621,
+    -4.357059
+   ],
+   [
+    55.897276,
+    -4.361076
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "glasgow-anniesland-g01": 0.0,
+  "glasgow-anniesland-g02": 0.0,
+  "glasgow-anniesland-g03": 0.0,
+  "glasgow-anniesland-g04": 0.0,
+  "glasgow-anniesland-g05": 0.0,
+  "glasgow-anniesland-g06": 0.0,
+  "glasgow-anniesland-g07": 0.0,
+  "glasgow-anniesland-g08": 0.0,
+  "glasgow-anniesland-g09": 0.211,
+  "glasgow-anniesland-g10": 0.0,
+  "glasgow-anniesland-g11": 0.789,
+  "glasgow-anniesland-g13": 0.407,
+  "glasgow-anniesland-g14": 0.005,
+  "glasgow-anniesland-g15": 0.0
+ },
+ "classification": "ready_for_review",
+ "reasons": [
+  "Advisory \u00b7 Estimated duration and distance: 19 min, 4.8 miles (target about 30 min; free-flow estimate, real traffic varies)",
+  "Advisory \u00b7 Road types and driving situations: 0 roundabouts, 11 signal-controlled junctions, 9 turns, 2 speed-limit bands, 3 road classes; no roundabouts",
+  "Advisory \u00b7 Similarity to other routes and self-repetition: repeats 0% of its own roads; shares 79% with glasgow-anniesland-g11"
+ ],
+ "score": 45.3,
+ "version": 1,
+ "generatedAt": "2026-12-23T01:59:36Z"
+}

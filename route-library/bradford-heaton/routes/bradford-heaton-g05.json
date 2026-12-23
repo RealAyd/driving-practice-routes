@@ -1,0 +1,990 @@
+{
+ "id": "bradford-heaton-g05",
+ "centreId": "bradford-heaton",
+ "vehicle": "car",
+ "sector": 96,
+ "title": "Canal Road and Heaton Road",
+ "distanceMetres": 10913,
+ "durationSeconds": 1955,
+ "geometry": "aqlgIlj{I{BpBSNoAlAEc@M}AAOc@gC_AeDc@yAo@wBOe@]kAcAvBgA`Cc@|@gAvBCFiBhDe@r@_@`@e@`@MJ{@n@mAf@cAN_@B[@a@@e@@M?F{AB_@Bo@?m@@kAAsCAuA?yC@wBB{B@cAD_BHoA@ILaBT}BFg@Di@?MA_@GuAIyBC_@GkCI_CKqA?COqASsACMSeAG_@E[^QLINIE_@Aw@ASCUMe@M[k@wAACUc@CGOUSSWO]IUCo@Ci@Bc@FWBsBVE?}@HY@C@S?SCYMm@Wc@Ss@[SMc@Wk@_@UU_@s@_@aAI[GSQaAMq@EOXM`@SXOh@]VOFELUFWvAs@ZQAWA[KoBAWa@eJ?GG_AKu@Gm@OcBM@MB_@@]@k@BE?K?O@QCSKYYMe@[i@Yc@_AoAwAkB[c@f@qBFCnC`CFH@LUzDXb@Zh@Ld@XXRJPBNAJ?D?hAE^ALCLANbBFl@Jt@FfA`@dJD`AFdA@Z@VxDkCtBeB`C{B~BqCX]jCeDJOP_@^y@Pq@b@iBH]H[hAkCzDyDrAuAZYtCyCVYlCsCpCyCNOt@y@z@}@|A}AFGrCcC`Au@h@a@JILIFQlA_AdAy@|AeAb@[JK`BgARMZKjAYn@Kl@KNEFApAWt@Yp@WdAq@b@Sd@a@n@k@pBaDrBeDX[PIBCHANCfAAh@Et@Op@]VCT@HJR`@BVB^?rANdBPxB@FBZDXLtAN`BRpBRdBl@pCV`A^fAhAlD??XbAJZL`@b@dBNh@d@`Bj@lBf@|Al@~AXPHAL?PIRQJCRa@Rg@\\y@FMDIJWd@iAzAt@r@ZTFDTCzAEjB@v@DrABf@FzAEp@J`BFn@Tj@Xv@Xz@Hf@FrEFvD@j@@pA@f@BrBBzA@|@yAB]A_AAQ?SIUSUWo@o@s@s@Mf@wAzEe@bBMf@oAhEoA~EYbAK^SdAOx@CTObAGt@IzAExAcAHo@Bm@Do@FO@oADm@As@T[JYJ[JQH_@Ti@f@QLWR_@\\MHYXa@b@IFo@p@u@x@eChCg@l@}@yDmApBq@jAo@}@c@k@_@e@[a@QQCCUQQIUCIBUD_@JKDgA^k@NUF_Bj@IBOFE@OHeBbAUNs@^e@VoAx@aAn@o@f@u@j@e@^cBhCeB~C_AjBs@|A\\jANd@n@vBb@xA~@dDb@fC@NL|ADb@nAmAROzBqB",
+ "selfOverlap": 0.061,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.80897,
+   "longitude": -1.783592,
+   "heading": 331.9
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.815079,
+   "longitude": -1.785027,
+   "heading": 357.2
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.815962,
+   "longitude": -1.771016,
+   "heading": 41.1
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.819137,
+   "longitude": -1.766603,
+   "heading": 80.9
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.819325,
+   "longitude": -1.764648,
+   "heading": 78.3
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.81999,
+   "longitude": -1.76338,
+   "heading": 357.2
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.819117,
+   "longitude": -1.766812,
+   "heading": 260.9
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.812125,
+   "longitude": -1.75932,
+   "heading": 148.4
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.804124,
+   "longitude": -1.753013,
+   "heading": 164.3
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.798417,
+   "longitude": -1.756637,
+   "heading": 237.1
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 53.794403,
+   "longitude": -1.765749,
+   "heading": 266.3
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 53.79945,
+   "longitude": -1.773988,
+   "heading": 357.2
+  },
+  {
+   "name": "Checkpoint 12",
+   "latitude": 53.807153,
+   "longitude": -1.776399,
+   "heading": 344.4
+  },
+  {
+   "name": "Bradford (Heaton) test centre",
+   "latitude": 53.80897,
+   "longitude": -1.783592,
+   "heading": 151.9
+  }
+ ],
+ "contentHash": "a909a3d43896d127",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 20,
+  "stopSigns": 0,
+  "giveWaySigns": 2,
+  "railwayCrossings": 0,
+  "leftTurns": 11,
+  "rightTurns": 15,
+  "uTurns": 0,
+  "centreUTurns": 0,
+  "startRoad": "Farfield Street",
+  "roadClassMetres": {
+   "tertiary": 4740,
+   "primary": 2932,
+   "street": 2008,
+   "secondary": 614,
+   "primary_link": 582,
+   "trunk": 37,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1015,
+   "30 mph": 7461,
+   "40 mph": 2436
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Canal Road",
+   "Heaton Road",
+   "Gaisby Lane",
+   "Frizinghall Road",
+   "Emm Lane",
+   "Hamm Strasse"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northwest on Farfield Street.",
+   "name": "Farfield Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 142,
+   "duration": 60,
+   "location": [
+    53.80897,
+    -1.783592
+   ]
+  },
+  {
+   "instruction": "Turn right onto Scotchman Road.",
+   "name": "Scotchman Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 292,
+   "duration": 45,
+   "location": [
+    53.810094,
+    -1.784629
+   ]
+  },
+  {
+   "instruction": "Turn left onto Heaton Road.",
+   "name": "Heaton Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 517,
+   "duration": 77,
+   "location": [
+    53.811351,
+    -1.780772
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Heaton Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.815079,
+    -1.785027
+   ]
+  },
+  {
+   "instruction": "Drive north on Heaton Road.",
+   "name": "Heaton Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 48,
+   "duration": 17,
+   "location": [
+    53.815079,
+    -1.785027
+   ]
+  },
+  {
+   "instruction": "Turn right onto Emm Lane.",
+   "name": "Emm Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 816,
+   "duration": 120,
+   "location": [
+    53.815508,
+    -1.785046
+   ]
+  },
+  {
+   "instruction": "Turn right onto A650/Keighley Road.",
+   "name": "Keighley Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 37,
+   "duration": 5,
+   "location": [
+    53.815703,
+    -1.77287
+   ]
+  },
+  {
+   "instruction": "Turn left onto Frizinghall Road.",
+   "name": "Frizinghall Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 131,
+   "duration": 25,
+   "location": [
+    53.815387,
+    -1.772678
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Frizinghall Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.815962,
+    -1.771016
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Frizinghall Road.",
+   "name": "Frizinghall Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 581,
+   "duration": 76,
+   "location": [
+    53.815962,
+    -1.771016
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Frizinghall Road.",
+   "name": "Frizinghall Road",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 115,
+   "duration": 45,
+   "location": [
+    53.820549,
+    -1.768509
+   ]
+  },
+  {
+   "instruction": "Move right onto Canal Road/A6037.",
+   "name": "Canal Road",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 69,
+   "duration": 9,
+   "location": [
+    53.819643,
+    -1.767772
+   ]
+  },
+  {
+   "instruction": "Turn left onto Gaisby Lane.",
+   "name": "Gaisby Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 54,
+   "duration": 14,
+   "location": [
+    53.819059,
+    -1.767416
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Gaisby Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.819137,
+    -1.766603
+   ]
+  },
+  {
+   "instruction": "Drive east on Gaisby Lane.",
+   "name": "Gaisby Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 130,
+   "duration": 15,
+   "location": [
+    53.819137,
+    -1.766603
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Gaisby Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.819325,
+    -1.764648
+   ]
+  },
+  {
+   "instruction": "Drive east on Gaisby Lane.",
+   "name": "Gaisby Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 90,
+   "duration": 9,
+   "location": [
+    53.819325,
+    -1.764648
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Gaisby Lane.",
+   "name": "Gaisby Lane",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 50,
+   "duration": 7,
+   "location": [
+    53.819545,
+    -1.763326
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Gaisby Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.81999,
+    -1.76338
+   ]
+  },
+  {
+   "instruction": "Drive north on Gaisby Lane.",
+   "name": "Gaisby Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 261,
+   "duration": 25,
+   "location": [
+    53.81999,
+    -1.76338
+   ]
+  },
+  {
+   "instruction": "Turn right onto Thornhill Drive.",
+   "name": "Thornhill Drive",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 213,
+   "duration": 37,
+   "location": [
+    53.821943,
+    -1.761503
+   ]
+  },
+  {
+   "instruction": "Turn left onto Gaisby Lane.",
+   "name": "Gaisby Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 186,
+   "duration": 25,
+   "location": [
+    53.821041,
+    -1.762622
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Gaisby Lane.",
+   "name": "Gaisby Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 234,
+   "duration": 46,
+   "location": [
+    53.819545,
+    -1.763326
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Gaisby Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.819117,
+    -1.766812
+   ]
+  },
+  {
+   "instruction": "Drive west on Gaisby Lane.",
+   "name": "Gaisby Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 40,
+   "duration": 9,
+   "location": [
+    53.819117,
+    -1.766812
+   ]
+  },
+  {
+   "instruction": "Turn left onto Canal Road/A6037.",
+   "name": "Canal Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 952,
+   "duration": 102,
+   "location": [
+    53.819059,
+    -1.767416
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Canal Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.812125,
+    -1.75932
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Canal Road/A6037. Continue on Canal Road.",
+   "name": "Canal Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 992,
+   "duration": 112,
+   "location": [
+    53.812125,
+    -1.75932
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Canal Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.804124,
+    -1.753013
+   ]
+  },
+  {
+   "instruction": "Drive south on Canal Road/A650.",
+   "name": "Canal Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 72,
+   "duration": 8,
+   "location": [
+    53.804124,
+    -1.753013
+   ]
+  },
+  {
+   "instruction": "Take the slip road on the right.",
+   "name": "Canal Road",
+   "type": "off ramp",
+   "modifier": "slight right",
+   "distance": 411,
+   "duration": 100,
+   "location": [
+    53.803517,
+    -1.752642
+   ]
+  },
+  {
+   "instruction": "Keep right to take A6181.",
+   "name": "",
+   "type": "fork",
+   "modifier": "slight right",
+   "distance": 25,
+   "duration": 8,
+   "location": [
+    53.800299,
+    -1.750002
+   ]
+  },
+  {
+   "instruction": "Turn right onto Hamm Strasse/A6181.",
+   "name": "Hamm Strasse",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 484,
+   "duration": 95,
+   "location": [
+    53.800073,
+    -1.749988
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hamm Strasse",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.798418,
+    -1.756635
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Hamm Strasse/A6181. Continue on A6181.",
+   "name": "Hamm Strasse",
+   "type": "depart",
+   "modifier": "",
+   "distance": 268,
+   "duration": 57,
+   "location": [
+    53.798418,
+    -1.756635
+   ]
+  },
+  {
+   "instruction": "Turn left onto Westgate/A6181.",
+   "name": "Westgate",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 171,
+   "duration": 36,
+   "location": [
+    53.797059,
+    -1.759997
+   ]
+  },
+  {
+   "instruction": "Turn right onto Providence Street.",
+   "name": "Providence Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 97,
+   "duration": 27,
+   "location": [
+    53.795889,
+    -1.758647
+   ]
+  },
+  {
+   "instruction": "Turn right onto Grattan Road.",
+   "name": "Grattan Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 230,
+   "duration": 49,
+   "location": [
+    53.795063,
+    -1.7591
+   ]
+  },
+  {
+   "instruction": "Move left onto Lower Grattan Road.",
+   "name": "Lower Grattan Road",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 226,
+   "duration": 62,
+   "location": [
+    53.794906,
+    -1.762548
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lower Grattan Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.794403,
+    -1.765749
+   ]
+  },
+  {
+   "instruction": "Drive west on Listerhills Road.",
+   "name": "Listerhills Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 129,
+   "duration": 14,
+   "location": [
+    53.794403,
+    -1.765749
+   ]
+  },
+  {
+   "instruction": "Turn right onto Norcroft Street.",
+   "name": "Norcroft Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 217,
+   "duration": 48,
+   "location": [
+    53.794329,
+    -1.767708
+   ]
+  },
+  {
+   "instruction": "Turn left onto Thornton Road/B6145.",
+   "name": "Thornton Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 519,
+   "duration": 85,
+   "location": [
+    53.796158,
+    -1.766938
+   ]
+  },
+  {
+   "instruction": "Turn right onto Hollings Road.",
+   "name": "Hollings Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 127,
+   "duration": 27,
+   "location": [
+    53.798316,
+    -1.773837
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hollings Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.79945,
+    -1.773988
+   ]
+  },
+  {
+   "instruction": "Drive north on Hollings Road.",
+   "name": "Hollings Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 485,
+   "duration": 109,
+   "location": [
+    53.79945,
+    -1.773988
+   ]
+  },
+  {
+   "instruction": "Turn right onto Whetley Lane/A6177.",
+   "name": "Whetley Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 70,
+   "duration": 39,
+   "location": [
+    53.803378,
+    -1.776837
+   ]
+  },
+  {
+   "instruction": "Turn left onto Toller Lane/B6144.",
+   "name": "Toller Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 95,
+   "duration": 22,
+   "location": [
+    53.803686,
+    -1.775913
+   ]
+  },
+  {
+   "instruction": "Turn right onto Church Street.",
+   "name": "Church Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 343,
+   "duration": 55,
+   "location": [
+    53.804327,
+    -1.776861
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Church Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.807153,
+    -1.776399
+   ]
+  },
+  {
+   "instruction": "Drive north on Heaton Road.",
+   "name": "Heaton Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 557,
+   "duration": 131,
+   "location": [
+    53.807153,
+    -1.776399
+   ]
+  },
+  {
+   "instruction": "Turn left onto Scotchman Road.",
+   "name": "Scotchman Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 292,
+   "duration": 41,
+   "location": [
+    53.811351,
+    -1.780772
+   ]
+  },
+  {
+   "instruction": "Turn left onto Farfield Street.",
+   "name": "Farfield Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 142,
+   "duration": 66,
+   "location": [
+    53.810094,
+    -1.784629
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Farfield Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.80897,
+    -1.783592
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "402 geometry points over 13 connected sections; largest checkpoint snap 0.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T02:00:25Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T02:00:25Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "33 min, 6.8 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T02:00:25Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 20 signal-controlled junctions, 26 turns, 3 speed-limit bands, 5 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T02:00:25Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T02:00:25Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "14 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T02:00:25Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T02:00:25Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 6% of its own roads; shares 44% with bradford-heaton-g03",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T02:01:10Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.811351,
+    -1.780772
+   ],
+   "missedInstruction": "Turn left onto Heaton Road.",
+   "wrongExitBearing": 132,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 177,
+   "connectorMetres": 1005,
+   "connector": "s}lgIttzIh@eAdB_DbBiCg@oAcE|H`@z@_AjBs@|AcAvBgA`Cc@|@gAvBCFiBhDe@r@_@`@e@`@MJ{@n@mAf@cAN_@B[@"
+  },
+  {
+   "at": [
+    53.819059,
+    -1.767416
+   ],
+   "missedInstruction": "Turn left onto Gaisby Lane.",
+   "wrongExitBearing": 156,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 147,
+   "connectorMetres": 1203,
+   "connector": "_mngI`cxItAaAtBeB`C{B~BqCX]jCeDJOP_@^y@ZxAUYECGAG?O?Q^KNkCdDY\\_CpCaCzBuBdByDjCAWA[MgCa@eJ?G"
+  },
+  {
+   "at": [
+    53.797059,
+    -1.759997
+   ],
+   "missedInstruction": "Turn left onto Westgate/A6181.",
+   "wrongExitBearing": 229,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 10,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 10,
+   "reason": "legal forward connector to checkpoint 10",
+   "connectorSeconds": 114,
+   "connectorMetres": 539,
+   "connector": "udjgI`|vI~@tABDVf@f@v@PXh@|@dA~An@cBd@eAJ`BFn@Tj@Xv@Xz@Hf@FrEFvD@j@"
+  },
+  {
+   "at": [
+    53.796158,
+    -1.766938
+   ],
+   "missedInstruction": "Turn left onto Thornton Road/B6145.",
+   "wrongExitBearing": 122,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 11,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 11,
+   "reason": "legal forward connector to checkpoint 11",
+   "connectorSeconds": 215,
+   "connectorMetres": 1298,
+   "connector": "e_jgIp}wI`@wAj@oBh@oBBIb@qAn@kAx@sAY{@Yw@Uk@Kr@O~@j@~Bo@jAc@pACHi@nBk@nBm@xBCHi@lBMf@wAzEe@bBMf@oAhEoA~EYbAK^SdAOx@CTObAGt@IzAExAcAHo@Bm@Do@FO@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 96,
+  "loopRadiusMetres": 1925,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    53.820891,
+    -1.762822
+   ],
+   [
+    53.807198,
+    -1.754583
+   ],
+   [
+    53.794358,
+    -1.766875
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "bradford-heaton-g01": 0.299,
+  "bradford-heaton-g02": 0.048,
+  "bradford-heaton-g03": 0.443,
+  "bradford-heaton-g04": 0.417,
+  "bradford-heaton-g06": 0.118,
+  "bradford-heaton-g07": 0.0,
+  "bradford-heaton-g08": 0.143,
+  "bradford-heaton-g09": 0.041,
+  "bradford-heaton-g10": 0.0,
+  "bradford-heaton-g11": 0.0,
+  "bradford-heaton-g12": 0.0,
+  "bradford-heaton-g13": 0.0,
+  "bradford-heaton-g14": 0.041,
+  "bradford-heaton-g15": 0.137
+ },
+ "classification": "ready_for_review",
+ "reasons": [
+  "Advisory \u00b7 Road types and driving situations: 0 roundabouts, 20 signal-controlled junctions, 26 turns, 3 speed-limit bands, 5 road classes; no roundabouts"
+ ],
+ "score": 72.2,
+ "version": 1,
+ "generatedAt": "2026-12-23T02:01:10Z"
+}

@@ -1,0 +1,816 @@
+{
+ "id": "oxford-cowley-g01",
+ "centreId": "oxford-cowley",
+ "vehicle": "car",
+ "sector": 0,
+ "title": "London Road and Eastern By-pass Road",
+ "distanceMetres": 11454,
+ "durationSeconds": 2000,
+ "geometry": "{sxzHrtiFUt@[~@y@lCi@lBIVYx@ENKKIIeCgCIIKMg@g@i@i@s@s@[[GEGIWW_C_COOWJKDID_@Zw@p@mA~@KH_Ah@cAj@SLw@b@c@XyC`Bu@b@uBjASLQJ]Py@b@k@ZYNq@Zi@Tk@Tg@PkA\\m@PI@]Hg@JYF_APc@HI@c@H[F[D_@HeARIBG@[JKBOJGDC@C@CBu@d@_BdAWPg@\\y@h@}@j@QJ[R{@f@QRg@ZOHc@Ta@XOHGFkAv@{@j@u@f@y@j@KFa@Vo@b@e@Za@XuBvA}@l@s@d@C@m@`@GDC@WNFb@BJ\\fBNv@DLVlAr@dDHb@Jd@@DBLBJBHBJFVNr@DPFVLl@DTH\\FTz@zDFTHZH^Lf@HZLl@^~Ah@|BFVJb@f@xBJd@BJ@BDRJd@UNEDA?EDOLYX??MLQPk@p@_@j@i@x@a@f@k@j@m@f@IHa@\\wJnIFTf@pBBDBBDB|Ab@F@DErC{CzCcDBGBI?I?IAG_@qAUw@ESACCECMHIl@g@j@k@`@g@h@y@^k@V[RUPQLMXYNMDE@?DETOKe@ESACCKKe@g@yBKc@GWi@}B_@_BMm@I[Mg@I_@I[GU{@{DGUI]EUMm@GWEQOs@GWCKCICKCMAEKe@Ic@s@eDWmAEMOw@]gBCKGc@Ie@AICOMw@SuAQmAGYEQIe@CKCICQEQi@aCIa@G[]yBGWCOIg@Ga@[wBESAOYuBOqAWyBSwBI{@Gw@C[IaAGu@Go@WcEUqDEm@Gu@Gm@C_@?MGm@Eo@GeAC]Eq@GiAKe@K_@GKEKGIKGGCIIGIGQCOAOAO@EBYFSJO@CBSDUF]BY@QBo@By@DgBBq@Bo@Bu@Ds@Ds@Fs@FaAL}A@MR{CDg@DkAFsAF_BDcBFeC@wA?yA@u@?u@A}@AyAE_BCqAEsAA]GcAGiAGmAKwAEm@CUYmDDa@Ck@?Q@QBKFQDVF~@LjBTjD?@RfERpD?JDjE?jD?xEIrEK|DA\\ErACp@CbAk@lGWvCElACn@Aj@ClABl@?v@BxAH^LRJJNHLBN@bBq@n@[`@S|CsBjAs@LGZOb@Q^Mz@Wv@Qf@KpBSlAGtBDh@@J@rBVtEt@tEh@xF`@jABrAD~DD|AAfDEbFGvDAxDDdJXrJn@nC\\fC^RL~@RB@HHDZA\\ALARGr@CZ??Kd@Q\\Wl@wAbC{@bBaA`By@pAa@h@i@l@EDw@~@i@r@w@z@GLG\\NN~B~BVVFHFDZZr@r@h@h@f@f@JLHHdCfCHHJJDOXy@HWh@mBx@mCZ_ATu@",
+ "selfOverlap": 0.173,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.740941,
+   "longitude": -1.201544,
+   "heading": 303.6
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.748678,
+   "longitude": -1.204107,
+   "heading": 338.9
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.757473,
+   "longitude": -1.209001,
+   "heading": 335.0
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.757813,
+   "longitude": -1.219987,
+   "heading": 329.6
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.758068,
+   "longitude": -1.22026,
+   "heading": 143.5
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.761216,
+   "longitude": -1.207177,
+   "heading": 67.5
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.762706,
+   "longitude": -1.192889,
+   "heading": 103.1
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.762242,
+   "longitude": -1.185597,
+   "heading": 267.0
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.760218,
+   "longitude": -1.195081,
+   "heading": 159.6
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.750941,
+   "longitude": -1.195319,
+   "heading": 178.8
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 51.741644,
+   "longitude": -1.197069,
+   "heading": 296.7
+  },
+  {
+   "name": "Oxford (Cowley) test centre",
+   "latitude": 51.740941,
+   "longitude": -1.201544,
+   "heading": 123.6
+  }
+ ],
+ "contentHash": "dd14fcd54bcd95b4",
+ "situations": {
+  "roundabouts": 1,
+  "trafficSignals": 13,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 9,
+  "rightTurns": 7,
+  "uTurns": 0,
+  "centreUTurns": 0,
+  "startRoad": "James Wolfe Road",
+  "roadClassMetres": {
+   "trunk": 3999,
+   "secondary": 3309,
+   "primary": 2352,
+   "street": 806,
+   "tertiary": 487,
+   "trunk_link": 448,
+   "service": 52,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 3315,
+   "30 mph": 4647,
+   "50 mph": 3493
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 3493,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "London Road",
+   "Eastern By-pass Road",
+   "The Slade",
+   "Headley Way",
+   "Hollow Way",
+   "Horspath Driftway"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northwest on James Wolfe Road.",
+   "name": "James Wolfe Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 194,
+   "duration": 71,
+   "location": [
+    51.740941,
+    -1.201544
+   ]
+  },
+  {
+   "instruction": "Turn right onto Hollow Way/B4495.",
+   "name": "Hollow Way",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 344,
+   "duration": 72,
+   "location": [
+    51.741902,
+    -1.203883
+   ]
+  },
+  {
+   "instruction": "Turn left onto The Slade/B4495.",
+   "name": "The Slade",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 504,
+   "duration": 94,
+   "location": [
+    51.744523,
+    -1.201236
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "The Slade",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.748678,
+    -1.204107
+   ]
+  },
+  {
+   "instruction": "Drive north on The Slade/B4495. Continue on B4495.",
+   "name": "The Slade",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1041,
+   "duration": 186,
+   "location": [
+    51.748678,
+    -1.204107
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "The Slade",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.757473,
+    -1.209001
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Windmill Road/B4495.",
+   "name": "Windmill Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 331,
+   "duration": 99,
+   "location": [
+    51.757473,
+    -1.209001
+   ]
+  },
+  {
+   "instruction": "Turn left onto London Road/A420.",
+   "name": "London Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 671,
+   "duration": 154,
+   "location": [
+    51.760182,
+    -1.210992
+   ]
+  },
+  {
+   "instruction": "Turn right onto Headley Way/B4495.",
+   "name": "Headley Way",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 49,
+   "duration": 15,
+   "location": [
+    51.757425,
+    -1.219645
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Headley Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.757813,
+    -1.219987
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Headley Way/B4495.",
+   "name": "Headley Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 453,
+   "duration": 63,
+   "location": [
+    51.757813,
+    -1.219987
+   ]
+  },
+  {
+   "instruction": "Turn left onto Franklin Road.",
+   "name": "Franklin Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 122,
+   "duration": 35,
+   "location": [
+    51.761282,
+    -1.223406
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Franklin Road.",
+   "name": "Franklin Road",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 213,
+   "duration": 63,
+   "location": [
+    51.760461,
+    -1.224349
+   ]
+  },
+  {
+   "instruction": "Turn left onto Woodlands Road.",
+   "name": "Woodlands Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 84,
+   "duration": 25,
+   "location": [
+    51.758873,
+    -1.222632
+   ]
+  },
+  {
+   "instruction": "Turn right onto Headley Way/B4495.",
+   "name": "Headley Way",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 159,
+   "duration": 33,
+   "location": [
+    51.759232,
+    -1.221581
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Headley Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.758068,
+    -1.22026
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Headley Way/B4495.",
+   "name": "Headley Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 83,
+   "duration": 40,
+   "location": [
+    51.758068,
+    -1.22026
+   ]
+  },
+  {
+   "instruction": "Turn left onto London Road/A420.",
+   "name": "London Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 958,
+   "duration": 248,
+   "location": [
+    51.757425,
+    -1.219645
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "London Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.761216,
+    -1.207177
+   ]
+  },
+  {
+   "instruction": "Drive east on London Road/A420.",
+   "name": "London Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 724,
+   "duration": 193,
+   "location": [
+    51.761216,
+    -1.207177
+   ]
+  },
+  {
+   "instruction": "Enter Green Road Roundabout and take the 3rd exit onto A40/London Road.",
+   "name": "London Road",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 318,
+   "duration": 39,
+   "location": [
+    51.763032,
+    -1.197198
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "London Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.762706,
+    -1.192889
+   ]
+  },
+  {
+   "instruction": "Drive east on A40/London Road. Continue on A40.",
+   "name": "London Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 723,
+   "duration": 54,
+   "location": [
+    51.762706,
+    -1.192889
+   ]
+  },
+  {
+   "instruction": "Move right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 52,
+   "duration": 26,
+   "location": [
+    51.762768,
+    -1.18252
+   ]
+  },
+  {
+   "instruction": "Make a sharp right onto A40.",
+   "name": "",
+   "type": "turn",
+   "modifier": "sharp right",
+   "distance": 266,
+   "duration": 26,
+   "location": [
+    51.762686,
+    -1.181801
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.762242,
+    -1.185597
+   ]
+  },
+  {
+   "instruction": "Drive west on A40.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 660,
+   "duration": 48,
+   "location": [
+    51.762242,
+    -1.185597
+   ]
+  },
+  {
+   "instruction": "Take the slip road.",
+   "name": "",
+   "type": "off ramp",
+   "modifier": "slight left",
+   "distance": 35,
+   "duration": 4,
+   "location": [
+    51.762825,
+    -1.195089
+   ]
+  },
+  {
+   "instruction": "Keep left to take A4142/Eastern By-pass Road.",
+   "name": "Eastern By-pass Road",
+   "type": "fork",
+   "modifier": "slight left",
+   "distance": 346,
+   "duration": 42,
+   "location": [
+    51.762802,
+    -1.1956
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Eastern By-pass Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.760218,
+    -1.195081
+   ]
+  },
+  {
+   "instruction": "Drive south on A4142/Eastern By-pass Road.",
+   "name": "Eastern By-pass Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1041,
+   "duration": 67,
+   "location": [
+    51.760218,
+    -1.195081
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Eastern By-pass Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.750941,
+    -1.195319
+   ]
+  },
+  {
+   "instruction": "Drive south on A4142/Eastern By-pass Road.",
+   "name": "Eastern By-pass Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 991,
+   "duration": 50,
+   "location": [
+    51.750941,
+    -1.195319
+   ]
+  },
+  {
+   "instruction": "Take the slip road on the right towards Headington/Hospitals.",
+   "name": "",
+   "type": "off ramp",
+   "modifier": "slight right",
+   "distance": 67,
+   "duration": 30,
+   "location": [
+    51.742063,
+    -1.195947
+   ]
+  },
+  {
+   "instruction": "Turn right onto Horspath Driftway.",
+   "name": "Horspath Driftway",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 51,
+   "duration": 14,
+   "location": [
+    51.74154,
+    -1.196315
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Horspath Driftway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.741634,
+    -1.197035
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Horspath Driftway.",
+   "name": "Horspath Driftway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 436,
+   "duration": 96,
+   "location": [
+    51.741634,
+    -1.197035
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hollow Way/B4495.",
+   "name": "Hollow Way",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 344,
+   "duration": 49,
+   "location": [
+    51.744523,
+    -1.201236
+   ]
+  },
+  {
+   "instruction": "Turn left onto James Wolfe Road.",
+   "name": "James Wolfe Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 194,
+   "duration": 63,
+   "location": [
+    51.741902,
+    -1.203883
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "James Wolfe Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.740941,
+    -1.201544
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "460 geometry points over 11 connected sections; largest checkpoint snap 2.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T02:01:18Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "warn",
+   "detail": "short unsuitable section: service 52 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T02:01:18Z",
+   "blocking": true
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "33 min, 7.1 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T02:01:18Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "1 roundabouts, 13 signal-controlled junctions, 16 turns, 3 speed-limit bands, 6 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T02:01:18Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T02:01:18Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "12 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 2.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T02:01:18Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "warn",
+   "detail": "2/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T02:01:18Z",
+   "blocking": true
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 17% of its own roads; shares 39% with oxford-cowley-g15",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T02:02:04Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.744523,
+    -1.201236
+   ],
+   "missedInstruction": "Turn left onto The Slade/B4495.",
+   "wrongExitBearing": 115,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 112,
+   "connectorMetres": 582,
+   "connector": "shyzHrmiFLh@DPw@z@GLG\\WJKDID_@Zw@p@mA~@KH_Ah@cAj@SLw@b@c@XyC`Bu@b@uBjASLQJ"
+  },
+  {
+   "at": [
+    51.757425,
+    -1.219645
+   ],
+   "missedInstruction": "Turn right onto Headley Way/B4495.",
+   "wrongExitBearing": 138,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 6,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    51.757425,
+    -1.219645
+   ],
+   "missedInstruction": "Turn left onto London Road/A420.",
+   "wrongExitBearing": 138,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 6,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    51.762686,
+    -1.181801
+   ],
+   "missedInstruction": "Make a sharp right onto A40.",
+   "wrongExitBearing": 168,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 44,
+   "connectorMetres": 316,
+   "connector": "yx|zHxweFELGJKJYNGB]JF~@LjBTjD?@RfERpD?J"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 0,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    51.760536,
+    -1.222739
+   ],
+   [
+    51.762365,
+    -1.184362
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "oxford-cowley-g02": 0.285,
+  "oxford-cowley-g03": 0.218,
+  "oxford-cowley-g04": 0.218,
+  "oxford-cowley-g05": 0.218,
+  "oxford-cowley-g06": 0.0,
+  "oxford-cowley-g07": 0.0,
+  "oxford-cowley-g08": 0.0,
+  "oxford-cowley-g09": 0.0,
+  "oxford-cowley-g10": 0.0,
+  "oxford-cowley-g11": 0.0,
+  "oxford-cowley-g12": 0.071,
+  "oxford-cowley-g13": 0.322,
+  "oxford-cowley-g14": 0.071,
+  "oxford-cowley-g15": 0.393
+ },
+ "classification": "needs_investigation",
+ "reasons": [
+  "Turn, access and direction restrictions: short unsuitable section: service 52 m",
+  "Forward reconnection after a missed turn: 2/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km"
+ ],
+ "score": 62.7,
+ "version": 1,
+ "generatedAt": "2026-12-23T02:02:04Z"
+}

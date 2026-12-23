@@ -1,0 +1,795 @@
+{
+ "id": "bradford-heaton-g07",
+ "centreId": "bradford-heaton",
+ "vehicle": "car",
+ "sector": 144,
+ "title": "Whetley Lane and Scotchman Road",
+ "distanceMetres": 7155,
+ "durationSeconds": 1666,
+ "geometry": "aqlgIlj{I{BpBSNoAlAEc@M}AAOc@gC_AeDc@yAo@wBOe@]kAr@}A~@kBdB_DbBiCd@_@t@k@n@g@`Ao@nAy@QcDKsBCe@UaDEi@Ca@AKIgBCk@MmBG}@CcAImBCgEGsBKyAS}CG{@Es@AK?EGqB?q@t@QFCVMDAlB{Af@a@DCNOjA_AbAsAv@cAl@y@Yo@]eAsD{M??w@uCk@yBbBaA~@m@pA}@d@_@`@YzDuCd@xBd@bCf@tCBHn@~CF^Jb@RdAVnAfAkAjApGLn@TjABP`@~Bh@c@h@[JE`Ak@^hFJhAh@tHTdCVjBnAg@bAa@PjBvBpB]jBCHER}@nEk@lCUxAENOf@Ub@s@dAi@x@_@j@INo@bAQX]h@e@p@m@dAe@x@a@t@|@xDn@~BFVv@lC~@hDbAhD`@rAJ\\HXHXZpAbAzDRr@FRz@dD^fAPf@\\v@T^X\\`@Vp@H~@Dd@@`@@At@Af@C~@Ad@?`@?zA?dB?jA??@~ADjEBrB_@dBaATa@LuD|@ImAI_Bm@PsA\\gBb@iFtAUDkBh@}@T_B`@w@TiAVOD??k@L[iCGe@o@X]NyClAcA`@OF@Y?m@Eo@AIC_@]LIBKDMFwAn@{At@m@ZQHoAn@EaB?EEeBCiBCoAAuAUuDWeCGg@C[Ci@MuAMsAEa@SkBAMMwBnAmAROzBqB",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.80897,
+   "longitude": -1.783592,
+   "heading": 331.9
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.808642,
+   "longitude": -1.774547,
+   "heading": 77.3
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.807897,
+   "longitude": -1.762259,
+   "heading": 57.3
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.803171,
+   "longitude": -1.764993,
+   "heading": 158.7
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.80333,
+   "longitude": -1.775352,
+   "heading": 318.2
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.799217,
+   "longitude": -1.787252,
+   "heading": 269.0
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.806131,
+   "longitude": -1.790489,
+   "heading": 343.3
+  },
+  {
+   "name": "Bradford (Heaton) test centre",
+   "latitude": 53.80897,
+   "longitude": -1.783592,
+   "heading": 151.9
+  }
+ ],
+ "contentHash": "8415c1bd7f0695ec",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 9,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 9,
+  "rightTurns": 17,
+  "uTurns": 0,
+  "centreUTurns": 0,
+  "startRoad": "Farfield Street",
+  "roadClassMetres": {
+   "street": 3141,
+   "tertiary": 1428,
+   "secondary": 1065,
+   "primary": 856,
+   "trunk": 665,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 2332,
+   "30 mph": 4823
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Whetley Lane",
+   "Scotchman Road",
+   "Oak Lane",
+   "St. Leonard's Road",
+   "White Abbey Road",
+   "Heaton Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northwest on Farfield Street.",
+   "name": "Farfield Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 142,
+   "duration": 63,
+   "location": [
+    53.80897,
+    -1.783592
+   ]
+  },
+  {
+   "instruction": "Turn right onto Scotchman Road.",
+   "name": "Scotchman Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 292,
+   "duration": 50,
+   "location": [
+    53.810094,
+    -1.784629
+   ]
+  },
+  {
+   "instruction": "Turn right onto Heaton Road.",
+   "name": "Heaton Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 417,
+   "duration": 120,
+   "location": [
+    53.811351,
+    -1.780772
+   ]
+  },
+  {
+   "instruction": "Turn left onto Oak Lane.",
+   "name": "Oak Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 176,
+   "duration": 42,
+   "location": [
+    53.808326,
+    -1.777165
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Oak Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.808642,
+    -1.774547
+   ]
+  },
+  {
+   "instruction": "Drive east on Oak Lane.",
+   "name": "Oak Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 466,
+   "duration": 136,
+   "location": [
+    53.808642,
+    -1.774547
+   ]
+  },
+  {
+   "instruction": "Turn right onto A650/Manningham Lane.",
+   "name": "Manningham Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 324,
+   "duration": 72,
+   "location": [
+    53.809262,
+    -1.767544
+   ]
+  },
+  {
+   "instruction": "Turn left onto A6177/Queen's Road.",
+   "name": "Queen's Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 235,
+   "duration": 40,
+   "location": [
+    53.806713,
+    -1.765248
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Queen's Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.807889,
+    -1.762281
+   ]
+  },
+  {
+   "instruction": "Drive northeast on A6177/Queen's Road.",
+   "name": "Queen's Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 105,
+   "duration": 39,
+   "location": [
+    53.807889,
+    -1.762281
+   ]
+  },
+  {
+   "instruction": "Turn right onto Midland Road.",
+   "name": "Midland Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 308,
+   "duration": 32,
+   "location": [
+    53.808386,
+    -1.76092
+   ]
+  },
+  {
+   "instruction": "Turn right onto Thorncliffe Road.",
+   "name": "Thorncliffe Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 291,
+   "duration": 51,
+   "location": [
+    53.805864,
+    -1.759006
+   ]
+  },
+  {
+   "instruction": "Turn left onto Manningham Lane/A650.",
+   "name": "Manningham Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 47,
+   "duration": 14,
+   "location": [
+    53.804699,
+    -1.76297
+   ]
+  },
+  {
+   "instruction": "Turn right onto Grosvenor Road.",
+   "name": "Grosvenor Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 197,
+   "duration": 46,
+   "location": [
+    53.804343,
+    -1.76259
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lumb Lane.",
+   "name": "Lumb Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 51,
+   "duration": 15,
+   "location": [
+    53.80359,
+    -1.765307
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lumb Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.803171,
+    -1.764993
+   ]
+  },
+  {
+   "instruction": "Drive south on Lumb Lane.",
+   "name": "Lumb Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 46,
+   "duration": 8,
+   "location": [
+    53.803171,
+    -1.764993
+   ]
+  },
+  {
+   "instruction": "Turn right onto Green Lane.",
+   "name": "Green Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 293,
+   "duration": 46,
+   "location": [
+    53.802783,
+    -1.764737
+   ]
+  },
+  {
+   "instruction": "Turn left onto Whetley Terrace.",
+   "name": "Whetley Terrace",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 86,
+   "duration": 17,
+   "location": [
+    53.802123,
+    -1.769042
+   ]
+  },
+  {
+   "instruction": "Turn right onto Denby Street.",
+   "name": "Denby Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 114,
+   "duration": 23,
+   "location": [
+    53.801378,
+    -1.768672
+   ]
+  },
+  {
+   "instruction": "Turn right onto White Abbey Road/B6144. Continue on B6144.",
+   "name": "White Abbey Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 480,
+   "duration": 151,
+   "location": [
+    53.800689,
+    -1.769781
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "White Abbey Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.80333,
+    -1.775352
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Whetley Hill/B6144.",
+   "name": "Whetley Hill",
+   "type": "depart",
+   "modifier": "",
+   "distance": 54,
+   "duration": 19,
+   "location": [
+    53.80333,
+    -1.775352
+   ]
+  },
+  {
+   "instruction": "Turn left onto Whetley Lane/A6177.",
+   "name": "Whetley Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 809,
+   "duration": 155,
+   "location": [
+    53.803686,
+    -1.775913
+   ]
+  },
+  {
+   "instruction": "Turn right onto Thornton Road/B6145.",
+   "name": "Thornton Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 164,
+   "duration": 47,
+   "location": [
+    53.799172,
+    -1.784753
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Thornton Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.799217,
+    -1.787248
+   ]
+  },
+  {
+   "instruction": "Drive west on Thornton Road/B6145.",
+   "name": "Thornton Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 137,
+   "duration": 32,
+   "location": [
+    53.799217,
+    -1.787248
+   ]
+  },
+  {
+   "instruction": "Move right onto West Park Road.",
+   "name": "West Park Road",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 38,
+   "duration": 12,
+   "location": [
+    53.799161,
+    -1.789334
+   ]
+  },
+  {
+   "instruction": "Turn right onto Lytton Road.",
+   "name": "Lytton Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 160,
+   "duration": 53,
+   "location": [
+    53.799325,
+    -1.789843
+   ]
+  },
+  {
+   "instruction": "Turn right onto Birch Street.",
+   "name": "Birch Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 58,
+   "duration": 12,
+   "location": [
+    53.800731,
+    -1.790328
+   ]
+  },
+  {
+   "instruction": "Turn left onto St. Leonard's Road.",
+   "name": "St. Leonard's Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 538,
+   "duration": 139,
+   "location": [
+    53.800831,
+    -1.789463
+   ]
+  },
+  {
+   "instruction": "Turn right onto Duckworth Lane.",
+   "name": "Duckworth Lane",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 61,
+   "duration": 19,
+   "location": [
+    53.805556,
+    -1.791163
+   ]
+  },
+  {
+   "instruction": "Turn left onto Duckworth Grove.",
+   "name": "Duckworth Grove",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 46,
+   "duration": 8,
+   "location": [
+    53.805737,
+    -1.790284
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Duckworth Grove",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.806131,
+    -1.790489
+   ]
+  },
+  {
+   "instruction": "Drive north on Duckworth Grove.",
+   "name": "Duckworth Grove",
+   "type": "depart",
+   "modifier": "",
+   "distance": 138,
+   "duration": 32,
+   "location": [
+    53.806131,
+    -1.790489
+   ]
+  },
+  {
+   "instruction": "Turn right onto Smith Lane.",
+   "name": "Smith Lane",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 54,
+   "duration": 19,
+   "location": [
+    53.807316,
+    -1.791092
+   ]
+  },
+  {
+   "instruction": "Turn left onto Toller Lane/B6144.",
+   "name": "Toller Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 229,
+   "duration": 31,
+   "location": [
+    53.807367,
+    -1.790279
+   ]
+  },
+  {
+   "instruction": "Turn right onto Scotchman Road.",
+   "name": "Scotchman Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 454,
+   "duration": 69,
+   "location": [
+    53.809322,
+    -1.791382
+   ]
+  },
+  {
+   "instruction": "Turn right onto Farfield Street.",
+   "name": "Farfield Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 142,
+   "duration": 54,
+   "location": [
+    53.810094,
+    -1.784629
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Farfield Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.80897,
+    -1.783592
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "214 geometry points over 7 connected sections; largest checkpoint snap 1.7 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T02:00:32Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T02:00:32Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "28 min, 4.4 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T02:00:32Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 9 signal-controlled junctions, 26 turns, 2 speed-limit bands, 5 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T02:00:32Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "warn",
+   "detail": "0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T02:00:32Z",
+   "blocking": true,
+   "incidents": [
+    {
+     "type": "construction",
+     "description": "B6145 Thornton Road: construction around Cemetery Road (Four Lane End)",
+     "start": "2026-07-01T06:00:00Z",
+     "end": "2027-12-24T19:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "8 checkpoints with headings reproduce 98% of the route (0.5% length change); every snap within 1.7 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T02:00:32Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T02:00:32Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 23% with bradford-heaton-g02",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T02:01:10Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.811351,
+    -1.780772
+   ],
+   "missedInstruction": "Turn right onto Heaton Road.",
+   "wrongExitBearing": 314,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 345,
+   "connectorMetres": 1826,
+   "connector": "gbmgI||zIaAtBc@|@gAvBCFiBhDe@r@_@`@e@`@MJ{@n@mAf@cAN_@B}@Be@@M?F{AB_@Bo@?m@@kAAsCAuA`AK`AGx@Pb@\\~@f@VJN@P?RE^Q`@g@h@aAfA_CbAuBvAuCrCkFn@xA`@z@dB_DbBiCd@_@t@k@n@g@`Ao@nAy@QcDKsBCe@UaDEi@"
+  },
+  {
+   "at": [
+    53.804699,
+    -1.76297
+   ],
+   "missedInstruction": "Turn left onto Manningham Lane/A650.",
+   "wrongExitBearing": 322,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 162,
+   "connectorMetres": 754,
+   "connector": "cykgIzlwIYZa@f@}@dAy@z@gAjA}@jAvBjIv@dDr@[\\QZQj@WXOTYvAeBN_@Xo@Vk@\\o@`@q@Z_@h@c@h@["
+  },
+  {
+   "at": [
+    53.800689,
+    -1.769781
+   ],
+   "missedInstruction": "Turn right onto White Abbey Road/B6144. Continue on B6144.",
+   "wrongExitBearing": 118,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 6,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    53.800831,
+    -1.789463
+   ],
+   "missedInstruction": "Turn left onto St. Leonard's Road.",
+   "wrongExitBearing": 82,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 186,
+   "connectorMetres": 768,
+   "connector": "u~jgIri|IAM?IGmACYKiAK_Bu@VKDs@TIB_A\\KBGBYJkA`@uAd@s@VeF~AwB~@_@PeBt@EBUJF^@PJz@LlAo@X]N"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 144,
+  "loopRadiusMetres": 1249,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    53.807233,
+    -1.76401
+   ],
+   [
+    53.801227,
+    -1.771592
+   ],
+   [
+    53.799191,
+    -1.788378
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "bradford-heaton-g01": 0.0,
+  "bradford-heaton-g02": 0.23,
+  "bradford-heaton-g03": 0.23,
+  "bradford-heaton-g04": 0.23,
+  "bradford-heaton-g05": 0.0,
+  "bradford-heaton-g06": 0.23,
+  "bradford-heaton-g08": 0.164,
+  "bradford-heaton-g09": 0.018,
+  "bradford-heaton-g10": 0.085,
+  "bradford-heaton-g11": 0.085,
+  "bradford-heaton-g12": 0.0,
+  "bradford-heaton-g13": 0.0,
+  "bradford-heaton-g14": 0.0,
+  "bradford-heaton-g15": 0.0
+ },
+ "classification": "needs_investigation",
+ "reasons": [
+  "Closures and roadworks: 0 closed segment(s) and 1 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving"
+ ],
+ "score": 74.8,
+ "version": 1,
+ "generatedAt": "2026-12-23T02:01:10Z"
+}

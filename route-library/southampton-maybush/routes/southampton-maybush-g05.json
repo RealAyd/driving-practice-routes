@@ -1,0 +1,808 @@
+{
+ "id": "southampton-maybush-g05",
+ "centreId": "southampton-maybush",
+ "vehicle": "car",
+ "sector": 96,
+ "title": "Hill Lane and Romsey Road",
+ "distanceMetres": 9778,
+ "durationSeconds": 1691,
+ "geometry": "kyzuH|f{Gc@eA_@iAUs@Wu@i@_B??ACm@kBUo@k@eBEO{@uCCIAGfBeBiEeUAM?UQAc@G_@Ci@Ci@IyBUsBUUCcAI??u@IKIEOCOC@a@P]LAOG[QiACUa@iCO_@KOECCEAGAG@I@EA_@Aa@MmAOmAIm@E[a@oCAGm@eEOgAO}@SwAAIa@iCOcAG_@CMk@cDIe@Ga@m@aEk@gEScBGy@Ac@?a@?Q@O??B_@BOBUF]@EBO\\uABMTwABg@@e@?U?wBA{H?OASA}B@QBKBGFGzByALGF?H?HBFBFDFFFFDDHBH?FCFGFIJWDMDOQQw@y@][EGKOMUVi@l@}@fAiCd@gAr@_Bb@s@t@kAl@}@`@u@??b@w@`@w@Pa@FWBS@U?O?OAOASAKAM?K?[@WBSDUFWFSJSLQLMHIHGHMHKFQL[h@eBR_@V_@h@i@RUJKDIDIBIBK@M?MEi@G_@e@Po@R?MEMMWOYSc@[k@]m@{BiEe@~@S^KLKFJVLLP\\b@z@LTz@bBDLfCTV@VIVId@QXSPKBCDCDCt@_@LI@Ap@a@LILENCJ?L?FIHEHEJC?CBE@CBCDAB?B?^c@FGT]LCHBF?DA`@OTG`@MnA]fEgAp@QtEsAFAbCy@|DgAfEsAf@S??RI\\OBAFCTKZMDAHEZKZKRGz@[ZKRIJEj@SPGJCLAt@EZ?X?x@?R?|@Cn@Cz@GZAjAOl@G`@Cr@ERAP@\\Fl@Jx@Rv@TJDFDPRE\\AXAt@?n@Cz@KvBU~Bc@pC~@fBXj@fBpD~AlD\\]LSJQNDH@Z?|@F`@P`@TZZLPNTZr@JRhBfEx@fBp@zAXp@bAzB??pCpGkA`BMPu@dAEHGH]f@W\\OT??kAbBGHSVm@|@u@dAUZg@p@Y`@GHQVe@p@gBdCc@n@MNMNGJ{AtB]h@GFGHEDa@h@m@|@_@d@]f@GHGJmBlCKLSXi@v@GHEDQXKPEFGHcAtAyApBEFEFOTSXCBGJKLMRKRSj@ITgArDWz@i@fBQt@ETc@zCAFAJCLIb@m@dDCNWvAYfAY|@Qf@M\\CJELKXEJw@xBEHWf@ILkB`DUb@{AlCOXKN_A~AaAvAIJkApAi@f@SRUTIHgA`A}AxAIHQPED]\\g@b@EBk@d@oBbBYVMJGFa@ZkAdAk@d@eA|@a@^IFiAbAcA`AgBdB@FBHz@tCDNj@dBTn@l@jB@B??h@~AVt@Tr@^hAb@dA",
+ "selfOverlap": 0.006,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 50.93286,
+   "longitude": -1.455354,
+   "heading": 51.1
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 50.937543,
+   "longitude": -1.446719,
+   "heading": 6.0
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 50.940938,
+   "longitude": -1.434689,
+   "heading": 99.3
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 50.937718,
+   "longitude": -1.424678,
+   "heading": 134.3
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 50.936097,
+   "longitude": -1.41994,
+   "heading": 165.2
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 50.927727,
+   "longitude": -1.416102,
+   "heading": 162.0
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 50.921453,
+   "longitude": -1.418913,
+   "heading": 226.0
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 50.917491,
+   "longitude": -1.427225,
+   "heading": 320.5
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 50.924258,
+   "longitude": -1.436088,
+   "heading": 304.7
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 50.929598,
+   "longitude": -1.446806,
+   "heading": 329.6
+  },
+  {
+   "name": "Southampton (Maybush) test centre",
+   "latitude": 50.93286,
+   "longitude": -1.455354,
+   "heading": 231.1
+  }
+ ],
+ "contentHash": "447e547d0ca047e7",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 11,
+  "stopSigns": 0,
+  "giveWaySigns": 3,
+  "railwayCrossings": 0,
+  "leftTurns": 11,
+  "rightTurns": 8,
+  "uTurns": 0,
+  "centreUTurns": 0,
+  "startRoad": "Green Lane",
+  "roadClassMetres": {
+   "primary": 3599,
+   "tertiary": 3443,
+   "street": 2736,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 4239,
+   "30 mph": 5410
+  },
+  "unknownSpeedLimitMetres": 129,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Hill Lane",
+   "Romsey Road",
+   "Aldermoor Road",
+   "Shirley Road",
+   "Lordswood Road",
+   "Green Lane"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northeast on Green Lane.",
+   "name": "Green Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 337,
+   "duration": 68,
+   "location": [
+    50.93286,
+    -1.455354
+   ]
+  },
+  {
+   "instruction": "Turn right onto Romsey Road/A3057.",
+   "name": "Romsey Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 68,
+   "duration": 8,
+   "location": [
+    50.934573,
+    -1.451392
+   ]
+  },
+  {
+   "instruction": "Turn left onto Ashmead Road.",
+   "name": "Ashmead Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 286,
+   "duration": 40,
+   "location": [
+    50.934053,
+    -1.45088
+   ]
+  },
+  {
+   "instruction": "Turn left onto Rownhams Road.",
+   "name": "Rownhams Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 278,
+   "duration": 54,
+   "location": [
+    50.935072,
+    -1.447154
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Rownhams Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.937555,
+    -1.446717
+   ]
+  },
+  {
+   "instruction": "Drive north on Rownhams Road.",
+   "name": "Rownhams Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 50,
+   "duration": 9,
+   "location": [
+    50.937555,
+    -1.446717
+   ]
+  },
+  {
+   "instruction": "Turn left onto Alder Road.",
+   "name": "Alder Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 40,
+   "duration": 15,
+   "location": [
+    50.937936,
+    -1.446461
+   ]
+  },
+  {
+   "instruction": "Turn right onto Aldermoor Road.",
+   "name": "Aldermoor Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 128,
+   "duration": 16,
+   "location": [
+    50.938276,
+    -1.446629
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Aldermoor Road.",
+   "name": "Aldermoor Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 769,
+   "duration": 72,
+   "location": [
+    50.938754,
+    -1.445
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Aldermoor Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.940937,
+    -1.434678
+   ]
+  },
+  {
+   "instruction": "Drive east on Aldermoor Road.",
+   "name": "Aldermoor Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 370,
+   "duration": 40,
+   "location": [
+    50.940937,
+    -1.434678
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Aldermoor Road.",
+   "name": "Aldermoor Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 188,
+   "duration": 23,
+   "location": [
+    50.94052,
+    -1.42955
+   ]
+  },
+  {
+   "instruction": "Turn left onto Coxford Road.",
+   "name": "Coxford Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 93,
+   "duration": 35,
+   "location": [
+    50.939075,
+    -1.428743
+   ]
+  },
+  {
+   "instruction": "Turn right onto Lordswood Road.",
+   "name": "Lordswood Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 322,
+   "duration": 39,
+   "location": [
+    50.939762,
+    -1.427991
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lordswood Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.937746,
+    -1.424724
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Lordswood Road.",
+   "name": "Lordswood Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 442,
+   "duration": 80,
+   "location": [
+    50.937746,
+    -1.424724
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hill Lane.",
+   "name": "Hill Lane",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 50,
+   "duration": 9,
+   "location": [
+    50.935787,
+    -1.419796
+   ]
+  },
+  {
+   "instruction": "Turn right onto Highclere Road.",
+   "name": "Highclere Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 196,
+   "duration": 39,
+   "location": [
+    50.936215,
+    -1.41999
+   ]
+  },
+  {
+   "instruction": "Turn left onto Thornhill Road.",
+   "name": "Thornhill Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 62,
+   "duration": 12,
+   "location": [
+    50.937409,
+    -1.417958
+   ]
+  },
+  {
+   "instruction": "Turn left.",
+   "name": "",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 129,
+   "duration": 26,
+   "location": [
+    50.937822,
+    -1.418551
+   ]
+  },
+  {
+   "instruction": "Move left onto Hill Lane.",
+   "name": "Hill Lane",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 103,
+   "duration": 28,
+   "location": [
+    50.937017,
+    -1.419869
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hill Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.936097,
+    -1.419941
+   ]
+  },
+  {
+   "instruction": "Drive south on Hill Lane.",
+   "name": "Hill Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 208,
+   "duration": 112,
+   "location": [
+    50.936097,
+    -1.419941
+   ]
+  },
+  {
+   "instruction": "Enter Hollybrook Roundabout and take the 2nd exit onto Hill Lane/A35.",
+   "name": "Hill Lane",
+   "type": "rotary",
+   "modifier": "left",
+   "distance": 772,
+   "duration": 143,
+   "location": [
+    50.934343,
+    -1.418964
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hill Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.927704,
+    -1.41609
+   ]
+  },
+  {
+   "instruction": "Drive south on Hill Lane.",
+   "name": "Hill Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 723,
+   "duration": 87,
+   "location": [
+    50.927704,
+    -1.41609
+   ]
+  },
+  {
+   "instruction": "Turn right onto Wilton Road.",
+   "name": "Wilton Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 222,
+   "duration": 31,
+   "location": [
+    50.921354,
+    -1.415326
+   ]
+  },
+  {
+   "instruction": "Turn left onto South View Road.",
+   "name": "South View Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 51,
+   "duration": 14,
+   "location": [
+    50.92177,
+    -1.418392
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "South View Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.921453,
+    -1.418913
+   ]
+  },
+  {
+   "instruction": "Drive southwest on South View Road.",
+   "name": "South View Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 187,
+   "duration": 32,
+   "location": [
+    50.921453,
+    -1.418913
+   ]
+  },
+  {
+   "instruction": "Turn left onto St James Road.",
+   "name": "St James Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 40,
+   "duration": 6,
+   "location": [
+    50.920325,
+    -1.420889
+   ]
+  },
+  {
+   "instruction": "Turn right onto Malmesbury Road.",
+   "name": "Malmesbury Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 568,
+   "duration": 111,
+   "location": [
+    50.920036,
+    -1.420548
+   ]
+  },
+  {
+   "instruction": "Turn right onto Shirley Road/A3057.",
+   "name": "Shirley Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 164,
+   "duration": 27,
+   "location": [
+    50.916365,
+    -1.425752
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Shirley Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.917503,
+    -1.427241
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Shirley Road/A3057. Continue on A3057.",
+   "name": "Shirley Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 976,
+   "duration": 200,
+   "location": [
+    50.917503,
+    -1.427241
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Shirley Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.924258,
+    -1.436088
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Romsey Road/A3057.",
+   "name": "Romsey Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 978,
+   "duration": 170,
+   "location": [
+    50.924258,
+    -1.436088
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Romsey Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.929598,
+    -1.446806
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Romsey Road/A3057.",
+   "name": "Romsey Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 641,
+   "duration": 98,
+   "location": [
+    50.929598,
+    -1.446806
+   ]
+  },
+  {
+   "instruction": "Turn left onto Green Lane.",
+   "name": "Green Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 337,
+   "duration": 47,
+   "location": [
+    50.934573,
+    -1.451392
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Green Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    50.93286,
+    -1.455354
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "453 geometry points over 10 connected sections; largest checkpoint snap 4.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T02:01:36Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T02:01:36Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "28 min, 6.1 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T02:01:36Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 11 signal-controlled junctions, 19 turns, 2 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T02:01:36Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T02:01:36Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "11 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T02:01:36Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T02:01:36Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 1% of its own roads; shares 82% with southampton-maybush-g06",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T02:02:04Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    50.934573,
+    -1.451392
+   ],
+   "missedInstruction": "Turn right onto Romsey Road/A3057.",
+   "wrongExitBearing": 327,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 195,
+   "connectorMetres": 1678,
+   "connector": "_g{uH|pzG_CtBmAfAiA`AGDGFc@^kEbEUPOLIHg@b@QNSNe@p@GLGNGVEZH^BP@Z@TEVG\\O`@KNOJE@KD[?UIOMKMIUIYI_@GSCa@A_@@MB[J]JQNSNIHCJCH?NBJDXBX?ZKl@YROPOf@c@HINMTQjEcEb@_@FGFEhAaAlAgAEQc@cCeEkU_AoECM?M?[cAI"
+  },
+  {
+   "at": [
+    50.938276,
+    -1.446629
+   ],
+   "missedInstruction": "Turn right onto Aldermoor Road.",
+   "wrongExitBearing": 251,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 208,
+   "connectorMetres": 1706,
+   "connector": "az{uHluyGT~A@XIHC@}ArAMLy@v@iAbAMFSFKRILMP{@z@c@^OLIDIJIL?DABAFEDE@A?A?ECCCAEAG?G?EBGBEBCD?B?BBHAD?J?HENMb@_@z@{@LQHMJSRGLGhAcAx@w@LM|AsABAHIAY{@_GAOG[QiACUa@iCO_@KOECCEAGAG@I@EA_@Aa@MmAOmAIm@E[a@oCAGm@eEOgAO}@SwAAIa@iCOcAG_@CMk@cDIe@Ga@m@aEk@gEScBGy@Ac@?a@?Q@O"
+  },
+  {
+   "at": [
+    50.936215,
+    -1.41999
+   ],
+   "missedInstruction": "Turn right onto Highclere Road.",
+   "wrongExitBearing": 1,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 79,
+   "connectorMetres": 431,
+   "connector": "uq{uHlitGu@GEM{@cBMUc@{@Q]MMKWJGJMR_@d@_AzBhE\\l@Zj@Rb@NXLVDL?LVI"
+  },
+  {
+   "at": [
+    50.92177,
+    -1.418392
+   ],
+   "missedInstruction": "Turn left onto South View Road.",
+   "wrongExitBearing": 300,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 197,
+   "connectorMetres": 1091,
+   "connector": "{uxuHldtGWx@f@bAj@fA`@v@^v@\\v@Xz@Tx@BLVWHI^a@FGPQTUXY\\]LSJQNDH@Z?|@F`@P`@TZZLPNTZr@JRhBfEx@fBp@zAXp@bAzB??pCpGkA`BMPu@dAEHGH]f@W\\OT"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 96,
+  "loopRadiusMetres": 2755,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    50.937822,
+    -1.418551
+   ],
+   [
+    50.920036,
+    -1.420548
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "southampton-maybush-g01": 0.204,
+  "southampton-maybush-g02": 0.061,
+  "southampton-maybush-g03": 0.294,
+  "southampton-maybush-g04": 0.246,
+  "southampton-maybush-g06": 0.816,
+  "southampton-maybush-g07": 0.081,
+  "southampton-maybush-g08": 0.055,
+  "southampton-maybush-g09": 0.146,
+  "southampton-maybush-g10": 0.0,
+  "southampton-maybush-g11": 0.0,
+  "southampton-maybush-g12": 0.0,
+  "southampton-maybush-g13": 0.0,
+  "southampton-maybush-g14": 0.0,
+  "southampton-maybush-g15": 0.0
+ },
+ "classification": "ready_for_review",
+ "reasons": [
+  "Advisory \u00b7 Similarity to other routes and self-repetition: repeats 1% of its own roads; shares 82% with southampton-maybush-g06"
+ ],
+ "score": 67.8,
+ "version": 1,
+ "generatedAt": "2026-12-23T02:02:04Z"
+}

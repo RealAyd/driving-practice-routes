@@ -1,0 +1,718 @@
+{
+ "id": "oxford-cowley-g14",
+ "centreId": "oxford-cowley",
+ "vehicle": "car",
+ "sector": 312,
+ "title": "Oxford Road and Hollow Way",
+ "distanceMetres": 9704,
+ "durationSeconds": 2136,
+ "geometry": "{sxzHrtiFUt@[~@y@lCi@lBIVYx@ENnArAlBfBZ\\rCtC^Z`Ap@NHFDDBNHRLNHPJDBDBRN\\VHFRLLHp@f@LJFBDD^VPL^XPJn@d@DBTNVPx@j@j@`@f@Z\\Vp@f@JF`@ZLHHDNLVP@?t@f@FDnBtATPB@`@Xl@`@FDJFLJMl@Kf@Kt@G^ANOlBCVE`@K|@Iv@Il@Of@AFIXK|@KlAMh@s@zBo@jBITSd@Ob@_A~BU^W\\MNSRUTc@h@_@f@gAlBQ^ILo@bAq@lAKPg@|@Yd@EFEH[f@U\\A@ADyC`Fg@x@c@r@[n@i@xAGPs@jBUj@}@tBIPq@hAa@r@W^_@j@g@r@_AnAQVSZ{@fAu@|@UZEFSVgAzAYd@Ud@}@`BS`@S\\??W`@u@dAGFONWXa@Z[VEFGFCDA@MVIPIPe@~AQj@W|@[|@GVGRAFCFSj@ELGLUn@e@vAOb@GPMb@a@pAGTe@`BK\\YhAWhAK`@AFADa@pB]dBKb@g@bCGZI`@Op@YzAO`ACHAHCJKVAHe@zBId@]~AS`A?BG\\CNIn@SbBYxBu@`DW`AWt@Wr@ABGVAFEH@FAVAFEHEFOLGDEFE@C?CAEEAECE?GAG?O?M@]?S?GBa@@I@a@BYDcA@O@y@Ac@MmAMeBIy@AOEa@?GO}AEk@Gc@Ee@CUCQIk@Ic@I_@G_@Oi@K]]aAACKUJW@I@KFo@L_A\\sBTq@Vq@Rg@BGTo@Na@^aAPc@DUFSNq@DUHo@Hs@Bq@B}@@w@BeA?k@@eB?cB?MAUAmAA_AA_@AQCkACi@MuCIwCIwBAYCYEs@G_AMy@m@sCc@kBI_@ScACK?WGACECGAIa@y@ISaE}H[k@KUS_@IQYs@Oe@G]Q{@Mo@@K?IEa@Ia@AGACQgAGa@UoA{@iFGi@WoBGw@Gw@GiAA]?]DwAJ{DLgD@UDk@?GR}CBq@DcA@K@m@@y@?GFoE@aB??@{D?gECqD?aB?m@?i@?K?K?u@Co@AMAW?CAi@Aa@I}BE{AAwAAu@C{HEaFCeDGAe@Eg@@oBN@dEz@fB@pADnJ?HnCI@vADzAH|B@`@@h@?B@V@LBn@ZKFAHCdAS^IZEZGb@IHAb@I~@QXGf@K\\IHAl@QjA]f@Qj@Uh@Up@[XOj@[x@c@n@]RMnAs@d@Wt@c@xCaBb@Yv@c@RMbAk@~@i@JIlA_Av@q@^[HEJEVKNN~B~BVVFHFDZZr@r@h@h@f@f@JLHHdCfCHHJJDOXy@HWh@mBx@mCZ_ATu@",
+ "selfOverlap": 0.023,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 51.740941,
+   "longitude": -1.201544,
+   "heading": 303.6
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 51.735704,
+   "longitude": -1.209022,
+   "heading": 205.3
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 51.737667,
+   "longitude": -1.219046,
+   "heading": 316.7
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 51.744018,
+   "longitude": -1.228616,
+   "heading": 318.2
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 51.748767,
+   "longitude": -1.240158,
+   "heading": 295.8
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 51.750514,
+   "longitude": -1.236052,
+   "heading": 127.8
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 51.752276,
+   "longitude": -1.222074,
+   "heading": 44.9
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 51.753233,
+   "longitude": -1.210126,
+   "heading": 91.7
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 51.754145,
+   "longitude": -1.201762,
+   "heading": 268.4
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 51.748087,
+   "longitude": -1.203722,
+   "heading": 158.2
+  },
+  {
+   "name": "Oxford (Cowley) test centre",
+   "latitude": 51.740941,
+   "longitude": -1.201544,
+   "heading": 123.6
+  }
+ ],
+ "contentHash": "bff2e717d15be489",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 9,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 6,
+  "rightTurns": 4,
+  "uTurns": 0,
+  "centreUTurns": 0,
+  "startRoad": "James Wolfe Road",
+  "roadClassMetres": {
+   "secondary": 5358,
+   "tertiary": 3091,
+   "street": 743,
+   "primary": 512,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 8030,
+   "30 mph": 1675
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Oxford Road",
+   "Hollow Way",
+   "Cowley Road",
+   "Warneford Lane",
+   "The Slade",
+   "Morrell Avenue"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northwest on James Wolfe Road.",
+   "name": "James Wolfe Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 194,
+   "duration": 60,
+   "location": [
+    51.740941,
+    -1.201544
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hollow Way/B4495.",
+   "name": "Hollow Way",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 777,
+   "duration": 208,
+   "location": [
+    51.741902,
+    -1.203883
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hollow Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.735704,
+    -1.209022
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Hollow Way/B4495.",
+   "name": "Hollow Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 220,
+   "duration": 101,
+   "location": [
+    51.735704,
+    -1.209022
+   ]
+  },
+  {
+   "instruction": "Turn right onto Oxford Road/B480.",
+   "name": "Oxford Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 751,
+   "duration": 176,
+   "location": [
+    51.733915,
+    -1.210366
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Oxford Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.737667,
+    -1.219046
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Oxford Road/B480. Continue on B480.",
+   "name": "Oxford Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 966,
+   "duration": 151,
+   "location": [
+    51.737667,
+    -1.219046
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Oxford Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.743987,
+    -1.228571
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Cowley Road/B480.",
+   "name": "Cowley Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 975,
+   "duration": 254,
+   "location": [
+    51.743987,
+    -1.228571
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cowley Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.748767,
+    -1.240158
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Cowley Road/B480.",
+   "name": "Cowley Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 296,
+   "duration": 138,
+   "location": [
+    51.748767,
+    -1.240158
+   ]
+  },
+  {
+   "instruction": "Enter The Plain and take the 4th exit onto St Clements Street/A420.",
+   "name": "St Clements Street",
+   "type": "rotary",
+   "modifier": "left",
+   "distance": 512,
+   "duration": 117,
+   "location": [
+    51.749929,
+    -1.243992
+   ]
+  },
+  {
+   "instruction": "Turn right onto Morrell Avenue.",
+   "name": "Morrell Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 162,
+   "duration": 28,
+   "location": [
+    51.751176,
+    -1.238122
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Morrell Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.750514,
+    -1.236052
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Morrell Avenue.",
+   "name": "Morrell Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 829,
+   "duration": 94,
+   "location": [
+    51.750514,
+    -1.236052
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Warneford Lane.",
+   "name": "Warneford Lane",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 252,
+   "duration": 33,
+   "location": [
+    51.750703,
+    -1.22467
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Warneford Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.752276,
+    -1.222074
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Warneford Lane.",
+   "name": "Warneford Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 861,
+   "duration": 151,
+   "location": [
+    51.752276,
+    -1.222074
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Warneford Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.753233,
+    -1.21011
+   ]
+  },
+  {
+   "instruction": "Drive east on Old Road.",
+   "name": "Old Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 712,
+   "duration": 157,
+   "location": [
+    51.753233,
+    -1.21011
+   ]
+  },
+  {
+   "instruction": "Turn left onto Quarry Road.",
+   "name": "Quarry Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 111,
+   "duration": 19,
+   "location": [
+    51.753469,
+    -1.199787
+   ]
+  },
+  {
+   "instruction": "Turn left onto York Avenue.",
+   "name": "York Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 146,
+   "duration": 50,
+   "location": [
+    51.754465,
+    -1.199839
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "York Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.754145,
+    -1.201762
+   ]
+  },
+  {
+   "instruction": "Drive west on York Avenue.",
+   "name": "York Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 130,
+   "duration": 39,
+   "location": [
+    51.754145,
+    -1.201762
+   ]
+  },
+  {
+   "instruction": "Turn left onto York Road.",
+   "name": "York Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 80,
+   "duration": 22,
+   "location": [
+    51.754112,
+    -1.203654
+   ]
+  },
+  {
+   "instruction": "Turn right onto Old Road.",
+   "name": "Old Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 163,
+   "duration": 49,
+   "location": [
+    51.753394,
+    -1.203597
+   ]
+  },
+  {
+   "instruction": "Turn left onto The Slade/B4495.",
+   "name": "The Slade",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 597,
+   "duration": 107,
+   "location": [
+    51.753245,
+    -1.205955
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "The Slade",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.748087,
+    -1.203722
+   ]
+  },
+  {
+   "instruction": "Drive south on The Slade/B4495.",
+   "name": "The Slade",
+   "type": "depart",
+   "modifier": "",
+   "distance": 433,
+   "duration": 80,
+   "location": [
+    51.748087,
+    -1.203722
+   ]
+  },
+  {
+   "instruction": "Turn right onto Hollow Way/B4495.",
+   "name": "Hollow Way",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 344,
+   "duration": 45,
+   "location": [
+    51.744523,
+    -1.201236
+   ]
+  },
+  {
+   "instruction": "Turn left onto James Wolfe Road.",
+   "name": "James Wolfe Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 194,
+   "duration": 58,
+   "location": [
+    51.741902,
+    -1.203883
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "James Wolfe Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    51.740941,
+    -1.201544
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "459 geometry points over 10 connected sections; largest checkpoint snap 4.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T02:01:58Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T02:01:58Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "36 min, 6.0 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T02:01:58Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 9 signal-controlled junctions, 10 turns, 2 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T02:01:58Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "warn",
+   "detail": "0 closed segment(s) and 2 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T02:01:58Z",
+   "blocking": true,
+   "incidents": [
+    {
+     "type": "construction",
+     "description": "B480 Cowley Road: gas main work at Marsh Road",
+     "start": "2026-12-21T09:12:00Z",
+     "end": "2026-12-28T23:59:00Z"
+    },
+    {
+     "type": "construction",
+     "description": "Quarry Road: gas main work between Old Road and Margaret Road",
+     "start": "2026-11-30T14:45:00Z",
+     "end": "2027-03-05T23:59:00Z"
+    }
+   ]
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "11 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T02:01:58Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T02:01:58Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 2% of its own roads; shares 73% with oxford-cowley-g15",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T02:02:04Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    51.733915,
+    -1.210366
+   ],
+   "missedInstruction": "Turn right onto Oxford Road/B480.",
+   "wrongExitBearing": 120,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 317,
+   "connectorMetres": 1395,
+   "connector": "cfwzHdgkFDQ^kA^iA`@iAh@qA\\w@P_@\\m@FGDIPu@EO?OAIBUHSLKL?PJHNBP?L?HERIPMHK?i@^EHGF]l@Q^]v@i@pAa@hA_@hA_@jAEPKZa@pAMd@Ml@Kf@Kt@G^ANOlBCVE`@K|@Iv@Il@Of@AFIXK|@KlAMh@s@zBo@jBITSd@Ob@_A~BU^W\\MNSRUTc@h@_@f@gAlBQ^ILo@bAq@lA"
+  },
+  {
+   "at": [
+    51.753469,
+    -1.199787
+   ],
+   "missedInstruction": "Turn left onto Quarry Road.",
+   "wrongExitBearing": 92,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 9,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn"
+  },
+  {
+   "at": [
+    51.754112,
+    -1.203654
+   ],
+   "missedInstruction": "Turn left onto York Road.",
+   "wrongExitBearing": 358,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 9,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 9,
+   "reason": "legal forward connector to checkpoint 9",
+   "connectorSeconds": 217,
+   "connectorMetres": 987,
+   "connector": "qi{zHdbjF_BFZxBRpADTRhADRFJJFJ@NCp@a@FAL?JFHHFRd@dC@NDRt@e@BCBABAFENKJCZKFAHCdAS^IZEZGb@IHAb@I~@QXGf@K\\IHAl@QjA]f@Qj@Uh@Up@[XOj@[x@c@n@]RMnAs@"
+  },
+  {
+   "at": [
+    51.753245,
+    -1.205955
+   ],
+   "missedInstruction": "Turn left onto The Slade/B4495.",
+   "wrongExitBearing": 270,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 346,
+   "connectorMetres": 1796,
+   "connector": "w`{zHtujF?xABpD?fEAzDF?nACtBGLA\\AH@D?DBDDBFBFDH@FBND\\@NBJBHDFFHFDD@F?j@@TAR?D?BADADCDCDEDGDK@EBK@IBO?I?IAKAIAMAMGSGUIUGSCIEQCMCKC_@C]?S?_@@s@CmDAy@AME{@E{@[gEAYAQAMYF_APc@HI@c@H[F[D_@HeARIBG@[JCo@AMAW?CAi@Aa@I}BE{AAwAAu@C{HEaFCeDGAe@Eg@@oBN@dEz@fB@pA"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 312,
+  "loopRadiusMetres": 1378,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    51.739286,
+    -1.221428
+   ],
+   [
+    51.753096,
+    -1.219309
+   ],
+   [
+    51.75344,
+    -1.201028
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "oxford-cowley-g01": 0.084,
+  "oxford-cowley-g02": 0.177,
+  "oxford-cowley-g03": 0.0,
+  "oxford-cowley-g04": 0.0,
+  "oxford-cowley-g05": 0.0,
+  "oxford-cowley-g06": 0.0,
+  "oxford-cowley-g07": 0.0,
+  "oxford-cowley-g08": 0.029,
+  "oxford-cowley-g09": 0.029,
+  "oxford-cowley-g10": 0.045,
+  "oxford-cowley-g11": 0.045,
+  "oxford-cowley-g12": 0.287,
+  "oxford-cowley-g13": 0.2,
+  "oxford-cowley-g15": 0.729
+ },
+ "classification": "needs_investigation",
+ "reasons": [
+  "Closures and roadworks: 0 closed segment(s) and 2 incident(s) reported (construction). UK street-works registers (e.g. one.network) are not consulted; recheck before driving"
+ ],
+ "score": 58.1,
+ "version": 1,
+ "generatedAt": "2026-12-23T02:02:04Z"
+}
