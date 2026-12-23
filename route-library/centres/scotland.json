@@ -819,8 +819,8 @@
     -5.136887
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Mayish Road",
-   "status": "needs_review",
+   "road": "Market Road",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -865,8 +865,9 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Market Road",
-   "notes": "road: generation failed 2026-12-23: no 'Mayish Road' in OpenStreetMap or Mapbox within 600 m. The finder position is on Market Road (OSM way 318946739, service road; Mapbox 'Market Rd' 10 m away). Owner to confirm the start road (Market Road?) before generating.",
-   "previousNotes": "road: OSM nearest road at the pin is 'Market Road', a different street; kept 'Mayish Road' from the address. Unconfirmed in OSM: Nominatim search finds no Mayish Road in Brodick (only the residential roads West Mayish and Mid Mayish, about 1 km west) and no Royal Mail delivery office near the pin."
+   "notes": "road: owner decision 2026-12-23: routes start on Market Road. 'Mayish Road' (GOV.UK address) is not in OpenStreetMap or Mapbox; the finder position is on Market Road (OSM way 318946739, a service road; Mapbox 'Market Rd' 10 m away).",
+   "previousNotes": "road: OSM nearest road at the pin is 'Market Road', a different street; kept 'Mayish Road' from the address. Unconfirmed in OSM: Nominatim search finds no Mayish Road in Brodick (only the residential roads West Mayish and Mid Mayish, about 1 km west) and no Royal Mail delivery office near the pin.",
+   "previousRoad": "Mayish Road"
   },
   {
    "id": "buckie",
@@ -1066,8 +1067,8 @@
     -3.936183
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Buchan Street",
-   "status": "needs_review",
+   "road": "B736",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -1112,8 +1113,9 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "B736",
-   "notes": "road: generation failed 2026-12-23: no 'Buchan Street' in OpenStreetMap or Mapbox within 600 m. The finder position is on the B736 (OSM way 833922378, secondary; Mapbox 'Buchan Brig' 85 m away). Owner to confirm the start road (B736?) before generating.",
-   "previousNotes": "road: OSM nearest road at the pin is the B736, a different road; kept 'Buchan Street' from the address. Unconfirmed in OSM: Nominatim search finds no Buchan Street in Castle Douglas."
+   "notes": "road: owner decision 2026-12-23: routes start on the B736. 'Buchan Street' (GOV.UK address) is not in OpenStreetMap or Mapbox; the finder position is on the B736 (OSM way 833922378; Mapbox 'Buchan Brig' 85 m away).",
+   "previousNotes": "road: OSM nearest road at the pin is the B736, a different road; kept 'Buchan Street' from the address. Unconfirmed in OSM: Nominatim search finds no Buchan Street in Castle Douglas.",
+   "previousRoad": "Buchan Street"
   },
   {
    "id": "crieff",
