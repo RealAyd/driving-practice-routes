@@ -23,7 +23,7 @@ jobs:
 
   generate:
     needs: tests
-    if: contains(github.event.head_commit.message, '[generate') || contains(github.event.head_commit.message, '[revalidate')
+    if: contains(github.event.head_commit.message, '[generate') || contains(github.event.head_commit.message, '[revalidate') || contains(github.event.head_commit.message, '[basemaps')
     runs-on: ubuntu-latest
     timeout-minutes: 150
     # One generation at a time: the monthly Mapbox cap counts the request logs
@@ -86,6 +86,20 @@ jobs:
         run: |
           LIB=$(python3 -c "import sys; from routegen.vehicles import get; print(get(sys.argv[2]).library_id(sys.argv[1]))" "${{ steps.request.outputs.centre }}" "${{ steps.request.outputs.vehicle }}")
           python3 -m routegen basemap --centre "$LIB"
+      - name: Fetch missing OpenStreetMap review maps (no Mapbox requests)
+        # [basemaps] retries every library whose review map failed (Overpass
+        # timeouts in a batch), one at a time to be polite to Overpass.
+        if: contains(github.event.head_commit.message, '[basemaps')
+        run: |
+          : > basemaps.txt
+          for d in route-library/*/; do
+            n=$(basename "$d")
+            if [ -f "$d/library.json" ] && [ ! -f "$d/basemap.json" ]; then
+              if python3 -m routegen basemap --centre "$n"; then echo "$n ok" >> basemaps.txt; else echo "$n failed" >> basemaps.txt; fi
+              sleep 5
+            fi
+          done
+          python3 -c "import json; print(json.dumps({'basemaps': [l.split() for l in open('basemaps.txt')]}))" | tee generation-summary.json
       - name: Keep only the files this run changed
         if: always()
         run: |
