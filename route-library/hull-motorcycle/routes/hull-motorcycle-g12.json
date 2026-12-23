@@ -1,0 +1,759 @@
+{
+ "id": "hull-motorcycle-g12",
+ "centreId": "hull",
+ "vehicle": "motorcycle",
+ "sector": 264,
+ "title": "Beverley Road and Greenwood Avenue",
+ "distanceMetres": 12508,
+ "durationSeconds": 1890,
+ "geometry": "imdgIvp`AIfEEbBInEEnCCt@APGjCIvDCd@YjGSnEI`DQvFAr@IfDAPAbAEzBC|ACfAEfDCzBAzBAhACt@?f@Cv@EtBEvCAvAAz@f@@r@B~@Ml@OpAc@`Bu@h@WpAu@lCoARMn@]p@_@TMnAq@d@W~A{@d@W^SlBmApAy@~Ao@?fAJbBRvA??l@xCPx@nAlGLv@r@vDb@~BTdAZlABAF@BB@B@F?BDDr@Xx@`@t@\\j@Zz@d@hAj@nEtBB@ZPzFpCNHpAp@ZLx@b@j@Xn@^HDl@VNFn@X^NNFf@Tf@RLFl@V`A\\pCdAHEBGBS?bAXjHBv@DhBz@lWBz@VfINnKDtABrABz@PjB@^M?g@D}B@eBHgAJqAFG@uABiBHuBVWBgBRc@DoCZQB}C\\eD^yBVsAPWBy@JgCXg@JS@cAJk@RUHe@\\MPSl@qApGgAjFi@dCMn@IZmA~FWbAYxAeAhDw@hB}@bBc@BqAFsAFcEPwJb@aBHy@FwBHkBNO@OFSRENEHEFIBK@IGEGEIMKUEEB]Ja@FeB`@aGnAmCl@YHoAXkCh@}AXKBiEz@kCj@kBb@aGlAe@HGLBRCPILMBIEACCGAGAG@USKq@_A[c@aEuFqBuC_AkBe@kAk@qBi@iCKi@SkBIw@E}@C[Eu@CqAByD?e@BcD@{A@yBD_E?e@DoDDqG@eBBiCHeJFuKFaI@cA@uC@mBBeB???S?G@gB?}@FgIFsEByC@{AAuC@o@f@[TQfA{@l@]tAs@t@]pA]ZIlAc@DAPCd@GV?f@NJDfAXbBMbAIfASr@Mp@KREr@YLG~BcA|EgB`A_@~Bc@l@Al@AjBi@JEVIj@SNC~B{@bAYlCy@~Bs@VIFAXI`@MVGp@I\\@`@@@{@@wADwCDuBBw@?g@Bu@@iA@{BB{BDgDBgAB}AD{B@cA@QHgD@s@PwFHaDRoEXkGBe@HwDFkC@QBu@DoCHoEDcBHgE",
+ "selfOverlap": 0.037,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 53.76741,
+   "longitude": -0.33564,
+   "heading": 275.3
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 53.768325,
+   "longitude": -0.351396,
+   "heading": 274.1
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 53.761462,
+   "longitude": -0.351439,
+   "heading": 248.9
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 53.754295,
+   "longitude": -0.359827,
+   "heading": 200.6
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 53.750885,
+   "longitude": -0.371901,
+   "heading": 264.6
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 53.759203,
+   "longitude": -0.374618,
+   "heading": 353.2
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 53.765879,
+   "longitude": -0.38324,
+   "heading": 356.8
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 53.775049,
+   "longitude": -0.385226,
+   "heading": 349.8
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 53.78226,
+   "longitude": -0.380238,
+   "heading": 79.6
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 53.781954,
+   "longitude": -0.364408,
+   "heading": 93.0
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 53.776168,
+   "longitude": -0.356667,
+   "heading": 162.9
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 53.768325,
+   "longitude": -0.351396,
+   "heading": 94.1
+  },
+  {
+   "name": "Hull test centre",
+   "latitude": 53.76741,
+   "longitude": -0.33564,
+   "heading": 95.3
+  }
+ ],
+ "contentHash": "2e3b986a6df18786",
+ "situations": {
+  "roundabouts": 4,
+  "trafficSignals": 18,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 3,
+  "rightTurns": 5,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 7188,
+   "primary": 4734,
+   "secondary": 587,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "30 mph": 12440
+  },
+  "unknownSpeedLimitMetres": 69,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Clough Road",
+   "Beverley Road",
+   "Greenwood Avenue",
+   "Chanterlands Avenue",
+   "Hall Road",
+   "Princes Avenue"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive west on Clough Road/A1165.",
+   "name": "Clough Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1042,
+   "duration": 146,
+   "location": [
+    53.76741,
+    -0.33564
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Clough Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.768325,
+    -0.351396
+   ]
+  },
+  {
+   "instruction": "Drive west on Clough Road/A1165.",
+   "name": "Clough Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 157,
+   "duration": 64,
+   "location": [
+    53.768325,
+    -0.351396
+   ]
+  },
+  {
+   "instruction": "Turn left onto Beverley Road/A1079.",
+   "name": "Beverley Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 798,
+   "duration": 146,
+   "location": [
+    53.768425,
+    -0.35377
+   ]
+  },
+  {
+   "instruction": "Turn right onto Queens Road.",
+   "name": "Queens Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 88,
+   "duration": 9,
+   "location": [
+    53.761625,
+    -0.350151
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Queens Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.761459,
+    -0.351451
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Queens Road.",
+   "name": "Queens Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 367,
+   "duration": 45,
+   "location": [
+    53.761459,
+    -0.351451
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Princes Avenue.",
+   "name": "Princes Avenue",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 674,
+   "duration": 103,
+   "location": [
+    53.759984,
+    -0.356442
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Princes Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.754295,
+    -0.359827
+   ]
+  },
+  {
+   "instruction": "Drive south on Princes Avenue.",
+   "name": "Princes Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 302,
+   "duration": 66,
+   "location": [
+    53.754295,
+    -0.359827
+   ]
+  },
+  {
+   "instruction": "Turn left onto Spring Bank.",
+   "name": "Spring Bank",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 16,
+   "duration": 1,
+   "location": [
+    53.751697,
+    -0.361135
+   ]
+  },
+  {
+   "instruction": "Turn right onto Spring Bank West.",
+   "name": "Spring Bank West",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 725,
+   "duration": 91,
+   "location": [
+    53.751606,
+    -0.360968
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Spring Bank West",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.750885,
+    -0.371901
+   ]
+  },
+  {
+   "instruction": "Drive west on Spring Bank West.",
+   "name": "Spring Bank West",
+   "type": "depart",
+   "modifier": "",
+   "distance": 95,
+   "duration": 23,
+   "location": [
+    53.750885,
+    -0.371901
+   ]
+  },
+  {
+   "instruction": "Turn right onto Chanterlands Avenue.",
+   "name": "Chanterlands Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 947,
+   "duration": 135,
+   "location": [
+    53.750735,
+    -0.373319
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Chanterlands Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.759203,
+    -0.374618
+   ]
+  },
+  {
+   "instruction": "Drive north on Chanterlands Avenue.",
+   "name": "Chanterlands Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 208,
+   "duration": 23,
+   "location": [
+    53.759203,
+    -0.374618
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto Bricknell Avenue.",
+   "name": "Bricknell Avenue",
+   "type": "roundabout",
+   "modifier": "straight",
+   "distance": 612,
+   "duration": 79,
+   "location": [
+    53.761035,
+    -0.375178
+   ]
+  },
+  {
+   "instruction": "Move right onto Fairfax Avenue.",
+   "name": "Fairfax Avenue",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 221,
+   "duration": 32,
+   "location": [
+    53.763893,
+    -0.38305
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Fairfax Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.765879,
+    -0.38324
+   ]
+  },
+  {
+   "instruction": "Drive north on Fairfax Avenue.",
+   "name": "Fairfax Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 456,
+   "duration": 54,
+   "location": [
+    53.765879,
+    -0.38324
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Hall Road.",
+   "name": "Hall Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 587,
+   "duration": 77,
+   "location": [
+    53.769945,
+    -0.383786
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hall Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.775049,
+    -0.385226
+   ]
+  },
+  {
+   "instruction": "Drive north on Hall Road.",
+   "name": "Hall Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 428,
+   "duration": 66,
+   "location": [
+    53.775049,
+    -0.385226
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 4th exit onto Greenwood Avenue.",
+   "name": "Greenwood Avenue",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 615,
+   "duration": 61,
+   "location": [
+    53.778816,
+    -0.386437
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Greenwood Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.78226,
+    -0.380238
+   ]
+  },
+  {
+   "instruction": "Drive east on Greenwood Avenue.",
+   "name": "Greenwood Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1045,
+   "duration": 114,
+   "location": [
+    53.78226,
+    -0.380238
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Greenwood Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.781953,
+    -0.364373
+   ]
+  },
+  {
+   "instruction": "Drive east on Greenwood Avenue.",
+   "name": "Greenwood Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 388,
+   "duration": 87,
+   "location": [
+    53.781953,
+    -0.364373
+   ]
+  },
+  {
+   "instruction": "Turn right onto Beverley Road/A1079.",
+   "name": "Beverley Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 652,
+   "duration": 72,
+   "location": [
+    53.781827,
+    -0.35848
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Beverley Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.776168,
+    -0.356667
+   ]
+  },
+  {
+   "instruction": "Drive south on Beverley Road/A1079.",
+   "name": "Beverley Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 886,
+   "duration": 254,
+   "location": [
+    53.776168,
+    -0.356667
+   ]
+  },
+  {
+   "instruction": "Turn left onto Clough Road/A1165.",
+   "name": "Clough Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 157,
+   "duration": 28,
+   "location": [
+    53.768425,
+    -0.35377
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Clough Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.768325,
+    -0.351396
+   ]
+  },
+  {
+   "instruction": "Drive east on Clough Road/A1165.",
+   "name": "Clough Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1042,
+   "duration": 112,
+   "location": [
+    53.768325,
+    -0.351396
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Clough Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    53.76741,
+    -0.33564
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "329 geometry points over 12 connected sections; largest checkpoint snap 2.3 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T01:38:05Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T01:38:05Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "32 min, 7.8 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T01:38:05Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "4 roundabouts, 18 signal-controlled junctions, 8 turns, 1 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T01:38:05Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T01:38:05Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "13 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 2.3 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T01:38:05Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T01:38:05Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 4% of its own roads; shares 38% with hull-motorcycle-g10",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T01:38:16Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    53.768425,
+    -0.35377
+   ],
+   "missedInstruction": "Turn left onto Beverley Road/A1079.",
+   "wrongExitBearing": 1,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 346,
+   "connectorMetres": 1648,
+   "connector": "_wdgIfbdAE?WFa@LYHG@WH_Cr@mCx@cAXSkCC[KuApIuCb@jGVIFAXI`@MVGp@I\\@`@@f@@r@B~@Ml@OpAc@`Bu@h@WpAu@lCoARMn@]p@_@TMnAq@d@W~A{@d@W^SlBmApAy@~Ao@?fAJbBRvA"
+  },
+  {
+   "at": [
+    53.761625,
+    -0.350151
+   ],
+   "missedInstruction": "Turn right onto Queens Road.",
+   "wrongExitBearing": 68,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 287,
+   "connectorMetres": 1805,
+   "connector": "mjcgIdfcAO_ABm@H[FSKUe@aDoAyHpC{AFb@JhAZ`Cf@`E@h@IVONu@h@Y^GRIZCl@V`BTzAJh@?fAJbBRvAl@xCPx@nAlGLv@r@vDb@~BTdAZlABAF@BB@B@F?BDDr@Xx@`@t@\\j@Zz@d@hAj@nEtBB@ZPzFpCNHpAp@ZLx@b@j@Xn@^"
+  },
+  {
+   "at": [
+    53.750735,
+    -0.373319
+   ],
+   "missedInstruction": "Turn right onto Chanterlands Avenue.",
+   "wrongExitBearing": 266,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 6,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 7,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    53.781827,
+    -0.35848
+   ],
+   "missedInstruction": "Turn right onto Beverley Road/A1079.",
+   "wrongExitBearing": 96,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 10,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 10,
+   "reason": "legal forward connector to checkpoint 10",
+   "connectorSeconds": 121,
+   "connectorMetres": 884,
+   "connector": "yfggI|ydAHqADo@sA[UlFjAZDu@Lh@FLBBLJHDfA{@l@]tAs@t@]pA]ZIlAc@DAPCd@GV?f@NJDfAXbBMbAIfASr@Mp@KREr@Y"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 264,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    53.751433,
+    -0.363555
+   ],
+   [
+    53.782041,
+    -0.368189
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "hull-motorcycle-g01": 0.271,
+  "hull-motorcycle-g02": 0.0,
+  "hull-motorcycle-g03": 0.0,
+  "hull-motorcycle-g04": 0.0,
+  "hull-motorcycle-g05": 0.0,
+  "hull-motorcycle-g06": 0.0,
+  "hull-motorcycle-g07": 0.0,
+  "hull-motorcycle-g08": 0.147,
+  "hull-motorcycle-g09": 0.32,
+  "hull-motorcycle-g10": 0.382,
+  "hull-motorcycle-g11": 0.26,
+  "hull-motorcycle-g13": 0.17,
+  "hull-motorcycle-g14": 0.214,
+  "hull-motorcycle-g15": 0.379
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 73.5,
+ "version": 1,
+ "generatedAt": "2026-12-23T01:38:16Z"
+}
