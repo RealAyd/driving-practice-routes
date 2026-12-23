@@ -1,5 +1,7 @@
 # iPhone acceptance record
 
+For the first real-road missed-turn test, follow [ROAD_ACCEPTANCE_TEST.md](ROAD_ACCEPTANCE_TEST.md). The build-and-prepare steps below predate TestFlight and the embedded token; the case table remains the wider checklist.
+
 Status: not yet executed. Use an iPhone 14 Pro Max if available. Record iOS version, build commit, date, mode and pass/fail for each case. Keep the driver free of phone interaction.
 
 ## Build and prepare

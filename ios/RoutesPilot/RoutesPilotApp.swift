@@ -75,7 +75,7 @@ struct PilotTestingView: View {
                 }
                 if let evidence = model.evidenceURL {
                     ShareLink("Share test event report", item: evidence)
-                    Text("The report contains event times, skipped route distances and checkpoint numbers. It excludes your token and GPS trace.")
+                    Text("The report contains the app build, event times, every spoken message and whether it finished, the road names of reconnection routes, skipped route distances and checkpoint numbers. It excludes your token and GPS trace.")
                         .font(.caption).foregroundStyle(.secondary)
                 }
             }.padding(24)

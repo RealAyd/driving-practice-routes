@@ -57,6 +57,10 @@ public struct PracticeSession: Sendable {
     private var deviationCount = 0
     private var rejoinCount = 0
     private var recoveryStart = 0.0
+    /// Recent positions since the car left the route, in memory only, so a
+    /// connector that sends it back along the same road can be recognised.
+    /// Never stored or exported.
+    private var trail: [Point] = []
 
     public var total: Double { (legOffsets.last ?? 0) + (original.last?.length ?? 0) }
     public var progress: Double { legOffsets[leg] + along }
@@ -83,6 +87,7 @@ public struct PracticeSession: Sendable {
         // After a long GPS gap, reacquire locally; never infer a large jump.
         let dt = min(5, max(0, fix.time - (lastTime ?? fix.time)))
         lastTime = fix.time
+        if phase != .following || deviationCount > 0 { remember(fix.point) }
         switch phase {
         case .planning, .holding: return .none
         case .connecting(let target):
@@ -114,7 +119,7 @@ public struct PracticeSession: Sendable {
                 if end > recoveryStart { skipped.append(.init(fromMetres: recoveryStart, toMetres: end)) }
                 leg = target.leg
                 along = resumed.map { $0.distance <= 20 ? $0.along : 0 } ?? 0
-                self.connector = nil; connectorAlong = 0; phase = .following; resetEvidence()
+                self.connector = nil; connectorAlong = 0; phase = .following; resetEvidence(); trail = []
                 return .rejoined(leg)
             }
             rejoinCount = 0
@@ -126,7 +131,7 @@ public struct PracticeSession: Sendable {
             let path = original[leg]
             let p = path.project(fix.point, window: max(0, along - 35)...min(path.length, along + max(90, dt * 35)))
             if let p, p.distance <= 30, directionMatches(fix, p.bearing, tolerance: 100) {
-                along = max(along, p.along); clearDeviation()
+                along = max(along, p.along); clearDeviation(); trail = []
                 if path.length - along < 18 && fix.point.distance(to: path.points.last!) < 22 {
                     visitedLegs.insert(leg)
                     if leg == original.count - 1 { phase = .finished; return .finished }
@@ -146,7 +151,13 @@ public struct PracticeSession: Sendable {
     }
     private mutating func clearDeviation() { deviationSince = nil; deviationCount = 0 }
     private mutating func resetEvidence() { clearDeviation(); rejoinCount = 0 }
+    private mutating func remember(_ point: Point) {
+        if let last = trail.last, last.distance(to: point) < 3 { return }
+        trail.append(point)
+        if trail.count > 90 { trail.removeFirst(trail.count - 90) }
+    }
     private mutating func recordDeviation(_ fix: Fix) -> SessionEvent {
+        if deviationCount == 0 { remember(fix.point) }
         if deviationSince == nil { deviationSince = fix.time }
         deviationCount += 1
         if deviationCount >= 3 && fix.time - deviationSince! >= 5 {
@@ -171,17 +182,41 @@ public struct PracticeSession: Sendable {
     }
 
     /// The routing service must supply legal driving geometry. These checks reject
-    /// stale starts, excessive endpoint snapping, reverse approaches and U-turns.
-    public mutating func acceptConnector(_ path: Path, target: RecoveryTarget, from fix: Fix,
-                                         now: TimeInterval, duration: Double, containsUTurn: Bool) -> Bool {
+    /// stale fixes, excessive endpoint snapping, reverse approaches and U-turns.
+    ///
+    /// A real car keeps driving while the connector is calculated, so the car
+    /// need not still be at the connector's first point: it must be on the
+    /// connector's opening stretch, in its direction of travel. (Requiring the
+    /// first point within 30 m rejected every connector once request latency
+    /// times speed exceeded 30 m, about 2 s at 30 mph.) Returns nil, without
+    /// changing the session, when the connector is unacceptable.
+    public func assessConnector(_ path: Path, target: RecoveryTarget, from fix: Fix,
+                                now: TimeInterval, duration: Double, containsUTurn: Bool) -> ConnectorAssessment? {
         guard phase == .planning, recoveryTargets().contains(target), fix.usable(now: now),
               duration > 0, duration <= 1200, !containsUTurn, path.length >= 30,
-              let first = path.points.first, let last = path.points.last,
-              first.distance(to: fix.point) <= 30, last.distance(to: target.point) <= 15,
+              let last = path.points.last, last.distance(to: target.point) <= 15,
               let approach = path.points.reversed().first(where: { $0.distance(to: last) >= 15 }),
-              angleDifference(approach.bearing(to: last), target.heading) <= 50 else { return false }
-        // Reset the connector's local progress; original geometry/progress is retained.
-        connector = path; connectorAlong = 0; phase = .connecting(target); resetEvidence()
+              angleDifference(approach.bearing(to: last), target.heading) <= 50,
+              let here = path.project(fix.point, window: 0...min(path.length, Self.connectorJoinWindow)),
+              here.distance <= 30, path.length - here.along >= 30 else { return nil }
+        if fix.speed >= 3, let course = fix.course, angleDifference(course, here.bearing) > 60 { return nil }
+        let remaining = max(0, duration * (path.length - here.along) / path.length)
+        return ConnectorAssessment(
+            target: target, startAlong: here.along, lengthMetres: path.length - here.along,
+            durationSeconds: remaining,
+            retracedMetres: ConnectorQuality.retracedMetres(path, from: here.along, trail: trail),
+            reversedPracticeMetres: ConnectorQuality.reversedMetres(path, from: here.along, against: original),
+            skippedPracticeMetres: max(0, legOffsets[target.leg] - recoveryStart))
+    }
+    /// How far along a connector a moving car may have travelled before it is accepted.
+    public static let connectorJoinWindow = 250.0
+
+    public mutating func acceptConnector(_ path: Path, target: RecoveryTarget, from fix: Fix,
+                                         now: TimeInterval, duration: Double, containsUTurn: Bool) -> Bool {
+        guard let assessment = assessConnector(path, target: target, from: fix, now: now,
+                                               duration: duration, containsUTurn: containsUTurn) else { return false }
+        // Track from the car's actual position; original geometry/progress is retained.
+        connector = path; connectorAlong = assessment.startAlong; phase = .connecting(target); resetEvidence()
         return true
     }
     public mutating func hold() { phase = .holding; connector = nil; resetEvidence() }
