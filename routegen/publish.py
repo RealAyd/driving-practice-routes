@@ -89,3 +89,51 @@ def export_ios(published, centre, resources):
             "resource": resource, "status": "approved_not_field_verified", "rehearsal": False})
     catalogue_path.write_text(json.dumps(catalogue, indent=2) + "\n")
     return catalogue
+
+
+VEHICLE_LABEL = {"car": "Car", "motorcycle": "Motorcycle"}
+
+
+def catalogue_centre(record):
+    """A registry centre in the app's catalogue format."""
+    lat, lon = record["approximate"]
+    return {"id": record["id"], "name": record["name"], "address": record.get("address") or "",
+            "postcode": record.get("postcode") or "", "latitude": lat, "longitude": lon,
+            "locationNote": "Position approximate (published map position); not surveyed."}
+
+
+def export_catalogue(published, registry, resources):
+    """Replace every generated route in the app bundle with `published`.
+
+    `published` is gate output across any number of libraries. Hand-built
+    routes (the Brentwood pilot) and their centres are kept. Each route is
+    listed under its registry centre, so a centre's car and motorcycle routes
+    sit together, and its name says which vehicle it is for.
+    """
+    resources = pathlib.Path(resources)
+    catalogue_path = resources / "catalogue.json"
+    catalogue = json.loads(catalogue_path.read_text())
+    for old in resources.glob("gen-*.json"):
+        old.unlink()
+    kept = [r for r in catalogue["routes"] if not r["resource"].startswith("gen-")]
+    centres = {c["id"]: c for c in catalogue["centres"] if any(r["centreId"] == c["id"] for r in kept)}
+    routes = list(kept)
+    for item in sorted(published, key=lambda i: i["route"]["id"]):
+        route = item["route"]
+        centre_id = route["centreId"]
+        if centre_id not in centres:
+            centres[centre_id] = catalogue_centre(registry[centre_id])
+        vehicle = route.get("vehicle", "car")
+        resource = f"gen-{route['id']}"
+        (resources / f"{resource}.json").write_text(json.dumps(seed(route), indent=1))
+        minutes = round(route["durationSeconds"] / 60)
+        prefix = "" if vehicle == "car" else f"{VEHICLE_LABEL[vehicle]} · "
+        routes.append({
+            "id": route["id"], "centreId": centre_id, "name": prefix + route["title"],
+            "summary": f"{VEHICLE_LABEL[vehicle]} practice route. About {minutes} min from the test centre and back. "
+                       f"Version {route['version']}; not driven to verify.",
+            "resource": resource, "status": "approved_not_field_verified", "rehearsal": False})
+    catalogue["centres"] = sorted(centres.values(), key=lambda c: c["name"])
+    catalogue["routes"] = routes
+    catalogue_path.write_text(json.dumps(catalogue, indent=2) + "\n")
+    return catalogue

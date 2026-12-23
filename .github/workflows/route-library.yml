@@ -43,8 +43,9 @@ jobs:
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import os, re
           # [revalidate centre=<library id>] re-checks one library (e.g. watnall-lorry).
-          m = re.search(r"\[(?:generate|revalidate)([^\]]*)\]", os.environ["COMMIT_MESSAGE"])
-          words = (m.group(1) if m else "").split()
+          # The last trigger counts, so a message may quote the syntax above it.
+          found = re.findall(r"\[(?:generate|revalidate)([^\]<>]*)\]", os.environ["COMMIT_MESSAGE"])
+          words = (found[-1] if found else "").split()
           ids = [w for w in words if re.fullmatch(r"[a-z0-9-]+-g\d\d", w)]
           attempt = next((w.split("=", 1)[1] for w in words if re.fullmatch(r"attempt=\d+", w)), "0")
           # One centre per request: [generate centre=<registry id>]. Each centre costs

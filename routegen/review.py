@@ -1,0 +1,98 @@
+"""Reviewer pass over Ready for Review routes, run at the owner's request.
+
+The automated classification is only the first filter. This pass adds the
+checks a person would make from the evidence before approving a route for
+learners, picks a varied set per library, and records every decision with its
+reasons. Approvals made here carry `reviewer` and `delegatedBy` so the record
+says who looked: they are not field verification and not physical surveys.
+"""
+import datetime
+import math
+
+from .validate import READY, PASS, estate_access_only
+
+MAX_PER_LIBRARY = 6
+END_METRES = 60.0          # start and finish checkpoints must be at the centre
+MIN_MINUTES, MAX_MINUTES = 20, 45
+MAX_SELF_REPEAT = 0.25     # share of its own roads a route may drive twice
+MAX_SHARED = 0.5           # overlap allowed with a route already chosen
+APP_VEHICLES = {"car", "motorcycle"}
+
+
+def _metres(a, b):
+    lat = math.radians((a[0] + b[0]) / 2)
+    return math.hypot((a[0] - b[0]) * 111_320, (a[1] - b[1]) * 111_320 * math.cos(lat))
+
+
+def concerns(route, centre):
+    """Reasons a reviewer would not approve this route, empty if none."""
+    found = []
+    if route.get("classification") != READY:
+        found.append(f"classified {route.get('classification')}")
+    if route.get("vehicle", "car") not in APP_VEHICLES:
+        found.append(f"the app cannot navigate {route.get('vehicle')} routes yet")
+    for c in route.get("checks", []):
+        if c.get("outcome") == "fail" or (c.get("outcome") != PASS and c.get("blocking", True)):
+            found.append(f"check not passed: {c.get('name')}")
+    points = route.get("checkpoints") or []
+    start = centre.get("start") or centre.get("approximate")
+    if len(points) < 3:
+        found.append("fewer than 3 checkpoints")
+    elif start:
+        for label, p in (("start", points[0]), ("finish", points[-1])):
+            gap = _metres((p["latitude"], p["longitude"]), start)
+            if gap > END_METRES:
+                found.append(f"{label} checkpoint {gap:.0f} m from the centre")
+    minutes = (route.get("durationSeconds") or 0) / 60
+    if not MIN_MINUTES <= minutes <= MAX_MINUTES:
+        found.append(f"estimated {minutes:.0f} min, outside {MIN_MINUTES}-{MAX_MINUTES} min")
+    if (route.get("selfOverlap") or 0) > MAX_SELF_REPEAT:
+        found.append(f"repeats {route['selfOverlap']:.0%} of its own roads")
+    s = route.get("situations") or {}
+    if s.get("uTurns"):
+        found.append(f"{s['uTurns']} U-turn(s)")
+    if (s.get("roadClassMetres") or {}).get("motorway"):
+        found.append("uses a motorway")
+    # Restricted access used only within the centre's own estate near the ends
+    # is its way in; the validator accepts that and so does the reviewer.
+    if s.get("restrictedFlags") and not estate_access_only(s):
+        found.append("restricted roads away from the centre: " + ", ".join(map(str, s["restrictedFlags"])))
+    return found
+
+
+def choose(routes, centre, limit=MAX_PER_LIBRARY):
+    """Best-scoring acceptable routes that do not mostly repeat each other."""
+    chosen, decisions = [], []
+    for route in sorted(routes, key=lambda r: (-(r.get("score") or 0), r["id"])):
+        if route.get("classification") != READY:
+            continue
+        why = concerns(route, centre)
+        if not why:
+            shared = [(other["id"], (route.get("overlaps") or {}).get(other["id"], 0)) for other in chosen]
+            close = [f"{oid} ({v:.0%})" for oid, v in shared if v > MAX_SHARED]
+            if close:
+                why = ["shares over half its roads with " + ", ".join(close)]
+            elif len(chosen) >= limit:
+                why = [f"{limit} routes already chosen for this centre"]
+        if why:
+            decisions.append({"route": route, "approve": False, "reasons": why})
+        else:
+            chosen.append(route)
+            decisions.append({"route": route, "approve": True, "reasons": []})
+    return decisions
+
+
+def decision_records(decisions, reviewer, delegated_by, at=None):
+    """Approvals in the format the publication gate reads. Only approvals are
+    written: a route left out is not rejected, it is simply not chosen."""
+    at = at or datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    out = []
+    for d in decisions:
+        if not d["approve"]:
+            continue
+        r = d["route"]
+        out.append({"routeId": r["id"], "version": r["version"], "hash": r["contentHash"], "decision": "approve",
+                    "at": at, "byOwner": True, "reviewer": reviewer, "delegatedBy": delegated_by,
+                    "note": "Approved from the automated evidence and the reviewer checks in routegen/review.py; "
+                            "not driven or surveyed."})
+    return out

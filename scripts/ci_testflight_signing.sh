@@ -53,6 +53,8 @@ if fingerprints['sha1'] not in identities:
 (root / 'fingerprints.json').write_text(json.dumps(fingerprints))
 PY
 export ASC_PRIVATE_KEY_PATH="$SIGNING_DIR/private_keys/AuthKey_$ASC_KEY_ID.p8"
+# Stop before signing anything if the build number is already used.
+python3 scripts/check_build_number.py
 CERTIFICATE_SHA256="$(python3 -c 'import json,os; print(json.load(open(os.environ["SIGNING_DIR"]+"/fingerprints.json"))["sha256"])')"
 python3 scripts/testflight_signing.py --certificate-sha256 "$CERTIFICATE_SHA256" \
   --output-dir "$SIGNING_DIR" --create-profile

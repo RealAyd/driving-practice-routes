@@ -5,7 +5,7 @@ import os
 import pathlib
 import sys
 
-from . import centres, generate as g, geo, hgv, library, osm, publish
+from . import centres, generate as g, geo, hgv, library, osm, publish, review
 
 
 def main(argv=None):
@@ -41,6 +41,18 @@ def main(argv=None):
     pub.add_argument("--library", default="route-library")
     pub.add_argument("--decisions", required=True)
     pub.add_argument("--ios-resources", help="also export published routes to the iOS app bundle")
+    rv = sub.add_parser("review", help="reviewer pass over Ready for Review routes; writes approvals and a report")
+    rv.add_argument("--libraries", nargs="+", required=True, help="library ids, e.g. stafford stafford-motorcycle")
+    rv.add_argument("--library", default="route-library")
+    rv.add_argument("--max", type=int, default=review.MAX_PER_LIBRARY)
+    rv.add_argument("--reviewer", required=True)
+    rv.add_argument("--delegated-by", required=True)
+    rv.add_argument("--decisions-out", required=True)
+    rv.add_argument("--report-out", required=True)
+    pa = sub.add_parser("publish-all", help="gate every library named in a decisions file; export them all to the app")
+    pa.add_argument("--library", default="route-library")
+    pa.add_argument("--decisions", required=True)
+    pa.add_argument("--ios-resources", required=True)
     cen = sub.add_parser("centres", help="UK test centre registry: check, look up and complete")
     cen.add_argument("action", choices=["check", "lookup", "complete", "summary"])
     cen.add_argument("--postcode", help="lookup: list the GOV.UK finder results near this postcode")
@@ -163,6 +175,41 @@ def main(argv=None):
         elif args.action == "complete":
             hints = dict(h.split("=", 1) for h in args.hint)
             centres.complete(pathlib.Path(centres.REGISTRY) / args.file, ids={i for arg in args.ids or [] for i in arg.split(",") if i}, hints=hints)
+    elif args.cmd == "review":
+        decisions, lines = [], []
+        for lib in args.libraries:
+            index = json.loads((pathlib.Path(args.library) / lib / "library.json").read_text())
+            routes = library.load_routes(args.library, lib)
+            result = review.choose(routes, index["centre"], args.max)
+            decisions += review.decision_records(result, args.reviewer, args.delegated_by)
+            chosen = [d for d in result if d["approve"]]
+            lines.append(f"## {index['centre']['name']} ({index['centre'].get('vehicle', 'car')}, `{lib}`)")
+            lines.append(f"{len(chosen)} approved of {sum(1 for r in routes if r['classification'] == review.READY)} "
+                         f"Ready for Review ({len(routes)} generated).")
+            for d in result:
+                r = d["route"]
+                mark = "approved" if d["approve"] else "not chosen: " + "; ".join(d["reasons"])
+                lines.append(f"- `{r['id']}` {r['title']}, {round(r['durationSeconds'] / 60)} min, score {r.get('score')}: {mark}")
+            lines.append("")
+        pathlib.Path(args.decisions_out).write_text(json.dumps(decisions, indent=1) + "\n")
+        pathlib.Path(args.report_out).write_text("\n".join(lines))
+        print(json.dumps({"libraries": len(args.libraries), "approved": len(decisions)}))
+    elif args.cmd == "publish-all":
+        decisions = json.loads(pathlib.Path(args.decisions).read_text())
+        libs = sorted({d["routeId"].rsplit("-g", 1)[0] for d in decisions})
+        everything, refused_all = [], []
+        for lib in libs:
+            published, refused = publish.gate(library.load_routes(args.library, lib), decisions)
+            out = {"centre": lib, "published": [{"id": i["route"]["id"], "version": i["route"]["version"],
+                                                 "contentHash": i["route"]["contentHash"], "approval": i["approval"]}
+                                                for i in published], "refused": refused}
+            (pathlib.Path(args.library) / lib / "published.json").write_text(json.dumps(out, indent=1))
+            everything += published
+            refused_all += refused
+        registry = {r["id"]: r for r in centres.load()}
+        catalogue = publish.export_catalogue(everything, registry, args.ios_resources)
+        print(json.dumps({"libraries": len(libs), "published": len(everything), "refused": refused_all,
+                          "catalogueCentres": len(catalogue["centres"]), "catalogueRoutes": len(catalogue["routes"])}))
     elif args.cmd == "publish":
         routes = library.load_routes(args.library, args.centre)
         decisions = json.loads(pathlib.Path(args.decisions).read_text())
