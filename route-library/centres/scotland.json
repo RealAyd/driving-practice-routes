@@ -878,12 +878,12 @@
    "address": "The Fire Station, East Cathcart Street, Buckie",
    "postcode": "AB56 1QJ",
    "approximate": [
-    57.673011,
-    -2.972486
+    57.676134,
+    -2.961346
    ],
-   "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
+   "positionSource": "OpenStreetMap way 1272211319, Buckie Community Fire Station, East Cathcart Street (amenity=fire_station), retrieved 2026-12-23; owner decision; not surveyed",
    "road": "East Cathcart Street",
-   "status": "needs_review",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -928,8 +928,13 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Queen Street",
-   "notes": "road: generation failed 2026-12-23: the finder position is on Queen Street / West Cathcart Street (Mapbox 'W Cathcart St' 19 m away), but East Cathcart Street (the address) is 600-685 m east in OpenStreetMap (ways 39857399, 1369117549). Either the position or the address is wrong; owner to confirm which before generating.",
-   "previousNotes": "road: OSM nearest road at the pin is 'Queen Street', a different street; kept 'East Cathcart Street' from the address (OSM has East Cathcart Street, same spelling, near the pin)."
+   "notes": "position: owner decision 2026-12-23: the centre is Buckie Community Fire Station on East Cathcart Street (sat-nav postcode AB56 1PJ). The GOV.UK finder position and DVSA postcode AB56 1QJ point about 700 m west, near Queen Street / West Cathcart Street, where a permanently closed legacy listing sits. Position moved to the fire station in OpenStreetMap. DVSA describes Buckie as an occasional site; check the booking for the meeting point.",
+   "previousNotes": "road: OSM nearest road at the pin is 'Queen Street', a different street; kept 'East Cathcart Street' from the address (OSM has East Cathcart Street, same spelling, near the pin).",
+   "previousApproximate": [
+    57.673011,
+    -2.972486
+   ],
+   "previousPositionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed"
   },
   {
    "id": "callander",
