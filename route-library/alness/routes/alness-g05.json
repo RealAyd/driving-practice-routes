@@ -1,0 +1,651 @@
+{
+ "id": "alness-g05",
+ "centreId": "alness",
+ "vehicle": "car",
+ "sector": 96,
+ "title": "Teaninich Avenue and Ardross Street",
+ "distanceMetres": 10349,
+ "durationSeconds": 865,
+ "geometry": "_wb_Jrx`YBWZe@VOEi@Kc@m@eBe@z@aAhBs@zAS`@u@rBy@zB_@`ABLBJ?LARENMLMAKMEOAK?I@IBS[wAe@uCsCsKOg@YkB]{CSuAk@}DKo@k@}B_BoG_@{AWaAIa@K_@q@mCG_@Me@[iASw@Kg@C]CcBNkCBg@TqDFwAGACAe@Iw@SmAWOCOAO?{@LYBU@_@?c@CKAIC]EW@s@@u@Do@Bc@DM@QDOF]T]XYT_@T_@To@^c@Xk@`@QPGH]d@c@x@Yj@_@t@S`@QXKH_@V_@T_@RQPUVq@n@c@\\i@Zq@Zy@^wA~@AIOmASeEMeEMoIUgK_@}MSiGQ{EWgFCc@]yCk@mD]kBY_COkB[qDSuAa@wCe@kEeA}I]oCCk@IaBKuCEi@k@eC[_Be@qDeAwIiAmICKa@qCSaB[iEC]OoAW}AKsAB_CA_ABiBRqA^qDBOL_ENeBr@gCnBsHXqAf@wBF[DQRk@l@kAh@}@x@uANq@n@iCv@qFH}@t@}Il@eIb@wBx@_AdAs@fAg@hAi@`CkAZuATq@L[NIZIPv@rAzG|CxU`AvHDZpEz[dGhXnBfGtCtIrGrOBDhIdNrCrFd@|@pBjDpDjH~CvHtBdFzFlQh@`BjCrNrBtNjBxKpAnH`@zBn@jDLp@TfApF`WT~@jBfIaFnG}DdFw@`AEFs@fA}BxCw@hAkAlAo@d@q@`@gBdA[No@^aBfAiAbA_@h@l@dBJb@Dh@WN[d@CV",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 57.690875,
+   "longitude": -4.26906,
+   "heading": 129.3
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 57.695399,
+   "longitude": -4.261989,
+   "heading": 56.7
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 57.701831,
+   "longitude": -4.25856,
+   "heading": 318.0
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 57.705293,
+   "longitude": -4.248559,
+   "heading": 79.1
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 57.708572,
+   "longitude": -4.232351,
+   "heading": 67.1
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 57.706125,
+   "longitude": -4.217017,
+   "heading": 106.3
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 57.701216,
+   "longitude": -4.217802,
+   "heading": 246.9
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 57.696153,
+   "longitude": -4.232187,
+   "heading": 218.3
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 57.68946,
+   "longitude": -4.244167,
+   "heading": 231.4
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 57.685109,
+   "longitude": -4.259505,
+   "heading": 238.1
+  },
+  {
+   "name": "Alness test centre",
+   "latitude": 57.690875,
+   "longitude": -4.26906,
+   "heading": 285.8
+  }
+ ],
+ "contentHash": "59a7db925df9f304",
+ "situations": {
+  "roundabouts": 1,
+  "trafficSignals": 0,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 3,
+  "rightTurns": 3,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 3783,
+   "trunk": 3678,
+   "street": 1855,
+   "secondary": 1033,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 690,
+   "30 mph": 1754,
+   "60 mph": 7905
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 7905,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Teaninich Avenue",
+   "Ardross Street",
+   "Novar Road",
+   "Fyrish Way"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southeast on Fyrish Way.",
+   "name": "Fyrish Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 41,
+   "duration": 4,
+   "location": [
+    57.690875,
+    -4.26906
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Fyrish Way.",
+   "name": "Fyrish Way",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 65,
+   "duration": 7,
+   "location": [
+    57.690598,
+    -4.26867
+   ]
+  },
+  {
+   "instruction": "Turn left onto Teaninich Avenue.",
+   "name": "Teaninich Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 252,
+   "duration": 24,
+   "location": [
+    57.690923,
+    -4.267774
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto B817.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 677,
+   "duration": 73,
+   "location": [
+    57.692522,
+    -4.270762
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.695399,
+    -4.261989
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Novar Road/B817. Continue on B817.",
+   "name": "Novar Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 357,
+   "duration": 50,
+   "location": [
+    57.695399,
+    -4.261989
+   ]
+  },
+  {
+   "instruction": "Turn left onto Ardross Street.",
+   "name": "Ardross Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 678,
+   "duration": 75,
+   "location": [
+    57.69608,
+    -4.25654
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ardross Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.701831,
+    -4.25856
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Ardross Street.",
+   "name": "Ardross Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 311,
+   "duration": 21,
+   "location": [
+    57.701831,
+    -4.25856
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 724,
+   "duration": 79,
+   "location": [
+    57.704383,
+    -4.260595
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.705293,
+    -4.248559
+   ]
+  },
+  {
+   "instruction": "Drive east.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1035,
+   "duration": 72,
+   "location": [
+    57.705293,
+    -4.248559
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.708572,
+    -4.232351
+   ]
+  },
+  {
+   "instruction": "Drive northeast.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1035,
+   "duration": 102,
+   "location": [
+    57.708572,
+    -4.232351
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.706125,
+    -4.217017
+   ]
+  },
+  {
+   "instruction": "Drive east.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 576,
+   "duration": 69,
+   "location": [
+    57.706125,
+    -4.217017
+   ]
+  },
+  {
+   "instruction": "Turn right onto A9/E 15.",
+   "name": "",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 459,
+   "duration": 28,
+   "location": [
+    57.702876,
+    -4.210748
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.701216,
+    -4.217802
+   ]
+  },
+  {
+   "instruction": "Drive west on A9/E 15.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1035,
+   "duration": 51,
+   "location": [
+    57.701216,
+    -4.217802
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.696153,
+    -4.232187
+   ]
+  },
+  {
+   "instruction": "Drive southwest on A9/E 15.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1035,
+   "duration": 49,
+   "location": [
+    57.696153,
+    -4.232187
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.68946,
+    -4.244167
+   ]
+  },
+  {
+   "instruction": "Drive southwest on A9/E 15.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1035,
+   "duration": 49,
+   "location": [
+    57.68946,
+    -4.244167
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.685109,
+    -4.259505
+   ]
+  },
+  {
+   "instruction": "Drive southwest on A9/E 15.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 114,
+   "duration": 6,
+   "location": [
+    57.685109,
+    -4.259505
+   ]
+  },
+  {
+   "instruction": "Turn right onto Teaninich Avenue.",
+   "name": "Teaninich Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 815,
+   "duration": 60,
+   "location": [
+    57.684568,
+    -4.261135
+   ]
+  },
+  {
+   "instruction": "Turn left onto Fyrish Way.",
+   "name": "Fyrish Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 65,
+   "duration": 34,
+   "location": [
+    57.690923,
+    -4.267774
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Fyrish Way.",
+   "name": "Fyrish Way",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 41,
+   "duration": 12,
+   "location": [
+    57.690598,
+    -4.26867
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Fyrish Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.690875,
+    -4.26906
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "233 geometry points over 10 connected sections; largest checkpoint snap 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T00:32:28Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T00:32:28Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "14 min, 6.4 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T00:32:28Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "1 roundabouts, 0 signal-controlled junctions, 6 turns, 3 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T00:32:28Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T00:32:28Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "11 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T00:32:28Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T00:32:28Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 0% of its own roads; shares 71% with alness-g01",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T00:33:29Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    57.69608,
+    -4.25654
+   ],
+   "missedInstruction": "Turn left onto Ardross Street.",
+   "wrongExitBearing": 99,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 206,
+   "connectorMetres": 1292,
+   "connector": "{vc_Jdd~XDy@?}@HuAR}DP}CHsAFaAjBj@D^?d@YjF_@nGAz@I~ACDE@G?s@Sq@SInAEjAGACAe@Iw@SmAWOCOAO?{@LYBU@_@?c@CKAIC]EW@s@@u@Do@Bc@DM@QDOF]T]XYT_@T_@To@^c@Xk@`@QPGH]d@c@x@Yj@_@t@"
+  },
+  {
+   "at": [
+    57.704383,
+    -4.260595
+   ],
+   "missedInstruction": "Turn right.",
+   "wrongExitBearing": 339,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 374,
+   "connectorMetres": 3974,
+   "connector": "qne_Jve_YMDkAd@{A|@sAh@cAj@cAz@eAtA_ApAWb@M^Md@G`@Iz@IpAEnA?p@@`GAfAO|AKf@S`@U^c@p@Yn@_@n@OPc@Ci@O{@k@u@i@m@Fc@h@e@dAONMuAoCi][}Tj@_@bAqA?SaAwEKUKFc@j@GRPbDBfCZ|TnCh]LtANOd@eAb@i@l@Gt@h@z@j@h@Nb@BNQ^o@Xo@b@q@T_@Ra@Jg@N}A@gAAaG?q@DoAHqAH{@Fa@Le@L_@Vc@~@qAdAuAbA{@bAk@rAi@zA}@jAe@RI`@O|@k@AIOmASeEMeEMoIUgK_@}MSiGQ{EWgF"
+  },
+  {
+   "at": [
+    57.702876,
+    -4.210748
+   ],
+   "missedInstruction": "Turn right onto A9/E 15.",
+   "wrongExitBearing": 61,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 88,
+   "connectorMetres": 1284,
+   "connector": "sce_JtfuXs@kD}DqPD}@?w@McBO}AO{@EF_@\\GNb@fDp@tC|DpPfBzIPv@rAzG|CxU`AvHDZ"
+  },
+  {
+   "at": [
+    57.684568,
+    -4.261135
+   ],
+   "missedInstruction": "Turn right onto Teaninich Avenue.",
+   "ok": false,
+   "reason": "no forward checkpoint left"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 96,
+  "loopRadiusMetres": 2689,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    57.708199,
+    -4.234009
+   ],
+   [
+    57.685675,
+    -4.257729
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "alness-g01": 0.71,
+  "alness-g02": 0.453,
+  "alness-g03": 0.595,
+  "alness-g04": 0.586,
+  "alness-g06": 0.45,
+  "alness-g07": 0.45,
+  "alness-g08": 0.45,
+  "alness-g09": 0.009,
+  "alness-g10": 0.009,
+  "alness-g11": 0.009,
+  "alness-g12": 0.009,
+  "alness-g13": 0.0,
+  "alness-g14": 0.0,
+  "alness-g15": 0.399
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Estimated duration and distance: 14 min, 6.4 miles (target about 30 min; free-flow estimate, real traffic varies)"
+ ],
+ "score": 36.2,
+ "version": 1,
+ "generatedAt": "2026-12-23T00:33:29Z"
+}

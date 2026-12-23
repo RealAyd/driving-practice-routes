@@ -1,0 +1,658 @@
+{
+ "id": "alness-g11",
+ "centreId": "alness",
+ "vehicle": "car",
+ "sector": 240,
+ "title": "Struie Road and Corkscrew Road",
+ "distanceMetres": 8769,
+ "durationSeconds": 732,
+ "geometry": "_wb_Jrx`YBWZe@VOEi@Kc@m@eB^i@hAcA`BgAn@_@ZOfBeAp@a@n@e@jAmAv@iA|ByCr@gADGv@aA|DeF`FoGp@xCn@vC~@vGp@tGd@pHZ~IJxLGfCQjI_A~RAdCANArBCrB?FBnDDjDLfEP~DVxD^xD`AnHnB`KdBlGnCjIdD~JbEjMhGdRf@xAk@z@a@l@iC{@eAk@aEoBeDeBiAs@qBqAw@e@sEkCoBm@UIo@SGAuU}Ee@Am@@yJBeCHQ@eGIiAa@yAc@mDcBkCeDQ]oDmHkC_FwCqEgAqAWKWCuAPs@Dm@HG@eA?aD{@yE_CoOkHXYHIFOJOHQ~DoInAwBd@{@R]JQFMHMHKFGFEPCN?\\FfAVj@JrB\\d@BR?PCLAHGDAFGHIHIJOHIJMNELCNBNFPRJLNBH?FEFKFOPi@T{@Nk@HQDKHWPIJC\\ALENAPADAHEd@GRELAJEFY@KAO@U?]AYD_@DOHSJSFKDKDMDSDg@BUDOFOHGNEJDJDJFHLFJDLDTDTDVLTLNRHNFZPXNVNVJN@PCJCJGNMLOLQLUVg@FKBEJQDYHa@D]N_AJ{@PmA?ETkAPu@Pu@p@_CNi@Pc@FIJIHGDCVCRKJQJSLYBOBMHaAT}@Je@Lg@Lg@Pm@HYVs@e@i@m@w@g@y@OU{@wBOe@CIb@yBKMEOAK?I@IBSHMBCJAHDDF^aAx@{Bt@sBRa@r@{A`AiBd@{@l@dBJb@Dh@WN[d@CV",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 57.690875,
+   "longitude": -4.26906,
+   "heading": 129.3
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 57.684323,
+   "longitude": -4.261912,
+   "heading": 239.4
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 57.683603,
+   "longitude": -4.27783,
+   "heading": 272.8
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 57.680185,
+   "longitude": -4.292391,
+   "heading": 231.1
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 57.682118,
+   "longitude": -4.296294,
+   "heading": 19.5
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 57.690735,
+   "longitude": -4.294159,
+   "heading": 357.7
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 57.698476,
+   "longitude": -4.288291,
+   "heading": 352.9
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 57.700472,
+   "longitude": -4.282476,
+   "heading": 189.6
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 57.693701,
+   "longitude": -4.278075,
+   "heading": 113.4
+  },
+  {
+   "name": "Alness test centre",
+   "latitude": 57.690875,
+   "longitude": -4.26906,
+   "heading": 285.8
+  }
+ ],
+ "contentHash": "c44c458c4e1a1ee0",
+ "situations": {
+  "roundabouts": 1,
+  "trafficSignals": 0,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 1,
+  "rightTurns": 8,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "secondary": 3355,
+   "street": 2967,
+   "trunk": 2448,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 202,
+   "30 mph": 753,
+   "60 mph": 7815
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 7815,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Struie Road",
+   "Corkscrew Road",
+   "Teaninich Avenue",
+   "Fyrish Way",
+   "Westford"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southeast on Fyrish Way.",
+   "name": "Fyrish Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 41,
+   "duration": 4,
+   "location": [
+    57.690875,
+    -4.26906
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Fyrish Way.",
+   "name": "Fyrish Way",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 65,
+   "duration": 7,
+   "location": [
+    57.690598,
+    -4.26867
+   ]
+  },
+  {
+   "instruction": "Turn right onto Teaninich Avenue.",
+   "name": "Teaninich Avenue",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 815,
+   "duration": 74,
+   "location": [
+    57.690923,
+    -4.267774
+   ]
+  },
+  {
+   "instruction": "Turn right onto A9/E 15.",
+   "name": "",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 54,
+   "duration": 9,
+   "location": [
+    57.684568,
+    -4.261135
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.684323,
+    -4.261912
+   ]
+  },
+  {
+   "instruction": "Drive southwest on A9/E 15.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 974,
+   "duration": 47,
+   "location": [
+    57.684323,
+    -4.261912
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.683603,
+    -4.27783
+   ]
+  },
+  {
+   "instruction": "Drive west on A9/E 15.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 974,
+   "duration": 45,
+   "location": [
+    57.683603,
+    -4.27783
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.680185,
+    -4.292391
+   ]
+  },
+  {
+   "instruction": "Drive southwest on A9/E 15.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 445,
+   "duration": 19,
+   "location": [
+    57.680185,
+    -4.292391
+   ]
+  },
+  {
+   "instruction": "Turn right onto B9176.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 54,
+   "duration": 10,
+   "location": [
+    57.67767,
+    -4.298213
+   ]
+  },
+  {
+   "instruction": "Turn right onto Struie Road/B9176.",
+   "name": "Struie Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 375,
+   "duration": 22,
+   "location": [
+    57.67806,
+    -4.298745
+   ]
+  },
+  {
+   "instruction": "Keep right to stay on Struie Road/B9176.",
+   "name": "Struie Road",
+   "type": "fork",
+   "modifier": "slight right",
+   "distance": 100,
+   "duration": 11,
+   "location": [
+    57.681273,
+    -4.296887
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Struie Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.682118,
+    -4.296294
+   ]
+  },
+  {
+   "instruction": "Drive north on Struie Road/B9176.",
+   "name": "Struie Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 974,
+   "duration": 58,
+   "location": [
+    57.682118,
+    -4.296294
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Struie Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.690735,
+    -4.294159
+   ]
+  },
+  {
+   "instruction": "Drive north on Struie Road/B9176.",
+   "name": "Struie Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 974,
+   "duration": 55,
+   "location": [
+    57.690735,
+    -4.294159
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Struie Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.698476,
+    -4.288291
+   ]
+  },
+  {
+   "instruction": "Drive north on Struie Road/B9176.",
+   "name": "Struie Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 570,
+   "duration": 31,
+   "location": [
+    57.698476,
+    -4.288291
+   ]
+  },
+  {
+   "instruction": "Turn right onto Corkscrew Road.",
+   "name": "Corkscrew Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 405,
+   "duration": 49,
+   "location": [
+    57.703408,
+    -4.285862
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Corkscrew Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.700472,
+    -4.282476
+   ]
+  },
+  {
+   "instruction": "Drive south on Corkscrew Road.",
+   "name": "Corkscrew Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 974,
+   "duration": 116,
+   "location": [
+    57.700472,
+    -4.282476
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Corkscrew Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.693701,
+    -4.278075
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Corkscrew Road.",
+   "name": "Corkscrew Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 359,
+   "duration": 23,
+   "location": [
+    57.693701,
+    -4.278075
+   ]
+  },
+  {
+   "instruction": "Turn left.",
+   "name": "",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 161,
+   "duration": 81,
+   "location": [
+    57.691741,
+    -4.273539
+   ]
+  },
+  {
+   "instruction": "Turn right onto Westford.",
+   "name": "Westford",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 41,
+   "duration": 8,
+   "location": [
+    57.692835,
+    -4.271807
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Teaninich Avenue.",
+   "name": "Teaninich Avenue",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 307,
+   "duration": 25,
+   "location": [
+    57.692664,
+    -4.271202
+   ]
+  },
+  {
+   "instruction": "Turn right onto Fyrish Way.",
+   "name": "Fyrish Way",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 65,
+   "duration": 33,
+   "location": [
+    57.690923,
+    -4.267774
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Fyrish Way.",
+   "name": "Fyrish Way",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 41,
+   "duration": 4,
+   "location": [
+    57.690598,
+    -4.26867
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Fyrish Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    57.690875,
+    -4.26906
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "267 geometry points over 9 connected sections; largest checkpoint snap 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T00:32:57Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T00:32:57Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "12 min, 5.4 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T00:32:57Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "1 roundabouts, 0 signal-controlled junctions, 9 turns, 2 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T00:32:57Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T00:32:57Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "10 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T00:32:57Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T00:32:57Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 0% of its own roads; shares 100% with alness-g10; near-duplicate of higher-scoring alness-g10",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T00:33:29Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    57.684568,
+    -4.261135
+   ],
+   "missedInstruction": "Turn right onto A9/E 15.",
+   "wrongExitBearing": 58,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 140,
+   "connectorMetres": 2262,
+   "connector": "iqa_Jva_YiA{EqFaWUgAMq@o@kDa@{BqAoH@bBXbBb@zBr@fBn@jDLp@TfApF`W`CfK`BpH~@vGp@tGd@pHZ~IJxLGfCQjI_A~RAdCANArB"
+  },
+  {
+   "at": [
+    57.67767,
+    -4.298213
+   ],
+   "missedInstruction": "Turn right onto B9176.",
+   "wrongExitBearing": 234,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 193,
+   "connectorMetres": 3447,
+   "connector": "kb`_JxsfYtD|LfA~CbHnUf@`BrErNlApDfCzHnKvVTh@t@mApCkE`AzDaCtDQE_A_Du@lAUi@oKwVgC{HmAqDsEsNg@aBcHoUgA_DmDyIgAyAoA_AiC{@eAk@aEoBeDeBiAs@qBqAw@e@"
+  },
+  {
+   "at": [
+    57.703408,
+    -4.285862
+   ],
+   "missedInstruction": "Turn right onto Corkscrew Road.",
+   "wrongExitBearing": 13,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 591,
+   "connectorMetres": 8511,
+   "connector": "she_Jf`dY_K_DeG_EqGwI}AyBgDwDi@i@w@s@kDqBUEYCs@TKHKNKZGPCXSlDMvACXI\\Qp@_@v@e@z@UZu@h@YRSHSFUAIAICEGCGEOA[?iAA[Am@K}@Os@Sk@IUM[]q@cByBOM]IWAQDsAj@_@Bg@I{@]y@MoACiDN{BZa@R_@Xu@l@gBlAc@Jm@Je@J_@Nu@Za@Rq@^cA~@eApAcArAcEfHOV_AvAs@j@m@TWHa@@o@Io@UcAm@eA{@iA}@eAq@o@c@e@So@S_BQa@Ek@GaB_@}Am@]SWWSW}@yA{@aBiC_FkAwBkBaDwDeHxCa[P_FOC[GEBAHI|@KrBAJBFDDn@PyC`[vDdHjB`DjAvBhC~Ez@`B|@xARVVV\\R|Al@`B^j@F`@D~APn@Rd@Rn@b@dAp@hA|@dAz@bAl@n@Tn@H`@AVIl@Ur@k@~@wANWbEgHbAsAdAqAbA_Ap@_@`@St@[^Od@Kl@Kb@KfBmAt@m@^Y`@SzB[hDOnABx@Lz@\\f@H^CrAk@PEV@\\HNLbBxB\\p@LZHTRj@Nr@J|@@l@@Z?hA@ZDNBFDFHBH@T@RGRIXSt@i@T[d@{@^w@Pq@H]BYLwARmDBYFQJ[JOJIr@UXBTDjDpBv@r@h@h@fDvD|AxBpGvIdG~DrMbETFXYHIFOJOHQ~DoInAwBd@{@R]JQFMHMHKFGFEPCN?\\FfAV"
+  },
+  {
+   "at": [
+    57.691741,
+    -4.273539
+   ],
+   "missedInstruction": "Turn left.",
+   "ok": false,
+   "reason": "no forward checkpoint left"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 240,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    57.683388,
+    -4.274675
+   ],
+   [
+    57.692827,
+    -4.293823
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "alness-g01": 0.364,
+  "alness-g02": 0.364,
+  "alness-g03": 0.829,
+  "alness-g04": 0.011,
+  "alness-g05": 0.011,
+  "alness-g06": 0.052,
+  "alness-g07": 0.483,
+  "alness-g08": 0.375,
+  "alness-g09": 0.48,
+  "alness-g10": 1.0,
+  "alness-g12": 1.0,
+  "alness-g13": 0.625,
+  "alness-g14": 0.625,
+  "alness-g15": 0.353
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Estimated duration and distance: 12 min, 5.4 miles (target about 30 min; free-flow estimate, real traffic varies)",
+  "Similarity to other routes and self-repetition: repeats 0% of its own roads; shares 100% with alness-g10; near-duplicate of higher-scoring alness-g10"
+ ],
+ "score": 27.1,
+ "version": 1,
+ "generatedAt": "2026-12-23T00:33:29Z"
+}

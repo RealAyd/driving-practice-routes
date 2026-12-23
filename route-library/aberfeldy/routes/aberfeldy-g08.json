@@ -1,0 +1,617 @@
+{
+ "id": "aberfeldy-g08",
+ "centreId": "aberfeldy",
+ "vehicle": "car",
+ "sector": 168,
+ "title": "Urlar Road and Old Wade's Road",
+ "distanceMetres": 9943,
+ "durationSeconds": 1543,
+ "geometry": "ufqxIzmrV|@]ZKh@Q~@U~A_@j@Oh@[POLKDGBGDUBW@M?KI_AAS@g@@g@BWDSDOFONUx@o@t@k@`BuAd@Wb@WXi@\\cCJ{C@}DDuA^_DXaCByAK_AgA_KAGiAoJk@{FQkFIsGCgBAsAGmFFgBp@kHJyADeB?u@@yAAyAI_Gc@}C]_Bi@`EQl@m@`CUpA?Dm@lDHJf@?hEk@AxA?t@EdBKxAq@jHGfBFlF@rABfBHrGPjFj@zFfA~IBVfA~JJ~@CxAY`C_@~CEtAA|DKzC]bCYh@c@Ve@VaBtAu@j@y@n@OTGNENERCVAf@Af@@RH~@?JALCVETCFEFMJQNi@Zk@NHb@RX\\R|@E\\CtBMd@ChAF~Cf@zE~@f@Vd@f@BHNFr@Zv@Tl@LlA@r@H`@Hp@r@r@zAl@bCRjAX`ARfAf@xCd@tEVhDJnAJZLHHCNGLa@l@gAr@k@j@Yl@QvB]~@AlCh@pA\\lB~@rA~@rAv@HBHDtATh@JFB^Jj@V^Tb@XTNrAt@x@^l@Zh@ZTTXb@l@lALXv@fBZx@f@jBFX`@pB^tBVnAPh@Rb@b@n@n@t@JLj@r@RX|@vAhAfBr@xAr@`BjB~EPf@@VEzCGbCBZL^R^DZXrAXj@x@v@bA|Ad@h@e@i@cA}Ay@w@Yk@YsACOAKS_@M_@C[FcCD{CAWQg@kB_Fs@aBs@yAiAgB}@wASYk@s@KMo@u@c@o@Sc@Qi@WoA_@uBi@kCg@kB[y@w@gBMYm@mAYc@UUi@[m@[y@_@mAq@ECUOc@Y_@Uk@W_@KGCi@KuAUIEICsAw@sA_AmB_AqA]mCi@_A@wB\\m@Pk@Xu@l@k@dAM`@OFIBMIK[KoAWiDe@uEg@yCSgAUu@CKSkAm@cCs@{Aq@s@a@Is@ImAAm@Mw@Us@[OGCIe@g@g@W{E_A_Dg@iAG{CP]B}@D]SSYIc@_B^_ATi@P[J}@\\",
+ "selfOverlap": 0.436,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 56.618186,
+   "longitude": -3.867982,
+   "heading": 164.4
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 56.614186,
+   "longitude": -3.856955,
+   "heading": 69.4
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 56.615288,
+   "longitude": -3.843672,
+   "heading": 302.8
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 56.614201,
+   "longitude": -3.85688,
+   "heading": 249.4
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 56.615379,
+   "longitude": -3.867704,
+   "heading": 176.5
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 56.608635,
+   "longitude": -3.87422,
+   "heading": 154.1
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 56.600541,
+   "longitude": -3.878643,
+   "heading": 241.7
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 56.597131,
+   "longitude": -3.886859,
+   "heading": 67.5
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 56.602857,
+   "longitude": -3.87566,
+   "heading": 19.5
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 56.609978,
+   "longitude": -3.870895,
+   "heading": 54.6
+  },
+  {
+   "name": "Aberfeldy test centre",
+   "latitude": 56.618186,
+   "longitude": -3.867982,
+   "heading": 344.4
+  }
+ ],
+ "contentHash": "4cd516c54506c4b9",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 2,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 5,
+  "rightTurns": 1,
+  "uTurns": 1,
+  "roadClassMetres": {
+   "street": 5797,
+   "primary": 3537,
+   "service": 609,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1826,
+   "40 mph": 2184,
+   "60 mph": 506
+  },
+  "unknownSpeedLimitMetres": 5428,
+  "highSpeedMetres": 506,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Urlar Road",
+   "Crieff Road",
+   "Old Wade's Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Crieff Road/A826. Continue on A826.",
+   "name": "Crieff Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 994,
+   "duration": 116,
+   "location": [
+    56.618186,
+    -3.867982
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Crieff Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.614186,
+    -3.856955
+   ]
+  },
+  {
+   "instruction": "Drive east on A826.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 827,
+   "duration": 48,
+   "location": [
+    56.614186,
+    -3.856955
+   ]
+  },
+  {
+   "instruction": "Keep left at the fork.",
+   "name": "",
+   "type": "fork",
+   "modifier": "slight left",
+   "distance": 86,
+   "duration": 31,
+   "location": [
+    56.614662,
+    -3.843745
+   ]
+  },
+  {
+   "instruction": "Turn left onto Old Wade's Road.",
+   "name": "Old Wade's Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 81,
+   "duration": 29,
+   "location": [
+    56.614991,
+    -3.842471
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Old Wade's Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.615288,
+    -3.843672
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Old Wade's Road.",
+   "name": "Old Wade's Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 136,
+   "duration": 46,
+   "location": [
+    56.615288,
+    -3.843672
+   ]
+  },
+  {
+   "instruction": "Turn left.",
+   "name": "",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 142,
+   "duration": 51,
+   "location": [
+    56.615859,
+    -3.845627
+   ]
+  },
+  {
+   "instruction": "Turn right onto A826.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 716,
+   "duration": 35,
+   "location": [
+    56.614602,
+    -3.84547
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.614201,
+    -3.85688
+   ]
+  },
+  {
+   "instruction": "Drive west on A826.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 833,
+   "duration": 68,
+   "location": [
+    56.614201,
+    -3.85688
+   ]
+  },
+  {
+   "instruction": "Turn left onto Urlar Road.",
+   "name": "Urlar Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 161,
+   "duration": 33,
+   "location": [
+    56.61673,
+    -3.867408
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Urlar Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.615379,
+    -3.867704
+   ]
+  },
+  {
+   "instruction": "Drive south on Urlar Road.",
+   "name": "Urlar Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 994,
+   "duration": 164,
+   "location": [
+    56.615379,
+    -3.867704
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Urlar Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.608635,
+    -3.87422
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Urlar Road.",
+   "name": "Urlar Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 994,
+   "duration": 183,
+   "location": [
+    56.608635,
+    -3.87422
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Urlar Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.600541,
+    -3.878643
+   ]
+  },
+  {
+   "instruction": "Drive southwest.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 831,
+   "duration": 166,
+   "location": [
+    56.600541,
+    -3.878643
+   ]
+  },
+  {
+   "instruction": "Make a right U-turn.",
+   "name": "",
+   "type": "continue",
+   "modifier": "uturn",
+   "distance": 164,
+   "duration": 45,
+   "location": [
+    56.596032,
+    -3.888539
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.597131,
+    -3.886859
+   ]
+  },
+  {
+   "instruction": "Drive northeast.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 994,
+   "duration": 183,
+   "location": [
+    56.597131,
+    -3.886859
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.602857,
+    -3.87566
+   ]
+  },
+  {
+   "instruction": "Drive north on Urlar Road.",
+   "name": "Urlar Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 994,
+   "duration": 184,
+   "location": [
+    56.602857,
+    -3.87566
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Urlar Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.609978,
+    -3.870895
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Urlar Road.",
+   "name": "Urlar Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 828,
+   "duration": 141,
+   "location": [
+    56.609978,
+    -3.870895
+   ]
+  },
+  {
+   "instruction": "Turn left onto Crieff Road/A826.",
+   "name": "Crieff Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 166,
+   "duration": 19,
+   "location": [
+    56.61673,
+    -3.867408
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Crieff Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.618186,
+    -3.867982
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "313 geometry points over 10 connected sections; largest checkpoint snap 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T00:27:55Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "fail",
+   "detail": "1 U-turn manoeuvre(s); unsuitable road classes: service 609 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T00:27:55Z",
+   "blocking": true
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "26 min, 6.2 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T00:27:55Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 2 signal-controlled junctions, 6 turns, 3 speed-limit bands, 3 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T00:27:55Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T00:27:55Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "11 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T00:27:55Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/3 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T00:27:55Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 44% of its own roads; shares 100% with aberfeldy-g06; near-duplicate of higher-scoring aberfeldy-g06",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T00:28:17Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    56.614991,
+    -3.842471
+   ],
+   "missedInstruction": "Turn left onto Old Wade's Road.",
+   "wrongExitBearing": 55,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 997,
+   "connectorMetres": 3409,
+   "connector": "utpxInimV{@uCGk@Ba@?INoAFaATgDL}A?GAGGSEQOe@g@]yCoHAw@DgBeA{Da@e@qTr^YHaAwGKk@EOIGSXON_@b@IHAZBVFPHHHHDZRnARl@b@r@Hx@l@aAB[XIpTs^`@d@dAzDEfB@v@xCnHf@\\Nd@DPFR@F?FM|AUfDG`AOnA?HC`@Fj@bBrFV~@\\~Ab@|CH~F@xAAxA?t@EdBKxAq@jHGfBFlF@rABfBHrGPjFj@zFfA~I"
+  },
+  {
+   "at": [
+    56.615859,
+    -3.845627
+   ],
+   "missedInstruction": "Turn left.",
+   "wrongExitBearing": 303,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 144,
+   "connectorMetres": 748,
+   "connector": "{ypxIjgnVe@rBc@|EpCpHdDfC@rABfBHrGPjFj@zFfA~I"
+  },
+  {
+   "at": [
+    56.614602,
+    -3.84547
+   ],
+   "missedInstruction": "Turn right onto A826.",
+   "wrongExitBearing": 89,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 59,
+   "connectorMetres": 213,
+   "connector": "mppxI`{mVEuCc@}C]_Bi@`EQl@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 168,
+  "loopRadiusMetres": 1622,
+  "viaCount": 2,
+  "viaSpreadDegrees": 55,
+  "vias": [
+   [
+    56.614658,
+    -3.843835
+   ],
+   [
+    56.609099,
+    -3.874791
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "aberfeldy-g01": 0.0,
+  "aberfeldy-g02": 0.0,
+  "aberfeldy-g03": 0.301,
+  "aberfeldy-g04": 0.301,
+  "aberfeldy-g05": 0.301,
+  "aberfeldy-g06": 1.0,
+  "aberfeldy-g07": 1.0,
+  "aberfeldy-g09": 1.0,
+  "aberfeldy-g10": 0.699,
+  "aberfeldy-g11": 0.658,
+  "aberfeldy-g12": 0.658,
+  "aberfeldy-g13": 0.0,
+  "aberfeldy-g14": 0.0,
+  "aberfeldy-g15": 0.0
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Turn, access and direction restrictions: 1 U-turn manoeuvre(s); unsuitable road classes: service 609 m",
+  "Similarity to other routes and self-repetition: repeats 44% of its own roads; shares 100% with aberfeldy-g06; near-duplicate of higher-scoring aberfeldy-g06"
+ ],
+ "score": 31.6,
+ "version": 1,
+ "generatedAt": "2026-12-23T00:28:17Z"
+}
