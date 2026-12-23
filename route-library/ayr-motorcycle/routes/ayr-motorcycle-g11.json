@@ -1,0 +1,843 @@
+{
+ "id": "ayr-motorcycle-g11",
+ "centreId": "ayr",
+ "vehicle": "motorcycle",
+ "sector": 240,
+ "title": "Heathfield Road and Prestwick Road",
+ "distanceMetres": 10767,
+ "durationSeconds": 1680,
+ "geometry": "gfsqIj}a[pBlAD@j@^~A`AjAt@tAbAWlBKx@g@nCy@fEa@rBKh@ETS`AG\\YvA]fBGTg@dCWhAc@nBk@bCe@rBGVI^U~@K^RN~@p@~AxAdAbAj@b@p@n@\\ZbAz@j@h@tAfALP|BnBNN^\\fAb@`@NxAl@nBp@hAb@VJbDlArBp@Dm@FwANyBLiCBMBGDAFBbAh@v@b@??xBlA`@TPHr@`@~A|@fAvADMPSh@^|BpA^RTNfDtBvC|ALDRFvAa@QmCtAa@`Be@HCTIFANCtCAf@HlAN`ALj@LNB|E`AlDlAHs@BuBLq@Ti@NSrCiB~@m@j@m@VYCI?K?K@IBGDEDCF@B@DD@FBF?H?JCJCFEDEBGAEECGWXk@l@_Al@sChBORUh@Mp@CtBIr@kBo@aA]}EaAOCk@MoC]g@IuC@OBG@Bh@l@jJR`DJlAJxADp@B~@@t@?LBhAF|JB|CB`E?v@Bn@Fr@FJFN@N?LALCLEJGHGBI@GCIIEKCOe@c@_@Mo@Gs@EsBWsIiAm@Gc@PADABCDA?SHCAEEACAE?CAEUe@aBcA}@k@eAu@a@U}@k@yA_AGEc@Ws@a@sAu@MIe@Yy@g@SMsAy@qCcBsD{BkBiAg@[QKg@[k@]WQUMo@_@{BuA_Ak@iAs@c@`DeBpMEZERGNMLIDM@O?a@IKAI@GFENMjAAJ?F@HDDd@\\`@VLHBBDF@B@D?H?FAFeA~FG\\?RBNDLDDPFnARtCh@pJhBl@TdAl@|AjAbC~BFJHTT`ADHvCfCFDH?FCFIDKBMx@mF@E@EBGDEDBFHBLPjCDPDHHDHAb@WJMDKBQ?OC_AEaAAK@MHcABa@@IBOFKDE?KAK?Kf@mDt@sGH[LWZ]J[GEc@Ws@a@sAu@MIe@Yy@g@gBgAqCcBsD{BkBiAg@[QK??g@[k@]WQUMo@_@{BuA_Ak@iAs@_@UgBeAmAu@a@WaBcAwCgBCCyBqAeC{ABW@EdAqG?Ir@eEf@}CLeADWhAcHF]J_@T_AH_@FWd@sBj@cCb@oBViAf@eCFU\\gBXwAF]RaADUJi@`@sBx@gEf@oCJy@VmBuAcAkAu@_BaAk@_@EAqBmA",
+ "selfOverlap": 0.17,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 55.481485,
+   "longitude": -4.602618,
+   "heading": 201.2
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 55.481034,
+   "longitude": -4.613513,
+   "heading": 208.3
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 55.473728,
+   "longitude": -4.616112,
+   "heading": 200.0
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 55.465894,
+   "longitude": -4.618061,
+   "heading": 187.0
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 55.46382,
+   "longitude": -4.618697,
+   "heading": 14.3
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 55.466722,
+   "longitude": -4.626598,
+   "heading": 268.1
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 55.474412,
+   "longitude": -4.624261,
+   "heading": 21.3
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 55.48058,
+   "longitude": -4.625227,
+   "heading": 201.9
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 55.474451,
+   "longitude": -4.629308,
+   "heading": 117.9
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 55.477281,
+   "longitude": -4.622285,
+   "heading": 21.4
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 55.482337,
+   "longitude": -4.614341,
+   "heading": 114.1
+  },
+  {
+   "name": "Ayr test centre",
+   "latitude": 55.481485,
+   "longitude": -4.602618,
+   "heading": 21.2
+  }
+ ],
+ "contentHash": "8c14d242c1e82525",
+ "situations": {
+  "roundabouts": 3,
+  "trafficSignals": 10,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 12,
+  "rightTurns": 6,
+  "uTurns": 0,
+  "centreUTurns": 0,
+  "startRoad": "Boundary Road",
+  "roadClassMetres": {
+   "primary": 3411,
+   "street": 3034,
+   "secondary": 2358,
+   "tertiary": 1965,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "30 mph": 6638,
+   "50 mph": 26
+  },
+  "unknownSpeedLimitMetres": 4103,
+  "highSpeedMetres": 26,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Heathfield Road",
+   "Prestwick Road",
+   "Hunter's Avenue",
+   "Promenade",
+   "Craigie Road",
+   "Craigie Way"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on Boundary Road.",
+   "name": "Boundary Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 253,
+   "duration": 53,
+   "location": [
+    55.481485,
+    -4.602618
+   ]
+  },
+  {
+   "instruction": "Turn right onto Heathfield Road/B743.",
+   "name": "Heathfield Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 614,
+   "duration": 110,
+   "location": [
+    55.479373,
+    -4.604117
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hunter's Avenue.",
+   "name": "Hunter's Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 111,
+   "duration": 20,
+   "location": [
+    55.481929,
+    -4.612733
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hunter's Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.481034,
+    -4.613513
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Hunter's Avenue.",
+   "name": "Hunter's Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 760,
+   "duration": 132,
+   "location": [
+    55.481034,
+    -4.613513
+   ]
+  },
+  {
+   "instruction": "Turn left onto Northfield Avenue.",
+   "name": "Northfield Avenue",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 135,
+   "duration": 20,
+   "location": [
+    55.474698,
+    -4.617784
+   ]
+  },
+  {
+   "instruction": "Turn right onto West Sanquhar Road.",
+   "name": "West Sanquhar Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 82,
+   "duration": 12,
+   "location": [
+    55.474444,
+    -4.615702
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "West Sanquhar Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.473751,
+    -4.616097
+   ]
+  },
+  {
+   "instruction": "Drive south on West Sanquhar Road.",
+   "name": "West Sanquhar Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 240,
+   "duration": 30,
+   "location": [
+    55.473751,
+    -4.616097
+   ]
+  },
+  {
+   "instruction": "Turn left.",
+   "name": "",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 17,
+   "duration": 4,
+   "location": [
+    55.471778,
+    -4.617568
+   ]
+  },
+  {
+   "instruction": "Turn right onto Somerset Road.",
+   "name": "Somerset Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 393,
+   "duration": 50,
+   "location": [
+    55.47166,
+    -4.617401
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hawkhill Avenue.",
+   "name": "Hawkhill Avenue",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 46,
+   "duration": 12,
+   "location": [
+    55.468336,
+    -4.619109
+   ]
+  },
+  {
+   "instruction": "Turn right onto Burnett Terrace.",
+   "name": "Burnett Terrace",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 286,
+   "duration": 65,
+   "location": [
+    55.468431,
+    -4.618402
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Burnett Terrace",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.465894,
+    -4.618061
+   ]
+  },
+  {
+   "instruction": "Drive south on Craigie Road/B747.",
+   "name": "Craigie Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 296,
+   "duration": 46,
+   "location": [
+    55.465894,
+    -4.618061
+   ]
+  },
+  {
+   "instruction": "Turn left onto Craigie Way.",
+   "name": "Craigie Way",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 273,
+   "duration": 39,
+   "location": [
+    55.463281,
+    -4.618939
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Craigie Way.",
+   "name": "Craigie Way",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 348,
+   "duration": 66,
+   "location": [
+    55.461552,
+    -4.616411
+   ]
+  },
+  {
+   "instruction": "Turn right onto Craigie Road/B747.",
+   "name": "Craigie Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 62,
+   "duration": 13,
+   "location": [
+    55.463281,
+    -4.618939
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Craigie Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.46382,
+    -4.618697
+   ]
+  },
+  {
+   "instruction": "Drive north on Craigie Road/B747.",
+   "name": "Craigie Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 398,
+   "duration": 68,
+   "location": [
+    55.46382,
+    -4.618697
+   ]
+  },
+  {
+   "instruction": "Turn left onto Whitletts Road/A719. Continue on A719.",
+   "name": "Whitletts Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 551,
+   "duration": 58,
+   "location": [
+    55.467354,
+    -4.617969
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Whitletts Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.466722,
+    -4.626598
+   ]
+  },
+  {
+   "instruction": "Drive west on King Street/A719.",
+   "name": "King Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 50,
+   "duration": 11,
+   "location": [
+    55.466722,
+    -4.626598
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Allison Street/A79.",
+   "name": "Allison Street",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 474,
+   "duration": 44,
+   "location": [
+    55.46666,
+    -4.62738
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Allison Street/A79.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 485,
+   "duration": 55,
+   "location": [
+    55.470441,
+    -4.626978
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.474412,
+    -4.624261
+   ]
+  },
+  {
+   "instruction": "Drive north on Prestwick Road/A79.",
+   "name": "Prestwick Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 607,
+   "duration": 62,
+   "location": [
+    55.474412,
+    -4.624261
+   ]
+  },
+  {
+   "instruction": "Turn left onto Woodfield Road.",
+   "name": "Woodfield Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 342,
+   "duration": 97,
+   "location": [
+    55.479488,
+    -4.620765
+   ]
+  },
+  {
+   "instruction": "Turn left onto Bell Rock Road.",
+   "name": "Bell Rock Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 50,
+   "duration": 13,
+   "location": [
+    55.48098,
+    -4.624885
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bell Rock Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.48058,
+    -4.625227
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Bell Rock Road.",
+   "name": "Bell Rock Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 139,
+   "duration": 16,
+   "location": [
+    55.48058,
+    -4.625227
+   ]
+  },
+  {
+   "instruction": "Turn left onto Promenade.",
+   "name": "Promenade",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 820,
+   "duration": 98,
+   "location": [
+    55.480824,
+    -4.627131
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Promenade",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.474451,
+    -4.629308
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Saltpans Road.",
+   "name": "Saltpans Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 238,
+   "duration": 52,
+   "location": [
+    55.474451,
+    -4.629308
+   ]
+  },
+  {
+   "instruction": "Move left onto Limekiln Road.",
+   "name": "Limekiln Road",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 213,
+   "duration": 79,
+   "location": [
+    55.473635,
+    -4.628275
+   ]
+  },
+  {
+   "instruction": "Turn left onto Tam's Brig/A79. Continue on A79.",
+   "name": "Tam's Brig",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 529,
+   "duration": 51,
+   "location": [
+    55.47286,
+    -4.625301
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Tam's Brig",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.477293,
+    -4.622277
+   ]
+  },
+  {
+   "instruction": "Drive north on Prestwick Road/A79.",
+   "name": "Prestwick Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 715,
+   "duration": 90,
+   "location": [
+    55.477293,
+    -4.622277
+   ]
+  },
+  {
+   "instruction": "Turn right onto Heathfield Road/B743.",
+   "name": "Heathfield Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 263,
+   "duration": 54,
+   "location": [
+    55.483275,
+    -4.618158
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Heathfield Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.482337,
+    -4.614341
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Heathfield Road/B743.",
+   "name": "Heathfield Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 725,
+   "duration": 119,
+   "location": [
+    55.482337,
+    -4.614341
+   ]
+  },
+  {
+   "instruction": "Turn left onto Boundary Road.",
+   "name": "Boundary Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 253,
+   "duration": 41,
+   "location": [
+    55.479373,
+    -4.604117
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Boundary Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.481485,
+    -4.602618
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "379 geometry points over 11 connected sections; largest checkpoint snap 2.7 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T03:38:25Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T03:38:25Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "28 min, 6.7 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T03:38:25Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "3 roundabouts, 10 signal-controlled junctions, 18 turns, 1 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T03:38:25Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T03:38:25Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "12 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 2.7 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T03:38:25Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the motorcycle options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T03:38:25Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 17% of its own roads; shares 47% with ayr-motorcycle-g14",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T03:38:47Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    55.481929,
+    -4.612733
+   ],
+   "missedInstruction": "Turn left onto Hunter's Avenue.",
+   "wrongExitBearing": 27,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 164,
+   "connectorMetres": 876,
+   "connector": "alsqIzyc[iC}BsCeCSOSISEWAW@G@GBQHMJDVDT?R?TGhA|@Pn@JJJB@BBDH@F?LANCz@Ch@?RBJHFnAr@lAyH|EhEJHRN~@p@~AxA"
+  },
+  {
+   "at": [
+    55.471778,
+    -4.617568
+   ],
+   "missedInstruction": "Turn left.",
+   "wrongExitBearing": 290,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 224,
+   "connectorMetres": 1966,
+   "connector": "yjqqIj`e[WxBQpAUbBm@~EKx@YrBcBzMY|Br@`@b@VFDxA~@|@j@`@TdAt@|@j@`BbA^JLGDCFB@Bd@OvR`Cr@DFIFu@GqGKoPAgA?MAe@Aw@E}@AIMyAImAUcDq@eJEg@TIFANCtCAf@HlAN"
+  },
+  {
+   "at": [
+    55.463281,
+    -4.618939
+   ],
+   "missedInstruction": "Turn left onto Craigie Way.",
+   "wrongExitBearing": 194,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 122,
+   "connectorMetres": 614,
+   "connector": "gqoqIxde[xDrAf@Xx@d@HVB\\H|BqAJu@VO@OCuDqAu@OGuHkBo@"
+  },
+  {
+   "at": [
+    55.48098,
+    -4.624885
+   ],
+   "missedInstruction": "Turn left onto Bell Rock Road.",
+   "wrongExitBearing": 11,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 9,
+     "reason": "U-turn; approach 86\u00b0 off"
+    },
+    {
+     "targetCheckpoint": 10,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn; approach 86\u00b0 off | U-turn"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 240,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    55.461358,
+    -4.616282
+   ],
+   [
+    55.480824,
+    -4.627131
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "ayr-motorcycle-g01": 0.026,
+  "ayr-motorcycle-g02": 0.0,
+  "ayr-motorcycle-g03": 0.0,
+  "ayr-motorcycle-g04": 0.0,
+  "ayr-motorcycle-g05": 0.0,
+  "ayr-motorcycle-g06": 0.0,
+  "ayr-motorcycle-g07": 0.076,
+  "ayr-motorcycle-g08": 0.304,
+  "ayr-motorcycle-g09": 0.38,
+  "ayr-motorcycle-g10": 0.208,
+  "ayr-motorcycle-g12": 0.357,
+  "ayr-motorcycle-g13": 0.354,
+  "ayr-motorcycle-g14": 0.474,
+  "ayr-motorcycle-g15": 0.026
+ },
+ "classification": "ready_for_review",
+ "reasons": [
+  "Advisory \u00b7 Similarity to other routes and self-repetition: repeats 17% of its own roads; shares 47% with ayr-motorcycle-g14"
+ ],
+ "score": 67.8,
+ "version": 1,
+ "generatedAt": "2026-12-23T03:38:47Z"
+}

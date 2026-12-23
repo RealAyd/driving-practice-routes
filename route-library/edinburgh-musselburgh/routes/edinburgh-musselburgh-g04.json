@@ -1,0 +1,844 @@
+{
+ "id": "edinburgh-musselburgh-g04",
+ "centreId": "edinburgh-musselburgh",
+ "vehicle": "car",
+ "sector": 72,
+ "title": "Carberry Road and Inveresk Brae",
+ "distanceMetres": 10513,
+ "durationSeconds": 1556,
+ "geometry": "akmtIlfvQmAmAiAgAGGWM@W?U?U@wA?yA?oC?]?E@kK@a@?{B@a@?kB?s@@qH?{@G?e@NgA\\cBl@G@GBAGG@qC|@gBl@IBAYY}DYwDnBs@jC}@HCBj@PvBN`BJdAHfA@FFCFAbBm@fA]d@OF??eAAs@?}@?SBUzAcF\\oAZcALa@|A_FBIFO|AuCDMBGFOIq@Eg@Ee@CMG}@Cc@M}AMeB_@eDGe@OiA?Cg@}DIy@AMe@kE?CCWE[CKC[Gc@QuAEc@_@qCIg@CQEUAAAC?EGWU}@K]]aA}CmHuAaDe@kAKYCOAQAGKwCEgAOmDCgA??EcAI{BAs@?m@@gA@cA@_ABkCL_DFy@PgCJeABQDk@`Ad@`@RhDdBFBpAv@rAf@RFTBLAJEp@WFEpCiAVKDZFf@r@bFTrCDz@??BfB?pB@vBF|BLnBNrANjAR`BLlBRtCd@hHFt@ZvEBzA?`AKhB?DEd@Cd@Dl@FvAB`@HATEHAb@Eb@CRAfAIb@Ct@Ed@A^?b@?jAK^CnAQVERIDEBGJkALkAD_@Ha@T_ADORm@x@yBr@}Ab@{@rAeCNUPWHGDENK`@W\\U\\OjAW@AVI`@OtAq@lAq@rAo@n@[XK^K|@SRCv@MNCrAULCLIj@e@vCkC|A}Al@k@f@e@bBuArCgCn@m@pBaBf@a@b@c@TSTWz@uA|@gBbAsBjB{C~DoE`@c@FGTu@?OBODKFIFC@?@?@?B@j@GUv@AJALEHEFEBG@EAk@LGFaFrFkBzCcArB}@fB{@tAUVURc@b@g@`@qB`Bo@l@sCfCcBtAg@d@m@j@}A|Ao@j@sCdCMHMBsATOBw@LSB}@R_@JYJo@ZsAn@mAp@uAp@a@NWHA@kAV]N]Ta@VOJEDIFQVOTsAdCc@z@s@|Ay@xBSl@ENU~@I`@E^MjAKjACFEDSHQBE@oAPkBNc@?_@?e@@u@Dc@BgAHS@c@Bc@DI@UDI@HhBNtBXzCLjAVnBd@rC?NGN_CfBoCpB_BhA_@VqAhADf@Hp@GNCFELo@jAm@hAGNCH}A~EM`@[bA]nA{AbFCT?R?|@@r@?dA?z@ApH?r@?jBA`@?zBA`@AjK?D?\\?nC?xAAvA?T?TAVVLFFhAfAlAlA",
+ "selfOverlap": 0.28,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 55.943051,
+   "longitude": -3.068066,
+   "heading": 28.7
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 55.946573,
+   "longitude": -3.059452,
+   "heading": 76.3
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 55.942185,
+   "longitude": -3.052938,
+   "heading": 75.8
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 55.945642,
+   "longitude": -3.039466,
+   "heading": 82.4
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 55.941201,
+   "longitude": -3.037201,
+   "heading": 264.8
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 55.937866,
+   "longitude": -3.047723,
+   "heading": 175.4
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 55.930644,
+   "longitude": -3.041178,
+   "heading": 153.1
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 55.923879,
+   "longitude": -3.033852,
+   "heading": 148.8
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 55.930116,
+   "longitude": -3.040698,
+   "heading": 333.1
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 55.937277,
+   "longitude": -3.047604,
+   "heading": 350.1
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 55.942325,
+   "longitude": -3.054714,
+   "heading": 318.4
+  },
+  {
+   "name": "Edinburgh (Musselburgh) test centre",
+   "latitude": 55.943051,
+   "longitude": -3.068066,
+   "heading": 208.7
+  }
+ ],
+ "contentHash": "bb59595ac2bc903c",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 9,
+  "stopSigns": 1,
+  "giveWaySigns": 4,
+  "railwayCrossings": 0,
+  "leftTurns": 9,
+  "rightTurns": 9,
+  "uTurns": 0,
+  "centreUTurns": 0,
+  "startRoad": "Newhailes Road",
+  "roadClassMetres": {
+   "primary": 8155,
+   "street": 1266,
+   "secondary": 1092,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 7872,
+   "30 mph": 582,
+   "40 mph": 1476,
+   "60 mph": 152
+  },
+  "unknownSpeedLimitMetres": 430,
+  "highSpeedMetres": 152,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Carberry Road",
+   "Inveresk Brae",
+   "High Street",
+   "North High Street",
+   "Pinkie Road",
+   "Bridge Street"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northeast on Newhailes Road/B6415.",
+   "name": "Newhailes Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 116,
+   "duration": 47,
+   "location": [
+    55.943051,
+    -3.068066
+   ]
+  },
+  {
+   "instruction": "Turn right onto North High Street/A199.",
+   "name": "North High Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 480,
+   "duration": 65,
+   "location": [
+    55.943973,
+    -3.067207
+   ]
+  },
+  {
+   "instruction": "Turn left onto Fishers Wynd.",
+   "name": "Fishers Wynd",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 134,
+   "duration": 24,
+   "location": [
+    55.943908,
+    -3.059509
+   ]
+  },
+  {
+   "instruction": "Turn right onto New Street.",
+   "name": "New Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 3,
+   "duration": 1,
+   "location": [
+    55.945082,
+    -3.059999
+   ]
+  },
+  {
+   "instruction": "Turn left onto Beach Lane.",
+   "name": "Beach Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 154,
+   "duration": 26,
+   "location": [
+    55.945087,
+    -3.059955
+   ]
+  },
+  {
+   "instruction": "Turn right onto Promenade.",
+   "name": "Promenade",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 69,
+   "duration": 12,
+   "location": [
+    55.946428,
+    -3.060528
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Promenade",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.946573,
+    -3.059452
+   ]
+  },
+  {
+   "instruction": "Drive east on Promenade.",
+   "name": "Promenade",
+   "type": "depart",
+   "modifier": "",
+   "distance": 59,
+   "duration": 11,
+   "location": [
+    55.946573,
+    -3.059452
+   ]
+  },
+  {
+   "instruction": "Turn right onto Links View.",
+   "name": "Links View",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 150,
+   "duration": 27,
+   "location": [
+    55.946699,
+    -3.058531
+   ]
+  },
+  {
+   "instruction": "Turn right onto New Street.",
+   "name": "New Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 133,
+   "duration": 26,
+   "location": [
+    55.945392,
+    -3.05794
+   ]
+  },
+  {
+   "instruction": "Turn left onto Fishers Wynd.",
+   "name": "Fishers Wynd",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 134,
+   "duration": 23,
+   "location": [
+    55.945082,
+    -3.059999
+   ]
+  },
+  {
+   "instruction": "Turn left onto North High Street/A199. Continue on A199.",
+   "name": "North High Street",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 411,
+   "duration": 76,
+   "location": [
+    55.943908,
+    -3.059509
+   ]
+  },
+  {
+   "instruction": "Turn left onto High Street/A199.",
+   "name": "High Street",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 78,
+   "duration": 23,
+   "location": [
+    55.941991,
+    -3.054137
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.942185,
+    -3.052938
+   ]
+  },
+  {
+   "instruction": "Drive east on High Street/A199. Continue on A199.",
+   "name": "High Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 946,
+   "duration": 136,
+   "location": [
+    55.942185,
+    -3.052938
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.945642,
+    -3.03946
+   ]
+  },
+  {
+   "instruction": "Drive east on Linkfield Road/A199.",
+   "name": "Linkfield Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 354,
+   "duration": 34,
+   "location": [
+    55.945642,
+    -3.03946
+   ]
+  },
+  {
+   "instruction": "Turn right onto Ashgrove.",
+   "name": "Ashgrove",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 430,
+   "duration": 93,
+   "location": [
+    55.945367,
+    -3.033859
+   ]
+  },
+  {
+   "instruction": "Turn right onto Pinkie Road/B6454.",
+   "name": "Pinkie Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 166,
+   "duration": 18,
+   "location": [
+    55.941672,
+    -3.0346
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Pinkie Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.941205,
+    -3.037125
+   ]
+  },
+  {
+   "instruction": "Drive west on Pinkie Road/B6454. Continue on B6454.",
+   "name": "Pinkie Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 694,
+   "duration": 90,
+   "location": [
+    55.941205,
+    -3.037125
+   ]
+  },
+  {
+   "instruction": "Turn left onto Newbigging/A6124. Continue on A6124.",
+   "name": "Newbigging",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 267,
+   "duration": 35,
+   "location": [
+    55.940257,
+    -3.047999
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Newbigging",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.937866,
+    -3.047723
+   ]
+  },
+  {
+   "instruction": "Drive south on Inveresk Brae/A6124. Continue on A6124.",
+   "name": "Inveresk Brae",
+   "type": "depart",
+   "modifier": "",
+   "distance": 956,
+   "duration": 103,
+   "location": [
+    55.937866,
+    -3.047723
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Inveresk Brae",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.930644,
+    -3.041178
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Carberry Road/A6124.",
+   "name": "Carberry Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 886,
+   "duration": 75,
+   "location": [
+    55.930644,
+    -3.041178
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Carberry Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.923879,
+    -3.033852
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Carberry Road/A6124.",
+   "name": "Carberry Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 48,
+   "duration": 7,
+   "location": [
+    55.923879,
+    -3.033852
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto A6124.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 56,
+   "duration": 9,
+   "location": [
+    55.923555,
+    -3.033361
+   ]
+  },
+  {
+   "instruction": "Turn right onto A6124.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 22,
+   "duration": 4,
+   "location": [
+    55.923159,
+    -3.033039
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Carberry Road/A6124.",
+   "name": "Carberry Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 900,
+   "duration": 71,
+   "location": [
+    55.923274,
+    -3.033321
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Carberry Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.930116,
+    -3.040699
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Carberry Road/A6124. Continue on A6124.",
+   "name": "Carberry Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 956,
+   "duration": 108,
+   "location": [
+    55.930116,
+    -3.040699
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Carberry Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.937277,
+    -3.047604
+   ]
+  },
+  {
+   "instruction": "Drive north on Inveresk Brae/A6124. Continue on A6124.",
+   "name": "Inveresk Brae",
+   "type": "depart",
+   "modifier": "",
+   "distance": 333,
+   "duration": 56,
+   "location": [
+    55.937277,
+    -3.047604
+   ]
+  },
+  {
+   "instruction": "Turn left onto Inveresk Road/A6124.",
+   "name": "Inveresk Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 240,
+   "duration": 39,
+   "location": [
+    55.940257,
+    -3.047999
+   ]
+  },
+  {
+   "instruction": "Turn right onto Dalrymple Loan/A6124.",
+   "name": "Dalrymple Loan",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 301,
+   "duration": 101,
+   "location": [
+    55.939623,
+    -3.051663
+   ]
+  },
+  {
+   "instruction": "Turn left onto High Street/A199.",
+   "name": "High Street",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 29,
+   "duration": 21,
+   "location": [
+    55.942074,
+    -3.053692
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on A199.",
+   "name": "",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 52,
+   "duration": 15,
+   "location": [
+    55.941991,
+    -3.054137
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.942325,
+    -3.054714
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Bridge Street/A199. Continue on A199.",
+   "name": "Bridge Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 840,
+   "duration": 156,
+   "location": [
+    55.942325,
+    -3.054714
+   ]
+  },
+  {
+   "instruction": "Turn left onto Newhailes Road/B6415.",
+   "name": "Newhailes Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 116,
+   "duration": 24,
+   "location": [
+    55.943973,
+    -3.067207
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Newhailes Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.943051,
+    -3.068066
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "390 geometry points over 11 connected sections; largest checkpoint snap 4.8 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T03:41:16Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T03:41:16Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "26 min, 6.5 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T03:41:16Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 9 signal-controlled junctions, 18 turns, 3 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T03:41:16Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T03:41:16Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "12 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.8 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T03:41:16Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T03:41:16Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 28% of its own roads; shares 100% with edinburgh-musselburgh-g05; near-duplicate of higher-scoring edinburgh-musselburgh-g05",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T03:42:29Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    55.943908,
+    -3.059509
+   ],
+   "missedInstruction": "Turn left onto Fishers Wynd.",
+   "wrongExitBearing": 90,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 155,
+   "connectorMetres": 862,
+   "connector": "opmtIpjtQBUzAcFs@cAEICMAQ?uB?KCKCKO_@OWGIGRCLCt@?tAAZeACc@FyCl@IB?R?|@@r@Dz@@RBj@PvBN`BJdAHfAG@qC|@gBl@IBAYY}D"
+  },
+  {
+   "at": [
+    55.946428,
+    -3.060528
+   ],
+   "missedInstruction": "Turn right onto Promenade.",
+   "wrongExitBearing": 246,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 174,
+   "connectorMetres": 932,
+   "connector": "s~mtIn|tQ`@bB\\vBJGd@StBq@HAAw@Ac@A[CwB?MAOAc@Cy@Co@FCFAbBm@fA]d@OF??eAAs@?}@?SBUzAcF\\oAZcALa@|A_FBIFO|AuCDMBGFOIq@Eg@Ee@CMG}@Cc@"
+  },
+  {
+   "at": [
+    55.941991,
+    -3.054137
+   ],
+   "missedInstruction": "Turn left onto High Street/A199.",
+   "wrongExitBearing": 215,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 357,
+   "connectorMetres": 1649,
+   "connector": "ebmtInssQlAvDf@zAHTHRTp@v@xBDPDH^r@FFFDL@BA@CF?FBDFBHBJ?LALCJEFEBG@EACCCCEIAKK]Sg@AAAGMe@EIEQw@yBUq@ISIUg@{A}A{EQe@EMIOU[Iq@Eg@Ee@CMG}@QaCMeB_@eDGe@OiA?Cg@}DIy@AMe@kE?CCWE[CKC[Gc@QuAEc@_@qCIg@CQEUAAAC?EGWU}@K]]aA}CmHuAaDe@kAKYCOAQAGKwCEgAOmDCgA"
+  },
+  {
+   "at": [
+    55.923159,
+    -3.033039
+   ],
+   "missedInstruction": "Turn right onto A6124.",
+   "wrongExitBearing": 153,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 690,
+   "connectorMetres": 8070,
+   "connector": "wkitIvhoQ~@{@~A_BtAiAXWh@i@p@w@zBmC|BkC~E}FLQfAoA^e@RWNMVQ\\Kz@SvEq@lDa@n@_@lAqA~@iBtAiDtDiJ~CkIZy@~@gCd@gBh@gCtAcGz@yDnAuE~AcGbA_FNwAL@ZFH?F@Be@Fq@@e@B{@LoGB{CFiAb@eENw@nAkD~@oA`@]\\GZBXNl@x@NNNFNCtCo@\\OPSHIPe@JQHEN@NFTRlArCdBbCl@d@zD`AdAn@TDP?vBEa@gBc@}AOs@MeAIkAKcBGc@Qu@gEoPcA{EESG[W}AE[G]E@UHgATaCj@YJIBSH_@Tc@ZcAdAEHGTCb@?j@JhIB~BDn@Bb@J`@L^NRLHlA\\NJLTFVJh@IDKPQd@IHQR]NuCn@OBOGOOm@y@YO[C]Fa@\\_AnAoAjDOv@c@dEGhACzCMnGCz@Ad@Gp@Cd@GAI?[GMAOvAcA~E_BbGoAtE{@xDuAbGi@fCe@fB_AfC[x@_DjIuDhJuAhD_AhBmApAo@^mD`@wEp@{@R]JWPOLSV_@d@gAnAMP_F|F}BjC{BlCq@v@i@h@YVuAhA_B~AiB`Bu@p@Uv@AJALEHEFEBG@EAk@LGFaFrFkBzCcArB}@fB{@tAUVURc@b@g@`@qB`Bo@l@sCfCcBtAg@d@m@j@}A|Ao@j@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 72,
+  "loopRadiusMetres": 2151,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    55.946469,
+    -3.060205
+   ],
+   [
+    55.945675,
+    -3.036259
+   ],
+   [
+    55.932227,
+    -3.041773
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "edinburgh-musselburgh-g01": 0.392,
+  "edinburgh-musselburgh-g02": 0.392,
+  "edinburgh-musselburgh-g03": 0.392,
+  "edinburgh-musselburgh-g05": 1.0,
+  "edinburgh-musselburgh-g06": 0.223,
+  "edinburgh-musselburgh-g07": 0.022,
+  "edinburgh-musselburgh-g08": 0.669,
+  "edinburgh-musselburgh-g09": 0.669,
+  "edinburgh-musselburgh-g10": 0.0,
+  "edinburgh-musselburgh-g11": 0.0,
+  "edinburgh-musselburgh-g12": 0.0,
+  "edinburgh-musselburgh-g13": 0.0,
+  "edinburgh-musselburgh-g14": 0.443,
+  "edinburgh-musselburgh-g15": 0.217
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Similarity to other routes and self-repetition: repeats 28% of its own roads; shares 100% with edinburgh-musselburgh-g05; near-duplicate of higher-scoring edinburgh-musselburgh-g05"
+ ],
+ "score": 50.5,
+ "version": 1,
+ "generatedAt": "2026-12-23T03:42:29Z"
+}

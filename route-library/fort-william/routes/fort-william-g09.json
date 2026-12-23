@@ -1,0 +1,657 @@
+{
+ "id": "fort-william-g09",
+ "centreId": "fort-william",
+ "vehicle": "car",
+ "sector": 192,
+ "title": "Kennedy Road and Victoria Road",
+ "distanceMetres": 4621,
+ "durationSeconds": 684,
+ "geometry": "y~xyIvbd^AZCNEh@?JAf@@`@?XBF@H@J@H?RNVFHlCbCTFR@DADAFAD@D@RWN[Xy@Rm@Pu@Lo@Fq@Fw@Dy@Ay@Ao@Co@@w@E[Gg@SmASqAIc@Ki@_@yBAGBERMNIJKNFR\\zArCtAhDNb@lAhD~@zCTr@^pAp@nDp@nE??Fb@PfBBLDa@Dm@B[FYNMt@c@PE@?d@JJHH?DCDGFYBaA@UDkC?e@@q@?i@As@Co@Gy@Ge@CSM{@Sm@Si@Qa@S]c@s@IUEMEMEYC_@A]?a@D]FWBQFOJOLMPCF@DDFBFFLR`@l@rAtBdA`CRi@Sh@eAaCsAuBOUQWMSGGGCEEGAQBMLKNGNCPGVE\\?`@@\\B^DXJZHTb@r@R\\P`@Rh@Rl@Lz@Jx@Fx@Bn@@r@?h@Ap@?`@EnCATC`AGXEFEBI?KIe@KA?QDu@b@OLGXCZEl@E`@AXALEJHXFj@BXFn@RfAj@fB\\fALVLTZZRf@t@pCRb@`@h@DFn@|@tApBHLf@t@T\\^j@v@bBd@`A?@FJ@BhAjCf@dAJd@_@Qc@UKISOaAq@QEKAYHSRCBe@n@INEJCNAJCPENIJIDK?IEIKg@_AyBoDaCkFi@wA]u@q@wAs@gAi@m@{@y@w@gAu@yAuAkCa@u@}@cB_@u@Wg@Sg@_@cAIYMa@K_@K[ESIQKQE?EACAECEECECGCGAIAI?IAIK_@QWOOiAeAm@k@ICCAQCCDEDEBE@E?E?CAEACCEECECECGAICM?M?K?I@K@KBIBGBGBEDEDABCLQHOHUFM?KDi@BO@[",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 56.821728,
+   "longitude": -5.105237,
+   "heading": 283.6
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 56.817551,
+   "longitude": -5.108037,
+   "heading": 246.3
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 56.816467,
+   "longitude": -5.105003,
+   "heading": 68.3
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 56.817212,
+   "longitude": -5.103397,
+   "heading": 55.6
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 56.81664,
+   "longitude": -5.102429,
+   "heading": 37.2
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 56.816372,
+   "longitude": -5.106609,
+   "heading": 273.3
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 56.814752,
+   "longitude": -5.116033,
+   "heading": 331.1
+  },
+  {
+   "name": "Fort William test centre",
+   "latitude": 56.821728,
+   "longitude": -5.105237,
+   "heading": 102.4
+  }
+ ],
+ "contentHash": "50120d7d4e79b1d3",
+ "situations": {
+  "roundabouts": 5,
+  "trafficSignals": 0,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 5,
+  "rightTurns": 4,
+  "uTurns": 1,
+  "centreUTurns": 0,
+  "startRoad": "Camanachd Crescent",
+  "roadClassMetres": {
+   "tertiary": 1698,
+   "street": 1542,
+   "trunk": 1382,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 2857,
+   "30 mph": 961,
+   "40 mph": 785
+  },
+  "unknownSpeedLimitMetres": 18,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Kennedy Road",
+   "Victoria Road",
+   "Union Road",
+   "An Aird Road",
+   "Camanachd Crescent",
+   "Lundavra Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive west on Camanachd Crescent.",
+   "name": "Camanachd Crescent",
+   "type": "depart",
+   "modifier": "",
+   "distance": 61,
+   "duration": 9,
+   "location": [
+    56.821728,
+    -5.105237
+   ]
+  },
+  {
+   "instruction": "Enter An Aird Roundabout and take the 1st exit onto An Aird Road.",
+   "name": "An Aird Road",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 149,
+   "duration": 20,
+   "location": [
+    56.82179,
+    -5.106227
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto A82.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "straight",
+   "distance": 382,
+   "duration": 39,
+   "location": [
+    56.820696,
+    -5.107414
+   ]
+  },
+  {
+   "instruction": "Turn right onto Victoria Road.",
+   "name": "Victoria Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 32,
+   "duration": 5,
+   "location": [
+    56.820444,
+    -5.102055
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Victoria Road.",
+   "name": "Victoria Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 484,
+   "duration": 94,
+   "location": [
+    56.82018,
+    -5.101853
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Victoria Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.817552,
+    -5.108032
+   ]
+  },
+  {
+   "instruction": "Drive west on Victoria Road.",
+   "name": "Victoria Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 50,
+   "duration": 9,
+   "location": [
+    56.817552,
+    -5.108032
+   ]
+  },
+  {
+   "instruction": "Make a sharp left onto Hill Road.",
+   "name": "Hill Road",
+   "type": "turn",
+   "modifier": "sharp left",
+   "distance": 125,
+   "duration": 23,
+   "location": [
+    56.817395,
+    -5.108803
+   ]
+  },
+  {
+   "instruction": "Move left onto Kennedy Road.",
+   "name": "Kennedy Road",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 193,
+   "duration": 24,
+   "location": [
+    56.816578,
+    -5.107956
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kennedy Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.816467,
+    -5.105003
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Kennedy Road.",
+   "name": "Kennedy Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 130,
+   "duration": 17,
+   "location": [
+    56.816467,
+    -5.105003
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kennedy Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.817212,
+    -5.103397
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Kennedy Road.",
+   "name": "Kennedy Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 266,
+   "duration": 30,
+   "location": [
+    56.817212,
+    -5.103397
+   ]
+  },
+  {
+   "instruction": "Turn left onto Braemore Place.",
+   "name": "Braemore Place",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 17,
+   "duration": 3,
+   "location": [
+    56.815791,
+    -5.103777
+   ]
+  },
+  {
+   "instruction": "Make a right U-turn to stay on Braemore Place.",
+   "name": "Braemore Place",
+   "type": "continue",
+   "modifier": "uturn",
+   "distance": 17,
+   "duration": 3,
+   "location": [
+    56.815688,
+    -5.103573
+   ]
+  },
+  {
+   "instruction": "Turn right onto Kennedy Road.",
+   "name": "Kennedy Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 126,
+   "duration": 20,
+   "location": [
+    56.815791,
+    -5.103777
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kennedy Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.81664,
+    -5.102429
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Kennedy Road.",
+   "name": "Kennedy Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 371,
+   "duration": 54,
+   "location": [
+    56.81664,
+    -5.102429
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kennedy Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.816372,
+    -5.106609
+   ]
+  },
+  {
+   "instruction": "Drive west on Kennedy Road.",
+   "name": "Kennedy Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 236,
+   "duration": 34,
+   "location": [
+    56.816372,
+    -5.106609
+   ]
+  },
+  {
+   "instruction": "Turn left onto Fassifern Road.",
+   "name": "Fassifern Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 161,
+   "duration": 32,
+   "location": [
+    56.817451,
+    -5.109061
+   ]
+  },
+  {
+   "instruction": "Keep left to take Union Road.",
+   "name": "Union Road",
+   "type": "fork",
+   "modifier": "slight left",
+   "distance": 479,
+   "duration": 129,
+   "location": [
+    56.816687,
+    -5.111247
+   ]
+  },
+  {
+   "instruction": "Make a sharp right onto Lundavra Road.",
+   "name": "Lundavra Road",
+   "type": "turn",
+   "modifier": "sharp right",
+   "distance": 144,
+   "duration": 18,
+   "location": [
+    56.813537,
+    -5.116498
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lundavra Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.814752,
+    -5.116033
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Lundavra Road.",
+   "name": "Lundavra Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 46,
+   "duration": 7,
+   "location": [
+    56.814752,
+    -5.116033
+   ]
+  },
+  {
+   "instruction": "Enter West End Roundabout and take the 3rd exit towards A82/Inverness.",
+   "name": "",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 833,
+   "duration": 65,
+   "location": [
+    56.815064,
+    -5.116509
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit towards An Aird/Long Stay Parking/Bus Station/Lochaber College.",
+   "name": "An Aird Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 166,
+   "duration": 19,
+   "location": [
+    56.820599,
+    -5.108161
+   ]
+  },
+  {
+   "instruction": "Enter An Aird Roundabout and take the 3rd exit onto Camanachd Crescent.",
+   "name": "Camanachd Crescent",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 154,
+   "duration": 30,
+   "location": [
+    56.821818,
+    -5.106799
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Camanachd Crescent",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.821728,
+    -5.105237
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "304 geometry points over 7 connected sections; largest checkpoint snap 0.3 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T03:44:41Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "fail",
+   "detail": "1 U-turn manoeuvre(s)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T03:44:41Z",
+   "blocking": true
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "11 min, 2.9 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T03:44:41Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "5 roundabouts, 0 signal-controlled junctions, 9 turns, 3 speed-limit bands, 3 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T03:44:41Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T03:44:41Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "fail",
+   "detail": "checkpoints reproduce only 95% of the route (4.2% length change)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T03:44:41Z",
+   "blocking": true
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.2 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T03:44:41Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 61% with fort-william-g07",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T03:44:56Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    56.820444,
+    -5.102055
+   ],
+   "missedInstruction": "Turn right onto Victoria Road.",
+   "wrongExitBearing": 62,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 262,
+   "connectorMetres": 1905,
+   "connector": "kxxyIjic^kAeGUmAKq@Q_AQcA]qBOu@O}@E]Ca@?[?]@[Bo@H{@JmA\\wDFm@Fu@c@m@c@{@S]cAcB]o@_@s@We@GIGCIDCBC?EAACCE?G?E?GBE@CBAB?BBBBN^FHVd@^r@\\n@bAbBR\\b@z@b@l@Gt@Gl@]vDKlAIz@Cn@AZ?\\?ZB`@D\\N|@Nt@\\pBPbAP~@Jp@TlA~BtLBERMNIJKNFR\\zArCtAhDNb@lAhD~@zCTr@^pAp@nDp@nE"
+  },
+  {
+   "at": [
+    56.817395,
+    -5.108803
+   ],
+   "missedInstruction": "Make a sharp left onto Hill Road.",
+   "wrongExitBearing": 291,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 336,
+   "connectorMetres": 1893,
+   "connector": "yexyIz_e^EQMWODUg@Qe@Qi@Wo@HKWcAWuAM_AIg@?U?u@Aa@C_@Og@e@kAISWg@SOOBKFUHQFGBGMGIEAG?E@IDIr@Kb@IVOf@Yv@Yr@K\\Kb@BN@P?PCPAJEJEHEDGDG@E?EACAECEECECGCGAIAI?IAI@O@MBMDKDIDGDADAFAD@D@RWN[Xy@Rm@Pu@Lo@Fq@Fw@Dy@Ay@Ao@Co@@w@E[Gg@SmASqAIc@Ki@_@yBAGBERMNIJKNFR\\zArCtAhDNb@lAhD~@zCTr@^pAp@nDp@nEFb@PfBBLDa@Dm@B[FYNMt@c@PE@?d@JJHH?DCDGFYBaA@UDkC?e@@q@?i@As@Co@Gy@Ge@"
+  },
+  {
+   "at": [
+    56.815791,
+    -5.103777
+   ],
+   "missedInstruction": "Turn left onto Braemore Place.",
+   "wrongExitBearing": 231,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 6,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    56.817451,
+    -5.109061
+   ],
+   "missedInstruction": "Turn left onto Fassifern Road.",
+   "wrongExitBearing": 46,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 389,
+   "connectorMetres": 2221,
+   "connector": "gfxyIlvd^MYm@wA]}@Ys@GKGE[AE?Aa@C_@Og@e@kAISWg@SOOBKFUHQFGBGMGIEAG?E@IDIr@Kb@IVOf@Yv@Yr@K\\Kb@BN@P?PCP@h@Db@Fr@Tp@|@~BpBxDxBjEv@vAv@dAv@|@j@l@n@z@v@dBbA~BfCzFfBtCLNH@J?JEFKBQ?QAOCUc@{@_@y@cAwBy@}AXu@@OAQES?Q?IHeBAo@Os@u@cD_@qAZZRf@t@pCRb@`@h@DFn@|@tApBHLf@t@T\\^j@v@bBd@`A?@FJ@BhAjCf@dAJd@_@Qc@UKISOaAq@QEKAYHSR"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 192,
+  "loopRadiusMetres": 900,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    56.816467,
+    -5.101959
+   ],
+   [
+    56.815612,
+    -5.113103
+   ],
+   [
+    56.816276,
+    -5.115378
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "fort-william-g01": 0.0,
+  "fort-william-g02": 0.0,
+  "fort-william-g03": 0.0,
+  "fort-william-g04": 0.0,
+  "fort-william-g05": 0.0,
+  "fort-william-g06": 0.355,
+  "fort-william-g07": 0.613,
+  "fort-william-g08": 0.613,
+  "fort-william-g10": 0.355,
+  "fort-william-g11": 0.0,
+  "fort-william-g12": 0.613,
+  "fort-william-g13": 0.355,
+  "fort-william-g14": 0.355,
+  "fort-william-g15": 0.0
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Turn, access and direction restrictions: 1 U-turn manoeuvre(s)",
+  "Estimated duration and distance: 11 min, 2.9 miles (target about 30 min; free-flow estimate, real traffic varies)",
+  "Valid for the iOS navigation engine: checkpoints reproduce only 95% of the route (4.2% length change)"
+ ],
+ "score": 46.2,
+ "version": 1,
+ "generatedAt": "2026-12-23T03:44:56Z"
+}

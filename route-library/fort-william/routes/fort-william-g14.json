@@ -1,0 +1,637 @@
+{
+ "id": "fort-william-g14",
+ "centreId": "fort-william",
+ "vehicle": "car",
+ "sector": 312,
+ "title": "Belford Road and Montrose Avenue",
+ "distanceMetres": 6078,
+ "durationSeconds": 785,
+ "geometry": "y~xyIvbd^AZCNEh@?JAf@@`@?XBF@H@J@H?RNVFHlCbCTFR@DADAFAD@D@DDDFDHBHBN@P?PCP@h@Db@Fr@Tp@|@~BpBxDxBjEv@vAv@dAv@|@j@l@n@z@v@dBbA~BfCzFlAnBXd@LNH@J?JEFKHEHAJBHHDNDP@TAJCPENIJIDK?IEIKg@_AyBoDaCkFi@wA]u@q@wAs@gAi@m@{@y@w@gAu@yAuAkCa@u@}@cB_@u@Wg@Sg@_@cAIYMa@K_@K[ESIQKQE?EACAECEECECGCGAIAI?IAI@O@MBMDKDIDGDADAFAD@D@RWN[Xy@Rm@Pu@Lo@Fq@Fw@Dy@As@?EAo@Co@@w@E[Gg@SmASqAIc@Ki@_@yBAG_CuLUmAKq@Q_AQcA]qBOu@O}@E]Ca@?[?]@[Bo@H{@JmA\\wDFm@Fu@c@m@c@{@S]cAcB]o@IQUa@We@GIGCIDCBC?I@EFCDETEh@?xA?X?b@A\\GTQPUPUP]N]JSFA@s@To@LcATYFM~CCb@KpCKpFObEU\\Tx@Pj@e@d@UHOOo@qBkBwDgAsBMe@Wg@S]KWYs@Kc@Os@Mu@G]CSF?VGp@ONEdDw@XGZInDq@XGbAUn@Mr@U@ARG\\K\\OTQTQPQFU@]?c@?Y?yADi@DUBE@M@O?E?GBE@CBAB?BBBBN^FHVd@^r@\\n@bAbBR\\b@z@b@l@Gt@Gl@]vDKlAIz@Cn@AZ?\\?ZB`@D\\N|@Nt@DZVtAPbAP~@Jp@TlA~BtL@F^xBJh@Hb@RpARlAFf@DZJ^D`@D\\Bx@?d@?d@A`@ATAFEl@Ir@Kb@IVOf@Yv@Yr@K\\Kb@BN@P?PCPAJEJEHEDGDG@E?EACAECEECECGCGAIAI?IAIK_@QWOOiAeAm@k@ICCAQCCDEDEBE@E?E?CAEACCEECECECGAICM?M?K?I@K@KBIBGBGBEDEDABCLQHOHUFM?KDi@BO@[",
+ "selfOverlap": 0.12,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 56.821728,
+   "longitude": -5.105237,
+   "heading": 283.6
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 56.815751,
+   "longitude": -5.116011,
+   "heading": 218.2
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 56.819867,
+   "longitude": -5.105034,
+   "heading": 89.3
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 56.822424,
+   "longitude": -5.09281,
+   "heading": 41.1
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 56.824792,
+   "longitude": -5.095442,
+   "heading": 279.8
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 56.826777,
+   "longitude": -5.095287,
+   "heading": 170.1
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 56.821546,
+   "longitude": -5.098137,
+   "heading": 243.8
+  },
+  {
+   "name": "Fort William test centre",
+   "latitude": 56.821728,
+   "longitude": -5.105237,
+   "heading": 102.4
+  }
+ ],
+ "contentHash": "e62d76c7099bdae1",
+ "situations": {
+  "roundabouts": 8,
+  "trafficSignals": 0,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 2,
+  "rightTurns": 3,
+  "uTurns": 0,
+  "centreUTurns": 0,
+  "startRoad": "Camanachd Crescent",
+  "roadClassMetres": {
+   "trunk": 4482,
+   "street": 723,
+   "service": 570,
+   "tertiary": 303,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1364,
+   "30 mph": 3155,
+   "40 mph": 1559
+  },
+  "unknownSpeedLimitMetres": 0,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Belford Road",
+   "Montrose Avenue",
+   "North Road",
+   "Inverlochy Court",
+   "An Aird Road",
+   "Earl of Inverness Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive west on Camanachd Crescent.",
+   "name": "Camanachd Crescent",
+   "type": "depart",
+   "modifier": "",
+   "distance": 61,
+   "duration": 10,
+   "location": [
+    56.821728,
+    -5.105237
+   ]
+  },
+  {
+   "instruction": "Enter An Aird Roundabout and take the 1st exit onto An Aird Road.",
+   "name": "An Aird Road",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 149,
+   "duration": 20,
+   "location": [
+    56.82179,
+    -5.106227
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto A82.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "straight",
+   "distance": 782,
+   "duration": 65,
+   "location": [
+    56.820696,
+    -5.107414
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.815751,
+    -5.116011
+   ]
+  },
+  {
+   "instruction": "Drive southwest on A82.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 47,
+   "duration": 3,
+   "location": [
+    56.815751,
+    -5.116011
+   ]
+  },
+  {
+   "instruction": "Enter West End Roundabout and take the 5th exit towards A82/Inverness.",
+   "name": "",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 883,
+   "duration": 73,
+   "location": [
+    56.815381,
+    -5.116261
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto A82.",
+   "name": "",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 254,
+   "duration": 35,
+   "location": [
+    56.820599,
+    -5.108161
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.819867,
+    -5.105034
+   ]
+  },
+  {
+   "instruction": "Drive east on A82.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 708,
+   "duration": 66,
+   "location": [
+    56.819867,
+    -5.105034
+   ]
+  },
+  {
+   "instruction": "Turn left towards A82/(A830)/Inverness/Mallaig.",
+   "name": "North Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 145,
+   "duration": 23,
+   "location": [
+    56.82142,
+    -5.094315
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "North Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.822424,
+    -5.09281
+   ]
+  },
+  {
+   "instruction": "Drive northeast on A82/North Road.",
+   "name": "North Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 50,
+   "duration": 7,
+   "location": [
+    56.822424,
+    -5.09281
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit towards Inverlochy.",
+   "name": "Earl of Inverness Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 296,
+   "duration": 35,
+   "location": [
+    56.822785,
+    -5.092408
+   ]
+  },
+  {
+   "instruction": "Turn left onto Abrach Road.",
+   "name": "Abrach Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 50,
+   "duration": 12,
+   "location": [
+    56.824716,
+    -5.094639
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Abrach Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.824792,
+    -5.095442
+   ]
+  },
+  {
+   "instruction": "Drive west on Abrach Road.",
+   "name": "Abrach Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 205,
+   "duration": 36,
+   "location": [
+    56.824792,
+    -5.095442
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Abrach Road.",
+   "name": "Abrach Road",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 37,
+   "duration": 6,
+   "location": [
+    56.825115,
+    -5.098693
+   ]
+  },
+  {
+   "instruction": "Turn right onto Inverlochy Court.",
+   "name": "Inverlochy Court",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 369,
+   "duration": 120,
+   "location": [
+    56.824924,
+    -5.099195
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 46,
+   "duration": 18,
+   "location": [
+    56.827187,
+    -5.095413
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.826777,
+    -5.095287
+   ]
+  },
+  {
+   "instruction": "Drive south on Montrose Avenue/C1147.",
+   "name": "Montrose Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 523,
+   "duration": 83,
+   "location": [
+    56.826777,
+    -5.095287
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto A82/North Road.",
+   "name": "North Road",
+   "type": "roundabout",
+   "modifier": "straight",
+   "distance": 215,
+   "duration": 30,
+   "location": [
+    56.822885,
+    -5.092334
+   ]
+  },
+  {
+   "instruction": "Turn right onto A82/Belford Road.",
+   "name": "Belford Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 244,
+   "duration": 26,
+   "location": [
+    56.82142,
+    -5.094315
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Belford Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.821546,
+    -5.098137
+   ]
+  },
+  {
+   "instruction": "Drive southwest on A82/Belford Road. Continue on A82.",
+   "name": "Belford Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 645,
+   "duration": 65,
+   "location": [
+    56.821546,
+    -5.098137
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit towards An Aird/Long Stay Parking/Bus Station/Lochaber College.",
+   "name": "An Aird Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 214,
+   "duration": 24,
+   "location": [
+    56.820431,
+    -5.107572
+   ]
+  },
+  {
+   "instruction": "Enter An Aird Roundabout and take the 3rd exit onto Camanachd Crescent.",
+   "name": "Camanachd Crescent",
+   "type": "rotary",
+   "modifier": "slight left",
+   "distance": 154,
+   "duration": 29,
+   "location": [
+    56.821818,
+    -5.106799
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Camanachd Crescent",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.821728,
+    -5.105237
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "372 geometry points over 7 connected sections; largest checkpoint snap 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T03:44:50Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "fail",
+   "detail": "unsuitable road classes: service 570 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T03:44:50Z",
+   "blocking": true
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "13 min, 3.8 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T03:44:50Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "8 roundabouts, 0 signal-controlled junctions, 5 turns, 3 speed-limit bands, 4 road classes; few turns",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T03:44:50Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T03:44:50Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "8 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.0 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T03:44:50Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.2 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T03:44:50Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 12% of its own roads; shares 76% with fort-william-g06",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T03:44:56Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    56.82142,
+    -5.094315
+   ],
+   "missedInstruction": "Turn left towards A82/(A830)/Inverness/Mallaig.",
+   "wrongExitBearing": 107,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 446,
+   "connectorMetres": 4302,
+   "connector": "y|xyInxa^?]BiB?Q@yB?_@?s@?gALmBD{AD}@HyBF{E@q@B}AF{BTaCNmBPiARyDDoCGeAAsAJyBZaAf@mA`@aBZ_AR]X[\\Kf@GdAGp@Mn@Ux@i@r@c@h@Up@S^Qd@[HIRURUl@gAj@cAb@}@r@kBn@mBNa@JMLKh@YHA^AVBvAZ`BXr@\\^Xb@^^h@Z^DFFFZTZLPDh@Ev@UNCJAVCZ?TDXD\\FXBVCPEdBe@Cu@H]NEVKVKHSC]CICGUO]Q]K?d@Bf@@n@Bn@Bt@eBd@QDWBYC]GYEUE[?WBK@OBw@Ti@DQE[M[UGGEG[_@_@i@c@_@_@Ys@]aBYwA[WC_@@I@i@XMJKLO`@o@lBs@jBc@|@k@bAm@fASTSTIHe@Z_@Pq@Ri@Ts@b@y@h@o@Tq@LeAFg@F]JYZS\\[~@a@`Bg@lA[`AKxB@rAFdAEnCSxDQhAOlBU`CGzBC|AAp@GzEIxBE|@EzAMlB?fA?r@?^AxB?PChBAbA@ZBZ@X?\\Gh@c@m@c@{@S]cAcB]o@IQ"
+  },
+  {
+   "at": [
+    56.824716,
+    -5.094639
+   ],
+   "missedInstruction": "Turn left onto Abrach Road.",
+   "wrongExitBearing": 101,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 236,
+   "connectorMetres": 975,
+   "connector": "{pyyIlza^@ODw@Bi@B[L}B@i@?]CYI]IY[h@_@h@]Ck@dFEf@Br@BNv@Cp@MRDUpEoDp@[HYFeDv@G{AKmAOoAMs@Qu@I[o@zACJ?L@PBZNlA@R?Z?lA?VBNBDF?VGp@O"
+  },
+  {
+   "at": [
+    56.824924,
+    -5.099195
+   ],
+   "missedInstruction": "Turn right onto Inverlochy Court.",
+   "wrongExitBearing": 222,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 6,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn"
+  },
+  {
+   "at": [
+    56.827187,
+    -5.095413
+   ],
+   "missedInstruction": "Turn right.",
+   "wrongExitBearing": 70,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 172,
+   "connectorMetres": 1179,
+   "connector": "mazyIb_b^Is@C[AQ?MBKn@{AHZPt@Lr@NnAJlAFzAdDw@XGZInDq@XGbAUn@Mr@U@ARG\\K\\OTQTQPQFU@]?c@?Y?yADi@DUBE@M@O?E?GBE@CBAB?BBBBN^FHVd@^r@\\n@bAbBR\\b@z@b@l@Gt@Gl@]vDKlAIz@Cn@AZ?\\?ZB`@D\\N|@Nt@DZ"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 312,
+  "loopRadiusMetres": 900,
+  "viaCount": 2,
+  "viaSpreadDegrees": 55,
+  "vias": [
+   [
+    56.816909,
+    -5.11421
+   ],
+   [
+    56.825011,
+    -5.09898
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "fort-william-g01": 0.0,
+  "fort-william-g02": 0.0,
+  "fort-william-g03": 0.0,
+  "fort-william-g04": 0.0,
+  "fort-william-g05": 0.0,
+  "fort-william-g06": 0.76,
+  "fort-william-g07": 0.76,
+  "fort-william-g08": 0.76,
+  "fort-william-g09": 0.72,
+  "fort-william-g10": 0.76,
+  "fort-william-g11": 0.0,
+  "fort-william-g12": 0.76,
+  "fort-william-g13": 0.76,
+  "fort-william-g15": 0.0
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Turn, access and direction restrictions: unsuitable road classes: service 570 m",
+  "Estimated duration and distance: 13 min, 3.8 miles (target about 30 min; free-flow estimate, real traffic varies)"
+ ],
+ "score": 37.1,
+ "version": 1,
+ "generatedAt": "2026-12-23T03:44:56Z"
+}
