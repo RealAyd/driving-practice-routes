@@ -1,0 +1,730 @@
+{
+ "id": "campbeltown-g06",
+ "centreId": "campbeltown",
+ "vehicle": "car",
+ "sector": 120,
+ "title": "Kilkerran Road and Low Askomil Walk",
+ "distanceMetres": 7059,
+ "durationSeconds": 911,
+ "geometry": "_ahqI|kea@q@vACN@JALAHAJCFCBCBE@G?CACCYs@GOEIECG@IJI@g@fAc@|@GOSSECIAO@[AYCa@EeAWKCeAUSGQGOGOKa@a@_@c@a@g@UYIQGSIYG_@C[A_@@o@?u@B_@?SGSMKgAi@yAo@TgCVsC@]?SCM?GAKCQ?SAMA_@Au@@mA?a@BqB?g@@e@@m@FwA??@ELgC@Y@MJmBB[D_C@C?QBk@?[@s@?K?Q?QCaAEmBGiCCu@A[OcEAYEgAGkAAS?KC{@AWAc@?m@?ABq@Hy@@ODmA@Q@{A?MGgEAcAh@ARJTBRSPi@nAeIv@GN_@`@aFDa@LKLDzC~@s@vHE^ERE^?BIb@ABO\\_@n@e@t@WZY`@S\\U`@Wt@QbAOfAGdAA^Cj@C|BAR?B?X?f@@dAHdBDbA@Z@NDv@@BJpAHfAJlA@`@A`@IdAALGrBA|A?P?lA?X?p@A^?BCHGj@UxACJI^Ut@Ib@CJQzAGl@KnAS`DUrCIl@Gd@MrAE|@A\\Eb@QnBUfCOzAIv@a@jEzAh@JDpAf@PHlAh@b@JPE^b@`@`@NJNFPFRFdATJBdAV`@DXBZ@NAH@DBRRFNb@}@R_@Rg@DSHQLQHCFADAFAF@FB@@HKHGZOTQh@gAr@aBpCkGJIJ@JZx@bBHI|AuBt@uARe@|BqCb@o@NYjAoBNYfAsBt@{A^u@x@cBL]N_@V_A@CfBeHxCqLRs@@GPc@rAwBb@u@PYt@mAp@aAL]b@cAVk@T[R[LSEUOi@GQCECAA?]Pq@^p@_@\\Q@?B@BDFPNh@DTMRSZUZWj@c@bAM\\q@`Au@lAQXc@t@sAvBQb@AFSr@s@nCmEfQABW~@O^M\\y@bB_@t@u@zAgArBOXkAnBOXc@n@}BpCSd@u@tA}AtBIHy@cBK[CPyCxGyA~C",
+ "selfOverlap": 0.159,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 55.424324,
+   "longitude": -5.603352,
+   "heading": 315.0
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 55.428834,
+   "longitude": -5.596237,
+   "heading": 101.1
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 55.427296,
+   "longitude": -5.582053,
+   "heading": 105.3
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 55.428075,
+   "longitude": -5.595107,
+   "heading": 305.5
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 55.428886,
+   "longitude": -5.599742,
+   "heading": 285.9
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 55.429215,
+   "longitude": -5.601719,
+   "heading": 286.6
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 55.425253,
+   "longitude": -5.604035,
+   "heading": 134.6
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 55.418612,
+   "longitude": -5.594713,
+   "heading": 121.8
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 55.418101,
+   "longitude": -5.593261,
+   "heading": 301.8
+  },
+  {
+   "name": "Campbeltown test centre",
+   "latitude": 55.424324,
+   "longitude": -5.603352,
+   "heading": 315.0
+  }
+ ],
+ "contentHash": "c18f07a664a9a0f4",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 0,
+  "stopSigns": 0,
+  "giveWaySigns": 3,
+  "railwayCrossings": 0,
+  "leftTurns": 6,
+  "rightTurns": 7,
+  "uTurns": 1,
+  "centreUTurns": 0,
+  "startRoad": "Hall Street",
+  "roadClassMetres": {
+   "tertiary": 3550,
+   "street": 1678,
+   "secondary": 1203,
+   "trunk": 512,
+   "service": 117,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1179,
+   "30 mph": 986
+  },
+  "unknownSpeedLimitMetres": 4894,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Kilkerran Road",
+   "Low Askomil Walk",
+   "High Askomil",
+   "Hall Street",
+   "High Street",
+   "Prince's Street"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northwest on Hall Street/C19.",
+   "name": "Hall Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 45,
+   "duration": 7,
+   "location": [
+    55.424324,
+    -5.603352
+   ]
+  },
+  {
+   "instruction": "Enter Main Street and take the 3rd exit onto A83/Kinloch Road.",
+   "name": "Kinloch Road",
+   "type": "rotary",
+   "modifier": "left",
+   "distance": 150,
+   "duration": 30,
+   "location": [
+    55.424589,
+    -5.603872
+   ]
+  },
+  {
+   "instruction": "Turn right onto Esplanade.",
+   "name": "Esplanade",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 406,
+   "duration": 43,
+   "location": [
+    55.425529,
+    -5.604506
+   ]
+  },
+  {
+   "instruction": "Turn left onto North Shore Street.",
+   "name": "North Shore Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 103,
+   "duration": 20,
+   "location": [
+    55.428206,
+    -5.60149
+   ]
+  },
+  {
+   "instruction": "Turn right onto High Street/B842. Continue on B842.",
+   "name": "High Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 304,
+   "duration": 29,
+   "location": [
+    55.429087,
+    -5.600983
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.428837,
+    -5.59626
+   ]
+  },
+  {
+   "instruction": "Drive east on High Askomil/B842.",
+   "name": "High Askomil",
+   "type": "depart",
+   "modifier": "",
+   "distance": 702,
+   "duration": 55,
+   "location": [
+    55.428837,
+    -5.59626
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 308,
+   "duration": 76,
+   "location": [
+    55.428842,
+    -5.58525
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.427296,
+    -5.582053
+   ]
+  },
+  {
+   "instruction": "Drive southeast.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 117,
+   "duration": 30,
+   "location": [
+    55.427296,
+    -5.582053
+   ]
+  },
+  {
+   "instruction": "Turn right onto Low Askomil Walk.",
+   "name": "Low Askomil Walk",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 892,
+   "duration": 107,
+   "location": [
+    55.426352,
+    -5.582171
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Low Askomil Walk",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.428075,
+    -5.595107
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Low Askomil Walk.",
+   "name": "Low Askomil Walk",
+   "type": "depart",
+   "modifier": "",
+   "distance": 309,
+   "duration": 50,
+   "location": [
+    55.428075,
+    -5.595107
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Low Askomil Walk",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.428886,
+    -5.599742
+   ]
+  },
+  {
+   "instruction": "Drive west on High Street/B842.",
+   "name": "High Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 130,
+   "duration": 15,
+   "location": [
+    55.428886,
+    -5.599742
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.429215,
+    -5.601719
+   ]
+  },
+  {
+   "instruction": "Drive west on High Street/B842.",
+   "name": "High Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 67,
+   "duration": 7,
+   "location": [
+    55.429215,
+    -5.601719
+   ]
+  },
+  {
+   "instruction": "Turn left onto Prince's Street.",
+   "name": "Prince's Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 449,
+   "duration": 57,
+   "location": [
+    55.429388,
+    -5.602742
+   ]
+  },
+  {
+   "instruction": "Turn left onto A83/Kinloch Road.",
+   "name": "Kinloch Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 43,
+   "duration": 12,
+   "location": [
+    55.425529,
+    -5.604506
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kinloch Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.425253,
+    -5.604035
+   ]
+  },
+  {
+   "instruction": "Drive southeast on A83/Kinloch Road.",
+   "name": "Kinloch Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 52,
+   "duration": 10,
+   "location": [
+    55.425253,
+    -5.604035
+   ]
+  },
+  {
+   "instruction": "Enter Old Quay Head and take the 2nd exit onto Hall Street/C19.",
+   "name": "Hall Street",
+   "type": "rotary",
+   "modifier": "straight",
+   "distance": 267,
+   "duration": 34,
+   "location": [
+    55.424908,
+    -5.603532
+   ]
+  },
+  {
+   "instruction": "Turn right onto New Quay Street/C19.",
+   "name": "New Quay Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 56,
+   "duration": 12,
+   "location": [
+    55.423081,
+    -5.601048
+   ]
+  },
+  {
+   "instruction": "Turn left onto Kilkerran Road/C19.",
+   "name": "Kilkerran Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 643,
+   "duration": 80,
+   "location": [
+    55.422732,
+    -5.60169
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kilkerran Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.418612,
+    -5.594713
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Kilkerran Road/C19.",
+   "name": "Kilkerran Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 473,
+   "duration": 62,
+   "location": [
+    55.418612,
+    -5.594713
+   ]
+  },
+  {
+   "instruction": "Turn left.",
+   "name": "",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 85,
+   "duration": 13,
+   "location": [
+    55.415776,
+    -5.589248
+   ]
+  },
+  {
+   "instruction": "Make a right U-turn.",
+   "name": "",
+   "type": "continue",
+   "modifier": "uturn",
+   "distance": 85,
+   "duration": 13,
+   "location": [
+    55.416382,
+    -5.589051
+   ]
+  },
+  {
+   "instruction": "Turn right onto Kilkerran Road/C19.",
+   "name": "Kilkerran Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 365,
+   "duration": 35,
+   "location": [
+    55.415776,
+    -5.589248
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kilkerran Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.418101,
+    -5.593261
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Kilkerran Road/C19.",
+   "name": "Kilkerran Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 751,
+   "duration": 75,
+   "location": [
+    55.418101,
+    -5.593261
+   ]
+  },
+  {
+   "instruction": "Turn right onto New Quay Street/C19.",
+   "name": "New Quay Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 56,
+   "duration": 9,
+   "location": [
+    55.422732,
+    -5.60169
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hall Street/C19.",
+   "name": "Hall Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 201,
+   "duration": 31,
+   "location": [
+    55.423081,
+    -5.601048
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hall Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.424324,
+    -5.603352
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "335 geometry points over 9 connected sections; largest checkpoint snap 1.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T03:02:18Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "fail",
+   "detail": "1 U-turn manoeuvre(s); short unsuitable section: service 117 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T03:02:18Z",
+   "blocking": true
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "15 min, 4.4 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T03:02:18Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 0 signal-controlled junctions, 13 turns, 2 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T03:02:18Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T03:02:18Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "10 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 1.5 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T03:02:18Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T03:02:18Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 16% of its own roads; shares 96% with campbeltown-g05; near-duplicate of higher-scoring campbeltown-g05",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T03:03:03Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    55.428206,
+    -5.60149
+   ],
+   "missedInstruction": "Turn left onto North Shore Street.",
+   "wrongExitBearing": 96,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 60,
+   "connectorMetres": 457,
+   "connector": "wyhqIx{da@N`@@j@C`AMKgAi@yAo@TgCVsC@]?SCM?GAKCQ?SAMA_@Au@@mA?a@BqB?g@@e@@m@FwA"
+  },
+  {
+   "at": [
+    55.428842,
+    -5.58525
+   ],
+   "missedInstruction": "Turn right.",
+   "wrongExitBearing": 89,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "U-turn; over 20 min"
+    },
+    {
+     "targetCheckpoint": 3,
+     "reason": "U-turn; over 20 min"
+    },
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn; over 20 min"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn; over 20 min | U-turn; over 20 min | U-turn; over 20 min"
+  },
+  {
+   "at": [
+    55.423081,
+    -5.601048
+   ],
+   "missedInstruction": "Turn right onto New Quay Street/C19.",
+   "wrongExitBearing": 56,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 138,
+   "connectorMetres": 912,
+   "connector": "a{gqI~wda@q@mAAm@XCVBj@hABLVj@P\\LTBJ@H?BAJAHENS`@SRJZx@bBHI|AuBt@uARe@|BqCb@o@NYjAoBNYfAsBt@{A^u@x@cBL]N_@V_A@CfBeH"
+  },
+  {
+   "at": [
+    55.415776,
+    -5.589248
+   ],
+   "missedInstruction": "Turn right onto Kilkerran Road/C19.",
+   "wrongExitBearing": 138,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 560,
+   "connectorMetres": 5478,
+   "connector": "qifqIloba@RqAHa@BEb@{A`@iA\\cAdEsMLi@Dw@BiBEoBDsAIeBEqADa@^yAFcACiBE}AWuDGg@AM_@qDI{@Dq@D]XsBDW@G@M@K?w@@{BDoL[kFgA{NWoBc@sCg@uB_@yAY{@k@y@aBqB{AcBm@m@a@i@MWO]M[Ig@_@{Dc@{EU_COgCOkCWeCQeBQ{As@uEI{@Ey@Ay@EkBAyEJsFZ[Lw@Cg@Im@Q}@IfFKrF@xEDjB@x@Dx@Hz@r@tEPzAPdBVdCNjCNfCT~Bb@zE^zDHf@LZN\\LV`@h@l@l@zAbB`BpBj@x@Xz@^xAf@tBb@rCVnBfAzNZjFEnLAzB?v@AJALAFEVYrBE\\Ep@Hz@^pD@LFf@VtDD|ABhBGbA_@xAE`@DpAHdBErADnBChBEv@Mh@eErM]bAa@hAc@zACDI`@YdBG\\CJWj@W`@MRSZUZWj@c@bAM\\q@`Au@lAQXc@t@sAvBQb@AFSr@s@nC"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 120,
+  "loopRadiusMetres": 900,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    55.428785,
+    -5.590111
+   ],
+   [
+    55.418101,
+    -5.593261
+   ],
+   [
+    55.419303,
+    -5.596606
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "campbeltown-g01": 0.58,
+  "campbeltown-g02": 0.58,
+  "campbeltown-g03": 0.58,
+  "campbeltown-g04": 0.375,
+  "campbeltown-g05": 0.955,
+  "campbeltown-g07": 0.58,
+  "campbeltown-g08": 0.375,
+  "campbeltown-g09": 0.375,
+  "campbeltown-g10": 0.375,
+  "campbeltown-g11": 0.0,
+  "campbeltown-g12": 0.0,
+  "campbeltown-g13": 0.0,
+  "campbeltown-g14": 0.0,
+  "campbeltown-g15": 0.58
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Turn, access and direction restrictions: 1 U-turn manoeuvre(s); short unsuitable section: service 117 m",
+  "Estimated duration and distance: 15 min, 4.4 miles (target about 30 min; free-flow estimate, real traffic varies)",
+  "Similarity to other routes and self-repetition: repeats 16% of its own roads; shares 96% with campbeltown-g05; near-duplicate of higher-scoring campbeltown-g05"
+ ],
+ "score": 28.3,
+ "version": 1,
+ "generatedAt": "2026-12-23T03:03:03Z"
+}

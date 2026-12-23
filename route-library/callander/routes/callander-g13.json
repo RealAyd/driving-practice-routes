@@ -1,0 +1,464 @@
+{
+ "id": "callander-g13",
+ "centreId": "callander",
+ "vehicle": "car",
+ "sector": 288,
+ "title": "Invertrossachs Road and Leny Road",
+ "distanceMetres": 6398,
+ "durationSeconds": 644,
+ "geometry": "y{gvIvtvXz@\\FDXLNHRJzAn@NFvAn@nAh@FBVFBAN?TEN|@B^B`@TlF?h@BhEH|CPdE\\nIr@lKFxB@vEHfDHbBF`DBn@LvBXrBj@~C`@|Cb@bEj@nFTvA^hARx@@nAQvBInBE|CFlE@nCCfDCbDNnBr@jCl@~EDXb@~BdAtCZlA??LlADb@H~Bf@`NFrBVlAb@`AMZe@pA{IlUKMMKKMKSQ_@Sg@a@uAa@{AU}@WoAUoA_@sBUiAq@oD[{AU_AK_@GYOg@Uq@i@aBo@qB}@iCe@wAc@iAWq@[q@S_@Q]QWMOMKKEIAK@IDSPORMNMLOLOLSJw@VeA^aA`@uCfAqCdAm@NU@O?SEWK[SAAQOWWeAcBeByBg@s@oAqBS[EGT_AN_@VYhB}ATYDEFIl@{@`@w@Tg@Ja@Ji@Fo@@I@a@?sBEiAAc@ASIwDEuB?{@@_@@m@TuCZyDTyCD_@JwATmGVsHXyIDsBDw@DqC@M@qADc@Da@fAeEFy@Bc@Do@FaB?IBmD?e@?oB?}B?eA?s@?UAsC@iA@gL?YBuB?MDw@N_D@[JcCBYRkAPiAv@wEr@v@r@lANPVJVDRDdBZ",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 56.242688,
+   "longitude": -4.217236,
+   "heading": 195.9
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 56.239277,
+   "longitude": -4.230928,
+   "heading": 258.9
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 56.236811,
+   "longitude": -4.246993,
+   "heading": 236.2
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 56.240058,
+   "longitude": -4.250658,
+   "heading": 55.8
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 56.247622,
+   "longitude": -4.245106,
+   "heading": 147.0
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 56.245428,
+   "longitude": -4.230124,
+   "heading": 94.6
+  },
+  {
+   "name": "Callander test centre",
+   "latitude": 56.242688,
+   "longitude": -4.217236,
+   "heading": 188.1
+  }
+ ],
+ "contentHash": "5a0fc440a3a6666f",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 1,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 0,
+  "rightTurns": 4,
+  "uTurns": 0,
+  "centreUTurns": 0,
+  "startRoad": "Invertrossachs Road",
+  "roadClassMetres": {
+   "street": 2517,
+   "trunk": 1956,
+   "primary": 1924,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 952,
+   "30 mph": 497,
+   "40 mph": 593,
+   "60 mph": 1881
+  },
+  "unknownSpeedLimitMetres": 2475,
+  "highSpeedMetres": 1881,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Invertrossachs Road",
+   "Leny Road",
+   "Bridge Street"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on A81.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 277,
+   "duration": 36,
+   "location": [
+    56.242688,
+    -4.217236
+   ]
+  },
+  {
+   "instruction": "Turn right onto Invertrossachs Road.",
+   "name": "Invertrossachs Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 789,
+   "duration": 88,
+   "location": [
+    56.240292,
+    -4.218349
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Invertrossachs Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.239277,
+    -4.230928
+   ]
+  },
+  {
+   "instruction": "Drive west on Invertrossachs Road.",
+   "name": "Invertrossachs Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1069,
+   "duration": 98,
+   "location": [
+    56.239277,
+    -4.230928
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Invertrossachs Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.236797,
+    -4.247031
+   ]
+  },
+  {
+   "instruction": "Drive west on Invertrossachs Road.",
+   "name": "Invertrossachs Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 320,
+   "duration": 59,
+   "location": [
+    56.236797,
+    -4.247031
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Invertrossachs Road.",
+   "name": "Invertrossachs Road",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 339,
+   "duration": 44,
+   "location": [
+    56.23611,
+    -4.251952
+   ]
+  },
+  {
+   "instruction": "Turn right onto A821.",
+   "name": "",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 404,
+   "duration": 31,
+   "location": [
+    56.238112,
+    -4.256087
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.240058,
+    -4.250658
+   ]
+  },
+  {
+   "instruction": "Drive northeast on A821.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1064,
+   "duration": 81,
+   "location": [
+    56.240058,
+    -4.250658
+   ]
+  },
+  {
+   "instruction": "Turn right onto A84.",
+   "name": "",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 52,
+   "duration": 11,
+   "location": [
+    56.247931,
+    -4.245716
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.247622,
+    -4.245106
+   ]
+  },
+  {
+   "instruction": "Drive southeast on A84.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1016,
+   "duration": 74,
+   "location": [
+    56.247622,
+    -4.245106
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.245428,
+    -4.230124
+   ]
+  },
+  {
+   "instruction": "Drive east on A84/Leny Road. Continue on A84.",
+   "name": "Leny Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 888,
+   "duration": 91,
+   "location": [
+    56.245428,
+    -4.230124
+   ]
+  },
+  {
+   "instruction": "Turn right onto Bridge Street/A81.",
+   "name": "Bridge Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 178,
+   "duration": 30,
+   "location": [
+    56.244139,
+    -4.216217
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bridge Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.242688,
+    -4.217236
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "202 geometry points over 6 connected sections; largest checkpoint snap 2.8 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T03:00:30Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T03:00:30Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "11 min, 4.0 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T03:00:30Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 1 signal-controlled junctions, 4 turns, 4 speed-limit bands, 3 road classes; no roundabouts; few turns",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T03:00:30Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T03:00:30Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "7 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 2.8 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T03:00:30Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "warn",
+   "detail": "1/2 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T03:00:30Z",
+   "blocking": true
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 0% of its own roads; shares 100% with callander-g08; near-duplicate of higher-scoring callander-g08",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T03:00:51Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    56.238112,
+    -4.256087
+   ],
+   "missedInstruction": "Turn right onto A821.",
+   "wrongExitBearing": 211,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    56.247931,
+    -4.245716
+   ],
+   "missedInstruction": "Turn right onto A84.",
+   "wrongExitBearing": 303,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 105,
+   "connectorMetres": 1182,
+   "connector": "i~hvIbm|X]BIWI]x@}ANKPMLa@T_AN_@X]fByATYDEFIl@{@`@w@Tg@Ja@Ji@Fo@@I@a@?sBEiAAc@ASIwDEuB?{@@_@@m@TuCZyDTyCD_@JwATmGVsHXyIDsBDw@DqC"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 288,
+  "loopRadiusMetres": 1637,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    56.238036,
+    -4.240382
+   ],
+   [
+    56.246221,
+    -4.242496
+   ],
+   [
+    56.244835,
+    -4.221721
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "callander-g01": 0.028,
+  "callander-g02": 0.028,
+  "callander-g03": 0.0,
+  "callander-g04": 0.0,
+  "callander-g05": 0.0,
+  "callander-g06": 0.0,
+  "callander-g07": 0.0,
+  "callander-g08": 1.0,
+  "callander-g09": 1.0,
+  "callander-g10": 1.0,
+  "callander-g11": 1.0,
+  "callander-g12": 0.663,
+  "callander-g14": 1.0,
+  "callander-g15": 0.281
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Estimated duration and distance: 11 min, 4.0 miles (target about 30 min; free-flow estimate, real traffic varies)",
+  "Similarity to other routes and self-repetition: repeats 0% of its own roads; shares 100% with callander-g08; near-duplicate of higher-scoring callander-g08"
+ ],
+ "score": 21.4,
+ "version": 1,
+ "generatedAt": "2026-12-23T03:00:51Z"
+}

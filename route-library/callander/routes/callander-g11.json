@@ -1,0 +1,786 @@
+{
+ "id": "callander-g11",
+ "centreId": "callander",
+ "vehicle": "car",
+ "sector": 240,
+ "title": "Invertrossachs Road and Leny Road",
+ "distanceMetres": 8537,
+ "durationSeconds": 997,
+ "geometry": "y{gvIvtvXz@\\FDXLNHRJzAn@NFvAn@nAh@FBVFBAN?TEH]FSPo@J]p@aCLa@HURy@Ji@ZqDJ_AHe@Le@P_@d@u@^i@DInBmCj@w@\\URx@XlAVlAFt@Bh@?X?n@Cp@?RAl@@d@DZH\\b@rAL`@v@~BHV?p@d@Hd@JPHDNP|AJnA?R?JKLQFSCkBY_@GEFCR?\\NjBKXJYOkB?]BSDG^FjBXRBPGJM?K?SKoAQ}AEOQIe@Ke@I?q@IWw@_CMa@c@sAI]E[Ae@@aABq@?o@?YCi@Gu@GYOs@YmASy@]T{CdEEH_@h@e@t@Q^Md@Id@K~@[pDKh@Sx@ITM`@q@`CK\\Qn@GRI\\N|@B^B`@TlF?h@BhEH|CPdE\\nIF~@j@lIFxB@vEHfDHbBF`DPfDXrBj@~C`@|Cb@bEj@nFTvA^hARx@@nAQvBInBE|C@p@DzC@nCCfDCbDNnBr@jCl@~EDXb@~BdAtCZlALlADb@H~Bf@`NFrBVlAb@`AMZe@pAyBzFaFpMKMMKKMKSQ_@Sg@a@uAa@{AU}@WoAUoA_@sBUiAq@oD[{AU_ASy@Og@Uq@i@aBo@qB}@iCe@wAc@iAWq@[q@S_@Q]QWMOMKIEKAK@IDSPORMNMLOLOLSJw@VeA^aA`@uCfAqCdAm@NU@O?SEWK[SAAQOWWeAcBeByBg@s@oAqBS[EGT_AN_@X]fByATYDEFIl@{@`@w@Tg@Ja@FWBQFo@@I@a@?sBEiAAc@ASIwDEuB?{@@_@@m@TuCZyDTyCD_@JwATmGVsHXyIDsBDw@F_D@qADc@Da@~@qDFSFy@Bc@Do@FaB?IBmD?e@?oB?}B?eA?s@?UAsC@iA@gL?YBuB?MDw@N_D@[JcCBYRkAPiAv@wEr@v@r@lANPVJVDRDdBZ",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 56.242688,
+   "longitude": -4.217236,
+   "heading": 195.9
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 56.238169,
+   "longitude": -4.213286,
+   "heading": 144.5
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 56.237414,
+   "longitude": -4.215173,
+   "heading": 273.4
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 56.236278,
+   "longitude": -4.21764,
+   "heading": 234.6
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 56.237491,
+   "longitude": -4.213839,
+   "heading": 62.6
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 56.239709,
+   "longitude": -4.225184,
+   "heading": 256.8
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 56.238068,
+   "longitude": -4.239579,
+   "heading": 266.0
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 56.236983,
+   "longitude": -4.253762,
+   "heading": 311.2
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 56.242147,
+   "longitude": -4.246422,
+   "heading": 16.6
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 56.246301,
+   "longitude": -4.243358,
+   "heading": 118.0
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 56.245033,
+   "longitude": -4.228404,
+   "heading": 122.6
+  },
+  {
+   "name": "Callander test centre",
+   "latitude": 56.242688,
+   "longitude": -4.217236,
+   "heading": 188.1
+  }
+ ],
+ "contentHash": "dcce2783e5e751bc",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 1,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 5,
+  "rightTurns": 6,
+  "uTurns": 1,
+  "centreUTurns": 0,
+  "startRoad": "Lubnaig Drive",
+  "roadClassMetres": {
+   "street": 3754,
+   "primary": 2827,
+   "trunk": 1956,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 3091,
+   "30 mph": 497,
+   "40 mph": 593,
+   "60 mph": 1881
+  },
+  "unknownSpeedLimitMetres": 2475,
+  "highSpeedMetres": 1881,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Invertrossachs Road",
+   "Leny Road",
+   "Lubnaig Drive",
+   "Vennacher Avenue",
+   "Bridge Street"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive south on A81.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 277,
+   "duration": 33,
+   "location": [
+    56.242688,
+    -4.217236
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on A81.",
+   "name": "",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 404,
+   "duration": 44,
+   "location": [
+    56.240292,
+    -4.218349
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.238169,
+    -4.213286
+   ]
+  },
+  {
+   "instruction": "Drive southeast on A81.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 48,
+   "duration": 5,
+   "location": [
+    56.238169,
+    -4.213286
+   ]
+  },
+  {
+   "instruction": "Turn right onto Lubnaig Drive.",
+   "name": "Lubnaig Drive",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 152,
+   "duration": 22,
+   "location": [
+    56.237802,
+    -4.212897
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lubnaig Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.237414,
+    -4.215173
+   ]
+  },
+  {
+   "instruction": "Drive west on Lubnaig Drive.",
+   "name": "Lubnaig Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 167,
+   "duration": 20,
+   "location": [
+    56.237414,
+    -4.215173
+   ]
+  },
+  {
+   "instruction": "Turn left onto Vennacher Avenue.",
+   "name": "Vennacher Avenue",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 53,
+   "duration": 25,
+   "location": [
+    56.236749,
+    -4.217476
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Vennacher Avenue",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.236278,
+    -4.21764
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Vennacher Avenue.",
+   "name": "Vennacher Avenue",
+   "type": "depart",
+   "modifier": "",
+   "distance": 180,
+   "duration": 72,
+   "location": [
+    56.236278,
+    -4.21764
+   ]
+  },
+  {
+   "instruction": "Turn left to stay on Vennacher Avenue.",
+   "name": "Vennacher Avenue",
+   "type": "continue",
+   "modifier": "left",
+   "distance": 55,
+   "duration": 9,
+   "location": [
+    56.237051,
+    -4.218671
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 10,
+   "duration": 1,
+   "location": [
+    56.237019,
+    -4.2195
+   ]
+  },
+  {
+   "instruction": "Make a right U-turn.",
+   "name": "",
+   "type": "continue",
+   "modifier": "uturn",
+   "distance": 10,
+   "duration": 1,
+   "location": [
+    56.237077,
+    -4.21963
+   ]
+  },
+  {
+   "instruction": "Turn left onto Vennacher Avenue.",
+   "name": "Vennacher Avenue",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 55,
+   "duration": 7,
+   "location": [
+    56.237019,
+    -4.2195
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Vennacher Avenue.",
+   "name": "Vennacher Avenue",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 234,
+   "duration": 42,
+   "location": [
+    56.237051,
+    -4.218671
+   ]
+  },
+  {
+   "instruction": "Turn right onto Lubnaig Drive.",
+   "name": "Lubnaig Drive",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 251,
+   "duration": 44,
+   "location": [
+    56.236749,
+    -4.217476
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lubnaig Drive",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.237491,
+    -4.213839
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Lubnaig Drive.",
+   "name": "Lubnaig Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 68,
+   "duration": 11,
+   "location": [
+    56.237491,
+    -4.213839
+   ]
+  },
+  {
+   "instruction": "Turn left onto A81.",
+   "name": "",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 451,
+   "duration": 48,
+   "location": [
+    56.237802,
+    -4.212897
+   ]
+  },
+  {
+   "instruction": "Turn left onto Invertrossachs Road.",
+   "name": "Invertrossachs Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 429,
+   "duration": 49,
+   "location": [
+    56.240292,
+    -4.218349
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Invertrossachs Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.239709,
+    -4.225184
+   ]
+  },
+  {
+   "instruction": "Drive west on Invertrossachs Road.",
+   "name": "Invertrossachs Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 928,
+   "duration": 92,
+   "location": [
+    56.239709,
+    -4.225184
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Invertrossachs Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.238068,
+    -4.239579
+   ]
+  },
+  {
+   "instruction": "Drive west on Invertrossachs Road.",
+   "name": "Invertrossachs Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 820,
+   "duration": 104,
+   "location": [
+    56.238068,
+    -4.239579
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Invertrossachs Road.",
+   "name": "Invertrossachs Road",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 148,
+   "duration": 24,
+   "location": [
+    56.23611,
+    -4.251952
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Invertrossachs Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.236983,
+    -4.253762
+   ]
+  },
+  {
+   "instruction": "Drive northwest.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 191,
+   "duration": 26,
+   "location": [
+    56.236983,
+    -4.253762
+   ]
+  },
+  {
+   "instruction": "Turn right onto A821.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 758,
+   "duration": 55,
+   "location": [
+    56.238112,
+    -4.256087
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.242147,
+    -4.246422
+   ]
+  },
+  {
+   "instruction": "Drive north on A821.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 711,
+   "duration": 59,
+   "location": [
+    56.242147,
+    -4.246422
+   ]
+  },
+  {
+   "instruction": "Turn right onto A84.",
+   "name": "",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 237,
+   "duration": 24,
+   "location": [
+    56.247931,
+    -4.245716
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.246301,
+    -4.243358
+   ]
+  },
+  {
+   "instruction": "Drive east on A84.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 949,
+   "duration": 70,
+   "location": [
+    56.246301,
+    -4.243358
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.245033,
+    -4.228404
+   ]
+  },
+  {
+   "instruction": "Drive southeast on A84/Leny Road. Continue on A84.",
+   "name": "Leny Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 770,
+   "duration": 81,
+   "location": [
+    56.245033,
+    -4.228404
+   ]
+  },
+  {
+   "instruction": "Turn right onto Bridge Street/A81.",
+   "name": "Bridge Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 178,
+   "duration": 30,
+   "location": [
+    56.244139,
+    -4.216217
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bridge Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    56.242688,
+    -4.217236
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "314 geometry points over 11 connected sections; largest checkpoint snap 0.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T03:00:16Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "fail",
+   "detail": "1 U-turn manoeuvre(s)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T03:00:16Z",
+   "blocking": true
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "17 min, 5.3 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T03:00:16Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 1 signal-controlled junctions, 11 turns, 4 speed-limit bands, 3 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T03:00:16Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T03:00:16Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "12 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.1 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T03:00:16Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "fail",
+   "detail": "1/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T03:00:16Z",
+   "blocking": true
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 0% of its own roads; shares 100% with callander-g08; near-duplicate of higher-scoring callander-g08",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T03:00:51Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    56.237802,
+    -4.212897
+   ],
+   "missedInstruction": "Turn right onto Lubnaig Drive.",
+   "wrongExitBearing": 137,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 1080,
+   "connectorMetres": 17304,
+   "connector": "szfvI~uuXx@cA^a@ROl@a@nAs@d@UrFwC@?dAi@JGjBcADAbKoFbMsGvC}AjGqDjB}@fHmDZOpJcFxC_Bh@YjAy@x@o@|BkC`Aw@XQPCn@CzAQPAPGLIJIVUHGFAF?NBVDRATEXM\\U\\[RYR]JWNYLSNQp@k@XYTMTINCXATAPAPINMRSPWRYXk@Xw@Z}@f@}AL[HQJOJKLKRMf@Q`Bq@tB_ARINKPMRSV]\\e@dBiDzA_DNUNSNQtBeBnC{Bz@w@dAu@`CcBbAy@nAkAt@w@p@q@RQRO\\SXURSRYR]`@}@fAwBxA{CXm@Ve@Rc@Va@^e@RURQf@]h@Wn@[|E{BjCkApEiBhEkD~BsBfDaDv@s@PUPSNYZs@Rq@Pq@Nq@l@aDd@aCLs@JYFQLUPURSPORK`@OxCy@~@_@PIPOTUV[tBwCn@y@bAiAHIV]`@e@V_@RY~AiCXa@|BoBl@WnAQfECj@_@VY`@c@fBwBpCyC~AaBHMDUD[?a@Aq@O_D?q@He@nA_EPm@T}@Nk@L_@DMHQJOt@g@jBqA^q@l@iC`AgFf@cBnAyCZs@~@}@vI{EtD_Ct@u@`SkSbCyCr@c@bDiA|AkAjAwAzAoCn@q@`ASbCUx@_@nB_ANI\\NVq@JQV_@rA}@TW?QN?t@c@pCmAb@QCYkAqCGOMe@K{@M{BA[[Ei@IQAk@A@z@@pA@fABvFBbBCZ?PUVsA|@W^KPWp@]OOHoB~@y@^cCTaARo@p@{AnCkAvA}AjAcDhAs@b@cCxCaSjSu@t@uD~BwIzE_A|@[r@oAxCg@bBaAfFm@hC_@p@kBpAu@f@KNIPELM^Oj@U|@Ql@oA~DId@?p@N~C@p@?`@EZETIL_B`BqCxCgBvBa@b@WXk@^gEBoAPm@V}BnBY`@_BhCSXW^a@d@W\\IHcAhAo@x@uBvCWZUTQNQH_A^yCx@a@NSJQNSRQTMTGPKXMr@e@`Cm@`DOp@Qp@Sp@[r@OXQRQTw@r@gD`D_CrBiEjDqEhBkCjA}EzBo@Zi@Vg@\\SPST_@d@W`@Sb@Wd@Yl@yAzCgAvBa@|@S\\SXSRYT]RSNSPq@p@u@v@oAjAcAx@aCbBeAt@{@v@oCzBuBdBOPOROT{A~CeBhD]d@W\\SRQLOJSHuB~@aBp@g@PSLMJKJKNIPMZg@|A[|@Yv@Yj@SXQVSROLQHQ@U@Y@OBUHULYXq@j@OPMROXKVS\\SX]Z]TYLUDS@WEOCG?G@IFWTKHMHQFQ@{APo@BQBYPaAv@}BjCy@n@kAx@i@XyC~AqJbF[NgHlDkB|@kGpDwC|AcMrGcKnFE@kBbAKFeAh@A?sFvCe@ToAr@m@`@SN_@`@sBjCEHS`@Rx@XlAVlAFt@Bh@?X?n@Cp@?R"
+  },
+  {
+   "at": [
+    56.237019,
+    -4.2195
+   ],
+   "missedInstruction": "Turn right.",
+   "wrongExitBearing": 196,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    },
+    {
+     "targetCheckpoint": 6,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    }
+   ],
+   "reason": "no acceptable connector: directions:driving returned NoSegment: Could not find a matching segment for input coordinates | directions:driving returned NoSegment: Could not find a matching segment for input coordinates | directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+  },
+  {
+   "at": [
+    56.236749,
+    -4.217476
+   ],
+   "missedInstruction": "Turn right onto Lubnaig Drive.",
+   "wrongExitBearing": 7,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 6,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    56.238112,
+    -4.256087
+   ],
+   "missedInstruction": "Turn right onto A821.",
+   "wrongExitBearing": 211,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 9,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 10,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 240,
+  "loopRadiusMetres": 1632,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    56.236104,
+    -4.218754
+   ],
+   [
+    56.238036,
+    -4.240382
+   ],
+   [
+    56.246248,
+    -4.241856
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "callander-g01": 0.028,
+  "callander-g02": 0.028,
+  "callander-g03": 0.0,
+  "callander-g04": 0.0,
+  "callander-g05": 0.0,
+  "callander-g06": 0.0,
+  "callander-g07": 0.0,
+  "callander-g08": 1.0,
+  "callander-g09": 1.0,
+  "callander-g10": 1.0,
+  "callander-g12": 0.663,
+  "callander-g13": 1.0,
+  "callander-g14": 1.0,
+  "callander-g15": 0.281
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Turn, access and direction restrictions: 1 U-turn manoeuvre(s)",
+  "Estimated duration and distance: 17 min, 5.3 miles (target about 30 min; free-flow estimate, real traffic varies)",
+  "Forward reconnection after a missed turn: 1/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+  "Similarity to other routes and self-repetition: repeats 0% of its own roads; shares 100% with callander-g08; near-duplicate of higher-scoring callander-g08"
+ ],
+ "score": 24.1,
+ "version": 1,
+ "generatedAt": "2026-12-23T03:00:51Z"
+}

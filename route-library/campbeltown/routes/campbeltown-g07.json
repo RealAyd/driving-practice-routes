@@ -1,0 +1,767 @@
+{
+ "id": "campbeltown-g07",
+ "centreId": "campbeltown",
+ "vehicle": "car",
+ "sector": 144,
+ "title": "Low Askomil Walk and Ralston Road",
+ "distanceMetres": 6847,
+ "durationSeconds": 995,
+ "geometry": "_ahqI|kea@q@vACN@JALAHAJCFCBCBE@G?CACCYs@GOEIECG@IJI@g@fAc@|@GOSSECIAO@[AYCa@EeAWKCeAUSGQGOGOKa@a@_@c@a@g@UYIQGSIYG_@C[A_@@o@?u@B_@?SGSMKgAi@yAo@TgCVsC@]?SCM?GAKCQ?SAMA_@Au@@mA?a@BqB?g@@e@@k@FyA@ELgC@Y@MJmBB[D_C@C?QBk@?[@s@?K?Q?QCaAEmBGiCCu@A[OcEAYEgAGkAAS?KC{@AWAc@?m@?ABq@Hy@@ODmA@Q@{A?MGgEAcAh@ARJTBRSPi@nAeIv@GN_@Dg@`@{ELKLDzC~@s@vHE^ERE^?BIb@ABO\\_@n@e@t@WZY`@S\\U`@Wt@QbAOfAGdAA^Cj@C|BAR?B?X?f@@dAHdBDbA@Z@NDv@@BJpAHfAJlA@`@A`@IdAALGrBA|A?P?lA?X???p@A^?BCHGj@UxACJG\\Wv@Ib@CJQzAGl@KnAS`DUrCIl@Gd@MrAE|@A\\WrCUfCOzAk@bGzAh@JDpAf@PHlAh@b@JPE^b@`@`@NJNFPFRFdATJBdAV^DZBZ@NAH@DBRRFNb@}@f@gADSHQLQHCFADAFAF@FB@@FBBDJZFX@JALAHAJCFCBAJAFAF@Nd@hAJTR\\V`@x@pAFHdAdBBF@F@JAJCNQlAAT?N@V@TDb@LlAPxBJtAHhAHpAPlCTrDZzEBR@V?L@PBl@BjB@\\@f@D?N?zA^xAZnBf@^JF@dAVtBj@d@JZNPLPLNRT^Nb@Nl@Lj@TvAz@u@NSHO@EHYF[B[D{@r@sWJyC?Y?[A]i@aIEq@Ea@CKCKESOc@OWQQOMMEKEm@Om@KqDu@{@KwAQiBUe@IQCe@GYAOBOFKLORGPELENENEFIBI?GEMMGEGIi@y@}@gAIEAGCGeAeBHYH_@LqALwA@IFg@J{@R{@Nk@_@}@iAsByA~C",
+ "selfOverlap": 0.0,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 55.424324,
+   "longitude": -5.603352,
+   "heading": 315.0
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 55.42888,
+   "longitude": -5.59671,
+   "heading": 94.5
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 55.427439,
+   "longitude": -5.582978,
+   "heading": 105.3
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 55.427827,
+   "longitude": -5.593756,
+   "heading": 270.0
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 55.426108,
+   "longitude": -5.604278,
+   "heading": 185.3
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 55.422867,
+   "longitude": -5.612639,
+   "heading": 262.7
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 55.421224,
+   "longitude": -5.614349,
+   "heading": 191.6
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 55.420078,
+   "longitude": -5.614758,
+   "heading": 191.7
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 55.418611,
+   "longitude": -5.615916,
+   "heading": 134.1
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 55.41844,
+   "longitude": -5.607959,
+   "heading": 63.6
+  },
+  {
+   "name": "Campbeltown test centre",
+   "latitude": 55.424324,
+   "longitude": -5.603352,
+   "heading": 315.0
+  }
+ ],
+ "contentHash": "a2bc639ff1200f29",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 0,
+  "stopSigns": 0,
+  "giveWaySigns": 4,
+  "railwayCrossings": 0,
+  "leftTurns": 8,
+  "rightTurns": 7,
+  "uTurns": 0,
+  "centreUTurns": 0,
+  "startRoad": "Hall Street",
+  "roadClassMetres": {
+   "street": 3536,
+   "secondary": 1732,
+   "tertiary": 1075,
+   "trunk": 327,
+   "service": 177,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 1179,
+   "30 mph": 1776
+  },
+  "unknownSpeedLimitMetres": 3891,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Low Askomil Walk",
+   "Ralston Road",
+   "High Askomil",
+   "Esplanade",
+   "Tomaig Road",
+   "Lorne Street"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northwest on Hall Street/C19.",
+   "name": "Hall Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 45,
+   "duration": 7,
+   "location": [
+    55.424324,
+    -5.603352
+   ]
+  },
+  {
+   "instruction": "Enter Main Street and take the 3rd exit onto A83/Kinloch Road.",
+   "name": "Kinloch Road",
+   "type": "rotary",
+   "modifier": "left",
+   "distance": 150,
+   "duration": 30,
+   "location": [
+    55.424589,
+    -5.603872
+   ]
+  },
+  {
+   "instruction": "Turn right onto Esplanade.",
+   "name": "Esplanade",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 406,
+   "duration": 43,
+   "location": [
+    55.425529,
+    -5.604506
+   ]
+  },
+  {
+   "instruction": "Turn left onto North Shore Street.",
+   "name": "North Shore Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 103,
+   "duration": 20,
+   "location": [
+    55.428206,
+    -5.60149
+   ]
+  },
+  {
+   "instruction": "Turn right onto High Street/B842. Continue on B842.",
+   "name": "High Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 275,
+   "duration": 34,
+   "location": [
+    55.429087,
+    -5.600983
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "High Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.42888,
+    -5.59671
+   ]
+  },
+  {
+   "instruction": "Drive east on High Askomil/B842.",
+   "name": "High Askomil",
+   "type": "depart",
+   "modifier": "",
+   "distance": 731,
+   "duration": 59,
+   "location": [
+    55.42888,
+    -5.59671
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 248,
+   "duration": 64,
+   "location": [
+    55.428842,
+    -5.58525
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.427439,
+    -5.582978
+   ]
+  },
+  {
+   "instruction": "Drive east.",
+   "name": "",
+   "type": "depart",
+   "modifier": "",
+   "distance": 177,
+   "duration": 45,
+   "location": [
+    55.427439,
+    -5.582978
+   ]
+  },
+  {
+   "instruction": "Turn right onto Low Askomil Walk.",
+   "name": "Low Askomil Walk",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 800,
+   "duration": 91,
+   "location": [
+    55.426352,
+    -5.582171
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Low Askomil Walk",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.427827,
+    -5.593742
+   ]
+  },
+  {
+   "instruction": "Drive west on Low Askomil Walk.",
+   "name": "Low Askomil Walk",
+   "type": "depart",
+   "modifier": "",
+   "distance": 598,
+   "duration": 82,
+   "location": [
+    55.427827,
+    -5.593742
+   ]
+  },
+  {
+   "instruction": "Turn left onto Prince's Street.",
+   "name": "Prince's Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 381,
+   "duration": 52,
+   "location": [
+    55.429388,
+    -5.602742
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Prince's Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.426108,
+    -5.604278
+   ]
+  },
+  {
+   "instruction": "Drive south on Esplanade.",
+   "name": "Esplanade",
+   "type": "depart",
+   "modifier": "",
+   "distance": 68,
+   "duration": 13,
+   "location": [
+    55.426108,
+    -5.604278
+   ]
+  },
+  {
+   "instruction": "Turn left onto A83/Kinloch Road.",
+   "name": "Kinloch Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 95,
+   "duration": 18,
+   "location": [
+    55.425529,
+    -5.604506
+   ]
+  },
+  {
+   "instruction": "Enter Old Quay Head and take the 4th exit onto Main Street/B842.",
+   "name": "Main Street",
+   "type": "rotary",
+   "modifier": "straight",
+   "distance": 82,
+   "duration": 14,
+   "location": [
+    55.424908,
+    -5.603532
+   ]
+  },
+  {
+   "instruction": "Turn left onto Main Street/B842.",
+   "name": "Main Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 176,
+   "duration": 27,
+   "location": [
+    55.424666,
+    -5.604388
+   ]
+  },
+  {
+   "instruction": "Turn right onto Lorne Street/B842. Continue on B842.",
+   "name": "Lorne Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 416,
+   "duration": 47,
+   "location": [
+    55.42349,
+    -5.606243
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Lorne Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.422867,
+    -5.612639
+   ]
+  },
+  {
+   "instruction": "Drive west on Witchburn Road/B842.",
+   "name": "Witchburn Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 77,
+   "duration": 6,
+   "location": [
+    55.422867,
+    -5.612639
+   ]
+  },
+  {
+   "instruction": "Turn left onto Tomaig Road.",
+   "name": "Tomaig Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 178,
+   "duration": 18,
+   "location": [
+    55.422797,
+    -5.613852
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Tomaig Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.421224,
+    -5.614349
+   ]
+  },
+  {
+   "instruction": "Drive south on Tomaig Road.",
+   "name": "Tomaig Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 130,
+   "duration": 13,
+   "location": [
+    55.421224,
+    -5.614349
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Tomaig Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.420078,
+    -5.614758
+   ]
+  },
+  {
+   "instruction": "Drive south on Tomaig Road.",
+   "name": "Tomaig Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 165,
+   "duration": 20,
+   "location": [
+    55.420078,
+    -5.614758
+   ]
+  },
+  {
+   "instruction": "Turn left onto Ralston Road.",
+   "name": "Ralston Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 56,
+   "duration": 13,
+   "location": [
+    55.419035,
+    -5.616373
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ralston Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.418611,
+    -5.615916
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Ralston Road.",
+   "name": "Ralston Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 513,
+   "duration": 93,
+   "location": [
+    55.418611,
+    -5.615916
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ralston Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.41844,
+    -5.607959
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Ralston Road.",
+   "name": "Ralston Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 614,
+   "duration": 86,
+   "location": [
+    55.41844,
+    -5.607959
+   ]
+  },
+  {
+   "instruction": "Move right onto Main Street/B842.",
+   "name": "Main Street",
+   "type": "turn",
+   "modifier": "slight right",
+   "distance": 57,
+   "duration": 8,
+   "location": [
+    55.42349,
+    -5.606243
+   ]
+  },
+  {
+   "instruction": "Turn right onto Kirk Street.",
+   "name": "Kirk Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 153,
+   "duration": 42,
+   "location": [
+    55.423873,
+    -5.60565
+   ]
+  },
+  {
+   "instruction": "Turn left onto St John Street.",
+   "name": "St John Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 82,
+   "duration": 34,
+   "location": [
+    55.423338,
+    -5.603437
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hall Street/C19.",
+   "name": "Hall Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 72,
+   "duration": 15,
+   "location": [
+    55.423867,
+    -5.602546
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Hall Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.424324,
+    -5.603352
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "369 geometry points over 10 connected sections; largest checkpoint snap 0.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T03:02:23Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "fail",
+   "detail": "unsuitable road classes: service 177 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T03:02:23Z",
+   "blocking": true
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "17 min, 4.3 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T03:02:23Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 0 signal-controlled junctions, 15 turns, 2 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T03:02:23Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T03:02:23Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "11 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T03:02:23Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T03:02:23Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 70% with campbeltown-g01",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T03:03:03Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    55.428206,
+    -5.60149
+   ],
+   "missedInstruction": "Turn left onto North Shore Street.",
+   "wrongExitBearing": 96,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 57,
+   "connectorMetres": 428,
+   "connector": "wyhqIx{da@N`@@j@C`AMKgAi@yAo@TgCVsC@]?SCM?GAKCQ?SAMA_@Au@@mA?a@BqB?g@@e@@k@"
+  },
+  {
+   "at": [
+    55.428842,
+    -5.58525
+   ],
+   "missedInstruction": "Turn right.",
+   "wrongExitBearing": 89,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "U-turn; over 20 min"
+    },
+    {
+     "targetCheckpoint": 3,
+     "reason": "U-turn; over 20 min"
+    },
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn; over 20 min"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn; over 20 min | U-turn; over 20 min | U-turn; over 20 min"
+  },
+  {
+   "at": [
+    55.424666,
+    -5.604388
+   ],
+   "missedInstruction": "Turn left onto Main Street/B842.",
+   "wrongExitBearing": 46,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 149,
+   "connectorMetres": 1062,
+   "connector": "oehqInnea@KLI@g@fAc@|@GOSSECIAO@[AYCa@E?RAJBJBJZx@Nf@FLFN\\q@LWd@y@b@}@f@gADSHQLQHCFADAFAF@FB@@FBBDJZFX@JALAHAJCFCBAJAFAF@Nd@hAJTR\\V`@x@pAFHdAdBBF@F@JAJCNQlAAT?N@V@TDb@LlAPxBJtAHhAHpAPlCTrDZzEBR@V?L"
+  },
+  {
+   "at": [
+    55.419035,
+    -5.616373
+   ],
+   "missedInstruction": "Turn left onto Ralston Road.",
+   "wrongExitBearing": 246,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 9,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 9,
+   "reason": "legal forward connector to checkpoint 9",
+   "connectorSeconds": 791,
+   "connectorMetres": 6980,
+   "connector": "s~fqIxbha@DXTjCF|@Br@@d@D\\DVFLNLPDPBTCnGsAfBg@LAJ@HFFPBPBP@Z@n@JlGNnIHfEBz@Bx@FPLFpD`@J@l@FbD\\p@J~@p@NVDRZxAB^Cd@E|@@NBVAXEt@G`A?NBNFJFFLH`FdCDHBJ@TJzABFFBDCBMBQ?_@@ODGB?DDBJDHBADEFKFGJCHCj@a@v@g@r@WJCRAX?t@AV@JBLFBJ@RB^@n@CpBIlCGjACd@EXCT@TBNDPHHHFJ@nCNF?BDBH?LAVKjD@P@R@RDZDVDTFRFPHHHH~B~B?HALGXu@|DG`@ALIXw@pEqBtK{AvHcA`Go@dDMb@UHo@NaAjC@^r@nAkI`WUz@K\\aD}BQMQQOOOSKO_@k@Yc@S[WY[a@gHeIiIkJgBuBIIIMIIcAiAGEGCICEAG@IFGFGDKHMDKBEBE]EWCUKg@Oo@]yAw@yCoAyEgAgE[aAoIuUKYM_@IYI[GWEWIg@Eg@Go@WmEK_BCg@I{@Gs@K}@s@}FKgAo@wGI_Au@oHO{AIcAGeAEy@Cw@Am@As@?s@?{@?s@@s@Bq@Bo@Dq@Dw@LiBDa@RuAL_A\\cCT{AFe@D[D]Fk@Hy@HcAn@gHBW@Q?U?Q?SEaBD?N?zA^xAZnCr@F@dAVzCv@ZNPLPLNRdAcEH_@F_@BYBWFw@Dy@V{JzBVJyC?Y?[A]i@aIEq@Ea@CK"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 144,
+  "loopRadiusMetres": 900,
+  "viaCount": 2,
+  "viaSpreadDegrees": 55,
+  "vias": [
+   [
+    55.428785,
+    -5.590111
+   ],
+   [
+    55.419435,
+    -5.615215
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "campbeltown-g01": 0.699,
+  "campbeltown-g02": 0.699,
+  "campbeltown-g03": 0.699,
+  "campbeltown-g04": 0.0,
+  "campbeltown-g05": 0.699,
+  "campbeltown-g06": 0.699,
+  "campbeltown-g08": 0.194,
+  "campbeltown-g09": 0.194,
+  "campbeltown-g10": 0.0,
+  "campbeltown-g11": 0.0,
+  "campbeltown-g12": 0.118,
+  "campbeltown-g13": 0.118,
+  "campbeltown-g14": 0.0,
+  "campbeltown-g15": 0.699
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Turn, access and direction restrictions: unsuitable road classes: service 177 m",
+  "Estimated duration and distance: 17 min, 4.3 miles (target about 30 min; free-flow estimate, real traffic varies)"
+ ],
+ "score": 44.4,
+ "version": 1,
+ "generatedAt": "2026-12-23T03:03:03Z"
+}
