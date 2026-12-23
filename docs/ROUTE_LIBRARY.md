@@ -39,6 +39,11 @@ approve eligible routes → publication gate → app build → monitor (revalida
    blocks, and validation is under 14 days old. Everything else is refused with a
    reason. `--ios-resources ios/RoutesPilot/Resources` writes the app seeds and
    catalogue entries (status `approved_not_field_verified`).
+   For a delegated review (the owner asks Claude to approve on their behalf),
+   `python -m routegen review` applies the reviewer checks in `routegen/review.py`,
+   writes approvals that name the reviewer and the delegation, and a report;
+   `python -m routegen publish-all` then gates every library in that file and
+   writes one app catalogue for all centres.
 5. **App build**: the release packaging check refuses any generated route that is
    not approved, and any simulator test-only route.
 6. **Monitor**: `[revalidate]` in a commit message re-runs every check on the

@@ -113,3 +113,21 @@ CI now also recomputes, from the retained geometry, the metres the chosen connec
 **Not established.** Recovery on real roads with the phone's GPS; that speech is audible in the car; the back-on-route message on the phone. Simulator speech completion is not audibility. Connector choice depends on what Mapbox returns, which differed between two runs an hour apart.
 
 **Next build.** Builds 1–9 have been used by earlier uploads, so 10 is the likely next number. App Store Connect must be checked before upload. No upload has been made; it awaits the owner's approval.
+
+## Build 10 — reviewed routes at 63 centres (23 December 2026)
+
+The owner asked for a review and a TestFlight build, and chose the scope: premium-requested and simulator centres, car
+and motorcycle, up to 6 routes per centre, with Claude recording the approvals on the owner's behalf.
+
+- **Review:** `routegen/review.py`, record in [route-library/reviews/2026-12-23-report.md](../route-library/reviews/2026-12-23-report.md).
+  456 routes approved across 88 libraries; all passed the publication gate (owner-delegated approval of that exact
+  version, Ready for Review, every check passed or non-blocking, checks under 14 days old). 29 libraries were
+  re-checked first (3,027 Mapbox requests).
+- **App catalogue:** 63 centres and 457 routes (329 car, 127 motorcycle, plus the hand-built Brentwood pilot).
+  Motorcycle routes are labelled as such. Every generated route shows "approved, not field verified". Lorry routes are
+  not included; the app cannot navigate them yet.
+- **Recovery:** this build also carries the moving-car recovery work above (first build to include it).
+- **Build number:** the upload now checks App Store Connect for every existing build of the app before signing, and
+  refuses a number that is not above all of them.
+- **Not established:** no route has been driven; positions of centres are published map positions, not surveyed
+  entrances. Mapbox may route between checkpoints differently on the day (roadworks, closures).
