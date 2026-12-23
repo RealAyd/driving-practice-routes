@@ -1,0 +1,781 @@
+{
+ "id": "birmingham-kingstanding-g05",
+ "centreId": "birmingham-kingstanding",
+ "vehicle": "car",
+ "sector": 96,
+ "title": "College Road and Rough Road",
+ "distanceMetres": 12501,
+ "durationSeconds": 1644,
+ "geometry": "snu_IfipJWEKCW?]AcANs@ZsBdCo@iBCGiB_GKa@WmAYaBc@oCAiABo@JgCV_ERyCoBg@QGi@WmBaAgAa@[GuAO{@@}@JUFYFkCtASJeA\\aANu@AqAW}@Ui@Mc@MQGOEELEHCDEDEDG@GBIAGAGCEEGGCECICEAICO?[?M@KDM@GDGFIDEDCDCESUuAi@iDIi@yAoJa@cC{@{FYkB_@_CSqAIe@WcBOcAUyAo@oESqA]}B_@kCq@mE_@_CUoA]eCCSG_@UsAIk@EYEaA?IAWKuBIqAKmAa@gD_@gDc@uDUqBEkA?mADeBPuCDg@RqB\\cDj@aDXuA^gAbBeEnA}CTs@TTp@p@l@h@lAl@\\P`@L|@NTDZ@f@?V?VATANCtCq@|LuCTE|Be@dAOjAOJCD?BVTxDD|A@h@Dl@Hn@Fv@@JJv@RYHIJILEZa@X_@^m@Xq@t@mBXu@To@HUj@yAHSBIJWT`@Zj@^p@\\j@lBjDj@jAd@rA^zA\\bBBR`@nCLfAPrAhAhKd@tC@HN|@Hf@h@fDX~ANr@Rp@XbA^dA^~@r@|AFL~@|Ar@x@LNZVt@n@jC|BHDJGF?FBDFDH@H?HHLdDfCxDhE??jBrBd@d@h@j@|AdBd@l@bAdA~@jAV`@RXv@dANXBDXh@N\\P`@|ArDXx@L^@Bf@`Bx@tDRnARlA`AhGDTBNF?FDDFBH@J@LD?L?J?~@WlH_CnBo@PG|FgBrFiBEiBA{BSkEs@_J@c@BUB[HWHUNQLQ\\]RMRILELEVG^E|@EdAGn@Gb@ObBaAPILIrIqE^QFEFW?Y?IAMQUUe@_@mAU}@SkAMgAKsAIiB?kAB{@L}BL{AF}A@{@@y@CgBMgDM_CIqAC}AEwAC@O@}Cd@oAJ_@CG?kGo@_EYaEc@aAKi@GeBUiAQa@Mc@[y@u@EEe@zCa@lAc@pAUjAIb@UhAMr@y@zEGX_ArF[~A[fBSlA}AtIETwEfWIb@CJOr@QdASbAAFKb@K^M`@EH[p@k@nAINA@_CfFiEhJO\\INc@dAWl@??]t@Sd@Wb@_@n@c@x@sAbCgExHmBjDa@r@CFGLMZSn@GNELGLMXOd@Sz@Oh@?BM|@QbB]zB[tAc@lAs@zAoB|Do@dC[`BFDDJ@JAJCHEFI@GCEGCI?Ka@WQE",
+ "selfOverlap": 0.002,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 52.54394,
+   "longitude": -1.890924,
+   "heading": 10.1
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 52.549625,
+   "longitude": -1.884239,
+   "heading": 347.2
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 52.55496,
+   "longitude": -1.876273,
+   "heading": 68.7
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 52.557428,
+   "longitude": -1.861651,
+   "heading": 105.1
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 52.550084,
+   "longitude": -1.856626,
+   "heading": 169.6
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 52.544432,
+   "longitude": -1.860776,
+   "heading": 251.5
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 52.538548,
+   "longitude": -1.871641,
+   "heading": 213.3
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 52.531489,
+   "longitude": -1.880018,
+   "heading": 165.6
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 52.52594,
+   "longitude": -1.872903,
+   "heading": 159.4
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 52.526254,
+   "longitude": -1.862773,
+   "heading": 2.8
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 52.533319,
+   "longitude": -1.867108,
+   "heading": 294.8
+  },
+  {
+   "name": "Checkpoint 11",
+   "latitude": 52.538209,
+   "longitude": -1.88002,
+   "heading": 311.3
+  },
+  {
+   "name": "Birmingham (Kingstanding) test centre",
+   "latitude": 52.54394,
+   "longitude": -1.890924,
+   "heading": 10.4
+  }
+ ],
+ "contentHash": "291c1dfd593a0280",
+ "situations": {
+  "roundabouts": 4,
+  "trafficSignals": 12,
+  "stopSigns": 0,
+  "giveWaySigns": 7,
+  "railwayCrossings": 0,
+  "leftTurns": 6,
+  "rightTurns": 4,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "tertiary": 3954,
+   "street": 3517,
+   "primary": 3159,
+   "secondary": 1588,
+   "trunk": 283,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "30 mph": 11110
+  },
+  "unknownSpeedLimitMetres": 1391,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "College Road",
+   "Rough Road",
+   "Perry Common Road",
+   "Hawthorn Road",
+   "Gipsy Lane",
+   "Darnick Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive north on Birdbrook Road.",
+   "name": "Birdbrook Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 198,
+   "duration": 32,
+   "location": [
+    52.54394,
+    -1.890924
+   ]
+  },
+  {
+   "instruction": "Turn right onto Tresham Road.",
+   "name": "Tresham Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 492,
+   "duration": 97,
+   "location": [
+    52.545574,
+    -1.891753
+   ]
+  },
+  {
+   "instruction": "Turn left onto Kingstanding Road/B4138.",
+   "name": "Kingstanding Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 351,
+   "duration": 35,
+   "location": [
+    52.54656,
+    -1.885111
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kingstanding Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.549625,
+    -1.884239
+   ]
+  },
+  {
+   "instruction": "Drive north on Kingstanding Road/B4138.",
+   "name": "Kingstanding Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 363,
+   "duration": 53,
+   "location": [
+    52.549625,
+    -1.884239
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 4th exit onto Rough Road.",
+   "name": "Rough Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 679,
+   "duration": 77,
+   "location": [
+    52.552784,
+    -1.884551
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Rough Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.55496,
+    -1.876273
+   ]
+  },
+  {
+   "instruction": "Drive east on Rough Road.",
+   "name": "Rough Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1042,
+   "duration": 122,
+   "location": [
+    52.55496,
+    -1.876273
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Rough Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.557428,
+    -1.861651
+   ]
+  },
+  {
+   "instruction": "Drive east on Monmouth Drive.",
+   "name": "Monmouth Drive",
+   "type": "depart",
+   "modifier": "",
+   "distance": 399,
+   "duration": 33,
+   "location": [
+    52.557428,
+    -1.861651
+   ]
+  },
+  {
+   "instruction": "Turn right onto Darnick Road.",
+   "name": "Darnick Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 643,
+   "duration": 95,
+   "location": [
+    52.555658,
+    -1.856624
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Darnick Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.550084,
+    -1.856626
+   ]
+  },
+  {
+   "instruction": "Drive south on Darnick Road.",
+   "name": "Darnick Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 164,
+   "duration": 36,
+   "location": [
+    52.550084,
+    -1.856626
+   ]
+  },
+  {
+   "instruction": "Turn right onto Jockey Road/B4149.",
+   "name": "Jockey Road",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 196,
+   "duration": 56,
+   "location": [
+    52.548627,
+    -1.856256
+   ]
+  },
+  {
+   "instruction": "Turn left onto A452/Chester Road.",
+   "name": "Chester Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 283,
+   "duration": 60,
+   "location": [
+    52.548271,
+    -1.859078
+   ]
+  },
+  {
+   "instruction": "Turn right onto College Road/A453.",
+   "name": "College Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 399,
+   "duration": 44,
+   "location": [
+    52.546524,
+    -1.856119
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "College Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.544432,
+    -1.860776
+   ]
+  },
+  {
+   "instruction": "Drive west on College Road/A453.",
+   "name": "College Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 776,
+   "duration": 82,
+   "location": [
+    52.544432,
+    -1.860776
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto College Road/A453.",
+   "name": "College Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 267,
+   "duration": 24,
+   "location": [
+    52.540564,
+    -1.869723
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "College Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.538541,
+    -1.871648
+   ]
+  },
+  {
+   "instruction": "Drive southwest on College Road/A453.",
+   "name": "College Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 836,
+   "duration": 96,
+   "location": [
+    52.538541,
+    -1.871648
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 1st exit onto The Ridgeway.",
+   "name": "The Ridgeway",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 255,
+   "duration": 33,
+   "location": [
+    52.53363,
+    -1.880527
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "The Ridgeway",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.531489,
+    -1.880018
+   ]
+  },
+  {
+   "instruction": "Drive south on The Ridgeway.",
+   "name": "The Ridgeway",
+   "type": "depart",
+   "modifier": "",
+   "distance": 361,
+   "duration": 31,
+   "location": [
+    52.531489,
+    -1.880018
+   ]
+  },
+  {
+   "instruction": "Turn left onto Gipsy Lane.",
+   "name": "Gipsy Lane",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 631,
+   "duration": 80,
+   "location": [
+    52.528351,
+    -1.878687
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Gipsy Lane",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.52594,
+    -1.872903
+   ]
+  },
+  {
+   "instruction": "Drive south on Gipsy Lane.",
+   "name": "Gipsy Lane",
+   "type": "depart",
+   "modifier": "",
+   "distance": 252,
+   "duration": 30,
+   "location": [
+    52.52594,
+    -1.872903
+   ]
+  },
+  {
+   "instruction": "Turn left onto Marsh Hill/A4040.",
+   "name": "Marsh Hill",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 626,
+   "duration": 54,
+   "location": [
+    52.524009,
+    -1.871357
+   ]
+  },
+  {
+   "instruction": "Turn left onto Bleak Hill Road.",
+   "name": "Bleak Hill Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 163,
+   "duration": 30,
+   "location": [
+    52.524796,
+    -1.862523
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Bleak Hill Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.526254,
+    -1.862773
+   ]
+  },
+  {
+   "instruction": "Drive north on Bleak Hill Road.",
+   "name": "Bleak Hill Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 612,
+   "duration": 82,
+   "location": [
+    52.526254,
+    -1.862773
+   ]
+  },
+  {
+   "instruction": "Turn left onto Perry Common Road.",
+   "name": "Perry Common Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 430,
+   "duration": 48,
+   "location": [
+    52.53165,
+    -1.861409
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Perry Common Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.533319,
+    -1.867108
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Perry Common Road.",
+   "name": "Perry Common Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1042,
+   "duration": 122,
+   "location": [
+    52.533319,
+    -1.867108
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Perry Common Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.538213,
+    -1.880027
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Hawthorn Road.",
+   "name": "Hawthorn Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 961,
+   "duration": 170,
+   "location": [
+    52.538213,
+    -1.880027
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto Birdbrook Road.",
+   "name": "Birdbrook Road",
+   "type": "roundabout",
+   "modifier": "left",
+   "distance": 80,
+   "duration": 21,
+   "location": [
+    52.54356,
+    -1.89093
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Birdbrook Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    52.54394,
+    -1.890924
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "402 geometry points over 12 connected sections; largest checkpoint snap 0.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T00:59:40Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T00:59:40Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "27 min, 7.8 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T00:59:40Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "4 roundabouts, 12 signal-controlled junctions, 10 turns, 1 speed-limit bands, 5 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T00:59:40Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T00:59:40Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "13 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 0.9 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T00:59:40Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T00:59:40Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "pass",
+   "detail": "repeats 0% of its own roads; shares 34% with birmingham-kingstanding-g06",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T01:00:36Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    52.555658,
+    -1.856624
+   ],
+   "missedInstruction": "Turn right onto Darnick Road.",
+   "wrongExitBearing": 125,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 213,
+   "connectorMetres": 1888,
+   "connector": "{uw_IlniJPg@~AaFjDeLb@{ARgAFe@RiBDi@Bm@D}@@cA?{@EgCX?ZAh@Bb@Fp@PXHTNZTXT^r@Xp@LZGToK|]eEvM\\P`@L|@NTDZ@f@?V?VATANCtCq@|LuCTE"
+  },
+  {
+   "at": [
+    52.548627,
+    -1.856256
+   ],
+   "missedInstruction": "Turn right onto Jockey Road/B4149.",
+   "wrongExitBearing": 79,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 155,
+   "connectorMetres": 1242,
+   "connector": "qlv_IbkiJm@_K_@wGS_DIwAAIEICGAIAGAM@GDEDAD@BBDP@L@DHb@^|@rGdPfCnGn@`BLXPn@T`@Zj@^p@\\j@lBjDj@jAd@rA^zA\\bBBR`@nCLfA"
+  },
+  {
+   "at": [
+    52.546524,
+    -1.856119
+   ],
+   "missedInstruction": "Turn right onto College Road/A453.",
+   "wrongExitBearing": 58,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 180,
+   "connectorMetres": 1341,
+   "connector": "w`v_IhkiJO]gCoGsGeP_@}@KGICEAEICGAIAGAM@GDEDAD@BBDP@L@DHb@^|@rGdPfCnGn@`BLXPn@T`@Zj@^p@\\j@lBjDj@jAd@rA^zA\\bBBR`@nCLfA"
+  },
+  {
+   "at": [
+    52.524796,
+    -1.862523
+   ],
+   "missedInstruction": "Turn left onto Bleak Hill Road.",
+   "wrongExitBearing": 84,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 9,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 9,
+   "reason": "legal forward connector to checkpoint 9",
+   "connectorSeconds": 91,
+   "connectorMetres": 577,
+   "connector": "kwq_IfrjJCSIoAYaCKuAAg@@W@QAo@AGCMIQ_@Ac@?c@CK?]?]A?VXzEXxEXxFoAJ_@C"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 96,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    52.556788,
+    -1.858925
+   ],
+   [
+    52.524723,
+    -1.863629
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "birmingham-kingstanding-g01": 0.138,
+  "birmingham-kingstanding-g02": 0.245,
+  "birmingham-kingstanding-g03": 0.157,
+  "birmingham-kingstanding-g04": 0.335,
+  "birmingham-kingstanding-g06": 0.344,
+  "birmingham-kingstanding-g07": 0.221,
+  "birmingham-kingstanding-g08": 0.245,
+  "birmingham-kingstanding-g09": 0.0,
+  "birmingham-kingstanding-g10": 0.0,
+  "birmingham-kingstanding-g11": 0.0,
+  "birmingham-kingstanding-g12": 0.0,
+  "birmingham-kingstanding-g13": 0.0,
+  "birmingham-kingstanding-g14": 0.0,
+  "birmingham-kingstanding-g15": 0.036
+ },
+ "classification": "ready_for_review",
+ "reasons": [],
+ "score": 80.3,
+ "version": 1,
+ "generatedAt": "2026-12-23T01:00:36Z"
+}

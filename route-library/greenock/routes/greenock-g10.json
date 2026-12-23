@@ -1,0 +1,842 @@
+{
+ "id": "greenock-g10",
+ "centreId": "greenock",
+ "vehicle": "car",
+ "sector": 216,
+ "title": "Larkfield Road and Eldon Street",
+ "distanceMetres": 11206,
+ "durationSeconds": 1508,
+ "geometry": "wiotIlnb\\pAoCpCpGnBnEdB|D~BlFpAzC`BrDrC_GnBiE^u@hAgCZq@L[L_@@A?K@KBIBGDCDAD?DBDDBOBUBe@@eA?}@AoAEgB?AEsACa@AIGo@m@wD`Aq@PMNIZLXLt@{H^P\\NHDfAf@p@\\\\NNDJBNAFAHIDOV{Bd@aE@Gd@{E`Bt@j@X~DdBVJhBx@\\Ph@TNFDuBDgCFiBR_Hd@{OaDmCwCmCk@tCY|AdAZ{@vIbB|@j@XhAl@dAj@n@\\S~GGhBEfCEtBSxG_@dGEl@Ab@UxF[~ECd@OxCALKnBQfDAHCh@Ct@?B?~@Bz@p@bNDp@ZzBDVd@rB^tAtAtELz@`@tCfAzKL|ABp@?j@Gl@IZM^OXGNkAzBWh@g@~@I`@EX?j@?LBF@H?H?JCHCF@V?LBNBb@nAjEBFJ\\HZ@Fb@xAt@hCVz@F\\Ff@@f@?X?XM~BI`BAhA@VFdAJbB@fB?BQ|A[jDQ~CEt@KhBE|@?lAUhFQrEOxCE~AC|@A`C?N?l@S?Q@E?MDGHCLAPDvABdACn@A`@G~@[bEK~AKp@S^EFoC|B??q@d@qBzA}AlAyAvAGFaDvCEDiC`CKJeIlHu@x@mEfE}DxDu@n@Wb@iBo@_A]kA_@i@Qo@QeCu@[KaGkBeAc@oC}@]MSEEDIBGDGFEFCFEFENKSEMB[HU@GBMBY?c@EqAQaCAEIkACIMeCk@aICYU_DKaB[}DAK[sDKcAEWAKKg@Ok@M_@Qe@Qg@CEO]Wi@[k@cF_KSa@KWgBoD}@gBy@cBo@sAQ[yDyHq@_Bg@mAWu@Og@K[Kg@Mi@Kk@Gk@AMEw@Ce@Aa@?SAm@Bi@l@iSLkD`@gL@a@BWD]DWxBeMfBwKvAqIHe@bAgG`@gCDQf@eDXcBf@wCJg@Ne@Pc@l@oA~AgCZe@Xg@|@sA~AeC|C}E`GzMvBoEx@eBjAcCfA{B",
+ "selfOverlap": 0.026,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 55.953083,
+   "longitude": -4.769186,
+   "heading": 135.8
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 55.9475,
+   "longitude": -4.771458,
+   "heading": 134.1
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 55.941979,
+   "longitude": -4.764194,
+   "heading": 197.0
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 55.941576,
+   "longitude": -4.761042,
+   "heading": 199.1
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 55.941959,
+   "longitude": -4.776822,
+   "heading": 247.6
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 55.940402,
+   "longitude": -4.791056,
+   "heading": 280.2
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 55.942595,
+   "longitude": -4.805657,
+   "heading": 336.0
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 55.950732,
+   "longitude": -4.812556,
+   "heading": 14.4
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 55.956372,
+   "longitude": -4.80386,
+   "heading": 74.7
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 55.962049,
+   "longitude": -4.791482,
+   "heading": 86.9
+  },
+  {
+   "name": "Checkpoint 10",
+   "latitude": 55.959347,
+   "longitude": -4.776063,
+   "heading": 113.9
+  },
+  {
+   "name": "Greenock test centre",
+   "latitude": 55.953083,
+   "longitude": -4.769186,
+   "heading": 135.7
+  }
+ ],
+ "contentHash": "d908fb44c5e7c779",
+ "situations": {
+  "roundabouts": 2,
+  "trafficSignals": 5,
+  "stopSigns": 0,
+  "giveWaySigns": 1,
+  "railwayCrossings": 0,
+  "leftTurns": 8,
+  "rightTurns": 9,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "street": 2895,
+   "primary": 2596,
+   "tertiary": 2406,
+   "secondary": 1995,
+   "trunk": 1313,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "20 mph": 103,
+   "30 mph": 6431
+  },
+  "unknownSpeedLimitMetres": 4671,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Larkfield Road",
+   "Eldon Street",
+   "Cardwell Road",
+   "Drumfrochar Road",
+   "Inverkip Road",
+   "Dunlop Street"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southeast on Union Street.",
+   "name": "Union Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 64,
+   "duration": 7,
+   "location": [
+    55.953083,
+    -4.769186
+   ]
+  },
+  {
+   "instruction": "Turn right onto Ardgowan Square.",
+   "name": "Ardgowan Square",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 538,
+   "duration": 95,
+   "location": [
+    55.95267,
+    -4.768469
+   ]
+  },
+  {
+   "instruction": "Turn left onto South Street.",
+   "name": "South Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 287,
+   "duration": 41,
+   "location": [
+    55.949327,
+    -4.774698
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "South Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.9475,
+    -4.771458
+   ]
+  },
+  {
+   "instruction": "Drive southeast on South Street.",
+   "name": "South Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 48,
+   "duration": 10,
+   "location": [
+    55.9475,
+    -4.771458
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto A78/Inverkip Street.",
+   "name": "Inverkip Street",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 275,
+   "duration": 35,
+   "location": [
+    55.947213,
+    -4.770895
+   ]
+  },
+  {
+   "instruction": "Turn right onto Bruce Street.",
+   "name": "Bruce Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 91,
+   "duration": 22,
+   "location": [
+    55.947311,
+    -4.766941
+   ]
+  },
+  {
+   "instruction": "Turn left onto Roxburgh Street.",
+   "name": "Roxburgh Street",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 103,
+   "duration": 16,
+   "location": [
+    55.946543,
+    -4.766708
+   ]
+  },
+  {
+   "instruction": "Turn right onto Duncan Street.",
+   "name": "Duncan Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 352,
+   "duration": 48,
+   "location": [
+    55.946271,
+    -4.76513
+   ]
+  },
+  {
+   "instruction": "Turn right onto Ann Street.",
+   "name": "Ann Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 270,
+   "duration": 51,
+   "location": [
+    55.944298,
+    -4.762927
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Ann Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.941979,
+    -4.764194
+   ]
+  },
+  {
+   "instruction": "Drive south on Ann Street.",
+   "name": "Ann Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 51,
+   "duration": 23,
+   "location": [
+    55.941979,
+    -4.764194
+   ]
+  },
+  {
+   "instruction": "Turn left onto Drumfrochar Road/B7054.",
+   "name": "Drumfrochar Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 373,
+   "duration": 30,
+   "location": [
+    55.941544,
+    -4.764432
+   ]
+  },
+  {
+   "instruction": "Turn left onto Lynedoch Street.",
+   "name": "Lynedoch Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 196,
+   "duration": 25,
+   "location": [
+    55.941146,
+    -4.758486
+   ]
+  },
+  {
+   "instruction": "Turn left onto Hay Street.",
+   "name": "Hay Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 86,
+   "duration": 26,
+   "location": [
+    55.94272,
+    -4.757067
+   ]
+  },
+  {
+   "instruction": "Turn left onto Bank Street.",
+   "name": "Bank Street",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 40,
+   "duration": 8,
+   "location": [
+    55.943072,
+    -4.758289
+   ]
+  },
+  {
+   "instruction": "Turn right onto Dempster Street.",
+   "name": "Dempster Street",
+   "type": "new name",
+   "modifier": "right",
+   "distance": 112,
+   "duration": 24,
+   "location": [
+    55.94272,
+    -4.758428
+   ]
+  },
+  {
+   "instruction": "Turn left onto Mearns Street.",
+   "name": "Mearns Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 170,
+   "duration": 61,
+   "location": [
+    55.943021,
+    -4.760146
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Mearns Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.941576,
+    -4.761042
+   ]
+  },
+  {
+   "instruction": "Drive south on Mearns Street.",
+   "name": "Mearns Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 28,
+   "duration": 11,
+   "location": [
+    55.941576,
+    -4.761042
+   ]
+  },
+  {
+   "instruction": "Turn right onto Drumfrochar Road/B7054. Continue on B7054.",
+   "name": "Drumfrochar Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 991,
+   "duration": 137,
+   "location": [
+    55.94134,
+    -4.761188
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Drumfrochar Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.941959,
+    -4.776822
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Dunlop Street/B7054.",
+   "name": "Dunlop Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 631,
+   "duration": 83,
+   "location": [
+    55.941959,
+    -4.776822
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Inverkip Road.",
+   "name": "Inverkip Road",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 388,
+   "duration": 51,
+   "location": [
+    55.941521,
+    -4.78555
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Inverkip Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.940402,
+    -4.791056
+   ]
+  },
+  {
+   "instruction": "Drive west on A78/Inverkip Road.",
+   "name": "Inverkip Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 650,
+   "duration": 92,
+   "location": [
+    55.940402,
+    -4.791056
+   ]
+  },
+  {
+   "instruction": "Turn right onto Gleninver Road.",
+   "name": "Gleninver Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 364,
+   "duration": 43,
+   "location": [
+    55.941066,
+    -4.801317
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Gleninver Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.94256,
+    -4.805629
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Larkfield Road.",
+   "name": "Larkfield Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 961,
+   "duration": 119,
+   "location": [
+    55.94256,
+    -4.805629
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Larkfield Road.",
+   "name": "Larkfield Road",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 62,
+   "duration": 11,
+   "location": [
+    55.950196,
+    -4.812802
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Larkfield Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.950732,
+    -4.812556
+   ]
+  },
+  {
+   "instruction": "Drive north on Larkfield Road.",
+   "name": "Larkfield Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 560,
+   "duration": 52,
+   "location": [
+    55.950732,
+    -4.812556
+   ]
+  },
+  {
+   "instruction": "Turn right.",
+   "name": "",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 15,
+   "duration": 6,
+   "location": [
+    55.955569,
+    -4.810928
+   ]
+  },
+  {
+   "instruction": "Turn right onto Cardwell Road/A770.",
+   "name": "Cardwell Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 444,
+   "duration": 64,
+   "location": [
+    55.955661,
+    -4.810755
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cardwell Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.956372,
+    -4.80386
+   ]
+  },
+  {
+   "instruction": "Drive east on Cardwell Road/A770. Continue on A770.",
+   "name": "Cardwell Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1019,
+   "duration": 108,
+   "location": [
+    55.956372,
+    -4.80386
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cardwell Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.962049,
+    -4.791482
+   ]
+  },
+  {
+   "instruction": "Drive east on Eldon Street/A770.",
+   "name": "Eldon Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1019,
+   "duration": 89,
+   "location": [
+    55.962049,
+    -4.791482
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Eldon Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.959347,
+    -4.776063
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Eldon Street/A770. Continue on A770.",
+   "name": "Eldon Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 559,
+   "duration": 55,
+   "location": [
+    55.959347,
+    -4.776063
+   ]
+  },
+  {
+   "instruction": "Turn right onto Forsyth Street.",
+   "name": "Forsyth Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 207,
+   "duration": 34,
+   "location": [
+    55.956005,
+    -4.769635
+   ]
+  },
+  {
+   "instruction": "Turn left onto Union Street.",
+   "name": "Union Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 253,
+   "duration": 31,
+   "location": [
+    55.954707,
+    -4.772018
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Union Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.953083,
+    -4.769186
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "320 geometry points over 11 connected sections; largest checkpoint snap 4.3 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T01:05:42Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T01:05:42Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "25 min, 7.0 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T01:05:42Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "2 roundabouts, 5 signal-controlled junctions, 17 turns, 1 speed-limit bands, 5 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T01:05:42Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T01:05:42Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "12 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.3 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T01:05:42Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "4/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T01:05:42Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 3% of its own roads; shares 86% with greenock-g09; near-duplicate of higher-scoring greenock-g02",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T01:06:14Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    55.949327,
+    -4.774698
+   ],
+   "missedInstruction": "Turn left onto South Street.",
+   "wrongExitBearing": 227,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 133,
+   "connectorMetres": 995,
+   "connector": "{ontIjuc\\??Et@OnA_@hAqHtOEEECC?GCCCsAwCnDyHxEqKrC_GnBiE^u@hAgC"
+  },
+  {
+   "at": [
+    55.946271,
+    -4.76513
+   ],
+   "missedInstruction": "Turn right onto Duncan Street.",
+   "wrongExitBearing": 107,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 153,
+   "connectorMetres": 883,
+   "connector": "e~mtIhoa\\BYb@qEFe@@a@Ac@EmAK_BKgBCg@?W?e@?q@Bi@|Af@bC|@n@VfCnAM`A?HCH?FS~A[bD`Bt@j@X~DdBVJhBx@"
+  },
+  {
+   "at": [
+    55.94272,
+    -4.757067
+   ],
+   "missedInstruction": "Turn left onto Hay Street.",
+   "wrongExitBearing": 27,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 145,
+   "connectorMetres": 548,
+   "connector": "_lmtI|_`\\o@i@g@jDg@jCfA\\pA^dAZ{@vIbB|@j@XhAl@dAj@"
+  },
+  {
+   "at": [
+    55.94134,
+    -4.761188
+   ],
+   "missedInstruction": "Turn right onto Drumfrochar Road/B7054. Continue on B7054.",
+   "wrongExitBearing": 97,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 160,
+   "connectorMetres": 714,
+   "connector": "}_mtIlv`\\V{IaDmCwCmCk@tCY|AdAZ{@vIbB|@j@XhAl@dAj@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 216,
+  "loopRadiusMetres": 1807,
+  "viaCount": 3,
+  "viaSpreadDegrees": -50,
+  "vias": [
+   [
+    55.941329,
+    -4.761026
+   ],
+   [
+    55.941004,
+    -4.787503
+   ],
+   [
+    55.956647,
+    -4.802314
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "greenock-g01": 0.117,
+  "greenock-g02": 0.855,
+  "greenock-g03": 0.162,
+  "greenock-g04": 0.0,
+  "greenock-g05": 0.0,
+  "greenock-g06": 0.0,
+  "greenock-g07": 0.097,
+  "greenock-g08": 0.236,
+  "greenock-g09": 0.858,
+  "greenock-g11": 0.561,
+  "greenock-g12": 0.627,
+  "greenock-g13": 0.405,
+  "greenock-g14": 0.305,
+  "greenock-g15": 0.245
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Similarity to other routes and self-repetition: repeats 3% of its own roads; shares 86% with greenock-g09; near-duplicate of higher-scoring greenock-g02"
+ ],
+ "score": 60.4,
+ "version": 1,
+ "generatedAt": "2026-12-23T01:06:14Z"
+}

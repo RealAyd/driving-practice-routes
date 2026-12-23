@@ -1,0 +1,642 @@
+{
+ "id": "greenock-g01",
+ "centreId": "greenock",
+ "vehicle": "car",
+ "sector": 0,
+ "title": "Eldon Street and Dalrymple Street",
+ "distanceMetres": 8174,
+ "durationSeconds": 1276,
+ "geometry": "wiotIlnb\\gAzBkAbCmCaG}AcDIOS\\iDpF}C|E_BdC}@rAYf@[d@_BfCm@nAQb@Od@Kf@g@vCYbBg@dDSlASjAcAfGId@wApIgBvKyBdMEVE\\CVA`@a@fLMjDwC_@SCa@hGA~@@t@Dl@B^D\\??F^Hb@Jd@LXLVLNPJRFP?N@l@iSLkD`@gL@a@BWD]DWxBeMfBwKvAqIHe@n@uDRqAf@yCf@eDXcBf@wCJg@Ne@Pc@l@oA~AgCZe@Xg@|@sA~AeC|C}EhDqFR]LSbBcDpBcFtAqD|@_CJYrBqF@GPq@D_@Fk@ToBHe@DSH[Pe@P]PQEKyAaE`AcBVc@LOJMNMZQd@QRKHILOHOn@iA`AiBZm@R]`@q@xBcD\\a@t@}@FUHSJOVS`BcATYFOLYJ[T{@fAcE@G`A_ELg@H[H]J]T{@l@aBTe@NYPYPWPWr@_AP[NYLYBEPe@Ne@^gAlAmDFQJ]Ts@Z{@Rm@L_@J]J_@Jc@H]Hc@F_@F_@B[Fi@D_@Dc@Bc@@]@Y@Y?U?MAa@AI??AK?K?K@KBIBIDGDEDADAF@DBDBBFDH@H@H@J?JAD?DAHCHEFCDEDGVCNALARCVEh@Ej@C`@EXCZEXG`@G^ANENEPm@|Bi@`B[~@Od@K\\sAzDq@nBUp@EJIPOVOTOV}@hAGJW`@a@`Am@zAYjAOf@GVK`@}@rDk@tBs@dCITi@j@GNUXaBbAWRKNIRGTu@|@]`@yBbDa@p@EHMR[l@aAhBo@hAINMNIHSJe@PRlALd@HVd@tAJRDLo@h@_@ZsAhAQPQ\\Qd@IZERId@UnBGj@E^Qp@AFsBpFKXsCpH`@z@t@bBvA|Cz@lBJTqAnC",
+ "selfOverlap": 0.372,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 55.953083,
+   "longitude": -4.769186,
+   "heading": 315.7
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 55.95942,
+   "longitude": -4.77636,
+   "heading": 293.9
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 55.962749,
+   "longitude": -4.79011,
+   "heading": 247.0
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 55.959621,
+   "longitude": -4.777149,
+   "heading": 114.9
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 55.953481,
+   "longitude": -4.765332,
+   "heading": 130.9
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 55.947914,
+   "longitude": -4.754541,
+   "heading": 123.6
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 55.944026,
+   "longitude": -4.746085,
+   "heading": 294.3
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 55.950294,
+   "longitude": -4.757654,
+   "heading": 319.6
+  },
+  {
+   "name": "Greenock test centre",
+   "latitude": 55.953083,
+   "longitude": -4.769186,
+   "heading": 315.8
+  }
+ ],
+ "contentHash": "1817d1992a2f7319",
+ "situations": {
+  "roundabouts": 1,
+  "trafficSignals": 14,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 6,
+  "rightTurns": 5,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 4229,
+   "trunk": 2045,
+   "street": 1634,
+   "tertiary": 265,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "30 mph": 6603
+  },
+  "unknownSpeedLimitMetres": 1572,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Eldon Street",
+   "Dalrymple Street",
+   "Rue End Street",
+   "Brougham Street",
+   "Clarence Street",
+   "Esplanade"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northwest on Union Street.",
+   "name": "Union Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 115,
+   "duration": 12,
+   "location": [
+    55.953083,
+    -4.769186
+   ]
+  },
+  {
+   "instruction": "Turn right onto Campbell Street.",
+   "name": "Campbell Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 193,
+   "duration": 47,
+   "location": [
+    55.953823,
+    -4.770473
+   ]
+  },
+  {
+   "instruction": "Turn left onto Brougham Street/A770. Continue on A770.",
+   "name": "Brougham Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 715,
+   "duration": 70,
+   "location": [
+    55.955048,
+    -4.768284
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Brougham Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.95942,
+    -4.77636
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Eldon Street/A770.",
+   "name": "Eldon Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 767,
+   "duration": 67,
+   "location": [
+    55.95942,
+    -4.77636
+   ]
+  },
+  {
+   "instruction": "Turn right onto North Street.",
+   "name": "North Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 97,
+   "duration": 59,
+   "location": [
+    55.961812,
+    -4.78779
+   ]
+  },
+  {
+   "instruction": "Turn left onto Esplanade.",
+   "name": "Esplanade",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 157,
+   "duration": 32,
+   "location": [
+    55.962674,
+    -4.787606
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Esplanade",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.962758,
+    -4.790071
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Esplanade.",
+   "name": "Esplanade",
+   "type": "depart",
+   "modifier": "",
+   "distance": 109,
+   "duration": 17,
+   "location": [
+    55.962758,
+    -4.790071
+   ]
+  },
+  {
+   "instruction": "Turn left onto Eldon Street/A770.",
+   "name": "Eldon Street",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 917,
+   "duration": 81,
+   "location": [
+    55.962045,
+    -4.79104
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Eldon Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.959621,
+    -4.777149
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Eldon Street/A770. Continue on A770.",
+   "name": "Eldon Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1023,
+   "duration": 129,
+   "location": [
+    55.959621,
+    -4.777149
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Eldon Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.953481,
+    -4.765332
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Brougham Street/A770. Continue on A770.",
+   "name": "Brougham Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 317,
+   "duration": 71,
+   "location": [
+    55.953481,
+    -4.765332
+   ]
+  },
+  {
+   "instruction": "Turn left onto Haig Street.",
+   "name": "Haig Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 83,
+   "duration": 51,
+   "location": [
+    55.951853,
+    -4.761261
+   ]
+  },
+  {
+   "instruction": "Turn right onto Clarence Street.",
+   "name": "Clarence Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 615,
+   "duration": 121,
+   "location": [
+    55.952328,
+    -4.760233
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Clarence Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.947914,
+    -4.754541
+   ]
+  },
+  {
+   "instruction": "Drive southeast on A8/E 05/E 16/Dalrymple Street. Continue on A8/E 05/E 16.",
+   "name": "Dalrymple Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 806,
+   "duration": 95,
+   "location": [
+    55.947914,
+    -4.754541
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 4th exit onto A8/E 05/E 16/Rue End Street.",
+   "name": "Rue End Street",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 217,
+   "duration": 33,
+   "location": [
+    55.943899,
+    -4.744123
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Rue End Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.944026,
+    -4.746085
+   ]
+  },
+  {
+   "instruction": "Drive northwest on A8/E 05/E 16/Rue End Street.",
+   "name": "Rue End Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1023,
+   "duration": 145,
+   "location": [
+    55.944026,
+    -4.746085
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Rue End Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.950294,
+    -4.757654
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Container Way.",
+   "name": "Container Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 172,
+   "duration": 38,
+   "location": [
+    55.950294,
+    -4.757654
+   ]
+  },
+  {
+   "instruction": "Turn left onto Laird Street.",
+   "name": "Laird Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 99,
+   "duration": 29,
+   "location": [
+    55.951529,
+    -4.759238
+   ]
+  },
+  {
+   "instruction": "Turn right onto Dalrymple Street/A770. Continue on A770.",
+   "name": "Dalrymple Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 491,
+   "duration": 108,
+   "location": [
+    55.951034,
+    -4.760538
+   ]
+  },
+  {
+   "instruction": "Turn left onto Robertson Street.",
+   "name": "Robertson Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 197,
+   "duration": 57,
+   "location": [
+    55.95391,
+    -4.766216
+   ]
+  },
+  {
+   "instruction": "Turn right onto Union Street.",
+   "name": "Union Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 64,
+   "duration": 15,
+   "location": [
+    55.95267,
+    -4.768469
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Union Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.953083,
+    -4.769186
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "299 geometry points over 8 connected sections; largest checkpoint snap 2.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T01:04:49Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T01:04:49Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "warn",
+   "detail": "21 min, 5.1 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T01:04:49Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "1 roundabouts, 14 signal-controlled junctions, 11 turns, 1 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T01:04:49Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T01:04:49Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "9 checkpoints with headings reproduce 98% of the route (0.1% length change); every snap within 2.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T01:04:49Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.0 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T01:04:49Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 37% of its own roads; shares 80% with greenock-g09",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T01:06:14Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    55.955048,
+    -4.768284
+   ],
+   "missedInstruction": "Turn left onto Brougham Street/A770. Continue on A770.",
+   "wrongExitBearing": 42,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 114,
+   "connectorMetres": 944,
+   "connector": "mxotIpdb\\m@aBKWKMKIKCM@E@KDGBEBQLw@v@u@x@i@p@KNi@t@IJ[h@OTq@lA@DLV@BpDbI_BdC}@rAYf@[d@_BfCm@nAQb@Od@Kf@g@vCYbBg@dDSlA"
+  },
+  {
+   "at": [
+    55.962674,
+    -4.787606
+   ],
+   "missedInstruction": "Turn left onto Esplanade.",
+   "wrongExitBearing": 104,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 2,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 2,
+   "reason": "legal forward connector to checkpoint 2",
+   "connectorSeconds": 190,
+   "connectorMetres": 1351,
+   "connector": "}dqtIt{e\\jAcPLuALmATgBt@aFlBgLNJdCjBgBvKyBdMEVE\\CVA`@a@fLMjDwC_@SCa@hGA~@@t@Dl@B^D\\"
+  },
+  {
+   "at": [
+    55.951853,
+    -4.761261
+   ],
+   "missedInstruction": "Turn left onto Haig Street.",
+   "wrongExitBearing": 153,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 5,
+   "reason": "legal forward connector to checkpoint 5",
+   "connectorSeconds": 117,
+   "connectorMetres": 646,
+   "connector": "a_otIfz`\\RQn@i@EMKSe@uAIWMe@SmAd@QRKHILOHOn@iA`AiBZm@R]`@q@xBcD\\a@t@}@FUHSJOVS`BcATYFOLYJ[T{@"
+  },
+  {
+   "at": [
+    55.951529,
+    -4.759238
+   ],
+   "missedInstruction": "Turn left onto Laird Street.",
+   "wrongExitBearing": 53,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 5,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    },
+    {
+     "targetCheckpoint": 6,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    },
+    {
+     "targetCheckpoint": 7,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    }
+   ],
+   "reason": "no acceptable connector: directions:driving returned NoSegment: Could not find a matching segment for input coordinates | directions:driving returned NoSegment: Could not find a matching segment for input coordinates | directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 0,
+  "loopRadiusMetres": 2600,
+  "viaCount": 2,
+  "viaSpreadDegrees": 40,
+  "vias": [
+   [
+    55.962798,
+    -4.788628
+   ],
+   [
+    55.943814,
+    -4.743665
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "greenock-g02": 0.409,
+  "greenock-g03": 0.635,
+  "greenock-g04": 0.519,
+  "greenock-g05": 0.508,
+  "greenock-g06": 0.392,
+  "greenock-g07": 0.519,
+  "greenock-g08": 0.508,
+  "greenock-g09": 0.801,
+  "greenock-g10": 0.409,
+  "greenock-g11": 0.409,
+  "greenock-g12": 0.409,
+  "greenock-g13": 0.199,
+  "greenock-g14": 0.409,
+  "greenock-g15": 0.409
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Similarity to other routes and self-repetition: repeats 37% of its own roads; shares 80% with greenock-g09"
+ ],
+ "score": 33.2,
+ "version": 1,
+ "generatedAt": "2026-12-23T01:06:14Z"
+}

@@ -1,0 +1,870 @@
+{
+ "id": "greenock-g05",
+ "centreId": "greenock",
+ "vehicle": "car",
+ "sector": 96,
+ "title": "Kilmacolm Road and Container Way",
+ "distanceMetres": 10036,
+ "durationSeconds": 1553,
+ "geometry": "wiotIlnb\\pAoClCuFP_@M]aDaHsA}CGKw@}AWk@Sg@OYg@qACOAKAI@KlA{BzDoHfAsB`AcBVc@LOJMNMZQd@QRKHILOHOn@iAFMx@{AZm@R]`@q@xBcD\\a@t@}@FUHSJOVS`BcATYFOLYJ[|A_G@G`A_ELg@H[H]J]T{@l@aBTe@NYPYPWPWr@_AP[NYLYBEPe@Ne@^gAlAmDFQJ]Ts@Z{@DOL]L_@J]J_@Jc@H]Hc@F_@F_@B[Fi@D_@Dc@Bc@@]@Y@Y?U?MAa@AI??AK?K?K@KBIBIDGDEHa@BK@SBSB_@\\oELgBBe@@c@@c@?g@Ag@Ae@Aa@GkBAg@AGA[Ee@Ee@Ea@Ga@Ia@Ia@IYMe@a@wAMe@ACIUISIOKOMOWUGAEAIGIQCQ?YBSDIFIDCFARk@DOBOBW`BePPcBJ_APqAN{@p@eE~@kFvAcIhAoGX}ATsANJjAv@jEnBz@XAJcBbIAF?^V|BBNANALCJwAzE??aAbDENERIh@_@dCBFn@nC`@nBNn@BJDNVhA|@vDh@hCTnBJx@h@bFd@lCfAtFBLVfB@n@Q~AC~@?b@DVDFFFf@Cn@@r@Z~A\\t@XT\\Tn@Vr@JnDHlANh@DLHMjB_CJMTYvAcBDG^g@HKJO~AmBVe@nAsBfAmBR]N[R`@HL@V@h@Cl@AdAFj@ZRJGXfCLjAHd@TBNOBg@?cAFm@RaAj@cAtAeCDQFvCAt@?RUtBTuB@iAGwCEPuAdCk@bAS`AGl@?bACf@ONUCIe@MkAYgCKF[SGk@@eABm@Ai@AWIMSa@OZS\\gAlBoArBWd@_BlBKNIJ_@f@EFwAbBUXKLkB~BIL[^WNWNc@JqA@KHQTg@fAwAtCYZSF]Sc@a@uAsAUO[`B_@dBKf@o@vC]bBmA`GoAdGETKz@SE]KKCe@[sBuBIK??kAkAMDIBGDERIBI?ECKMSYMU][EEEEC@C?EAECCGCGAI?I@KMe@QY{@sACCOUsAzDq@nBUp@EJIPOVOTOV}@hAGJW`@a@`Am@zAYjAOf@GVK`@}@rDk@tBs@dCITi@j@GNUXaBbAWRKNIRGTu@|@]`@yBbDa@p@S\\KTOVaAhBo@hAINMNIHSJe@PRlALd@HVd@tAJRDLo@h@_@ZsAhAQPQ\\Qd@IZERId@UnBGj@E^Qp@AFsBpFKXsCpH`@z@t@bBvA|Cz@lBJTqAnC",
+ "selfOverlap": 0.206,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 55.953083,
+   "longitude": -4.769186,
+   "heading": 135.8
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 55.950793,
+   "longitude": -4.758446,
+   "heading": 138.2
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 55.944557,
+   "longitude": -4.747201,
+   "heading": 128.1
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 55.9439,
+   "longitude": -4.732839,
+   "heading": 107.6
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 55.941028,
+   "longitude": -4.730172,
+   "heading": 305.4
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 55.9377,
+   "longitude": -4.742499,
+   "heading": 230.3
+  },
+  {
+   "name": "Checkpoint 6",
+   "latitude": 55.932628,
+   "longitude": -4.741808,
+   "heading": 275.0
+  },
+  {
+   "name": "Checkpoint 7",
+   "latitude": 55.937622,
+   "longitude": -4.744553,
+   "heading": 339.2
+  },
+  {
+   "name": "Checkpoint 8",
+   "latitude": 55.943003,
+   "longitude": -4.749931,
+   "heading": 29.8
+  },
+  {
+   "name": "Checkpoint 9",
+   "latitude": 55.950424,
+   "longitude": -4.757856,
+   "heading": 318.3
+  },
+  {
+   "name": "Greenock test centre",
+   "latitude": 55.953083,
+   "longitude": -4.769186,
+   "heading": 315.8
+  }
+ ],
+ "contentHash": "82e136cb96a99ddc",
+ "situations": {
+  "roundabouts": 3,
+  "trafficSignals": 16,
+  "stopSigns": 0,
+  "giveWaySigns": 4,
+  "railwayCrossings": 0,
+  "leftTurns": 12,
+  "rightTurns": 8,
+  "uTurns": 1,
+  "roadClassMetres": {
+   "street": 5143,
+   "trunk": 2411,
+   "secondary": 1991,
+   "primary": 491,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "30 mph": 5853
+  },
+  "unknownSpeedLimitMetres": 4183,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Kilmacolm Road",
+   "Container Way",
+   "Rue End Street",
+   "East Hamilton Street",
+   "Bawhirley Road",
+   "Balloch Road"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive southeast on Union Street.",
+   "name": "Union Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 189,
+   "duration": 31,
+   "location": [
+    55.953083,
+    -4.769186
+   ]
+  },
+  {
+   "instruction": "Turn left onto Patrick Street.",
+   "name": "Patrick Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 355,
+   "duration": 73,
+   "location": [
+    55.951866,
+    -4.767076
+   ]
+  },
+  {
+   "instruction": "Turn right onto Clarence Street.",
+   "name": "Clarence Street",
+   "type": "new name",
+   "modifier": "right",
+   "distance": 460,
+   "duration": 89,
+   "location": [
+    55.954015,
+    -4.762947
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Clarence Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.950793,
+    -4.758445
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Container Way.",
+   "name": "Container Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1004,
+   "duration": 138,
+   "location": [
+    55.950793,
+    -4.758445
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Container Way",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.944557,
+    -4.747201
+   ]
+  },
+  {
+   "instruction": "Drive southeast on A8/E 05/E 16/Rue End Street.",
+   "name": "Rue End Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 210,
+   "duration": 18,
+   "location": [
+    55.944557,
+    -4.747201
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto A8/E 05/E 16/Main Street.",
+   "name": "Main Street",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 516,
+   "duration": 41,
+   "location": [
+    55.943899,
+    -4.744123
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 3rd exit onto A8/E 05/E 16/East Hamilton Street.",
+   "name": "East Hamilton Street",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 277,
+   "duration": 36,
+   "location": [
+    55.944534,
+    -4.736689
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "East Hamilton Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.9439,
+    -4.732839
+   ]
+  },
+  {
+   "instruction": "Drive east on A8/E 05/E 16/East Hamilton Street.",
+   "name": "East Hamilton Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 519,
+   "duration": 44,
+   "location": [
+    55.9439,
+    -4.732839
+   ]
+  },
+  {
+   "instruction": "Turn right onto Sinclair Street.",
+   "name": "Sinclair Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 209,
+   "duration": 32,
+   "location": [
+    55.941962,
+    -4.725268
+   ]
+  },
+  {
+   "instruction": "Turn right onto Carwood Street.",
+   "name": "Carwood Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 277,
+   "duration": 29,
+   "location": [
+    55.940175,
+    -4.726298
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Carwood Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.94104,
+    -4.730202
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Carwood Street.",
+   "name": "Carwood Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 135,
+   "duration": 12,
+   "location": [
+    55.94104,
+    -4.730202
+   ]
+  },
+  {
+   "instruction": "Turn left onto Bawhirley Road.",
+   "name": "Bawhirley Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 663,
+   "duration": 103,
+   "location": [
+    55.941635,
+    -4.732076
+   ]
+  },
+  {
+   "instruction": "Turn left onto Strone Crescent.",
+   "name": "Strone Crescent",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 204,
+   "duration": 34,
+   "location": [
+    55.939406,
+    -4.741658
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Strone Crescent",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.9377,
+    -4.742498
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Strone Crescent.",
+   "name": "Strone Crescent",
+   "type": "depart",
+   "modifier": "",
+   "distance": 123,
+   "duration": 19,
+   "location": [
+    55.9377,
+    -4.742498
+   ]
+  },
+  {
+   "instruction": "Turn left onto Kilmacolm Road/B788.",
+   "name": "Kilmacolm Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 419,
+   "duration": 41,
+   "location": [
+    55.937363,
+    -4.744309
+   ]
+  },
+  {
+   "instruction": "Turn right onto Leven Road.",
+   "name": "Leven Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 117,
+   "duration": 16,
+   "location": [
+    55.934322,
+    -4.74036
+   ]
+  },
+  {
+   "instruction": "Turn right onto Balloch Road.",
+   "name": "Balloch Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 280,
+   "duration": 56,
+   "location": [
+    55.933944,
+    -4.741787
+   ]
+  },
+  {
+   "instruction": "Turn right onto Endrick Road.",
+   "name": "Endrick Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 64,
+   "duration": 18,
+   "location": [
+    55.932659,
+    -4.74078
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Endrick Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.932628,
+    -4.741808
+   ]
+  },
+  {
+   "instruction": "Drive west on Endrick Road.",
+   "name": "Endrick Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 45,
+   "duration": 7,
+   "location": [
+    55.932628,
+    -4.741808
+   ]
+  },
+  {
+   "instruction": "Make a right U-turn to stay on Endrick Road.",
+   "name": "Endrick Road",
+   "type": "continue",
+   "modifier": "uturn",
+   "distance": 109,
+   "duration": 17,
+   "location": [
+    55.932736,
+    -4.742499
+   ]
+  },
+  {
+   "instruction": "Turn left onto Balloch Road.",
+   "name": "Balloch Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 280,
+   "duration": 49,
+   "location": [
+    55.932659,
+    -4.74078
+   ]
+  },
+  {
+   "instruction": "Turn left onto Leven Road.",
+   "name": "Leven Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 117,
+   "duration": 17,
+   "location": [
+    55.933944,
+    -4.741787
+   ]
+  },
+  {
+   "instruction": "Turn left onto Kilmacolm Road/B788.",
+   "name": "Kilmacolm Road",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 452,
+   "duration": 42,
+   "location": [
+    55.934322,
+    -4.74036
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Kilmacolm Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.937622,
+    -4.744553
+   ]
+  },
+  {
+   "instruction": "Drive north on Kilmacolm Road/B788.",
+   "name": "Kilmacolm Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 335,
+   "duration": 43,
+   "location": [
+    55.937622,
+    -4.744553
+   ]
+  },
+  {
+   "instruction": "Turn left onto Ingleston Street/B788.",
+   "name": "Ingleston Street",
+   "type": "end of road",
+   "modifier": "left",
+   "distance": 387,
+   "duration": 49,
+   "location": [
+    55.940215,
+    -4.745385
+   ]
+  },
+  {
+   "instruction": "Turn right onto Baker Street/B788.",
+   "name": "Baker Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 139,
+   "duration": 16,
+   "location": [
+    55.94185,
+    -4.750855
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Baker Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.942983,
+    -4.749951
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Baker Street/B788.",
+   "name": "Baker Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 48,
+   "duration": 14,
+   "location": [
+    55.942983,
+    -4.749951
+   ]
+  },
+  {
+   "instruction": "Turn left onto Dellingburn Street/B788.",
+   "name": "Dellingburn Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 25,
+   "duration": 12,
+   "location": [
+    55.943357,
+    -4.749569
+   ]
+  },
+  {
+   "instruction": "Turn right to stay on Dellingburn Street/B788.",
+   "name": "Dellingburn Street",
+   "type": "continue",
+   "modifier": "right",
+   "distance": 74,
+   "duration": 17,
+   "location": [
+    55.943546,
+    -4.749751
+   ]
+  },
+  {
+   "instruction": "Enter the roundabout and take the 2nd exit onto Dellingburn Street/B788.",
+   "name": "Dellingburn Street",
+   "type": "roundabout",
+   "modifier": "slight left",
+   "distance": 111,
+   "duration": 46,
+   "location": [
+    55.944117,
+    -4.749239
+   ]
+  },
+  {
+   "instruction": "Turn left onto A8/E 05/E 16/Rue End Street.",
+   "name": "Rue End Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 888,
+   "duration": 155,
+   "location": [
+    55.944819,
+    -4.748106
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Rue End Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.950424,
+    -4.757856
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Container Way.",
+   "name": "Container Way",
+   "type": "depart",
+   "modifier": "",
+   "distance": 153,
+   "duration": 31,
+   "location": [
+    55.950424,
+    -4.757856
+   ]
+  },
+  {
+   "instruction": "Turn left onto Laird Street.",
+   "name": "Laird Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 99,
+   "duration": 29,
+   "location": [
+    55.951529,
+    -4.759238
+   ]
+  },
+  {
+   "instruction": "Turn right onto Dalrymple Street/A770. Continue on A770.",
+   "name": "Dalrymple Street",
+   "type": "end of road",
+   "modifier": "right",
+   "distance": 491,
+   "duration": 109,
+   "location": [
+    55.951034,
+    -4.760538
+   ]
+  },
+  {
+   "instruction": "Turn left onto Robertson Street.",
+   "name": "Robertson Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 197,
+   "duration": 57,
+   "location": [
+    55.95391,
+    -4.766216
+   ]
+  },
+  {
+   "instruction": "Turn right onto Union Street.",
+   "name": "Union Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 64,
+   "duration": 15,
+   "location": [
+    55.95267,
+    -4.768469
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Union Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.953083,
+    -4.769186
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "433 geometry points over 10 connected sections; largest checkpoint snap 2.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T01:05:15Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "fail",
+   "detail": "1 U-turn manoeuvre(s)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T01:05:15Z",
+   "blocking": true
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "pass",
+   "detail": "26 min, 6.2 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T01:05:15Z",
+   "blocking": false
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "pass",
+   "detail": "3 roundabouts, 16 signal-controlled junctions, 20 turns, 1 speed-limit bands, 4 road classes",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T01:05:15Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T01:05:15Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "11 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 2.6 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T01:05:15Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.1 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T01:05:15Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "warn",
+   "detail": "repeats 21% of its own roads; shares 66% with greenock-g08",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T01:06:14Z",
+   "blocking": false
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    55.941962,
+    -4.725268
+   ],
+   "missedInstruction": "Turn right onto Sinclair Street.",
+   "wrongExitBearing": 114,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "U-turn"
+    },
+    {
+     "targetCheckpoint": 6,
+     "reason": "U-turn"
+    }
+   ],
+   "reason": "no acceptable connector: U-turn | U-turn | U-turn"
+  },
+  {
+   "at": [
+    55.937363,
+    -4.744309
+   ],
+   "missedInstruction": "Turn left onto Kilmacolm Road/B788.",
+   "wrongExitBearing": 328,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 6,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 6,
+   "reason": "legal forward connector to checkpoint 6",
+   "connectorSeconds": 267,
+   "connectorMetres": 1522,
+   "connector": "ojltIbu}[ODqA@KHQTOQM_@EWGiEE[EOEI}@}@K[Oc@_@mCAi@FFf@Cn@@r@Z~A\\t@XT\\l@bBJnDHlANh@DLHMjB_CJMTYvAcBDG^g@HKJO~AmBVe@nAsBfAmBR]N[R`@HL@V@h@Cl@AdAFj@ZRJGXfCLjAHd@TBNOBg@?cAFm@RaAj@cAtAeCDQFvCAt@"
+  },
+  {
+   "at": [
+    55.932659,
+    -4.74078
+   ],
+   "missedInstruction": "Turn left onto Balloch Road.",
+   "wrongExitBearing": 115,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 7,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 7,
+   "reason": "legal forward connector to checkpoint 7",
+   "connectorSeconds": 139,
+   "connectorMetres": 980,
+   "connector": "eiktIhw|[@i@WuH{@Ta@^MP}@~AGNKpBg@lJUx@KHKF[SGk@@eABm@Ai@AWIMSa@OZS\\gAlBoArBWd@_BlBKNIJ_@f@EFwAbBUXKLkB~BIL[^WN"
+  },
+  {
+   "at": [
+    55.94185,
+    -4.750855
+   ],
+   "missedInstruction": "Turn right onto Baker Street/B788.",
+   "wrongExitBearing": 191,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 8,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 8,
+   "reason": "legal forward connector to checkpoint 8",
+   "connectorSeconds": 290,
+   "connectorMetres": 1969,
+   "connector": "m`mtIp}~[LLZb@Xv@Ld@BNNv@Fx@BtAAb@IpDCt@G|BKnDe@|OaDmCwCmCk@tCY|AdAZ{@vIbB|@j@XhAl@tBhAd@{Od@}OJoDF}BBu@HqD@c@CuAGy@Ow@COMe@Yw@[c@g@g@k@OIESGSE]KKCe@[sBuBIK"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 96,
+  "loopRadiusMetres": 4164,
+  "viaCount": 2,
+  "viaSpreadDegrees": 55,
+  "vias": [
+   [
+    55.942294,
+    -4.72651
+   ],
+   [
+    55.932736,
+    -4.7425
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "greenock-g01": 0.259,
+  "greenock-g02": 0.155,
+  "greenock-g03": 0.127,
+  "greenock-g04": 0.424,
+  "greenock-g06": 0.475,
+  "greenock-g07": 0.373,
+  "greenock-g08": 0.658,
+  "greenock-g09": 0.437,
+  "greenock-g10": 0.0,
+  "greenock-g11": 0.0,
+  "greenock-g12": 0.0,
+  "greenock-g13": 0.0,
+  "greenock-g14": 0.0,
+  "greenock-g15": 0.0
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Turn, access and direction restrictions: 1 U-turn manoeuvre(s)"
+ ],
+ "score": 58.2,
+ "version": 1,
+ "generatedAt": "2026-12-23T01:06:14Z"
+}

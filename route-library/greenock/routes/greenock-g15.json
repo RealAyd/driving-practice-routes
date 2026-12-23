@@ -1,0 +1,533 @@
+{
+ "id": "greenock-g15",
+ "centreId": "greenock",
+ "vehicle": "car",
+ "sector": 336,
+ "title": "Eldon Street and Cardwell Road",
+ "distanceMetres": 6365,
+ "durationSeconds": 723,
+ "geometry": "wiotIlnb\\gAzBkAbCmCaG}AcDIOS\\iDpF}C|E_BdC}@rAYf@[d@_BfCm@nAQb@Od@Kf@g@vCYbBg@dDg@xCGb@{@bFId@wApIgBvKyBdMEVE\\CVA`@a@fLMjDm@hSCh@@`A@`@Bd@Dv@@LFj@Jj@FZDLJf@JZNf@Vt@f@lAp@~AxDxHPZn@rAx@bB|@fBfBnDJVR`@bF~JZj@Vh@N\\BDPf@Pd@L^Nj@Jf@@JDVGHEJEJAHCLa@tGEx@KbB~Ct@KaBIy@QcC]_EKcAEWAKKg@Ok@M_@Qe@Qg@CEO]Wi@[k@cF_KSa@KWgBoD}@gBy@cBo@sAQ[yDyHq@_Bg@mAWu@Og@K[Kg@I_@CIKk@Gk@AMEw@Ce@Aa@AaABi@l@iSLkD`@gL@a@BWD]DWxBeMfBwKvAqIHe@bAgG??f@yCf@eDXcBf@wCJg@Ne@Pc@l@oA~AgCZe@Xg@|@sA~AeC|C}E`GzMvBoEx@eBjAcCfA{B",
+ "selfOverlap": 0.451,
+ "checkpoints": [
+  {
+   "name": "Test centre (start)",
+   "latitude": 55.953083,
+   "longitude": -4.769186,
+   "heading": 315.7
+  },
+  {
+   "name": "Checkpoint 1",
+   "latitude": 55.95956,
+   "longitude": -4.776917,
+   "heading": 294.9
+  },
+  {
+   "name": "Checkpoint 2",
+   "latitude": 55.961837,
+   "longitude": -4.792867,
+   "heading": 241.0
+  },
+  {
+   "name": "Checkpoint 3",
+   "latitude": 55.956266,
+   "longitude": -4.804577,
+   "heading": 75.3
+  },
+  {
+   "name": "Checkpoint 4",
+   "latitude": 55.961864,
+   "longitude": -4.792781,
+   "heading": 61.0
+  },
+  {
+   "name": "Checkpoint 5",
+   "latitude": 55.9595,
+   "longitude": -4.776681,
+   "heading": 113.9
+  },
+  {
+   "name": "Greenock test centre",
+   "latitude": 55.953083,
+   "longitude": -4.769186,
+   "heading": 135.7
+  }
+ ],
+ "contentHash": "b9ee2e73cc958d3a",
+ "situations": {
+  "roundabouts": 0,
+  "trafficSignals": 3,
+  "stopSigns": 0,
+  "giveWaySigns": 0,
+  "railwayCrossings": 0,
+  "leftTurns": 5,
+  "rightTurns": 3,
+  "uTurns": 0,
+  "roadClassMetres": {
+   "primary": 5344,
+   "street": 1020,
+   "unknown": 0
+  },
+  "centreAccessMetres": {},
+  "speedLimitMetres": {
+   "30 mph": 5452
+  },
+  "unknownSpeedLimitMetres": 913,
+  "highSpeedMetres": 0,
+  "restrictedFlags": [],
+  "restrictedFromEndsMetres": null,
+  "streetLimitedAwayMetres": 0,
+  "mainRoads": [
+   "Eldon Street",
+   "Cardwell Road",
+   "Brougham Street",
+   "Union Street",
+   "Forsyth Street",
+   "Campbell Street"
+  ]
+ },
+ "steps": [
+  {
+   "instruction": "Drive northwest on Union Street.",
+   "name": "Union Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 115,
+   "duration": 13,
+   "location": [
+    55.953083,
+    -4.769186
+   ]
+  },
+  {
+   "instruction": "Turn right onto Campbell Street.",
+   "name": "Campbell Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 193,
+   "duration": 47,
+   "location": [
+    55.953823,
+    -4.770473
+   ]
+  },
+  {
+   "instruction": "Turn left onto Brougham Street/A770. Continue on A770.",
+   "name": "Brougham Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 753,
+   "duration": 73,
+   "location": [
+    55.955048,
+    -4.768284
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Brougham Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.95956,
+    -4.776917
+   ]
+  },
+  {
+   "instruction": "Drive northwest on Eldon Street/A770.",
+   "name": "Eldon Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1051,
+   "duration": 92,
+   "location": [
+    55.95956,
+    -4.776917
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Eldon Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.961837,
+    -4.792867
+   ]
+  },
+  {
+   "instruction": "Drive southwest on Eldon Street/A770. Continue on A770.",
+   "name": "Eldon Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 848,
+   "duration": 106,
+   "location": [
+    55.961837,
+    -4.792867
+   ]
+  },
+  {
+   "instruction": "Turn right onto Cove Road.",
+   "name": "Cove Road",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 130,
+   "duration": 35,
+   "location": [
+    55.956571,
+    -4.802625
+   ]
+  },
+  {
+   "instruction": "Move left.",
+   "name": "",
+   "type": "turn",
+   "modifier": "slight left",
+   "distance": 32,
+   "duration": 9,
+   "location": [
+    55.956905,
+    -4.804588
+   ]
+  },
+  {
+   "instruction": "Turn left onto Steel Street.",
+   "name": "Steel Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 90,
+   "duration": 15,
+   "location": [
+    55.956955,
+    -4.805088
+   ]
+  },
+  {
+   "instruction": "Turn left onto Cardwell Road/A770.",
+   "name": "Cardwell Road",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 50,
+   "duration": 15,
+   "location": [
+    55.956158,
+    -4.80536
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cardwell Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.956266,
+    -4.804577
+   ]
+  },
+  {
+   "instruction": "Drive east on Cardwell Road/A770. Continue on A770.",
+   "name": "Cardwell Road",
+   "type": "depart",
+   "modifier": "",
+   "distance": 981,
+   "duration": 111,
+   "location": [
+    55.956266,
+    -4.804577
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Cardwell Road",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.961864,
+    -4.792781
+   ]
+  },
+  {
+   "instruction": "Drive northeast on Eldon Street/A770.",
+   "name": "Eldon Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 1057,
+   "duration": 86,
+   "location": [
+    55.961864,
+    -4.792781
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Eldon Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.959515,
+    -4.776742
+   ]
+  },
+  {
+   "instruction": "Drive southeast on Eldon Street/A770. Continue on A770.",
+   "name": "Eldon Street",
+   "type": "depart",
+   "modifier": "",
+   "distance": 605,
+   "duration": 59,
+   "location": [
+    55.959515,
+    -4.776742
+   ]
+  },
+  {
+   "instruction": "Turn right onto Forsyth Street.",
+   "name": "Forsyth Street",
+   "type": "turn",
+   "modifier": "right",
+   "distance": 207,
+   "duration": 34,
+   "location": [
+    55.956005,
+    -4.769635
+   ]
+  },
+  {
+   "instruction": "Turn left onto Union Street.",
+   "name": "Union Street",
+   "type": "turn",
+   "modifier": "left",
+   "distance": 253,
+   "duration": 31,
+   "location": [
+    55.954707,
+    -4.772018
+   ]
+  },
+  {
+   "instruction": "You have arrived at your destination.",
+   "name": "Union Street",
+   "type": "arrive",
+   "modifier": "",
+   "distance": 0,
+   "duration": 0,
+   "location": [
+    55.953083,
+    -4.769186
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "id": "geometry",
+   "name": "Valid driving geometry on connected roads",
+   "outcome": "pass",
+   "detail": "153 geometry points over 6 connected sections; largest checkpoint snap 4.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T01:06:06Z",
+   "blocking": false
+  },
+  {
+   "id": "restrictions",
+   "name": "Turn, access and direction restrictions",
+   "outcome": "pass",
+   "detail": "No U-turns, ferry, motorway, restricted, toll or service roads in the routing data",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); restrictions as encoded in Mapbox road data (not a site survey)",
+   "checkedAt": "2026-12-23T01:06:06Z",
+   "blocking": false
+  },
+  {
+   "id": "duration",
+   "name": "Estimated duration and distance",
+   "outcome": "fail",
+   "detail": "12 min, 4.0 miles (target about 30 min; free-flow estimate, real traffic varies)",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints)",
+   "checkedAt": "2026-12-23T01:06:06Z",
+   "blocking": true
+  },
+  {
+   "id": "suitability",
+   "name": "Road types and driving situations",
+   "outcome": "warn",
+   "detail": "0 roundabouts, 3 signal-controlled junctions, 8 turns, 1 speed-limit bands, 2 road classes; no roundabouts",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); road class from mapbox-streets-v8, speed limits from maxspeed annotations",
+   "checkedAt": "2026-12-23T01:06:06Z",
+   "blocking": false
+  },
+  {
+   "id": "closures",
+   "name": "Closures and roadworks",
+   "outcome": "pass",
+   "detail": "No closures or incidents in Mapbox traffic data at check time. UK street-works registers (e.g. one.network) are not consulted; recheck before driving",
+   "source": "Mapbox Directions API v5, mapbox/driving-traffic incidents and closures",
+   "checkedAt": "2026-12-23T01:06:06Z",
+   "blocking": false,
+   "incidents": []
+  },
+  {
+   "id": "app",
+   "name": "Valid for the iOS navigation engine",
+   "outcome": "pass",
+   "detail": "7 checkpoints with headings reproduce 100% of the route (0.0% length change); every snap within 4.2 m",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); replays the app's waypoint, heading and snapping rules",
+   "checkedAt": "2026-12-23T01:06:06Z",
+   "blocking": false
+  },
+  {
+   "id": "recovery",
+   "name": "Forward reconnection after a missed turn",
+   "outcome": "pass",
+   "detail": "3/4 simulated missed turns found a legal forward connector; largest gap between reconnection points 1.2 km",
+   "source": "Mapbox Directions API v5, mapbox/driving with the car options (exclude motorway, toll, ferry; no U-turns at waypoints); wrong exits taken from Mapbox intersection data, judged by the app's connector rules",
+   "checkedAt": "2026-12-23T01:06:06Z",
+   "blocking": false
+  },
+  {
+   "id": "similarity",
+   "name": "Similarity to other routes and self-repetition",
+   "outcome": "fail",
+   "detail": "repeats 45% of its own roads; shares 95% with greenock-g02; near-duplicate of higher-scoring greenock-g02",
+   "source": "Computed from route geometries (25 m sampling, 20 m match radius)",
+   "checkedAt": "2026-12-23T01:06:14Z",
+   "blocking": true
+  }
+ ],
+ "recoveryProbes": [
+  {
+   "at": [
+    55.955048,
+    -4.768284
+   ],
+   "missedInstruction": "Turn left onto Brougham Street/A770. Continue on A770.",
+   "wrongExitBearing": 42,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 1,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 1,
+   "reason": "legal forward connector to checkpoint 1",
+   "connectorSeconds": 118,
+   "connectorMetres": 982,
+   "connector": "mxotIpdb\\m@aBKWKMKIKCM@E@KDGBEBQLw@v@u@x@i@p@KNi@t@IJ[h@OTq@lA@DLV@BpDbI_BdC}@rAYf@[d@_BfCm@nAQb@Od@Kf@g@vCYbBg@dDg@xCGb@"
+  },
+  {
+   "at": [
+    55.956571,
+    -4.802625
+   ],
+   "missedInstruction": "Turn right onto Cove Road.",
+   "wrongExitBearing": 184,
+   "ok": false,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    },
+    {
+     "targetCheckpoint": 4,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    },
+    {
+     "targetCheckpoint": 5,
+     "reason": "directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+    }
+   ],
+   "reason": "no acceptable connector: directions:driving returned NoSegment: Could not find a matching segment for input coordinates | directions:driving returned NoSegment: Could not find a matching segment for input coordinates | directions:driving returned NoSegment: Could not find a matching segment for input coordinates"
+  },
+  {
+   "at": [
+    55.956955,
+    -4.805088
+   ],
+   "missedInstruction": "Turn left onto Steel Street.",
+   "wrongExitBearing": 10,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 3,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 3,
+   "reason": "legal forward connector to checkpoint 3",
+   "connectorSeconds": 34,
+   "connectorMetres": 180,
+   "connector": "}cptIxni\\BQx@P~Ct@KaBIy@"
+  },
+  {
+   "at": [
+    55.956158,
+    -4.80536
+   ],
+   "missedInstruction": "Turn left onto Cardwell Road/A770.",
+   "wrongExitBearing": 258,
+   "ok": true,
+   "attempts": [
+    {
+     "targetCheckpoint": 4,
+     "reason": "accepted"
+    }
+   ],
+   "targetCheckpoint": 4,
+   "reason": "legal forward connector to checkpoint 4",
+   "connectorSeconds": 214,
+   "connectorMetres": 1519,
+   "connector": "e|otIhvi\\j@`ILdCBHHjA@DJIBGBG@KNcANiAJcAJ}AHcB@iA?eBC_BEeAEeA?MDk@KMIGk@i@CCMOS[Uc@Wg@k@cBWo@OYEGGCE?GBEWAKKg@Ok@M_@Qe@Qg@CEO]Wi@[k@cF_KSa@KWgBoD}@gBy@cBo@sAQ[yDyHq@_Bg@mAWu@Og@K[Kg@I_@"
+  }
+ ],
+ "generation": {
+  "generatorVersion": "1.3",
+  "sectorBearing": 336,
+  "loopRadiusMetres": 3283,
+  "viaCount": 2,
+  "viaSpreadDegrees": 28,
+  "vias": [
+   [
+    55.961615,
+    -4.793475
+   ],
+   [
+    55.958855,
+    -4.798328
+   ]
+  ]
+ },
+ "fieldVerified": false,
+ "overlaps": {
+  "greenock-g01": 0.469,
+  "greenock-g02": 0.954,
+  "greenock-g03": 0.663,
+  "greenock-g04": 0.0,
+  "greenock-g05": 0.0,
+  "greenock-g06": 0.0,
+  "greenock-g07": 0.0,
+  "greenock-g08": 0.0,
+  "greenock-g09": 0.954,
+  "greenock-g10": 0.954,
+  "greenock-g11": 0.954,
+  "greenock-g12": 0.954,
+  "greenock-g13": 0.64,
+  "greenock-g14": 0.954
+ },
+ "classification": "rejected",
+ "reasons": [
+  "Estimated duration and distance: 12 min, 4.0 miles (target about 30 min; free-flow estimate, real traffic varies)",
+  "Similarity to other routes and self-repetition: repeats 45% of its own roads; shares 95% with greenock-g02; near-duplicate of higher-scoring greenock-g02"
+ ],
+ "score": 7.4,
+ "version": 1,
+ "generatedAt": "2026-12-23T01:06:14Z"
+}
