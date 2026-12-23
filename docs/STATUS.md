@@ -131,3 +131,12 @@ and motorcycle, up to 6 routes per centre, with Claude recording the approvals o
   refuses a number that is not above all of them.
 - **Not established:** no route has been driven; positions of centres are published map positions, not surveyed
   entrances. Mapbox may route between checkpoints differently on the day (roadworks, closures).
+
+**Uploaded as build 10** from commit 799fffe by https://github.com/RealAyd/driving-practice-routes/actions/runs/51282273800 (attempt 2; attempt 1's core-test job was cancelled because no macOS runner became available, and nothing was signed).
+- **Build number:** before signing, App Store Connect listed builds 1–9 for app 6824964162, and the guard accepted 10.
+- **Checks before upload:**
+  - Swift core and Python tests passed.
+  - The simulator build proved the missed-turn recovery.
+  - Screenshots show the 63-centre catalogue, with Brentwood's routes labelled "Approved · not road-verified".
+- **Apple:** validation and upload succeeded (1 warning). Apple processing and tester availability still need checking in App Store Connect. Nothing was submitted for review or public release.
+- **Known cosmetic issue:** motorcycle routes show the car icon. Their names start "Motorcycle ·". To be fixed in the next build.
