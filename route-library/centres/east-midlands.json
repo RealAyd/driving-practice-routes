@@ -196,8 +196,8 @@
     -1.426052
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": "Approach Road",
-   "status": "needs_review",
+   "road": "Stonegravels Lane",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -244,7 +244,9 @@
    ],
    "wheelchairAccess": true,
    "osmNearestRoad": "Sheffield Road",
-   "notes": "The finder address street 'Approach Road' (Bus Garage, Approach Road, Stonegravels, S41 7LT) is not in OpenStreetMap: Nominatim finds no Approach Road in Chesterfield or Derbyshire, and the pin is on Sheffield Road. road is the unconfirmed address value; confirm which street the centre is reached from before making it active. Further OpenStreetMap search (2026-12-05): no road named Approach Road in Chesterfield; the pin is on Sheffield Road (Stonegravels); Stonegravels Lane is about 310 m from the pin. Still unresolved: the finder's street does not exist in OpenStreetMap, so the start road cannot be confirmed. Generation would stop with a message if `road` stays 'Approach Road'."
+   "notes": "road: owner decision 2026-12-23: the centre is entered from Stonegravels Lane, next to the bus depot, off the A61 and A619; 'Approach Road' in the GOV.UK address is the private drive into the former bus depot. OpenStreetMap has Stonegravels Lane (ways 141082305, 156413060, 156413061) about 310 m from the finder position, so routes start up to that far from the pin, on the lane.",
+   "previousNotes": "The finder address street 'Approach Road' (Bus Garage, Approach Road, Stonegravels, S41 7LT) is not in OpenStreetMap: Nominatim finds no Approach Road in Chesterfield or Derbyshire, and the pin is on Sheffield Road. road is the unconfirmed address value; confirm which street the centre is reached from before making it active. Further OpenStreetMap search (2026-12-05): no road named Approach Road in Chesterfield; the pin is on Sheffield Road (Stonegravels); Stonegravels Lane is about 310 m from the pin. Still unresolved: the finder's street does not exist in OpenStreetMap, so the start road cannot be confirmed. Generation would stop with a message if `road` stays 'Approach Road'.",
+   "previousRoad": "Approach Road"
   },
   {
    "id": "derby-alvaston",
@@ -359,8 +361,8 @@
     -0.588281
    ],
    "positionSource": "GOV.UK Find a driving test centre map position, retrieved 2026-12-04; not surveyed",
-   "road": null,
-   "status": "needs_review",
+   "road": "High Dike",
+   "status": "active",
    "dvsaLastDataMonth": "October-2026",
    "sources": [
     {
@@ -406,7 +408,8 @@
    ],
    "wheelchairAccess": false,
    "osmNearestRoad": "Cold Harbour",
-   "notes": "Sources disagree on the street: the finder address is 'Spitalgate Airfield, Blue Harbour' (NG31 7TX), but OpenStreetMap has no Blue Harbour; the road at the pin is Cold Harbour (Old Somerby, NG31 7TX). road left unset. Further OpenStreetMap search (2026-12-05): 'Blue Harbour' not found; the only 'Cold Harbour Lane' in Grantham is about 2.5 km from the pin, so it is not shown to be the centre's street. Still unresolved."
+   "notes": "road: owner decision 2026-12-23: the centre is reached from High Dike (102 High Dike, NG31 7TX); the GOV.UK address 'Spitalgate Airfield, Blue Harbour' names the site, not a street. OpenStreetMap has High Dike (way 345247036, trunk) 43 m from the finder position. Shared site with a goods vehicle testing station: expect HGV traffic at the entrance.",
+   "previousNotes": "Sources disagree on the street: the finder address is 'Spitalgate Airfield, Blue Harbour' (NG31 7TX), but OpenStreetMap has no Blue Harbour; the road at the pin is Cold Harbour (Old Somerby, NG31 7TX). road left unset. Further OpenStreetMap search (2026-12-05): 'Blue Harbour' not found; the only 'Cold Harbour Lane' in Grantham is about 2.5 km from the pin, so it is not shown to be the centre's street. Still unresolved."
   },
   {
    "id": "hinckley",
