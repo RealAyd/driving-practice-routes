@@ -36,8 +36,8 @@ def lockup(dark=False):
     ink = "#FFFFFF" if dark else "#0F2B4C"
     teal = "#5ADBEB" if dark else "#0E7C93"
     size = 200; gap = 44; x = size + gap
-    d1, w1 = text_path("Driving Test Routes", FONTS / "InterDisplay-Bold.otf", 78, x, 100, tracking=-0.012)
-    d2, w2 = text_path("Practice", FONTS / "InterDisplay-SemiBold.otf", 78, x, 186, tracking=-0.012)
+    d1, w1 = text_path("Driving Practice", FONTS / "InterDisplay-Bold.otf", 78, x, 100, tracking=-0.012)
+    d2, w2 = text_path("Test Routes", FONTS / "InterDisplay-SemiBold.otf", 78, x, 186, tracking=-0.012)
     width = x + max(w1, w2) + 8; height = size
     bg = f'<rect width="{width:.0f}" height="{height}" fill="#0A1A31"/>' if dark else ""
     mark = (f'<image href="{inline_svg("mark.svg")}" x="{size*0.14:.1f}" y="0" width="{size*0.726*0.98:.1f}" height="{size:.1f}"/>' if dark
@@ -48,11 +48,11 @@ def lockup(dark=False):
 def stacked(dark=False):
     ink = "#FFFFFF" if dark else "#0F2B4C"; teal = "#5ADBEB" if dark else "#0E7C93"
     size = 240
-    d1, w1 = text_path("Driving Test Routes", FONTS / "InterDisplay-Bold.otf", 64, 0, 0, tracking=-0.012)
-    d2, w2 = text_path("Practice", FONTS / "InterDisplay-SemiBold.otf", 64, 0, 0, tracking=-0.012)
+    d1, w1 = text_path("Driving Practice", FONTS / "InterDisplay-Bold.otf", 64, 0, 0, tracking=-0.012)
+    d2, w2 = text_path("Test Routes", FONTS / "InterDisplay-SemiBold.otf", 64, 0, 0, tracking=-0.012)
     width = max(w1, w2, size) + 40; cx = width / 2
-    d1, _ = text_path("Driving Test Routes", FONTS / "InterDisplay-Bold.otf", 64, cx - w1 / 2, size + 96, tracking=-0.012)
-    d2, _ = text_path("Practice", FONTS / "InterDisplay-SemiBold.otf", 64, cx - w2 / 2, size + 170, tracking=-0.012)
+    d1, _ = text_path("Driving Practice", FONTS / "InterDisplay-Bold.otf", 64, cx - w1 / 2, size + 96, tracking=-0.012)
+    d2, _ = text_path("Test Routes", FONTS / "InterDisplay-SemiBold.otf", 64, cx - w2 / 2, size + 170, tracking=-0.012)
     height = size + 196
     bg = f'<rect width="{width:.0f}" height="{height}" fill="#0A1A31"/>' if dark else ""
     mark = (f'<image href="{inline_svg("mark.svg")}" x="{cx - size*0.363:.1f}" y="0" width="{size*0.726:.1f}" height="{size:.1f}"/>' if dark

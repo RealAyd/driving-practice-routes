@@ -1,10 +1,10 @@
 # Logo and app icon
 
-The logo for Driving Test Routes Practice, designed 25 December 2026. Review canvas: https://claude.ai/artifact/FhnbryYEnNzaeNUECZny4L (private to the owner until shared).
+The logo for Driving Practice Test Routes (the owner's name for the app, 25 December 2026), designed 25 December 2026. Review canvas: https://claude.ai/artifact/FhnbryYEnNzaeNUECZny4L (private to the owner until shared).
 
 **The idea:** a practice route drawn as a map pin. The road leaves the test centre at the pin's tip, loops round and comes back, and its dashed centre line ends at the tip in a tick. The learner plate inside says who the app is for. It is an original design: no DVSA or other brand marks, and the L plate is the standard learner sign.
 
-**Status:** proposed. Not yet the app's icon. `ios/RoutesPilot/Resources/AppIcon.png` is unchanged until the owner approves the switch.
+**Status:** chosen by the owner (the first draft, after trying theme and blue colourways). Not yet the app's icon. `ios/RoutesPilot/Resources/AppIcon.png` is unchanged until the owner approves the switch.
 
 ## Files
 
@@ -29,7 +29,7 @@ The logo for Driving Test Routes Practice, designed 25 December 2026. Review can
 | Text teal (on white) | #0E7C93 |
 | White | #FFFFFF |
 
-The name is set in Inter Display: Bold for "Driving Test Routes" and SemiBold for "Practice".
+The name is set in Inter Display on two lines: "Driving Practice" in Bold navy and "Test Routes" in SemiBold teal.
 
 ## Rules
 
