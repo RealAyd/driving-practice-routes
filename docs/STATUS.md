@@ -158,3 +158,4 @@ and motorcycle, up to 6 routes per centre, with Claude recording the approvals o
   - That the App Store Connect API key can enable the capability; this is checked at upload.
   - Lorry navigation on a real road.
 - **Blocked:** the owner's Google iOS client ID.
+- **New icon and name (owner approved 25 December 2026).** The app icon is the new logo: a teal road shaped like a map pin, with a learner plate and a tick, on navy ([design/logo](../design/logo/README.md)). The app is renamed Driving Practice Test Routes in `product.json`, which sets the iPhone name and in-app title. The App Store Connect record keeps the old name until the owner changes it there. The packaging check now reads the name from `product.json`.

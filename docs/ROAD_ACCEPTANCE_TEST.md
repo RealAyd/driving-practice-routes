@@ -16,7 +16,7 @@ The deliberate missed turn (step 5) is made only where it is legal and safe: a n
 ## Before setting off (parked safely)
 
 1. **Build.** Open Menu. The footer shows the version and build number. Record it. The test needs a build containing commit `9ad951e` or later (build 10 or later, once uploaded with approval). Build 9 does not have the fixes described in STATUS.md.
-2. **Permissions.** iPhone Settings → Driving Test Routes Practice → Location: *While Using the App* (or Always) with **Precise Location on**.
+2. **Permissions.** iPhone Settings → Driving Practice Test Routes → Location: *While Using the App* (or Always) with **Precise Location on**.
 3. **Settings.** Menu → Navigation settings: *Spoken directions* on. Note the units and map style.
 4. **Screen recording.** Control Centre → long-press Screen Recording → Microphone **on**, so the cabin audio (the app's speech) is captured. Start recording.
 5. **Start position.** Park legally 1–2 km from the Warley Hill start (the start is the point shown on the route preview, on Warley Hill heading south). Write down where.

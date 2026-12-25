@@ -5,7 +5,7 @@ Prepared 20 October 2026 for the existing Routes app. Expo/EAS is not used. Host
 ## Fixed destination and scope
 
 - Source: RealAyd/driving-practice-routes, prototype/brentwood-ios.
-- App: Driving Test Routes Practice.
+- App: Driving Practice Test Routes (renamed 25 December 2026; the App Store Connect record keeps its old name, Driving Test Routes Practice, until the owner renames it there).
 - Bundle ID: com.drivingtestroutespractice.app.
 - Apple Developer team: QSS3H4SFQS.
 - Existing App Store Connect app: 6824964162.

@@ -1,6 +1,6 @@
-# Driving Test Routes Practice — TestFlight preparation
+# Driving Practice Test Routes — TestFlight preparation
 
-The owner confirmed **Driving Test Routes Practice** as the app name for Apple, Google and all other product surfaces on 20 October 2026. The iOS display name and in-app title are generated from `product.json`.
+The owner renamed the app **Driving Practice Test Routes** on 25 December 2026 (it was **Driving Test Routes Practice**, confirmed 20 October 2026). Builds from 11 carry the new name. The App Store Connect record below still shows the old name until the owner changes it there. The iOS display name and in-app title are generated from `product.json`.
 
 ## Prepared
 

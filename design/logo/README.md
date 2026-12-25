@@ -4,7 +4,7 @@ The logo for Driving Practice Test Routes (the owner's name for the app, 25 Dece
 
 **The idea:** a practice route drawn as a map pin. The road leaves the test centre at the pin's tip, loops round and comes back, and its dashed centre line ends at the tip in a tick. The learner plate inside says who the app is for. It is an original design: no DVSA or other brand marks, and the L plate is the standard learner sign.
 
-**Status:** chosen by the owner (the first draft, after trying theme and blue colourways). Not yet the app's icon. `ios/RoutesPilot/Resources/AppIcon.png` is unchanged until the owner approves the switch.
+**Status:** chosen by the owner (the first draft, after trying theme and blue colourways), and the app's icon from build 11. `ios/RoutesPilot/Resources/AppIcon.png` is `png/app-icon-1024.png`, approved by the owner on 25 December 2026.
 
 ## Files
 

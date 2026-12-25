@@ -10,7 +10,8 @@ config = (ROOT / 'ios/Config.xcconfig').read_text()
 assert 'com.drivingtestroutespractice.app' in config, 'Unexpected bundle ID'
 assert 'QSS3H4SFQS' in config, 'Unexpected developer team'
 info = plistlib.loads((ROOT / 'ios/RoutesPilot/Info.plist').read_bytes())
-assert info['CFBundleDisplayName'] == 'Driving Test Routes Practice', 'Unexpected display name'
+APP_NAME = json.loads((ROOT / 'product.json').read_text())['name']
+assert info['CFBundleDisplayName'] == APP_NAME, 'Info.plist display name differs from product.json: run scripts/generate_xcode_project.py'
 icons = ROOT / 'ios/RoutesPilot/Assets.xcassets/AppIcon.appiconset'
 manifest = icons / 'Contents.json'
 if not manifest.exists():

@@ -2,5 +2,5 @@
 import Foundation
 
 enum AppIdentity {
-    static let displayName = "Driving Test Routes Practice"
+    static let displayName = "Driving Practice Test Routes"
 }
